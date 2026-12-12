@@ -1,0 +1,954 @@
+{
+ "id": "GA104_01",
+ "ga": "GA104",
+ "title_de": "Die Apokalypse des Johannes",
+ "title_ja": "ヨハネの黙示録",
+ "part_de": "Erster Vortrag",
+ "part_ja": "第1講",
+ "date": "1908-06-18",
+ "place": "Nürnberg",
+ "source": "Rudolf Steiner Online Archiv のテキスト（rsarchive.org 独英対照ページ）。明らかな読み取りの乱れは直しました。",
+ "annotator": "Claude",
+ "ja_book": "n-340a3ff5",
+ "paragraphs": [
+  {
+   "n": 1,
+   "free": "これから数日間、私たちはたいへん深く意義のあるアントロポゾフィーのテーマに取り組みます。はじめに、ドイツ各地から、いやヨーロッパ各地から集まった友人たちとともに、この深いテーマについてここで考えられることを、心から喜びたいと思います。とりわけニュルンベルクの友人の皆さんは、私に劣らず、この町でしばらくのあいだ、よそから来た仲間とアントロポゾフィーの生活を共にできることを喜んでおられるでしょう。この町では、精神科学の真理を熱心に求めると同時に、アントロポゾフィーの心構えとは何か、本当のアントロポゾフィー的生活とは何かが、いつも大切にされ、深い理解をもって示されてきました。その生活は、精神科学の教えが頭で考える理論にとどまらず、私たちの生活を魂の奥底まで精神で満たし、燃え立たせ、高め、さらに私たちを周りの人々や世界全体と強く結びつけるものとなったときに、はじめて分かるものです。感覚で捉えられる目に見えるものすべてが、その奥にある目に見えない超感覚的な存在の「顔」として現れうる、と感じること――これは人間にとって大きな意味を持ちます。アントロポゾフィーを生活に取り入れる人にとって、世界はしだいに神的・霊的な本質の表情になっていきます。周りの世界を見るとき、人の顔立ちを通してその人の心と魂に触れるような感じがするのです。山や岩、大地をおおう植物、動物や人間、私たちを取り巻く世界と人々の営みのすべてが、その奥にある神的・霊的な存在の表情のように感じられるでしょう。こうした見方から新しい生命が湧き出てその人を満たし、まったく別の、気高い感激が、その人のすることすべてを燃え立たせるのです。",
+   "sentences": [
+    {
+     "de": "Es wird uns nunmehr durch eine Reihe von Tagen ein sehr bedeutsames, sehr tiefes anthroposophisches Thema beschäftigen.",
+     "ja": "これから数日にわたって、たいへん意義深く深遠なアントロポゾフィーのテーマが、私たちの心を占めることになります。",
+     "chunks": [
+      [
+       "Es wird uns nunmehr",
+       "今から私たちを（〜が）"
+      ],
+      [
+       "durch eine Reihe von Tagen",
+       "何日にもわたって"
+      ],
+      [
+       "ein sehr bedeutsames, sehr tiefes anthroposophisches Thema",
+       "ひとつの、とても意義深く、とても深い、アントロポゾフィーのテーマが"
+      ],
+      [
+       "beschäftigen.",
+       "取り組ませる（ことになるでしょう）。"
+      ]
+     ],
+     "grammar": [
+      "Es は形の上だけの主語（穴埋めの es）。本当の主語は後ろの ein … Thema（1格）。",
+      "uns は beschäftigen の目的語（4格）。「テーマが私たちを忙しくさせる」＝私たちがテーマに取り組む。",
+      "wird … beschäftigen は werden＋不定詞で未来。不定詞 beschäftigen は文末に置かれる（枠構造）。"
+     ],
+     "words": [
+      {
+       "w": "nunmehr",
+       "lemma": "nunmehr",
+       "pos": "副",
+       "ja": "今や、今から"
+      },
+      {
+       "w": "Reihe",
+       "lemma": "die Reihe",
+       "pos": "名 女 -n",
+       "ja": "列、一連",
+       "note": "eine Reihe von Tagen 何日か、数日間"
+      },
+      {
+       "w": "bedeutsames",
+       "lemma": "bedeutsam",
+       "pos": "形",
+       "ja": "意義深い、重要な"
+      },
+      {
+       "w": "Thema",
+       "lemma": "das Thema",
+       "pos": "名 中 Themen",
+       "ja": "テーマ、主題"
+      },
+      {
+       "w": "beschäftigen",
+       "lemma": "beschäftigen",
+       "pos": "動 他",
+       "ja": "（4格を）忙しくさせる、心を占める",
+       "note": "sich⁴ mit et.³ beschäftigen 〜に取り組む"
+      }
+     ]
+    },
+    {
+     "de": "Bevor wir an unsere Betrachtungen herangehen, lassen Sie mich die tiefste Befriedigung darüber aussprechen, daß wir vor Freunden aus so vielerlei Gegenden Deutschlands, ja Europas über dieses tiefe und bedeutsame Thema hier Betrachtungen anstellen dürfen.",
+     "ja": "考察に入る前に、ドイツ各地から、いやヨーロッパ各地からお集まりの友人の皆さんを前に、この深く意義深いテーマについてここで考察できることを、心から喜ばせてください。",
+     "chunks": [
+      [
+       "Bevor wir an unsere Betrachtungen herangehen,",
+       "私たちが考察に取りかかる前に、"
+      ],
+      [
+       "lassen Sie mich",
+       "私に〜させてください、"
+      ],
+      [
+       "die tiefste Befriedigung darüber aussprechen,",
+       "そのことについての最も深い満足を述べることを、"
+      ],
+      [
+       "daß wir",
+       "（そのこととは）私たちが"
+      ],
+      [
+       "vor Freunden aus so vielerlei Gegenden Deutschlands, ja Europas",
+       "ドイツの、いやヨーロッパの、これほど様々な地方から来た友人たちを前にして"
+      ],
+      [
+       "über dieses tiefe und bedeutsame Thema",
+       "この深く意義深いテーマについて"
+      ],
+      [
+       "hier Betrachtungen anstellen dürfen.",
+       "ここで考察を行うことが許されている（ということ）。"
+      ]
+     ],
+     "grammar": [
+      "Bevor … herangehen は副文（〜する前に）。副文では定動詞 herangehen が末尾に来る。",
+      "主文は lassen Sie mich ＋不定詞（aussprechen）で「私に〜させてください」。lassen は Sie に対する命令形。",
+      "darüber は後ろの daß 文を先取りする（da＋über「そのことについて」→その中身が daß 以下）。Befriedigung über et.⁴「〜についての満足」。",
+      "daß 文の中では話法の助動詞 dürfen が末尾、anstellen はその前に不定詞で置かれる。",
+      "ja は「それどころか」：Deutschlands, ja Europas＝ドイツの、いやヨーロッパの。",
+      "daß は旧正書法。今は dass と書く。"
+     ],
+     "words": [
+      {
+       "w": "Bevor",
+       "lemma": "bevor",
+       "pos": "接 従属",
+       "ja": "〜する前に"
+      },
+      {
+       "w": "Betrachtungen",
+       "lemma": "die Betrachtung",
+       "pos": "名 女 -en",
+       "ja": "考察、観察"
+      },
+      {
+       "w": "herangehen",
+       "lemma": "herangehen",
+       "pos": "動 分離",
+       "ja": "（an et.⁴ に）取りかかる、近づく"
+      },
+      {
+       "w": "lassen",
+       "lemma": "lassen",
+       "pos": "動",
+       "ja": "〜させる",
+       "note": "lassen Sie mich … 私に〜させてください"
+      },
+      {
+       "w": "Befriedigung",
+       "lemma": "die Befriedigung",
+       "pos": "名 女",
+       "ja": "満足"
+      },
+      {
+       "w": "aussprechen",
+       "lemma": "aussprechen",
+       "pos": "動 分離",
+       "ja": "述べる、口に出す"
+      },
+      {
+       "w": "vielerlei",
+       "lemma": "vielerlei",
+       "pos": "形 無変化",
+       "ja": "さまざまな"
+      },
+      {
+       "w": "Gegenden",
+       "lemma": "die Gegend",
+       "pos": "名 女 -en",
+       "ja": "地方、地域"
+      },
+      {
+       "w": "anstellen",
+       "lemma": "anstellen",
+       "pos": "動 分離",
+       "ja": "（考察などを）行う",
+       "note": "Betrachtungen anstellen 考察する"
+      },
+      {
+       "w": "dürfen",
+       "lemma": "dürfen",
+       "pos": "助動",
+       "ja": "〜してよい、〜させてもらえる"
+      }
+     ]
+    },
+    {
+     "de": "Vor allen Dingen gilt es, diese Befriedigung auszusprechen unseren lieben Nürnberger Freunden, die ihrerseits gewiß nicht minder froh sein werden als derjenige, der zu ihnen spricht, hier in dieser Stadt durch eine verhältnismäßig längere Zeit anthroposophisches Leben gemeinsam mit den auswärtigen Freunden zu pflegen.",
+     "ja": "とりわけこの喜びをお伝えしたいのは、親愛なるニュルンベルクの友人の皆さんです。皆さんもまた、語っている私に劣らず、この町で比較的長い期間、よそから来た友人たちと一緒にアントロポゾフィーの生活を育めることを喜んでおられることでしょう。",
+     "chunks": [
+      [
+       "Vor allen Dingen gilt es,",
+       "何よりも〜することが大切です、"
+      ],
+      [
+       "diese Befriedigung auszusprechen",
+       "この満足（喜び）を述べることが、"
+      ],
+      [
+       "unseren lieben Nürnberger Freunden,",
+       "私たちの親愛なるニュルンベルクの友人たちに、"
+      ],
+      [
+       "die ihrerseits gewiß nicht minder froh sein werden",
+       "その人たちはその人たちで、きっと劣らず喜んでいることでしょう、"
+      ],
+      [
+       "als derjenige, der zu ihnen spricht,",
+       "彼らに語りかけている者（＝私）に比べて、"
+      ],
+      [
+       "hier in dieser Stadt",
+       "ここ、この町で"
+      ],
+      [
+       "durch eine verhältnismäßig längere Zeit",
+       "比較的長い期間にわたって"
+      ],
+      [
+       "anthroposophisches Leben",
+       "アントロポゾフィーの生活を"
+      ],
+      [
+       "gemeinsam mit den auswärtigen Freunden zu pflegen.",
+       "よそから来た友人たちと共に育むことを。"
+      ]
+     ],
+     "grammar": [
+      "es gilt, … zu 不定詞「〜することが肝要だ」。ここでは diese Befriedigung auszusprechen がその中身。",
+      "unseren lieben Nürnberger Freunden は3格で、aussprechen の相手「〜に」。zu 不定詞の後ろに回されている。",
+      "die … は関係代名詞（先行詞 Freunden、複数1格）。関係文の定動詞 werden が … sein werden と末尾に来る。sein werden は未来形で推量「きっと〜だろう」。",
+      "nicht minder … als ～「〜に劣らず」。derjenige, der …「〜する者」は話し手シュタイナー自身を控えめに言う言い方。",
+      "froh sein, … zu pflegen「〜することを喜ぶ」：最後の hier … zu pflegen が froh の中身。"
+     ],
+     "words": [
+      {
+       "w": "Vor allen Dingen",
+       "lemma": "vor allen Dingen",
+       "pos": "熟語",
+       "ja": "何よりも、とりわけ"
+      },
+      {
+       "w": "gilt",
+       "lemma": "gelten",
+       "pos": "動",
+       "ja": "通用する、大切だ",
+       "note": "es gilt, … zu 不定詞 〜することが肝要だ"
+      },
+      {
+       "w": "ihrerseits",
+       "lemma": "ihrerseits",
+       "pos": "副",
+       "ja": "彼ら（の側）としても"
+      },
+      {
+       "w": "gewiß",
+       "lemma": "gewiss",
+       "pos": "副",
+       "ja": "確かに、きっと",
+       "note": "旧正書法 gewiß"
+      },
+      {
+       "w": "minder",
+       "lemma": "minder",
+       "pos": "副",
+       "ja": "より少なく",
+       "note": "nicht minder 劣らず"
+      },
+      {
+       "w": "froh",
+       "lemma": "froh",
+       "pos": "形",
+       "ja": "うれしい、喜んでいる"
+      },
+      {
+       "w": "derjenige",
+       "lemma": "derjenige",
+       "pos": "代",
+       "ja": "（der … と組んで）〜する者"
+      },
+      {
+       "w": "verhältnismäßig",
+       "lemma": "verhältnismäßig",
+       "pos": "副",
+       "ja": "比較的"
+      },
+      {
+       "w": "auswärtigen",
+       "lemma": "auswärtig",
+       "pos": "形",
+       "ja": "よその、外部の"
+      },
+      {
+       "w": "pflegen",
+       "lemma": "pflegen",
+       "pos": "動",
+       "ja": "育む、大切にする、世話する"
+      }
+     ]
+    },
+    {
+     "de": "Es ist ja gerade in dieser Stadt neben dem eifrigsten Streben nach Erkenntnis der großen geisteswissenschaftlichen Wahrheiten immer auch so sehr geltend gewesen und mit so tiefem Verständnis zur Darstellung gebracht worden, was anthroposophische Gesinnung, was wahrhaft anthroposophisches Leben ist, dieses anthroposophische Leben, das wir nur dann verstehen, wenn die geisteswissenschaftlichen Lehren uns nicht bloß etwas sind, was uns theoretisch beschäftigt, sondern wenn sie uns etwas werden, was unser eigenes Leben bis in die tiefsten Tiefen der Seele hinein durchgeistigt, durchfeuert, hebt, was uns aber auch in engeren Banden zusammenschlingt mit unseren Mitmenschen, mit der ganzen Welt.",
+     "ja": "まさにこの町では、偉大な精神科学の真理を認識しようとするこのうえなく熱心な努力とともに、アントロポゾフィーの心構えとは何か、真のアントロポゾフィー的生活とは何かが、いつも大切にされ、深い理解をもって示されてきました。この生活は、精神科学の教えが単に理論的に頭を占めるものにとどまらず、私たち自身の生活を魂の最も深いところまで精神で満たし、燃え立たせ、高めてくれるもの、そして私たちを周りの人々や全世界とより強い絆で結びつけてくれるものになったときに、はじめて理解できるのです。",
+     "chunks": [
+      [
+       "Es ist ja gerade in dieser Stadt",
+       "まさにこの町では"
+      ],
+      [
+       "neben dem eifrigsten Streben",
+       "このうえなく熱心な努力と並んで"
+      ],
+      [
+       "nach Erkenntnis der großen geisteswissenschaftlichen Wahrheiten",
+       "偉大な精神科学の真理の認識を求める（努力と並んで）"
+      ],
+      [
+       "immer auch so sehr geltend gewesen",
+       "いつもまた非常に重んじられてきたし、"
+      ],
+      [
+       "und mit so tiefem Verständnis zur Darstellung gebracht worden,",
+       "これほど深い理解をもって表現されてきました、"
+      ],
+      [
+       "was anthroposophische Gesinnung,",
+       "何がアントロポゾフィーの心構えであるか、"
+      ],
+      [
+       "was wahrhaft anthroposophisches Leben ist,",
+       "何が真にアントロポゾフィー的な生活であるかが。"
+      ],
+      [
+       "dieses anthroposophische Leben,",
+       "このアントロポゾフィー的な生活、"
+      ],
+      [
+       "das wir nur dann verstehen,",
+       "それを私たちが理解するのは次の場合だけです、"
+      ],
+      [
+       "wenn die geisteswissenschaftlichen Lehren uns nicht bloß etwas sind,",
+       "精神科学の教えが私たちにとって単に〜であるのではなく、"
+      ],
+      [
+       "was uns theoretisch beschäftigt,",
+       "理論的に私たちの頭を占めるもの（ではなく）、"
+      ],
+      [
+       "sondern wenn sie uns etwas werden,",
+       "そうではなく、それが私たちにとって〜になる場合です、"
+      ],
+      [
+       "was unser eigenes Leben",
+       "私たち自身の生活を"
+      ],
+      [
+       "bis in die tiefsten Tiefen der Seele hinein",
+       "魂の最も深い深みにまで"
+      ],
+      [
+       "durchgeistigt, durchfeuert, hebt,",
+       "精神で満たし、火で貫き、高めるもの、"
+      ],
+      [
+       "was uns aber auch in engeren Banden zusammenschlingt",
+       "しかしまた私たちをより緊密な絆で結び合わせるもの、"
+      ],
+      [
+       "mit unseren Mitmenschen, mit der ganzen Welt.",
+       "周りの人々と、全世界と。"
+      ]
+     ],
+     "grammar": [
+      "骨組み：Es ist … geltend gewesen und … zur Darstellung gebracht worden, was … ist.　Es は後ろの was 文（間接疑問「何が〜か」）を先取りしている。",
+      "geltend sein「通用している、重んじられている」の現在完了が ist … gewesen。zur Darstellung bringen「表現する」の受動の現在完了が ist … gebracht worden（ist は2つに共通）。",
+      "dieses anthroposophische Leben は直前の Leben を言い直したもの（同格）。das は関係代名詞4格で verstehen の目的語。",
+      "nur dann …, wenn ～「〜の場合にのみ」。nicht bloß A, sondern B「単にAではなくB」。",
+      "etwas, was …「〜であるようなもの」：was は etwas を受ける関係代名詞。",
+      "durchgeistigt, durchfeuert, hebt は3つの動詞の並列。主語は was、目的語は unser eigenes Leben。",
+      "zusammenschlingen mit ～「〜と結び合わせる」の mit 句が動詞の後ろに出ている（枠外配置）。話し言葉の講演録によくある形。"
+     ],
+     "words": [
+      {
+       "w": "eifrigsten",
+       "lemma": "eifrig",
+       "pos": "形",
+       "ja": "熱心な",
+       "note": "最上級 eifrigst"
+      },
+      {
+       "w": "Streben",
+       "lemma": "das Streben",
+       "pos": "名 中",
+       "ja": "努力、志向",
+       "note": "Streben nach et.³ 〜を求める努力"
+      },
+      {
+       "w": "Erkenntnis",
+       "lemma": "die Erkenntnis",
+       "pos": "名 女 -se",
+       "ja": "認識"
+      },
+      {
+       "w": "geisteswissenschaftlichen",
+       "lemma": "geisteswissenschaftlich",
+       "pos": "形",
+       "ja": "精神科学の",
+       "note": "die Geisteswissenschaft 精神科学"
+      },
+      {
+       "w": "Wahrheiten",
+       "lemma": "die Wahrheit",
+       "pos": "名 女 -en",
+       "ja": "真理"
+      },
+      {
+       "w": "geltend",
+       "lemma": "geltend",
+       "pos": "形",
+       "ja": "通用している",
+       "note": "geltend sein 重んじられている"
+      },
+      {
+       "w": "Verständnis",
+       "lemma": "das Verständnis",
+       "pos": "名 中",
+       "ja": "理解"
+      },
+      {
+       "w": "Darstellung",
+       "lemma": "die Darstellung",
+       "pos": "名 女 -en",
+       "ja": "表現、叙述",
+       "note": "et.⁴ zur Darstellung bringen 〜を表現する"
+      },
+      {
+       "w": "Gesinnung",
+       "lemma": "die Gesinnung",
+       "pos": "名 女 -en",
+       "ja": "心構え、志操"
+      },
+      {
+       "w": "wahrhaft",
+       "lemma": "wahrhaft",
+       "pos": "副",
+       "ja": "真に"
+      },
+      {
+       "w": "Lehren",
+       "lemma": "die Lehre",
+       "pos": "名 女 -n",
+       "ja": "教え"
+      },
+      {
+       "w": "bloß",
+       "lemma": "bloß",
+       "pos": "副",
+       "ja": "単に、ただ"
+      },
+      {
+       "w": "durchgeistigt",
+       "lemma": "durchgeistigen",
+       "pos": "動 非分離",
+       "ja": "精神で満たす、精神化する"
+      },
+      {
+       "w": "durchfeuert",
+       "lemma": "durchfeuern",
+       "pos": "動 非分離",
+       "ja": "火で貫く、燃え立たせる"
+      },
+      {
+       "w": "hebt",
+       "lemma": "heben",
+       "pos": "動",
+       "ja": "高める、持ち上げる"
+      },
+      {
+       "w": "Banden",
+       "lemma": "das Band",
+       "pos": "名 中 -e",
+       "ja": "絆",
+       "note": "複数3格 in … Banden は雅語的"
+      },
+      {
+       "w": "zusammenschlingt",
+       "lemma": "zusammenschlingen",
+       "pos": "動 分離",
+       "ja": "結び合わせる"
+      },
+      {
+       "w": "Mitmenschen",
+       "lemma": "der Mitmensch",
+       "pos": "名 男 -en",
+       "ja": "周りの人々、同胞"
+      }
+     ]
+    },
+    {
+     "de": "Es bedeutet viel für den Menschen, zu fühlen, daß alles, was uns äußerlich in der sinnlichen Welt, im sinnlich-sichtbaren Dasein entgegentritt, so erscheinen kann wie die äußere Physiognomie eines zugrunde liegenden unsichtbaren, übersinnlichen Daseins.",
+     "ja": "感覚の世界で、目に見える存在として外から私たちに向かってくるすべてのものが、その根底にある目に見えない超感覚的な存在の、外に現れた顔立ちのように見えうる――そう感じることは、人間にとって大きな意味があります。",
+     "chunks": [
+      [
+       "Es bedeutet viel für den Menschen,",
+       "人間にとって大きな意味があります、"
+      ],
+      [
+       "zu fühlen,",
+       "感じることは、"
+      ],
+      [
+       "daß alles,",
+       "すべてのものが、"
+      ],
+      [
+       "was uns äußerlich in der sinnlichen Welt,",
+       "外的に、感覚の世界で、"
+      ],
+      [
+       "im sinnlich-sichtbaren Dasein entgegentritt,",
+       "感覚的に目に見える存在の中で私たちに向かってくる（すべてのもの）が、"
+      ],
+      [
+       "so erscheinen kann",
+       "〜のように現れうるということを、"
+      ],
+      [
+       "wie die äußere Physiognomie",
+       "外的な顔立ちのように、"
+      ],
+      [
+       "eines zugrunde liegenden unsichtbaren, übersinnlichen Daseins.",
+       "根底にある、目に見えない、超感覚的な存在の。"
+      ]
+     ],
+     "grammar": [
+      "Es は後ろの zu fühlen 以下を先取り。「〜を感じることは大きな意味がある」。",
+      "zu fühlen の中身が daß 文。daß 文の主語は alles（was … entgegentritt は alles にかかる関係文）、動詞は kann … erscheinen（副文なので kann が末尾）。",
+      "so … wie ～「〜のように」。",
+      "eines … Daseins は2格で Physiognomie にかかる。zugrunde liegend は zugrunde liegen「根底にある」の現在分詞を形容詞に使ったもの。",
+      "entgegentreten は分離動詞「（3格に）向かって来る、現れる」。uns は3格。"
+     ],
+     "words": [
+      {
+       "w": "bedeutet",
+       "lemma": "bedeuten",
+       "pos": "動",
+       "ja": "意味する",
+       "note": "viel bedeuten 大きな意味を持つ"
+      },
+      {
+       "w": "äußerlich",
+       "lemma": "äußerlich",
+       "pos": "形・副",
+       "ja": "外的な、外面的に"
+      },
+      {
+       "w": "sinnlichen",
+       "lemma": "sinnlich",
+       "pos": "形",
+       "ja": "感覚の、感覚的な"
+      },
+      {
+       "w": "sichtbaren",
+       "lemma": "sichtbar",
+       "pos": "形",
+       "ja": "目に見える"
+      },
+      {
+       "w": "Dasein",
+       "lemma": "das Dasein",
+       "pos": "名 中",
+       "ja": "存在、生存"
+      },
+      {
+       "w": "entgegentritt",
+       "lemma": "entgegentreten",
+       "pos": "動 分離",
+       "ja": "（3格に）向かって来る、立ち現れる"
+      },
+      {
+       "w": "erscheinen",
+       "lemma": "erscheinen",
+       "pos": "動",
+       "ja": "現れる、〜に見える"
+      },
+      {
+       "w": "Physiognomie",
+       "lemma": "die Physiognomie",
+       "pos": "名 女 -n",
+       "ja": "顔つき、相貌"
+      },
+      {
+       "w": "zugrunde liegenden",
+       "lemma": "zugrunde liegen",
+       "pos": "熟語",
+       "ja": "根底にある"
+      },
+      {
+       "w": "unsichtbaren",
+       "lemma": "unsichtbar",
+       "pos": "形",
+       "ja": "目に見えない"
+      },
+      {
+       "w": "übersinnlichen",
+       "lemma": "übersinnlich",
+       "pos": "形",
+       "ja": "超感覚的な"
+      }
+     ]
+    },
+    {
+     "de": "Die Welt mit allem, was darinnen ist, wird ja schließlich dem, der die Anthroposophie ins Leben einführt, immer mehr und mehr ein physiognomischer Ausdruck des göttlich-geistig Wesenhaften, und wenn er die Welt des Sichtbaren um sich herum betrachtet, wird es ihm sein, wie wenn er von den Zügen eines Menschenantlitzes durchdringt zu dem Herzen, zu der Seele des Menschen.",
+     "ja": "アントロポゾフィーを生活に取り入れる人にとって、世界とその中のすべてのものは、ついにはますます神的・霊的な本質の顔立ちとしての表現になっていきます。周りの目に見える世界を眺めるとき、その人には、ちょうど人の顔立ちを通ってその人の心へ、魂へと入っていくような感じがするのです。",
+     "chunks": [
+      [
+       "Die Welt mit allem, was darinnen ist,",
+       "世界は、その中にあるすべてのものと共に、"
+      ],
+      [
+       "wird ja schließlich",
+       "結局〜になっていきます、"
+      ],
+      [
+       "dem, der die Anthroposophie ins Leben einführt,",
+       "アントロポゾフィーを生活の中に取り入れる人にとって、"
+      ],
+      [
+       "immer mehr und mehr",
+       "ますます"
+      ],
+      [
+       "ein physiognomischer Ausdruck des göttlich-geistig Wesenhaften,",
+       "神的・霊的な本質の、顔立ちとしての表現に。"
+      ],
+      [
+       "und wenn er die Welt des Sichtbaren um sich herum betrachtet,",
+       "そして彼が周りの目に見えるものの世界を眺めるとき、"
+      ],
+      [
+       "wird es ihm sein,",
+       "彼には〜のように感じられるでしょう、"
+      ],
+      [
+       "wie wenn er von den Zügen eines Menschenantlitzes",
+       "まるで彼が人の顔の目鼻立ちから"
+      ],
+      [
+       "durchdringt zu dem Herzen, zu der Seele des Menschen.",
+       "その人の心へ、魂へと突き抜けていくかのように。"
+      ]
+     ],
+     "grammar": [
+      "主語 Die Welt、動詞 wird（werden「〜になる」）、補語 ein physiognomischer Ausdruck（1格）。",
+      "dem, der …「〜する人にとって」：3格の指示代名詞 dem に関係文 der … がかかる。",
+      "darinnen は darin の古風な形。",
+      "des göttlich-geistig Wesenhaften は形容詞の名詞化 das Wesenhafte（本質的なもの）の2格。",
+      "es wird ihm sein, wie wenn …「彼には〜であるかのように感じられるだろう」。wie wenn は als ob と同じ意味。",
+      "durchdringen zu ～「〜まで突き抜けていく」（分離動詞・自動詞）。zu 句が動詞の後ろに出ている。"
+     ],
+     "words": [
+      {
+       "w": "darinnen",
+       "lemma": "darinnen",
+       "pos": "副",
+       "ja": "その中に（＝darin の古形）"
+      },
+      {
+       "w": "schließlich",
+       "lemma": "schließlich",
+       "pos": "副",
+       "ja": "結局、ついには"
+      },
+      {
+       "w": "einführt",
+       "lemma": "einführen",
+       "pos": "動 分離",
+       "ja": "導入する、取り入れる",
+       "note": "ins Leben einführen 生活に取り入れる"
+      },
+      {
+       "w": "Ausdruck",
+       "lemma": "der Ausdruck",
+       "pos": "名 男 Ausdrücke",
+       "ja": "表現、表れ"
+      },
+      {
+       "w": "göttlich",
+       "lemma": "göttlich",
+       "pos": "形",
+       "ja": "神的な"
+      },
+      {
+       "w": "geistig",
+       "lemma": "geistig",
+       "pos": "形",
+       "ja": "霊的な、精神的な"
+      },
+      {
+       "w": "Wesenhaften",
+       "lemma": "das Wesenhafte",
+       "pos": "名 中（形容詞変化）",
+       "ja": "本質的なもの、本質存在"
+      },
+      {
+       "w": "betrachtet",
+       "lemma": "betrachten",
+       "pos": "動",
+       "ja": "眺める、考察する"
+      },
+      {
+       "w": "um sich herum",
+       "lemma": "um sich herum",
+       "pos": "熟語",
+       "ja": "自分の周りに"
+      },
+      {
+       "w": "wie wenn",
+       "lemma": "wie wenn",
+       "pos": "接",
+       "ja": "まるで〜のように（＝als ob）"
+      },
+      {
+       "w": "Zügen",
+       "lemma": "der Zug",
+       "pos": "名 男 Züge",
+       "ja": "顔立ち、特徴"
+      },
+      {
+       "w": "Menschenantlitzes",
+       "lemma": "das Menschenantlitz",
+       "pos": "名 中 -e",
+       "ja": "人間の顔（Antlitz は雅語）"
+      },
+      {
+       "w": "durchdringt",
+       "lemma": "durchdringen",
+       "pos": "動 分離",
+       "ja": "（zu ～まで）突き抜ける",
+       "note": "非分離の durchdringen は「浸透する、貫く」"
+      }
+     ]
+    },
+    {
+     "de": "Gegenüber alledem, was äußerlich ihm entgegentritt in Bergen und Felsen, in dem Pflanzenkleid der Erde, in Tieren und Menschen, was ihm entgegentritt in aller uns umgebenden Welt, in allen Beschäftigungen der Menschen, wird es ihm sein, als ob es ein physiognomischer Ausdruck, als ob es die Miene wäre eines zugrunde liegenden göttlich-geistigen Daseins.",
+     "ja": "山や岩、大地をおおう植物の衣、動物や人間として外から向かってくるすべてのもの、私たちを取り巻く世界全体や人々のあらゆる営みの中で出会うすべてのものが、その人には、根底にある神的・霊的な存在の顔立ちとしての表現、その表情であるかのように感じられるでしょう。",
+     "chunks": [
+      [
+       "Gegenüber alledem,",
+       "それらすべてのものに対して、"
+      ],
+      [
+       "was äußerlich ihm entgegentritt",
+       "外的に彼に向かってくる（すべてのもの）"
+      ],
+      [
+       "in Bergen und Felsen, in dem Pflanzenkleid der Erde,",
+       "山々や岩の中に、大地の植物の衣の中に、"
+      ],
+      [
+       "in Tieren und Menschen,",
+       "動物や人間の中に、"
+      ],
+      [
+       "was ihm entgegentritt in aller uns umgebenden Welt,",
+       "私たちを取り巻くあらゆる世界の中で彼に向かってくるもの、"
+      ],
+      [
+       "in allen Beschäftigungen der Menschen,",
+       "人々のあらゆる営みの中で（向かってくるもの）、"
+      ],
+      [
+       "wird es ihm sein,",
+       "彼には〜のように感じられるでしょう、"
+      ],
+      [
+       "als ob es ein physiognomischer Ausdruck,",
+       "それがあたかも顔立ちとしての表現であるかのように、"
+      ],
+      [
+       "als ob es die Miene wäre",
+       "あたかも表情であるかのように、"
+      ],
+      [
+       "eines zugrunde liegenden göttlich-geistigen Daseins.",
+       "根底にある神的・霊的な存在の。"
+      ]
+     ],
+     "grammar": [
+      "gegenüber＋3格（alledem）「〜に対して」。alledem は all＋dem がくっついた形。was … はそれを受ける関係文で、2回繰り返されている。",
+      "主文は wird es ihm sein, als ob …「彼には〜であるかのように感じられるだろう」。",
+      "als ob＋接続法II（wäre）「あたかも〜であるかのように」。1つ目の als ob 文では wäre が省かれ、2つ目でまとめて出てくる。",
+      "aller uns umgebenden Welt は冠飾句：uns umgebend「私たちを取り巻いている」（umgeben の現在分詞）が Welt にかかる。",
+      "eines … Daseins は2格で Ausdruck と Miene の両方にかかる。wäre の後ろに出ているのは枠外配置。"
+     ],
+     "words": [
+      {
+       "w": "Gegenüber",
+       "lemma": "gegenüber",
+       "pos": "前 3格",
+       "ja": "〜に対して、〜の向かいに"
+      },
+      {
+       "w": "alledem",
+       "lemma": "alledem",
+       "pos": "代",
+       "ja": "それらすべて（all＋dem）"
+      },
+      {
+       "w": "Bergen",
+       "lemma": "der Berg",
+       "pos": "名 男 -e",
+       "ja": "山"
+      },
+      {
+       "w": "Felsen",
+       "lemma": "der Felsen",
+       "pos": "名 男 -",
+       "ja": "岩（der Fels とも）"
+      },
+      {
+       "w": "Pflanzenkleid",
+       "lemma": "das Pflanzenkleid",
+       "pos": "名 中",
+       "ja": "植物の衣（＝大地をおおう植生）"
+      },
+      {
+       "w": "Tieren",
+       "lemma": "das Tier",
+       "pos": "名 中 -e",
+       "ja": "動物"
+      },
+      {
+       "w": "umgebenden",
+       "lemma": "umgeben",
+       "pos": "動 非分離",
+       "ja": "取り囲む",
+       "note": "現在分詞 umgebend 取り巻いている"
+      },
+      {
+       "w": "Beschäftigungen",
+       "lemma": "die Beschäftigung",
+       "pos": "名 女 -en",
+       "ja": "仕事、営み"
+      },
+      {
+       "w": "als ob",
+       "lemma": "als ob",
+       "pos": "接",
+       "ja": "あたかも〜かのように（＋接続法II）"
+      },
+      {
+       "w": "Miene",
+       "lemma": "die Miene",
+       "pos": "名 女 -n",
+       "ja": "表情、顔つき"
+      },
+      {
+       "w": "wäre",
+       "lemma": "sein",
+       "pos": "動",
+       "ja": "〜である（接続法II）"
+      }
+     ]
+    },
+    {
+     "de": "Und neues Leben ersprießt ihm aus all dieser Betrachtungsweise und durchdringt ihn, und eine andere, edle Art von Begeisterung befeuert das, was er unternehmen will.",
+     "ja": "そしてこうした見方から新しい生命がその人に芽生えて全身を満たし、これまでとは違う高貴な感激が、その人が行おうとすることを燃え立たせるのです。",
+     "chunks": [
+      [
+       "Und neues Leben ersprießt ihm",
+       "そして新しい生命が彼に芽生えます、"
+      ],
+      [
+       "aus all dieser Betrachtungsweise",
+       "このような見方すべてから、"
+      ],
+      [
+       "und durchdringt ihn,",
+       "そして彼を貫きます、"
+      ],
+      [
+       "und eine andere, edle Art von Begeisterung",
+       "そして別の、高貴な種類の感激が"
+      ],
+      [
+       "befeuert das,",
+       "〜を燃え立たせます、"
+      ],
+      [
+       "was er unternehmen will.",
+       "彼が企てようとすることを。"
+      ]
+     ],
+     "grammar": [
+      "主語 neues Leben、動詞 ersprießt と durchdringt の2つ。ihm は3格「彼に（とって）」、ihn は4格「彼を」。",
+      "ここの durchdringen は非分離「浸透する、貫く」（前の文の分離 durchdringen と区別）。",
+      "das, was …「〜すること」：das が befeuert の目的語で、was 以下がその中身。"
+     ],
+     "words": [
+      {
+       "w": "ersprießt",
+       "lemma": "ersprießen",
+       "pos": "動",
+       "ja": "芽生える、生じる（雅語）"
+      },
+      {
+       "w": "Betrachtungsweise",
+       "lemma": "die Betrachtungsweise",
+       "pos": "名 女 -n",
+       "ja": "見方、考察の仕方"
+      },
+      {
+       "w": "durchdringt",
+       "lemma": "durchdringen",
+       "pos": "動 非分離",
+       "ja": "浸透する、貫く、満たす"
+      },
+      {
+       "w": "edle",
+       "lemma": "edel",
+       "pos": "形",
+       "ja": "高貴な、気高い"
+      },
+      {
+       "w": "Art",
+       "lemma": "die Art",
+       "pos": "名 女 -en",
+       "ja": "種類、仕方"
+      },
+      {
+       "w": "Begeisterung",
+       "lemma": "die Begeisterung",
+       "pos": "名 女",
+       "ja": "感激、熱意"
+      },
+      {
+       "w": "befeuert",
+       "lemma": "befeuern",
+       "pos": "動",
+       "ja": "燃え立たせる、鼓舞する"
+      },
+      {
+       "w": "unternehmen",
+       "lemma": "unternehmen",
+       "pos": "動 非分離",
+       "ja": "企てる、行う"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

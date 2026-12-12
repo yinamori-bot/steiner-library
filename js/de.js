@@ -1,0 +1,150 @@
+// ドイツ語原文を読む（試作）。注釈データ de/*.json は Claude が事前に作る。原文は公有（著作権切れ）なのでアプリと一緒に公開する。
+'use strict';
+
+const DE = {
+  index: null,
+  show: JSON.parse(localStorage.deShow || '{"chunks":true,"ja":true,"grammar":false,"words":true}'),
+  words: JSON.parse(localStorage.deWords || '[]'),          // 送る前の単語（原形）
+  shortcut: localStorage.deShortcut || 'ドイツ語単語に追加',
+};
+const DE_PARTS = [['chunks', '前から読む'], ['ja', '文の意訳'], ['grammar', '係り受け'], ['words', '単語']];
+const saveDeWords = () => { localStorage.deWords = JSON.stringify(DE.words); updateWordBadge(); };
+
+async function loadDeIndex() {
+  if (DE.index) return DE.index;
+  try { DE.index = await (await fetch('de/index.json')).json(); } catch { DE.index = { texts: [] }; }
+  return DE.index;
+}
+function deTextsFor(gas) { return (DE.index ? DE.index.texts : []).filter(t => gas.includes(t.ga)); }
+function deLinks(gas) {
+  const ts = deTextsFor(gas);
+  if (!ts.length) return '';
+  return `<h3>ドイツ語原文で読む</h3>${ts.map(t => `<a class="row" href="#/de/${t.id}"><span class="t">${esc(t.title)}</span><div class="sub">${esc(t.note || '')}</div></a>`).join('')}`;
+}
+
+// 原文の中の単語に印をつける（長い語句から順に）
+function markWords(de, words) {
+  const list = words.map((w, i) => ({ w: w.w, i })).sort((a, b) => b.w.length - a.w.length);
+  const taken = [];
+  for (const { w, i } of list) {
+    const re = new RegExp(`(^|[^\\p{L}])(${w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})(?![\\p{L}])`, 'u');
+    let from = 0;
+    while (from < de.length) {
+      const m = re.exec(de.slice(from));
+      if (!m) break;
+      const s = from + m.index + m[1].length, e = s + m[2].length;
+      if (!taken.some(t => s < t.e && e > t.s)) { taken.push({ s, e, i }); break; }
+      from = e;
+    }
+  }
+  taken.sort((a, b) => a.s - b.s);
+  let out = '', pos = 0;
+  for (const t of taken) { out += esc(de.slice(pos, t.s)) + `<span class="dw" data-w="${t.i}">${esc(de.slice(t.s, t.e))}</span>`; pos = t.e; }
+  return out + esc(de.slice(pos));
+}
+
+function wordRow(w) {
+  const on = DE.words.includes(w.lemma);
+  return `<div class="wrow"><div class="wl"><b>${esc(w.lemma)}</b> <span class="muted small">${esc(w.pos)}</span>${w.w !== w.lemma ? ` <span class="muted small">（${esc(w.w)}）</span>` : ''}<div>${esc(w.ja)}</div>${w.note ? `<div class="muted small">${esc(w.note)}</div>` : ''}</div>
+    <button class="addw ${on ? 'on' : ''}" data-lemma="${esc(w.lemma)}" aria-label="単語帳へ">${on ? '✓' : '＋'}</button></div>`;
+}
+
+function sentenceHtml(s, pi, si) {
+  const id = `${pi}-${si}`;
+  return `<div class="sent" data-id="${id}">
+    <p class="dex">${markWords(s.de, s.words || [])}</p>
+    <div class="ann" hidden>
+      <div class="part chunks"><table class="fw">${s.chunks.map(c => `<tr><td class="cde">${esc(c[0])}</td><td class="cja">${esc(c[1])}</td></tr>`).join('')}</table></div>
+      <div class="part ja"><p class="sja">${esc(s.ja)}</p></div>
+      <div class="part grammar"><ul>${(s.grammar || []).map(g => `<li>${esc(g)}</li>`).join('')}</ul></div>
+      <div class="part words">${(s.words || []).map(wordRow).join('')}</div>
+    </div></div>`;
+}
+
+async function renderDe(id) {
+  let d;
+  try { d = await (await fetch(`de/${encodeURIComponent(id)}.json`)).json(); } catch { view.innerHTML = '<p class="pad">この原文データを読み込めませんでした。</p>'; return; }
+  setTitle(`${d.ga} ${d.part_ja}`);
+  $('#topright').innerHTML = `<a class="icon wbtn" href="#/dewords" aria-label="単語帳">単<span id="wcount"></span></a>`;
+  updateWordBadge();
+  const bar = `<div class="deshow">${DE_PARTS.map(([k, l]) => `<button data-k="${k}" class="${DE.show[k] ? 'on' : ''}">${l}</button>`).join('')}</div>`;
+  view.innerHTML = `<article class="dereader ${Object.entries(DE.show).filter(([, v]) => !v).map(([k]) => 'no-' + k).join(' ')}">
+    <div class="pad-x"><h2>${esc(d.title_de)} <span class="muted">— ${esc(d.part_de)}</span></h2>
+    <p class="muted small">${esc(d.title_ja)} ${esc(d.part_ja)}／${esc(d.date)} ${esc(d.place)}／注釈：${esc(d.annotator)}<br>原文：${esc(d.source)}</p>
+    ${d.ja_book && state.byId[d.ja_book] ? `<p class="small"><a class="link" href="#/book/${d.ja_book}">日本語訳の本（${esc(state.byId[d.ja_book].title)}）を開く</a></p>` : ''}
+    ${bar}
+    <p class="muted small">文をタップすると訳と解説が開きます。下線の単語をタップすると意味が出ます。</p></div>
+    ${d.paragraphs.map((p, pi) => `<section class="para">
+      <div class="pno">[${p.n}]</div>
+      ${p.sentences.map((s, si) => sentenceHtml(s, pi, si)).join('')}
+      ${p.free ? `<details class="free"><summary>段落の意訳</summary><p>${esc(p.free)}</p></details>` : ''}
+    </section>`).join('')}
+    <div class="pad-x"><button class="btn" id="openall">すべての文を開く</button><button class="btn" id="closeall">すべて閉じる</button></div>
+  </article>
+  <div id="wpop" class="wpop" hidden></div>`;
+  const art = $('.dereader');
+  $('.deshow').onclick = e => {
+    const k = e.target.dataset.k; if (!k) return;
+    DE.show[k] = !DE.show[k]; localStorage.deShow = JSON.stringify(DE.show);
+    e.target.classList.toggle('on', DE.show[k]); art.classList.toggle('no-' + k, !DE.show[k]);
+  };
+  $('#openall').onclick = () => art.querySelectorAll('.sent').forEach(x => { x.classList.add('open'); x.querySelector('.ann').hidden = false; });
+  $('#closeall').onclick = () => art.querySelectorAll('.sent').forEach(x => { x.classList.remove('open'); x.querySelector('.ann').hidden = true; });
+  const pop = $('#wpop');
+  art.onclick = e => {
+    const add = e.target.closest('.addw');
+    if (add) return toggleWord(add.dataset.lemma);
+    const dw = e.target.closest('.dw');
+    const sent = e.target.closest('.sent');
+    if (dw && sent) {
+      const [pi, si] = sent.dataset.id.split('-').map(Number);
+      const w = d.paragraphs[pi].sentences[si].words[+dw.dataset.w];
+      pop.innerHTML = wordRow(w) + '<button class="icon pclose" aria-label="閉じる">×</button>';
+      pop.hidden = false;
+      return;
+    }
+    if (e.target.closest('.dex') && sent) {
+      const ann = sent.querySelector('.ann');
+      ann.hidden = !ann.hidden; sent.classList.toggle('open', !ann.hidden);
+    }
+  };
+  pop.onclick = e => {
+    const add = e.target.closest('.addw');
+    if (add) { toggleWord(add.dataset.lemma); return; }
+    if (e.target.closest('.pclose')) pop.hidden = true;
+  };
+}
+
+function toggleWord(lemma) {
+  if (DE.words.includes(lemma)) DE.words = DE.words.filter(x => x !== lemma); else DE.words.push(lemma);
+  saveDeWords();
+  const on = DE.words.includes(lemma);
+  document.querySelectorAll('.addw').forEach(b => { if (b.dataset.lemma === lemma) { b.classList.toggle('on', on); b.textContent = on ? '✓' : '＋'; } });
+}
+function updateWordBadge() { const c = $('#wcount'); if (c) c.textContent = DE.words.length ? DE.words.length : ''; }
+
+// 単語帳：ためた原形をショートカット経由でリマインダー「ドイツ語単語」へ
+function renderDeWords() {
+  setTitle('単語帳');
+  const url = () => `shortcuts://run-shortcut?name=${encodeURIComponent(DE.shortcut)}&input=text&text=${encodeURIComponent(DE.words.join('\n'))}`;
+  view.innerHTML = `<section class="pad">
+    <p>ためた単語（原形）を、iPhone のショートカットでリマインダーの「ドイツ語単語」リストに書き込みます。1行に1語ずつ送ります。</p>
+    ${DE.words.length ? DE.words.map(w => `<div class="wrow"><div class="wl"><b>${esc(w)}</b></div><button class="addw on" data-lemma="${esc(w)}">×</button></div>`).join('') : '<p class="muted">まだありません。原文の単語の「＋」でためられます。</p>'}
+    <p>
+      <a class="btn primary" id="send" ${DE.words.length ? `href="${url()}"` : 'aria-disabled="true"'}>リマインダーへ送る（${DE.words.length}語）</a>
+      <button class="btn" id="clear" ${DE.words.length ? '' : 'disabled'}>送れたので空にする</button>
+    </p>
+    <button class="btn" id="copy" ${DE.words.length ? '' : 'disabled'}>文字としてコピー</button>
+    <h3>ショートカットの名前</h3>
+    <input id="scname" class="txt" value="${esc(DE.shortcut)}">
+    <p class="muted small">ショートカット App で、この名前のショートカットを作っておきます：アクションは「テキストを分割（改行で）」→「繰り返す（各項目）」→「リマインダーを追加（リスト：ドイツ語単語、タイトル：繰り返し項目）」。入力は「共有シート／テキスト」を受け取る設定にします。</p>
+  </section>`;
+  view.onclick = e => {
+    const b = e.target.closest('.addw');
+    if (b) { DE.words = DE.words.filter(x => x !== b.dataset.lemma); saveDeWords(); renderDeWords(); }
+  };
+  $('#clear').onclick = () => { DE.words = []; saveDeWords(); renderDeWords(); };
+  $('#copy').onclick = () => navigator.clipboard.writeText(DE.words.join('\n')).then(() => { $('#copy').textContent = 'コピーしました'; });
+  $('#scname').onchange = e => { DE.shortcut = e.target.value.trim() || 'ドイツ語単語に追加'; localStorage.deShortcut = DE.shortcut; renderDeWords(); };
+  state.cleanup = () => { view.onclick = null; };
+}

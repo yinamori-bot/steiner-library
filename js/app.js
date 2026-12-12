@@ -12,6 +12,7 @@ const state = { cat: null, books: [], byId: {}, ga: [], gaById: {}, sections: {}
 async function boot() {
   const cat = await DB.get('data', 'catalog');
   if (cat) { setCatalog(cat); await buildAudioMap().catch(() => {}); }
+  await loadDeIndex();
   window.addEventListener('hashchange', route);
   $('#back').onclick = () => history.back();
   route();
@@ -33,12 +34,12 @@ function route() {
   const [path, query] = h.split('?');
   const parts = path.split('/').filter(Boolean).map(decodeURIComponent);
   const params = new URLSearchParams(query || '');
-  const tab = { '': 'home', books: 'books', book: 'books', ga: 'ga', search: 'search', read: 'books' }[parts[0] || ''] || 'home';
+  const tab = { '': 'home', books: 'books', book: 'books', ga: 'ga', search: 'search', read: 'books', de: 'books', dewords: 'books' }[parts[0] || ''] || 'home';
   document.querySelectorAll('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.tab === tab));
-  $('#back').hidden = parts.length < 2 && parts[0] !== 'read' && parts[0] !== 'settings';
+  $('#back').hidden = parts.length < 2 && !['read', 'settings', 'dewords'].includes(parts[0]);
   $('#topright').innerHTML = '';
   document.body.classList.toggle('reading', parts[0] === 'read');
-  if (!state.cat && parts[0] !== 'settings') return renderImport();
+  if (!state.cat && !['settings', 'de', 'dewords'].includes(parts[0])) return renderImport();
   window.scrollTo(0, 0);
   switch (parts[0]) {
     case undefined: return renderHome();
@@ -48,6 +49,8 @@ function route() {
     case 'search': return renderSearch(params.get('q') || state.q);
     case 'read': return renderRead(params.get('f'), +params.get('s') || 0, params.get('p'), params.get('play') === '1');
     case 'settings': return renderSettings();
+    case 'de': return renderDe(parts[1]);
+    case 'dewords': return renderDeWords();
   }
 }
 function setTitle(t) { $('#title').textContent = t; document.title = t === 'シュタイナー図書館' ? t : `${t}｜シュタイナー図書館`; }
@@ -234,6 +237,7 @@ function renderBook(id) {
       <p>${bookBadges(b)} ${b.ga_from_file ? '<span class="muted">GAはファイル名から補いました</span>' : ''}</p>
       ${gaChips ? `<div class="chips">${gaChips}</div>` : ''}
       ${b.files.length ? `<h3>本文</h3>${files}` : '<p class="muted">この本の本文はまだ図書館にありません。</p>'}
+      ${deLinks(b.ga)}
       ${b.summary ? `<h3>内容</h3><p class="summary">${esc(b.summary)}</p>` : ''}
       ${b.toc ? `<h3>目次（Notion）</h3><p class="toc">${esc(b.toc).replace(/\n/g, '<br>').replace(/；/g, '<br>')}</p>` : ''}
       ${eds ? `<h3>版</h3><div class="tablewrap"><table><tr><th>題</th><th>出版社</th><th>年</th><th>所蔵</th><th></th></tr>${eds}</table></div>` : ''}
@@ -271,6 +275,7 @@ function renderGA(id) {
       <p class="de">${esc(g.de)}</p>
       <p>${esc(g.year)}${g.place ? ` ・ ${esc(g.place)}` : ''}</p>
       <p class="muted small">題と年の出典：${esc(g.source)}。日本語題は Claude による仮の訳です。</p>
+      ${deLinks([g.ga])}
       <h3>このGAを収めた本</h3>
     </article>
     ${books.length ? books.map(bookRow).join('') : '<p class="pad muted">Notion の書誌に、このGAを収めた本はありません。</p>'}`;

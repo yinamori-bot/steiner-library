@@ -46,33 +46,38 @@
        "w": "nunmehr",
        "lemma": "nunmehr",
        "pos": "副",
-       "ja": "今や、今から"
+       "ja": "今や、今から",
+       "aid": "w_ab36a95807"
       },
       {
        "w": "Reihe",
        "lemma": "die Reihe",
        "pos": "名 女 -n",
        "ja": "列、一連",
-       "note": "eine Reihe von Tagen 何日か、数日間"
+       "note": "eine Reihe von Tagen 何日か、数日間",
+       "aid": "w_5c1fa7002c"
       },
       {
        "w": "bedeutsames",
        "lemma": "bedeutsam",
        "pos": "形",
-       "ja": "意義深い、重要な"
+       "ja": "意義深い、重要な",
+       "aid": "w_1066a1bcb8"
       },
       {
        "w": "Thema",
        "lemma": "das Thema",
        "pos": "名 中 Themen",
-       "ja": "テーマ、主題"
+       "ja": "テーマ、主題",
+       "aid": "w_508be25d41"
       },
       {
        "w": "beschäftigen",
        "lemma": "beschäftigen",
        "pos": "動 他",
        "ja": "（4格を）忙しくさせる、心を占める",
-       "note": "sich⁴ mit et.³ beschäftigen 〜に取り組む"
+       "note": "sich⁴ mit et.³ beschäftigen 〜に取り組む",
+       "aid": "w_445f00136c"
       }
      ]
     },
@@ -122,63 +127,73 @@
        "w": "Bevor",
        "lemma": "bevor",
        "pos": "接 従属",
-       "ja": "〜する前に"
+       "ja": "〜する前に",
+       "aid": "w_3d004821aa"
       },
       {
        "w": "Betrachtungen",
        "lemma": "die Betrachtung",
        "pos": "名 女 -en",
-       "ja": "考察、観察"
+       "ja": "考察、観察",
+       "aid": "w_b679523f23"
       },
       {
        "w": "herangehen",
        "lemma": "herangehen",
        "pos": "動 分離",
-       "ja": "（an et.⁴ に）取りかかる、近づく"
+       "ja": "（an et.⁴ に）取りかかる、近づく",
+       "aid": "w_06d01fe71a"
       },
       {
        "w": "lassen",
        "lemma": "lassen",
        "pos": "動",
        "ja": "〜させる",
-       "note": "lassen Sie mich … 私に〜させてください"
+       "note": "lassen Sie mich … 私に〜させてください",
+       "aid": "w_520f90b0c6"
       },
       {
        "w": "Befriedigung",
        "lemma": "die Befriedigung",
        "pos": "名 女",
-       "ja": "満足"
+       "ja": "満足",
+       "aid": "w_c993ebc2e4"
       },
       {
        "w": "aussprechen",
        "lemma": "aussprechen",
        "pos": "動 分離",
-       "ja": "述べる、口に出す"
+       "ja": "述べる、口に出す",
+       "aid": "w_2328548acf"
       },
       {
        "w": "vielerlei",
        "lemma": "vielerlei",
        "pos": "形 無変化",
-       "ja": "さまざまな"
+       "ja": "さまざまな",
+       "aid": "w_df003eb3a0"
       },
       {
        "w": "Gegenden",
        "lemma": "die Gegend",
        "pos": "名 女 -en",
-       "ja": "地方、地域"
+       "ja": "地方、地域",
+       "aid": "w_98e20890cb"
       },
       {
        "w": "anstellen",
        "lemma": "anstellen",
        "pos": "動 分離",
        "ja": "（考察などを）行う",
-       "note": "Betrachtungen anstellen 考察する"
+       "note": "Betrachtungen anstellen 考察する",
+       "aid": "w_031283c776"
       },
       {
        "w": "dürfen",
        "lemma": "dürfen",
        "pos": "助動",
-       "ja": "〜してよい、〜させてもらえる"
+       "ja": "〜してよい、〜させてもらえる",
+       "aid": "w_6e094e344f"
       }
      ]
     },
@@ -235,64 +250,74 @@
        "w": "Vor allen Dingen",
        "lemma": "vor allen Dingen",
        "pos": "熟語",
-       "ja": "何よりも、とりわけ"
+       "ja": "何よりも、とりわけ",
+       "aid": "w_4d2a45f497"
       },
       {
        "w": "gilt",
        "lemma": "gelten",
        "pos": "動",
        "ja": "通用する、大切だ",
-       "note": "es gilt, … zu 不定詞 〜することが肝要だ"
+       "note": "es gilt, … zu 不定詞 〜することが肝要だ",
+       "aid": "w_388671e791"
       },
       {
        "w": "ihrerseits",
        "lemma": "ihrerseits",
        "pos": "副",
-       "ja": "彼ら（の側）としても"
+       "ja": "彼ら（の側）としても",
+       "aid": "w_098911a70a"
       },
       {
        "w": "gewiß",
        "lemma": "gewiss",
        "pos": "副",
        "ja": "確かに、きっと",
-       "note": "旧正書法 gewiß"
+       "note": "旧正書法 gewiß",
+       "aid": "w_c188723519"
       },
       {
        "w": "minder",
        "lemma": "minder",
        "pos": "副",
        "ja": "より少なく",
-       "note": "nicht minder 劣らず"
+       "note": "nicht minder 劣らず",
+       "aid": "w_4800fd3fe2"
       },
       {
        "w": "froh",
        "lemma": "froh",
        "pos": "形",
-       "ja": "うれしい、喜んでいる"
+       "ja": "うれしい、喜んでいる",
+       "aid": "w_acbe6f9041"
       },
       {
        "w": "derjenige",
        "lemma": "derjenige",
        "pos": "代",
-       "ja": "（der … と組んで）〜する者"
+       "ja": "（der … と組んで）〜する者",
+       "aid": "w_b629125717"
       },
       {
        "w": "verhältnismäßig",
        "lemma": "verhältnismäßig",
        "pos": "副",
-       "ja": "比較的"
+       "ja": "比較的",
+       "aid": "w_aceb199cf7"
       },
       {
        "w": "auswärtigen",
        "lemma": "auswärtig",
        "pos": "形",
-       "ja": "よその、外部の"
+       "ja": "よその、外部の",
+       "aid": "w_a84237436c"
       },
       {
        "w": "pflegen",
        "lemma": "pflegen",
        "pos": "動",
-       "ja": "育む、大切にする、世話する"
+       "ja": "育む、大切にする、世話する",
+       "aid": "w_dfceb3ffdf"
       }
      ]
     },
@@ -384,114 +409,132 @@
        "lemma": "eifrig",
        "pos": "形",
        "ja": "熱心な",
-       "note": "最上級 eifrigst"
+       "note": "最上級 eifrigst",
+       "aid": "w_bf91853e9c"
       },
       {
        "w": "Streben",
        "lemma": "das Streben",
        "pos": "名 中",
        "ja": "努力、志向",
-       "note": "Streben nach et.³ 〜を求める努力"
+       "note": "Streben nach et.³ 〜を求める努力",
+       "aid": "w_58bd96c240"
       },
       {
        "w": "Erkenntnis",
        "lemma": "die Erkenntnis",
        "pos": "名 女 -se",
-       "ja": "認識"
+       "ja": "認識",
+       "aid": "w_7e7719ee94"
       },
       {
        "w": "geisteswissenschaftlichen",
        "lemma": "geisteswissenschaftlich",
        "pos": "形",
        "ja": "精神科学の",
-       "note": "die Geisteswissenschaft 精神科学"
+       "note": "die Geisteswissenschaft 精神科学",
+       "aid": "w_dbdbe5a22a"
       },
       {
        "w": "Wahrheiten",
        "lemma": "die Wahrheit",
        "pos": "名 女 -en",
-       "ja": "真理"
+       "ja": "真理",
+       "aid": "w_4639a71b06"
       },
       {
        "w": "geltend",
        "lemma": "geltend",
        "pos": "形",
        "ja": "通用している",
-       "note": "geltend sein 重んじられている"
+       "note": "geltend sein 重んじられている",
+       "aid": "w_6ce31730fc"
       },
       {
        "w": "Verständnis",
        "lemma": "das Verständnis",
        "pos": "名 中",
-       "ja": "理解"
+       "ja": "理解",
+       "aid": "w_e43398a117"
       },
       {
        "w": "Darstellung",
        "lemma": "die Darstellung",
        "pos": "名 女 -en",
        "ja": "表現、叙述",
-       "note": "et.⁴ zur Darstellung bringen 〜を表現する"
+       "note": "et.⁴ zur Darstellung bringen 〜を表現する",
+       "aid": "w_969babe7e2"
       },
       {
        "w": "Gesinnung",
        "lemma": "die Gesinnung",
        "pos": "名 女 -en",
-       "ja": "心構え、志操"
+       "ja": "心構え、志操",
+       "aid": "w_5c25545835"
       },
       {
        "w": "wahrhaft",
        "lemma": "wahrhaft",
        "pos": "副",
-       "ja": "真に"
+       "ja": "真に",
+       "aid": "w_c07f8d8229"
       },
       {
        "w": "Lehren",
        "lemma": "die Lehre",
        "pos": "名 女 -n",
-       "ja": "教え"
+       "ja": "教え",
+       "aid": "w_06a7b46bd6"
       },
       {
        "w": "bloß",
        "lemma": "bloß",
        "pos": "副",
-       "ja": "単に、ただ"
+       "ja": "単に、ただ",
+       "aid": "w_c98fe38ee3"
       },
       {
        "w": "durchgeistigt",
        "lemma": "durchgeistigen",
        "pos": "動 非分離",
-       "ja": "精神で満たす、精神化する"
+       "ja": "精神で満たす、精神化する",
+       "aid": "w_68dd72bf50"
       },
       {
        "w": "durchfeuert",
        "lemma": "durchfeuern",
        "pos": "動 非分離",
-       "ja": "火で貫く、燃え立たせる"
+       "ja": "火で貫く、燃え立たせる",
+       "aid": "w_420a138bbd"
       },
       {
        "w": "hebt",
        "lemma": "heben",
        "pos": "動",
-       "ja": "高める、持ち上げる"
+       "ja": "高める、持ち上げる",
+       "aid": "w_52d1f4397b"
       },
       {
        "w": "Banden",
        "lemma": "das Band",
        "pos": "名 中 -e",
        "ja": "絆",
-       "note": "複数3格 in … Banden は雅語的"
+       "note": "複数3格 in … Banden は雅語的",
+       "aid": "w_2dc9a9d7c9"
       },
       {
        "w": "zusammenschlingt",
        "lemma": "zusammenschlingen",
        "pos": "動 分離",
-       "ja": "結び合わせる"
+       "ja": "結び合わせる",
+       "aid": "w_21bd4d81d9"
       },
       {
        "w": "Mitmenschen",
        "lemma": "der Mitmensch",
        "pos": "名 男 -en",
-       "ja": "周りの人々、同胞"
+       "ja": "周りの人々、同胞",
+       "aid": "w_0084ad0c8f"
       }
      ]
     },
@@ -545,67 +588,78 @@
        "lemma": "bedeuten",
        "pos": "動",
        "ja": "意味する",
-       "note": "viel bedeuten 大きな意味を持つ"
+       "note": "viel bedeuten 大きな意味を持つ",
+       "aid": "w_b173c63a14"
       },
       {
        "w": "äußerlich",
        "lemma": "äußerlich",
        "pos": "形・副",
-       "ja": "外的な、外面的に"
+       "ja": "外的な、外面的に",
+       "aid": "w_d14d780a17"
       },
       {
        "w": "sinnlichen",
        "lemma": "sinnlich",
        "pos": "形",
-       "ja": "感覚の、感覚的な"
+       "ja": "感覚の、感覚的な",
+       "aid": "w_4f5027d0a2"
       },
       {
        "w": "sichtbaren",
        "lemma": "sichtbar",
        "pos": "形",
-       "ja": "目に見える"
+       "ja": "目に見える",
+       "aid": "w_e6f21aa2ad"
       },
       {
        "w": "Dasein",
        "lemma": "das Dasein",
        "pos": "名 中",
-       "ja": "存在、生存"
+       "ja": "存在、生存",
+       "aid": "w_0fb2f4ca4f"
       },
       {
        "w": "entgegentritt",
        "lemma": "entgegentreten",
        "pos": "動 分離",
-       "ja": "（3格に）向かって来る、立ち現れる"
+       "ja": "（3格に）向かって来る、立ち現れる",
+       "aid": "w_bd277417c0"
       },
       {
        "w": "erscheinen",
        "lemma": "erscheinen",
        "pos": "動",
-       "ja": "現れる、〜に見える"
+       "ja": "現れる、〜に見える",
+       "aid": "w_78d6129a49"
       },
       {
        "w": "Physiognomie",
        "lemma": "die Physiognomie",
        "pos": "名 女 -n",
-       "ja": "顔つき、相貌"
+       "ja": "顔つき、相貌",
+       "aid": "w_5a2fa0f04b"
       },
       {
        "w": "zugrunde liegenden",
        "lemma": "zugrunde liegen",
        "pos": "熟語",
-       "ja": "根底にある"
+       "ja": "根底にある",
+       "aid": "w_04688c366e"
       },
       {
        "w": "unsichtbaren",
        "lemma": "unsichtbar",
        "pos": "形",
-       "ja": "目に見えない"
+       "ja": "目に見えない",
+       "aid": "w_fd8df0b982"
       },
       {
        "w": "übersinnlichen",
        "lemma": "übersinnlich",
        "pos": "形",
-       "ja": "超感覚的な"
+       "ja": "超感覚的な",
+       "aid": "w_44db38bbf1"
       }
      ]
     },
@@ -663,81 +717,94 @@
        "w": "darinnen",
        "lemma": "darinnen",
        "pos": "副",
-       "ja": "その中に（＝darin の古形）"
+       "ja": "その中に（＝darin の古形）",
+       "aid": "w_610d0b20a0"
       },
       {
        "w": "schließlich",
        "lemma": "schließlich",
        "pos": "副",
-       "ja": "結局、ついには"
+       "ja": "結局、ついには",
+       "aid": "w_a2ddf75646"
       },
       {
        "w": "einführt",
        "lemma": "einführen",
        "pos": "動 分離",
        "ja": "導入する、取り入れる",
-       "note": "ins Leben einführen 生活に取り入れる"
+       "note": "ins Leben einführen 生活に取り入れる",
+       "aid": "w_22c2eabadb"
       },
       {
        "w": "Ausdruck",
        "lemma": "der Ausdruck",
        "pos": "名 男 Ausdrücke",
-       "ja": "表現、表れ"
+       "ja": "表現、表れ",
+       "aid": "w_3b941711fd"
       },
       {
        "w": "göttlich",
        "lemma": "göttlich",
        "pos": "形",
-       "ja": "神的な"
+       "ja": "神的な",
+       "aid": "w_720e99b586"
       },
       {
        "w": "geistig",
        "lemma": "geistig",
        "pos": "形",
-       "ja": "霊的な、精神的な"
+       "ja": "霊的な、精神的な",
+       "aid": "w_03c281ed89"
       },
       {
        "w": "Wesenhaften",
        "lemma": "das Wesenhafte",
        "pos": "名 中（形容詞変化）",
-       "ja": "本質的なもの、本質存在"
+       "ja": "本質的なもの、本質存在",
+       "aid": "w_d82be2731c"
       },
       {
        "w": "betrachtet",
        "lemma": "betrachten",
        "pos": "動",
-       "ja": "眺める、考察する"
+       "ja": "眺める、考察する",
+       "aid": "w_90767797d5"
       },
       {
        "w": "um sich herum",
        "lemma": "um sich herum",
        "pos": "熟語",
-       "ja": "自分の周りに"
+       "ja": "自分の周りに",
+       "aid": "w_68977d3462"
       },
       {
        "w": "wie wenn",
        "lemma": "wie wenn",
        "pos": "接",
-       "ja": "まるで〜のように（＝als ob）"
+       "ja": "まるで〜のように（＝als ob）",
+       "aid": "w_1212cdad03"
       },
       {
        "w": "Zügen",
        "lemma": "der Zug",
        "pos": "名 男 Züge",
-       "ja": "顔立ち、特徴"
+       "ja": "顔立ち、特徴",
+       "aid": "w_262e3a979f"
       },
       {
        "w": "Menschenantlitzes",
        "lemma": "das Menschenantlitz",
        "pos": "名 中 -e",
-       "ja": "人間の顔（Antlitz は雅語）"
+       "ja": "人間の顔（Antlitz は雅語）",
+       "aid": "w_da76a8aa81"
       },
       {
        "w": "durchdringt",
        "lemma": "durchdringen",
        "pos": "動 分離",
        "ja": "（zu ～まで）突き抜ける",
-       "note": "非分離の durchdringen は「浸透する、貫く」"
+       "note": "非分離の durchdringen は「浸透する、貫く」",
+       "aid": "w_154a591757"
       }
      ]
     },
@@ -798,68 +865,79 @@
        "w": "Gegenüber",
        "lemma": "gegenüber",
        "pos": "前 3格",
-       "ja": "〜に対して、〜の向かいに"
+       "ja": "〜に対して、〜の向かいに",
+       "aid": "w_34a9f4fb04"
       },
       {
        "w": "alledem",
        "lemma": "alledem",
        "pos": "代",
-       "ja": "それらすべて（all＋dem）"
+       "ja": "それらすべて（all＋dem）",
+       "aid": "w_29cfa89677"
       },
       {
        "w": "Bergen",
        "lemma": "der Berg",
        "pos": "名 男 -e",
-       "ja": "山"
+       "ja": "山",
+       "aid": "w_62b48c96af"
       },
       {
        "w": "Felsen",
        "lemma": "der Felsen",
        "pos": "名 男 -",
-       "ja": "岩（der Fels とも）"
+       "ja": "岩（der Fels とも）",
+       "aid": "w_a06105d28d"
       },
       {
        "w": "Pflanzenkleid",
        "lemma": "das Pflanzenkleid",
        "pos": "名 中",
-       "ja": "植物の衣（＝大地をおおう植生）"
+       "ja": "植物の衣（＝大地をおおう植生）",
+       "aid": "w_c47429f8fb"
       },
       {
        "w": "Tieren",
        "lemma": "das Tier",
        "pos": "名 中 -e",
-       "ja": "動物"
+       "ja": "動物",
+       "aid": "w_aa6fab6e9e"
       },
       {
        "w": "umgebenden",
        "lemma": "umgeben",
        "pos": "動 非分離",
        "ja": "取り囲む",
-       "note": "現在分詞 umgebend 取り巻いている"
+       "note": "現在分詞 umgebend 取り巻いている",
+       "aid": "w_2f9e6c8762"
       },
       {
        "w": "Beschäftigungen",
        "lemma": "die Beschäftigung",
        "pos": "名 女 -en",
-       "ja": "仕事、営み"
+       "ja": "仕事、営み",
+       "aid": "w_dc32ec150d"
       },
       {
        "w": "als ob",
        "lemma": "als ob",
        "pos": "接",
-       "ja": "あたかも〜かのように（＋接続法II）"
+       "ja": "あたかも〜かのように（＋接続法II）",
+       "aid": "w_14298c52f2"
       },
       {
        "w": "Miene",
        "lemma": "die Miene",
        "pos": "名 女 -n",
-       "ja": "表情、顔つき"
+       "ja": "表情、顔つき",
+       "aid": "w_c962bce5d3"
       },
       {
        "w": "wäre",
        "lemma": "sein",
        "pos": "動",
-       "ja": "〜である（接続法II）"
+       "ja": "〜である（接続法II）",
+       "aid": "w_af1f8d9839"
       }
      ]
     },
@@ -902,53 +980,62 @@
        "w": "ersprießt",
        "lemma": "ersprießen",
        "pos": "動",
-       "ja": "芽生える、生じる（雅語）"
+       "ja": "芽生える、生じる（雅語）",
+       "aid": "w_2abc6626da"
       },
       {
        "w": "Betrachtungsweise",
        "lemma": "die Betrachtungsweise",
        "pos": "名 女 -n",
-       "ja": "見方、考察の仕方"
+       "ja": "見方、考察の仕方",
+       "aid": "w_3625c939c8"
       },
       {
        "w": "durchdringt",
        "lemma": "durchdringen",
        "pos": "動 非分離",
-       "ja": "浸透する、貫く、満たす"
+       "ja": "浸透する、貫く、満たす",
+       "aid": "w_154a591757"
       },
       {
        "w": "edle",
        "lemma": "edel",
        "pos": "形",
-       "ja": "高貴な、気高い"
+       "ja": "高貴な、気高い",
+       "aid": "w_1038def622"
       },
       {
        "w": "Art",
        "lemma": "die Art",
        "pos": "名 女 -en",
-       "ja": "種類、仕方"
+       "ja": "種類、仕方",
+       "aid": "w_b9f3d05fc2"
       },
       {
        "w": "Begeisterung",
        "lemma": "die Begeisterung",
        "pos": "名 女",
-       "ja": "感激、熱意"
+       "ja": "感激、熱意",
+       "aid": "w_024ae3f988"
       },
       {
        "w": "befeuert",
        "lemma": "befeuern",
        "pos": "動",
-       "ja": "燃え立たせる、鼓舞する"
+       "ja": "燃え立たせる、鼓舞する",
+       "aid": "w_5a192039f6"
       },
       {
        "w": "unternehmen",
        "lemma": "unternehmen",
        "pos": "動 非分離",
-       "ja": "企てる、行う"
+       "ja": "企てる、行う",
+       "aid": "w_52039ad6c8"
       }
      ]
     }
    ]
   }
- ]
+ ],
+ "audio": "audio/GA104_01/"
 }

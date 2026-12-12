@@ -24,8 +24,9 @@ function setAnkiList(lines) {
 DE.rate = +(localStorage.deRate || 0.8);
 function deVoice() { const vs = speechSynthesis.getVoices().filter(v => /^de/i.test(v.lang)); return vs.find(v => /Anna|Helena|Markus|Petra|Yannick/.test(v.name) && v.localService) || vs.find(v => v.localService) || vs[0]; }
 if ('speechSynthesis' in window) speechSynthesis.onvoiceschanged = () => {};
-let deUtter = null;   // Safari は発話オブジェクトが消えると途中で止まるので持っておく
+let deUtter = null, deAudio = null;   // Safari は発話オブジェクトが消えると途中で止まるので持っておく
 function speakDe(text, btn) {
+  if (btn && btn.dataset.aid && DE.cur && DE.cur.audio) return playDeAudio(btn);
   if (!('speechSynthesis' in window)) { alert('この端末では読み上げが使えません'); return; }
   try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch {}
   const ss = speechSynthesis;
@@ -79,16 +80,32 @@ function markWords(de, words) {
 
 function wordRow(w) {
   const on = DE.words.includes(w.lemma);
-  return `<div class="wrow"><button class="spk sm" data-say="${esc(w.lemma.replace(/\s*\(.*\)$/, ''))}" aria-label="単語を読み上げ">▶</button><div class="wl"><b class="${inAnki(w.lemma) ? 'known' : 'unknown'}">${esc(w.lemma)}</b>${inAnki(w.lemma) ? ' <span class="muted small">Anki登録済み</span>' : ''} <span class="muted small">${esc(w.pos)}</span>${w.w !== w.lemma ? ` <span class="muted small">（${esc(w.w)}）</span>` : ''}<div>${esc(w.ja)}</div>${w.note ? `<div class="muted small">${esc(w.note)}</div>` : ''}</div>
+  return `<div class="wrow"><button class="spk sm" data-aid="${w.aid || ''}" data-say="${esc(w.lemma.replace(/\s*\(.*\)$/, ''))}" aria-label="単語を読み上げ">▶</button><div class="wl"><b class="${inAnki(w.lemma) ? 'known' : 'unknown'}">${esc(w.lemma)}</b>${inAnki(w.lemma) ? ' <span class="muted small">Anki登録済み</span>' : ''} <span class="muted small">${esc(w.pos)}</span>${w.w !== w.lemma ? ` <span class="muted small">（${esc(w.w)}）</span>` : ''}<div>${esc(w.ja)}</div>${w.note ? `<div class="muted small">${esc(w.note)}</div>` : ''}</div>
     <button class="addw ${on ? 'on' : ''}" data-lemma="${esc(w.lemma)}" aria-label="単語帳へ">${on ? '✓' : '＋'}</button></div>`;
+}
+
+// Qwen3-TTS で作った音声ファイルを鳴らす（消音スイッチに関係なく鳴る。速さは playbackRate）
+function playDeAudio(btn) {
+  const was = btn.classList.contains('playing');
+  if (deAudio) { deAudio.pause(); deAudio = null; }
+  document.querySelectorAll('.spk.playing').forEach(b => b.classList.remove('playing'));
+  if (was) return;
+  const a = new Audio(`de/${DE.cur.audio}${btn.dataset.aid}.m4a`);
+  a.preservesPitch = true; a.webkitPreservesPitch = true;
+  a.playbackRate = DE.rate; deAudio = a;
+  btn.classList.add('playing');
+  const done = () => btn.classList.remove('playing');
+  a.onended = done;
+  a.onerror = () => { done(); deAudio = null; const t = btn.dataset.say; delete btn.dataset.aid; speakDe(t, btn); btn.dataset.aid = ''; };
+  a.play().then(() => { a.playbackRate = DE.rate; }).catch(done);
 }
 
 function sentenceHtml(s, pi, si) {
   const id = `${pi}-${si}`;
   return `<div class="sent" data-id="${id}">
-    <div class="sline"><button class="spk" data-say="${esc(s.de)}" aria-label="文を読み上げ">▶</button><p class="dex">${markWords(s.de, s.words || [])}</p></div>
+    <div class="sline"><button class="spk" data-aid="s${pi}-${si}" data-say="${esc(s.de)}" aria-label="文を読み上げ">▶</button><p class="dex">${markWords(s.de, s.words || [])}</p></div>
     <div class="ann" hidden>
-      <div class="part chunks"><table class="fw">${s.chunks.map(c => `<tr><td class="cspk"><button class="spk sm" data-say="${esc(c[0])}" aria-label="句を読み上げ">▶</button></td><td class="cde">${esc(c[0])}</td><td class="cja">${esc(c[1])}</td></tr>`).join('')}</table></div>
+      <div class="part chunks"><table class="fw">${s.chunks.map((c, ci) => `<tr><td class="cspk"><button class="spk sm" data-aid="c${pi}-${si}-${ci}" data-say="${esc(c[0])}" aria-label="句を読み上げ">▶</button></td><td class="cde">${esc(c[0])}</td><td class="cja">${esc(c[1])}</td></tr>`).join('')}</table></div>
       <div class="part ja"><p class="sja">${esc(s.ja)}</p></div>
       <div class="part grammar"><ul>${(s.grammar || []).map(g => `<li>${esc(g)}</li>`).join('')}</ul></div>
       <div class="part words">${(s.words || []).map(wordRow).join('')}</div>
@@ -98,6 +115,7 @@ function sentenceHtml(s, pi, si) {
 async function renderDe(id) {
   let d;
   try { d = await (await fetch(`de/${encodeURIComponent(id)}.json`)).json(); } catch { view.innerHTML = '<p class="pad">この原文データを読み込めませんでした。</p>'; return; }
+  DE.cur = d;
   setTitle(`${d.ga} ${d.part_ja}`);
   $('#topright').innerHTML = `<a class="icon wbtn" href="#/dewords" aria-label="単語帳">単<span id="wcount"></span></a>`;
   updateWordBadge();
@@ -127,9 +145,9 @@ async function renderDe(id) {
   $('#openall').onclick = () => art.querySelectorAll('.sent').forEach(x => { x.classList.add('open'); x.querySelector('.ann').hidden = false; });
   $('#closeall').onclick = () => art.querySelectorAll('.sent').forEach(x => { x.classList.remove('open'); x.querySelector('.ann').hidden = true; });
   const pop = $('#wpop');
-  $('#derate').oninput = e => { DE.rate = +e.target.value; localStorage.deRate = DE.rate; $('#derateval').textContent = DE.rate.toFixed(2); };
-  state.cleanup = () => { if ('speechSynthesis' in window) speechSynthesis.cancel(); };
-  const showVoice = () => { const el = $('#devoice'); if (!el) return; if (!('speechSynthesis' in window)) { el.textContent = 'この端末では読み上げが使えません。'; return; } const v = deVoice(); el.textContent = v ? `読み上げの声：${v.name}（${v.lang}）。音が出ないときは、消音スイッチと音量を確かめてください。` : 'ドイツ語の声が見つかりません（設定→アクセシビリティ→読み上げコンテンツ→声→ドイツ語）。'; };
+  $('#derate').oninput = e => { DE.rate = +e.target.value; if (deAudio) deAudio.playbackRate = DE.rate; localStorage.deRate = DE.rate; $('#derateval').textContent = DE.rate.toFixed(2); };
+  state.cleanup = () => { if ('speechSynthesis' in window) speechSynthesis.cancel(); if (deAudio) { deAudio.pause(); deAudio = null; } };
+  const showVoice = () => { const el = $('#devoice'); if (!el) return; if (d.audio) { el.textContent = '音声：Qwen3-TTS で作ったドイツ語の音声です。'; return; } if (!('speechSynthesis' in window)) { el.textContent = 'この端末では読み上げが使えません。'; return; } const v = deVoice(); el.textContent = v ? `読み上げの声：${v.name}（${v.lang}）。音が出ないときは、消音スイッチと音量を確かめてください。` : 'ドイツ語の声が見つかりません（設定→アクセシビリティ→読み上げコンテンツ→声→ドイツ語）。'; };
   showVoice(); if ('speechSynthesis' in window) speechSynthesis.onvoiceschanged = showVoice;
   art.onclick = e => {
     const spk = e.target.closest('.spk');

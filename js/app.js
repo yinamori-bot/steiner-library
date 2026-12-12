@@ -115,7 +115,7 @@ async function renderSettings() {
   bindAudioSettings();
   $('#pick').onchange = e => importFile(e.target.files[0]);
   $('#exp').onclick = async () => {
-    const st = { marks: await getMarks(), recent: await getRecent() };
+    const st = { marks: await getMarks(), recent: await getRecent(), deLevels: JSON.parse(localStorage.deLevels || '{}'), deWords: JSON.parse(localStorage.deWords || '[]') };
     const blob = new Blob([JSON.stringify(st, null, 1)], { type: 'application/json' });
     const f = new File([blob], `図書館しおり_${new Date().toISOString().slice(0, 10)}.json`, { type: 'application/json' });
     if (navigator.canShare && navigator.canShare({ files: [f] })) navigator.share({ files: [f] }).catch(() => {});
@@ -125,6 +125,8 @@ async function renderSettings() {
     const st = JSON.parse(await e.target.files[0].text());
     if (st.marks) await DB.put('state', 'marks', st.marks);
     if (st.recent) await DB.put('state', 'recent', st.recent);
+    if (st.deLevels) { localStorage.deLevels = JSON.stringify(st.deLevels); DE.levels = st.deLevels; }
+    if (st.deWords) { localStorage.deWords = JSON.stringify(st.deWords); DE.words = st.deWords; }
     $('#msg').textContent = 'しおりを読み込みました。';
   };
 }

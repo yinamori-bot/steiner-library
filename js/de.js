@@ -42,6 +42,17 @@ function speakDe(text, btn) {
   ss.speak(u);
   if (ss.paused) ss.resume();
 }
+// 理解度（既読の印）。文ごとに選ぶ。最初は印なし
+const DE_LEVELS = [['hard', '難しい'], ['chunk', '短い区切り'], ['whole', '区切り全体'], ['text', 'ドイツ語文章'], ['audio', 'ドイツ語音声']];
+DE.levels = JSON.parse(localStorage.deLevels || '{}');   // {テキストid: {'段落-文': 'hard'|…}}
+const levelOf = (tid, sid) => (DE.levels[tid] || {})[sid] || '';
+function setLevel(tid, sid, lv) {
+  const m = DE.levels[tid] || (DE.levels[tid] = {});
+  if (!lv || m[sid] === lv) delete m[sid]; else m[sid] = lv;
+  localStorage.deLevels = JSON.stringify(DE.levels);
+  return m[sid] || '';
+}
+function levelCount(d) { const m = DE.levels[d.id] || {}; const n = d.paragraphs.reduce((a, p) => a + p.sentences.length, 0); return `既読 ${Object.keys(m).length} / ${n} 文`; }
 const DE_PARTS = [['chunks', '前から読む'], ['ja', '文の意訳'], ['grammar', '係り受け'], ['words', '単語']];
 const saveDeWords = () => { localStorage.deWords = JSON.stringify(DE.words); updateWordBadge(); };
 
@@ -102,9 +113,11 @@ function playDeAudio(btn) {
 
 function sentenceHtml(s, pi, si) {
   const id = `${pi}-${si}`;
-  return `<div class="sent" data-id="${id}">
+  const lv = levelOf(DE.cur.id, id);
+  return `<div class="sent${lv ? ' lv-' + lv : ''}" data-id="${id}">
     <div class="sline"><button class="spk" data-aid="s${pi}-${si}" data-say="${esc(s.de)}" aria-label="文を読み上げ">▶</button><p class="dex">${markWords(s.de, s.words || [])}</p></div>
     <div class="ann" hidden>
+      <div class="lvbar">${DE_LEVELS.map(([k, l]) => `<button class="lvb lb-${k}${lv === k ? ' on' : ''}" data-lv="${k}">${l}</button>`).join('')}</div>
       <div class="part chunks"><table class="fw">${s.chunks.map((c, ci) => `<tr><td class="cspk"><button class="spk sm" data-aid="c${pi}-${si}-${ci}" data-say="${esc(c[0])}" aria-label="句を読み上げ">▶</button></td><td class="cde">${esc(c[0])}</td><td class="cja">${esc(c[1])}</td></tr>`).join('')}</table></div>
       <div class="part ja"><p class="sja">${esc(s.ja)}</p></div>
       <div class="part grammar"><ul>${(s.grammar || []).map(g => `<li>${esc(g)}</li>`).join('')}</ul></div>
@@ -125,6 +138,7 @@ async function renderDe(id) {
     <p class="muted small">${esc(d.title_ja)} ${esc(d.part_ja)}／${esc(d.date)} ${esc(d.place)}／注釈：${esc(d.annotator)}<br>原文：${esc(d.source)}</p>
     ${d.ja_book && state.byId[d.ja_book] ? `<p class="small"><a class="link" href="#/book/${d.ja_book}">日本語訳の本（${esc(state.byId[d.ja_book].title)}）を開く</a></p>` : ''}
     ${bar}
+    <p class="small muted" id="lvcount">${levelCount(d)}</p>
     <div class="rate">読み上げの速さ <input type="range" id="derate" min="0.4" max="1.3" step="0.05" value="${DE.rate}"><span id="derateval">${DE.rate.toFixed(2)}</span>倍</div>
     <p class="muted small" id="devoice"></p>
     <p class="muted small">文をタップすると訳と解説が開きます。下線の単語をタップすると意味が出ます。</p></div>
@@ -152,6 +166,15 @@ async function renderDe(id) {
   art.onclick = e => {
     const spk = e.target.closest('.spk');
     if (spk) return speakDe(spk.dataset.say, spk);
+    const lvb = e.target.closest('.lvb');
+    if (lvb) {
+      const sent = lvb.closest('.sent');
+      const v = setLevel(d.id, sent.dataset.id, lvb.dataset.lv);
+      DE_LEVELS.forEach(([k]) => sent.classList.toggle('lv-' + k, v === k));
+      sent.querySelectorAll('.lvb').forEach(b => b.classList.toggle('on', b.dataset.lv === v));
+      $('#lvcount').textContent = levelCount(d);
+      return;
+    }
     const add = e.target.closest('.addw');
     if (add) return toggleWord(add.dataset.lemma);
     const dw = e.target.closest('.dw');

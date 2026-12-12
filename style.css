@@ -145,3 +145,16 @@ a.link { color: var(--accent2); text-decoration: underline; }
 td.cspk { width: 30px; padding-right: 0; }
 .rate { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted); margin: 6px 0; }
 .rate input { flex: 1; accent-color: var(--accent2); }
+
+/* 理解度（既読の印） */
+:root { --lv-hard: #fde3e3; --lv-chunk: #fff3c4; --lv-whole: #dff2e0; --lv-text: #dde8fb; --lv-audio: #e6e6e6; }
+@media (prefers-color-scheme: dark) { :root { --lv-hard: #4a2a2a; --lv-chunk: #4a4222; --lv-whole: #26402a; --lv-text: #26344d; --lv-audio: #3a3a3a; } }
+.sent.lv-hard .dex { background: var(--lv-hard); } .sent.lv-chunk .dex { background: var(--lv-chunk); }
+.sent.lv-whole .dex { background: var(--lv-whole); } .sent.lv-text .dex { background: var(--lv-text); }
+.sent.lv-audio .dex { background: var(--lv-audio); }
+.sent .dex { border-radius: 6px; padding: 0 4px; }
+.lvbar { display: flex; flex-wrap: wrap; gap: 4px; margin: 6px 0 2px; }
+.lvb { border: 1px solid var(--line); border-radius: 12px; padding: 3px 8px; font-size: 12px; color: var(--ink); }
+.lb-hard { background: var(--lv-hard); } .lb-chunk { background: var(--lv-chunk); } .lb-whole { background: var(--lv-whole); }
+.lb-text { background: var(--lv-text); } .lb-audio { background: var(--lv-audio); }
+.lvb.on { border: 2px solid var(--accent2); font-weight: 700; }

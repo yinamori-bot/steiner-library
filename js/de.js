@@ -20,6 +20,22 @@ function setAnkiList(lines) {
   DE.ankiAt = new Date().toLocaleString('ja-JP');
   localStorage.deAnki = JSON.stringify([...DE.anki]); localStorage.deAnkiAt = DE.ankiAt;
 }
+// 読み上げ（iPhone の音声合成。ドイツ語の声を選ぶ）
+DE.rate = +(localStorage.deRate || 0.8);
+function deVoice() { const vs = speechSynthesis.getVoices().filter(v => /^de/i.test(v.lang)); return vs.find(v => /Anna|Helena|Markus|Petra|Yannick/.test(v.name) && v.localService) || vs.find(v => v.localService) || vs[0]; }
+if ('speechSynthesis' in window) speechSynthesis.onvoiceschanged = () => {};
+function speakDe(text, btn) {
+  if (!('speechSynthesis' in window)) return;
+  const was = btn && btn.classList.contains('playing');
+  speechSynthesis.cancel();
+  document.querySelectorAll('.spk.playing').forEach(b => b.classList.remove('playing'));
+  if (was) return;
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = 'de-DE'; const v = deVoice(); if (v) u.voice = v;
+  u.rate = DE.rate;
+  if (btn) { btn.classList.add('playing'); u.onend = u.onerror = () => btn.classList.remove('playing'); }
+  speechSynthesis.speak(u);
+}
 const DE_PARTS = [['chunks', '前から読む'], ['ja', '文の意訳'], ['grammar', '係り受け'], ['words', '単語']];
 const saveDeWords = () => { localStorage.deWords = JSON.stringify(DE.words); updateWordBadge(); };
 
@@ -58,16 +74,16 @@ function markWords(de, words) {
 
 function wordRow(w) {
   const on = DE.words.includes(w.lemma);
-  return `<div class="wrow"><div class="wl"><b class="${inAnki(w.lemma) ? 'known' : 'unknown'}">${esc(w.lemma)}</b>${inAnki(w.lemma) ? ' <span class="muted small">Anki登録済み</span>' : ''} <span class="muted small">${esc(w.pos)}</span>${w.w !== w.lemma ? ` <span class="muted small">（${esc(w.w)}）</span>` : ''}<div>${esc(w.ja)}</div>${w.note ? `<div class="muted small">${esc(w.note)}</div>` : ''}</div>
+  return `<div class="wrow"><button class="spk sm" data-say="${esc(w.lemma.replace(/\s*\(.*\)$/, ''))}" aria-label="単語を読み上げ">▶</button><div class="wl"><b class="${inAnki(w.lemma) ? 'known' : 'unknown'}">${esc(w.lemma)}</b>${inAnki(w.lemma) ? ' <span class="muted small">Anki登録済み</span>' : ''} <span class="muted small">${esc(w.pos)}</span>${w.w !== w.lemma ? ` <span class="muted small">（${esc(w.w)}）</span>` : ''}<div>${esc(w.ja)}</div>${w.note ? `<div class="muted small">${esc(w.note)}</div>` : ''}</div>
     <button class="addw ${on ? 'on' : ''}" data-lemma="${esc(w.lemma)}" aria-label="単語帳へ">${on ? '✓' : '＋'}</button></div>`;
 }
 
 function sentenceHtml(s, pi, si) {
   const id = `${pi}-${si}`;
   return `<div class="sent" data-id="${id}">
-    <p class="dex">${markWords(s.de, s.words || [])}</p>
+    <div class="sline"><button class="spk" data-say="${esc(s.de)}" aria-label="文を読み上げ">▶</button><p class="dex">${markWords(s.de, s.words || [])}</p></div>
     <div class="ann" hidden>
-      <div class="part chunks"><table class="fw">${s.chunks.map(c => `<tr><td class="cde">${esc(c[0])}</td><td class="cja">${esc(c[1])}</td></tr>`).join('')}</table></div>
+      <div class="part chunks"><table class="fw">${s.chunks.map(c => `<tr><td class="cspk"><button class="spk sm" data-say="${esc(c[0])}" aria-label="句を読み上げ">▶</button></td><td class="cde">${esc(c[0])}</td><td class="cja">${esc(c[1])}</td></tr>`).join('')}</table></div>
       <div class="part ja"><p class="sja">${esc(s.ja)}</p></div>
       <div class="part grammar"><ul>${(s.grammar || []).map(g => `<li>${esc(g)}</li>`).join('')}</ul></div>
       <div class="part words">${(s.words || []).map(wordRow).join('')}</div>
@@ -86,6 +102,7 @@ async function renderDe(id) {
     <p class="muted small">${esc(d.title_ja)} ${esc(d.part_ja)}／${esc(d.date)} ${esc(d.place)}／注釈：${esc(d.annotator)}<br>原文：${esc(d.source)}</p>
     ${d.ja_book && state.byId[d.ja_book] ? `<p class="small"><a class="link" href="#/book/${d.ja_book}">日本語訳の本（${esc(state.byId[d.ja_book].title)}）を開く</a></p>` : ''}
     ${bar}
+    <div class="rate">読み上げの速さ <input type="range" id="derate" min="0.4" max="1.3" step="0.05" value="${DE.rate}"><span id="derateval">${DE.rate.toFixed(2)}</span>倍</div>
     <p class="muted small">文をタップすると訳と解説が開きます。下線の単語をタップすると意味が出ます。</p></div>
     ${d.paragraphs.map((p, pi) => `<section class="para">
       <div class="pno">[${p.n}]</div>
@@ -104,7 +121,11 @@ async function renderDe(id) {
   $('#openall').onclick = () => art.querySelectorAll('.sent').forEach(x => { x.classList.add('open'); x.querySelector('.ann').hidden = false; });
   $('#closeall').onclick = () => art.querySelectorAll('.sent').forEach(x => { x.classList.remove('open'); x.querySelector('.ann').hidden = true; });
   const pop = $('#wpop');
+  $('#derate').oninput = e => { DE.rate = +e.target.value; localStorage.deRate = DE.rate; $('#derateval').textContent = DE.rate.toFixed(2); };
+  state.cleanup = () => { if ('speechSynthesis' in window) speechSynthesis.cancel(); };
   art.onclick = e => {
+    const spk = e.target.closest('.spk');
+    if (spk) return speakDe(spk.dataset.say, spk);
     const add = e.target.closest('.addw');
     if (add) return toggleWord(add.dataset.lemma);
     const dw = e.target.closest('.dw');
@@ -122,6 +143,7 @@ async function renderDe(id) {
     }
   };
   pop.onclick = e => {
+    const spk = e.target.closest('.spk'); if (spk) return speakDe(spk.dataset.say, spk);
     const add = e.target.closest('.addw');
     if (add) { toggleWord(add.dataset.lemma); return; }
     if (e.target.closest('.pclose')) pop.hidden = true;

@@ -24,17 +24,22 @@ function setAnkiList(lines) {
 DE.rate = +(localStorage.deRate || 0.8);
 function deVoice() { const vs = speechSynthesis.getVoices().filter(v => /^de/i.test(v.lang)); return vs.find(v => /Anna|Helena|Markus|Petra|Yannick/.test(v.name) && v.localService) || vs.find(v => v.localService) || vs[0]; }
 if ('speechSynthesis' in window) speechSynthesis.onvoiceschanged = () => {};
+let deUtter = null;   // Safari は発話オブジェクトが消えると途中で止まるので持っておく
 function speakDe(text, btn) {
-  if (!('speechSynthesis' in window)) return;
+  if (!('speechSynthesis' in window)) { alert('この端末では読み上げが使えません'); return; }
+  try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch {}
+  const ss = speechSynthesis;
   const was = btn && btn.classList.contains('playing');
-  speechSynthesis.cancel();
   document.querySelectorAll('.spk.playing').forEach(b => b.classList.remove('playing'));
+  if (ss.speaking || ss.pending) ss.cancel();   // iPhone は話していないときに cancel→speak すると音が出ないことがある
   if (was) return;
   const u = new SpeechSynthesisUtterance(text);
   u.lang = 'de-DE'; const v = deVoice(); if (v) u.voice = v;
-  u.rate = DE.rate;
+  u.rate = DE.rate; u.volume = 1;
+  deUtter = u;
   if (btn) { btn.classList.add('playing'); u.onend = u.onerror = () => btn.classList.remove('playing'); }
-  speechSynthesis.speak(u);
+  ss.speak(u);
+  if (ss.paused) ss.resume();
 }
 const DE_PARTS = [['chunks', '前から読む'], ['ja', '文の意訳'], ['grammar', '係り受け'], ['words', '単語']];
 const saveDeWords = () => { localStorage.deWords = JSON.stringify(DE.words); updateWordBadge(); };
@@ -103,6 +108,7 @@ async function renderDe(id) {
     ${d.ja_book && state.byId[d.ja_book] ? `<p class="small"><a class="link" href="#/book/${d.ja_book}">日本語訳の本（${esc(state.byId[d.ja_book].title)}）を開く</a></p>` : ''}
     ${bar}
     <div class="rate">読み上げの速さ <input type="range" id="derate" min="0.4" max="1.3" step="0.05" value="${DE.rate}"><span id="derateval">${DE.rate.toFixed(2)}</span>倍</div>
+    <p class="muted small" id="devoice"></p>
     <p class="muted small">文をタップすると訳と解説が開きます。下線の単語をタップすると意味が出ます。</p></div>
     ${d.paragraphs.map((p, pi) => `<section class="para">
       <div class="pno">[${p.n}]</div>
@@ -123,6 +129,8 @@ async function renderDe(id) {
   const pop = $('#wpop');
   $('#derate').oninput = e => { DE.rate = +e.target.value; localStorage.deRate = DE.rate; $('#derateval').textContent = DE.rate.toFixed(2); };
   state.cleanup = () => { if ('speechSynthesis' in window) speechSynthesis.cancel(); };
+  const showVoice = () => { const el = $('#devoice'); if (!el) return; if (!('speechSynthesis' in window)) { el.textContent = 'この端末では読み上げが使えません。'; return; } const v = deVoice(); el.textContent = v ? `読み上げの声：${v.name}（${v.lang}）。音が出ないときは、消音スイッチと音量を確かめてください。` : 'ドイツ語の声が見つかりません（設定→アクセシビリティ→読み上げコンテンツ→声→ドイツ語）。'; };
+  showVoice(); if ('speechSynthesis' in window) speechSynthesis.onvoiceschanged = showVoice;
   art.onclick = e => {
     const spk = e.target.closest('.spk');
     if (spk) return speakDe(spk.dataset.say, spk);

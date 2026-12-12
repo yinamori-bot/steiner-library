@@ -188,17 +188,28 @@ async function loadAudio(name) {
   AUDIO.playbackRate = +(localStorage.rate || 1);
   return true;
 }
-function setHighlight(i) {
-  if (i === player.cur) return;
+// 光らせ方：文の範囲の各行の位置に、本文の下へ色の板を置く。
+// （Safari の ::highlight は前の色が消えずに残ることがあるので使わない）
+function drawHighlight(r) {
+  const textEl = $('.text'); if (!textEl) return;
+  let layer = textEl.querySelector('.hl-layer');
+  if (!layer) { layer = document.createElement('div'); layer.className = 'hl-layer'; textEl.prepend(layer); }
+  layer.textContent = '';
+  if (!r) return;
+  const base = textEl.getBoundingClientRect();
+  for (const b of r.getClientRects()) {
+    if (b.width < 1 || b.height < 1) continue;
+    const d = document.createElement('div');
+    d.style.cssText = `left:${b.left - base.left}px;top:${b.top - base.top}px;width:${b.width}px;height:${b.height}px`;
+    layer.appendChild(d);
+  }
+}
+function setHighlight(i, force) {
+  if (i === player.cur && !force) return;
   player.cur = i;
   const r = i >= 0 ? player.ranges[i] : null;
-  view.querySelectorAll('.text p.speaking').forEach(p => p.classList.remove('speaking'));
-  if (window.CSS && CSS.highlights) {
-    if (r) CSS.highlights.set('tts', new Highlight(r)); else CSS.highlights.delete('tts');
-  }
+  drawHighlight(r);
   if (!r) return;
-  const p = r.startContainer.parentElement.closest('p');
-  if (!(window.CSS && CSS.highlights) && p) p.classList.add('speaking');
   if (Date.now() < player.holdFollow) return;
   const rect = r.getBoundingClientRect();
   if (prefs.vert) {
@@ -281,6 +292,10 @@ async function attachPlayer(path, s, autoplay) {
     const i = player.ranges.findIndex(x => x && el.contains(x.startContainer));
     if (i >= 0) { AUDIO.currentTime = cues[i].t; player.holdFollow = 0; if (AUDIO.paused) AUDIO.play().catch(() => {}); }
   });
+  const redraw = () => { if (player.cur >= 0) drawHighlight(player.ranges[player.cur]); };
+  window.addEventListener('resize', redraw);
+  const ro = window.ResizeObserver ? new ResizeObserver(redraw) : null;
+  if (ro) ro.observe($('.text'));
   const hold = () => { player.holdFollow = Date.now() + 5000; };
   window.addEventListener('touchmove', hold, { passive: true });
   if ('mediaSession' in navigator) {
@@ -294,8 +309,9 @@ async function attachPlayer(path, s, autoplay) {
   state.cleanup = () => {
     if (prev) prev();
     window.removeEventListener('touchmove', hold);
+    window.removeEventListener('resize', redraw);
+    if (ro) ro.disconnect();
     document.body.classList.remove('playing');
-    if (window.CSS && CSS.highlights) CSS.highlights.delete('tts');
   };
 }
 // 読書画面以外へ移ったら止める（次の講へ進むときは止めない）

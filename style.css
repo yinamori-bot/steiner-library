@@ -86,8 +86,10 @@ form.search { display: flex; gap: 6px; } form.search input { flex: 1; font-size:
 /* 聞く */
 .badge.audio { background: var(--accent2); }
 .row.sec .badge.audio { font-size: 10px; }
-::highlight(tts) { background-color: var(--mark); }
-.reader .text p.speaking { background: color-mix(in srgb, var(--mark) 35%, transparent); }
+.reader .text { position: relative; }
+.reader .text p { z-index: 1; }
+.hl-layer { position: absolute; inset: 0; pointer-events: none; z-index: 0; opacity: .75; }
+.hl-layer div { position: absolute; background: var(--mark); border-radius: 2px; }
 body.playing .reader { padding-bottom: 140px; }
 body.playing .reader.vert { height: calc(100vh - 60px - 110px - env(safe-area-inset-top) - env(safe-area-inset-bottom)); padding-bottom: 8px; }
 .player { position: fixed; left: 0; right: 0; bottom: 0; z-index: 6; background: var(--card); border-top: 1px solid var(--line);

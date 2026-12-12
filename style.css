@@ -108,7 +108,10 @@ body.playing .reader.vert { height: calc(100vh - 60px - 110px - env(safe-area-in
 .sent { margin: 4px -8px; padding: 2px 8px; border-radius: 8px; }
 .sent.open { background: var(--card); box-shadow: 0 1px 4px rgba(0,0,0,.08); padding-bottom: 8px; }
 .dex { font: 19px/1.75 "Iowan Old Style", "Palatino", Georgia, serif; margin: 6px 0; cursor: pointer; hyphens: auto; -webkit-hyphens: auto; }
-.dw { border-bottom: 1px dotted var(--accent2); }
+.dw { border-bottom: 2px solid #d64545; }
+.dw.known { border-bottom: 1px dotted #9a9a9a; }
+b.unknown { color: #c43c3c; }
+@media (prefers-color-scheme: dark) { .dw { border-bottom-color: #ff6b6b; } b.unknown { color: #ff7b7b; } }
 .part { margin-top: 8px; }
 .dereader.no-chunks .part.chunks, .dereader.no-ja .part.ja, .dereader.no-grammar .part.grammar, .dereader.no-words .part.words { display: none; }
 table.fw td { border-bottom: 1px dashed var(--line); padding: 4px 4px; font-size: 14px; }

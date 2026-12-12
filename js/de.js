@@ -6,7 +6,20 @@ const DE = {
   show: JSON.parse(localStorage.deShow || '{"chunks":true,"ja":true,"grammar":false,"words":true}'),
   words: JSON.parse(localStorage.deWords || '[]'),          // 送る前の単語（原形）
   shortcut: localStorage.deShortcut || 'ドイツ語単語に追加',
+  anki: new Set(JSON.parse(localStorage.deAnki || '[]')),   // Ankiに登録済みの単語（正規化した原形）
+  ankiAt: localStorage.deAnkiAt || '',
 };
+// 原形の比べ方：冠詞・sich を外し、コンマや括弧の後ろ（複数形など）を落とし、小文字にする
+function normLemma(x) {
+  return String(x).replace(/<[^>]*>/g, ' ').replace(/&nbsp;/g, ' ').split(/[,;(（/]/)[0]
+    .replace(/^\s*(der|die|das|sich)\s+/i, '').replace(/\s+/g, ' ').trim().toLowerCase();
+}
+const inAnki = lemma => DE.anki.has(normLemma(lemma));
+function setAnkiList(lines) {
+  DE.anki = new Set(lines.map(normLemma).filter(Boolean));
+  DE.ankiAt = new Date().toLocaleString('ja-JP');
+  localStorage.deAnki = JSON.stringify([...DE.anki]); localStorage.deAnkiAt = DE.ankiAt;
+}
 const DE_PARTS = [['chunks', '前から読む'], ['ja', '文の意訳'], ['grammar', '係り受け'], ['words', '単語']];
 const saveDeWords = () => { localStorage.deWords = JSON.stringify(DE.words); updateWordBadge(); };
 
@@ -39,13 +52,13 @@ function markWords(de, words) {
   }
   taken.sort((a, b) => a.s - b.s);
   let out = '', pos = 0;
-  for (const t of taken) { out += esc(de.slice(pos, t.s)) + `<span class="dw" data-w="${t.i}">${esc(de.slice(t.s, t.e))}</span>`; pos = t.e; }
+  for (const t of taken) { out += esc(de.slice(pos, t.s)) + `<span class="dw${inAnki(words[t.i].lemma) ? ' known' : ''}" data-w="${t.i}">${esc(de.slice(t.s, t.e))}</span>`; pos = t.e; }
   return out + esc(de.slice(pos));
 }
 
 function wordRow(w) {
   const on = DE.words.includes(w.lemma);
-  return `<div class="wrow"><div class="wl"><b>${esc(w.lemma)}</b> <span class="muted small">${esc(w.pos)}</span>${w.w !== w.lemma ? ` <span class="muted small">（${esc(w.w)}）</span>` : ''}<div>${esc(w.ja)}</div>${w.note ? `<div class="muted small">${esc(w.note)}</div>` : ''}</div>
+  return `<div class="wrow"><div class="wl"><b class="${inAnki(w.lemma) ? 'known' : 'unknown'}">${esc(w.lemma)}</b>${inAnki(w.lemma) ? ' <span class="muted small">Anki登録済み</span>' : ''} <span class="muted small">${esc(w.pos)}</span>${w.w !== w.lemma ? ` <span class="muted small">（${esc(w.w)}）</span>` : ''}<div>${esc(w.ja)}</div>${w.note ? `<div class="muted small">${esc(w.note)}</div>` : ''}</div>
     <button class="addw ${on ? 'on' : ''}" data-lemma="${esc(w.lemma)}" aria-label="単語帳へ">${on ? '✓' : '＋'}</button></div>`;
 }
 
@@ -135,6 +148,10 @@ function renderDeWords() {
       <button class="btn" id="clear" ${DE.words.length ? '' : 'disabled'}>送れたので空にする</button>
     </p>
     <button class="btn" id="copy" ${DE.words.length ? '' : 'disabled'}>文字としてコピー</button>
+    <h3>Ankiに登録済みの単語</h3>
+    <p>${DE.anki.size ? `${DE.anki.size}語（${esc(DE.ankiAt)} 取り込み）。原文の下線は、登録済みが灰色、未登録が赤です。` : 'まだ取り込んでいません。今は原文の下線がすべて赤です。'}</p>
+    <label class="btn file">Ankiの単語一覧を取り込む<input type="file" id="ankifile" accept=".txt,.tsv,.csv,text/plain"></label>
+    <p class="muted small">Mac が書き出す「Anki単語.txt」（1行1語）を選びます。Anki に単語を足したら、書き出し直して取り込み直してください。</p>
     <h3>ショートカットの名前</h3>
     <input id="scname" class="txt" value="${esc(DE.shortcut)}">
     <p class="muted small">ショートカット App で、この名前のショートカットを作っておきます：アクションは「テキストを分割（改行で）」→「繰り返す（各項目）」→「リマインダーを追加（リスト：ドイツ語単語、タイトル：繰り返し項目）」。入力は「共有シート／テキスト」を受け取る設定にします。</p>
@@ -145,6 +162,7 @@ function renderDeWords() {
   };
   $('#clear').onclick = () => { DE.words = []; saveDeWords(); renderDeWords(); };
   $('#copy').onclick = () => navigator.clipboard.writeText(DE.words.join('\n')).then(() => { $('#copy').textContent = 'コピーしました'; });
+  $('#ankifile').onchange = async e => { const t = await e.target.files[0].text(); setAnkiList(t.split(/\r?\n/).map(l => l.split('\t')[0])); renderDeWords(); };
   $('#scname').onchange = e => { DE.shortcut = e.target.value.trim() || 'ドイツ語単語に追加'; localStorage.deShortcut = DE.shortcut; renderDeWords(); };
   state.cleanup = () => { view.onclick = null; };
 }

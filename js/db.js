@@ -1,14 +1,13 @@
-// IndexedDB の薄い包み。本文・目録は 'data'、しおり・読んだ位置は 'state' に入れる。
+// IndexedDB の薄い包み。本文・目録は 'data'、しおり・読んだ位置は 'state'、音声は 'audio' に入れる。
 const DB = (() => {
   let dbp;
   function open() {
     if (dbp) return dbp;
     dbp = new Promise((res, rej) => {
-      const r = indexedDB.open('steiner-library', 1);
+      const r = indexedDB.open('steiner-library', 2);
       r.onupgradeneeded = () => {
         const db = r.result;
-        db.createObjectStore('data');
-        db.createObjectStore('state');
+        for (const n of ['data', 'state', 'audio']) if (!db.objectStoreNames.contains(n)) db.createObjectStore(n);
       };
       r.onsuccess = () => res(r.result);
       r.onerror = () => rej(r.error);

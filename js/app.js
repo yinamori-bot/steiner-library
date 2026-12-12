@@ -11,7 +11,7 @@ const state = { cat: null, books: [], byId: {}, ga: [], gaById: {}, sections: {}
 // ---------- 起動 ----------
 async function boot() {
   const cat = await DB.get('data', 'catalog');
-  if (cat) setCatalog(cat);
+  if (cat) { setCatalog(cat); await buildAudioMap().catch(() => {}); }
   window.addEventListener('hashchange', route);
   $('#back').onclick = () => history.back();
   route();
@@ -46,7 +46,7 @@ function route() {
     case 'book': return renderBook(parts[1]);
     case 'ga': return parts[1] ? renderGA(parts[1]) : renderGAList();
     case 'search': return renderSearch(params.get('q') || state.q);
-    case 'read': return renderRead(params.get('f'), +params.get('s') || 0, params.get('p'));
+    case 'read': return renderRead(params.get('f'), +params.get('s') || 0, params.get('p'), params.get('play') === '1');
     case 'settings': return renderSettings();
   }
 }
@@ -87,13 +87,14 @@ async function importFile(file) {
     await DB.put('data', 'catalog', cat);
     state.textCache.clear();
     setCatalog(cat);
+    await buildAudioMap();
     go('#/');
     route();
   } catch (e) {
     msg.textContent = '取り込めませんでした：' + e.message;
   }
 }
-function renderSettings() {
+async function renderSettings() {
   setTitle('設定');
   const c = state.cat;
   view.innerHTML = `
@@ -106,7 +107,9 @@ function renderSettings() {
       <p>しおりと読んだ位置をファイルに書き出して、iCloud に控えを置けます。</p>
       <button class="btn" id="exp">しおりを書き出す</button>
       <label class="btn file">しおりを読み込む<input type="file" id="imp" accept=".json"></label>
+      ${c ? await audioSettingsHtml() : ''}
     </section>`;
+  bindAudioSettings();
   $('#pick').onchange = e => importFile(e.target.files[0]);
   $('#exp').onclick = async () => {
     const st = { marks: await getMarks(), recent: await getRecent() };
@@ -160,6 +163,7 @@ function firstGA(b) { return b.ga.length ? Math.min(...b.ga.map(gaNum)) : 9999; 
 function bookBadges(b) {
   const out = [];
   if (b.files.length) out.push('<span class="badge text">本文</span>');
+  if (bookHasAudio(b)) out.push('<span class="badge audio">音声</span>');
   if (b.owned === '持っている') out.push('<span class="badge own">所蔵</span>');
   else if (b.owned === '欲しい') out.push('<span class="badge want">欲しい</span>');
   return out.join('');
@@ -219,7 +223,7 @@ function renderBook(id) {
     const label = (f.translator ? `${f.translator} 訳` : '本文') + (f.bilingual ? '（独日対訳）' : '');
     return `<details class="file" ${b.files.length === 1 ? 'open' : ''}>
       <summary><span class="t">${esc(label)}</span><span class="muted"> ${(f.chars / 10000).toFixed(1)}万字・${secs.length || 1}区分</span></summary>
-      ${(secs.length ? secs : [{ title: '本文' }]).map((s, i) => `<a class="row sec" href="#/read?f=${encodeURIComponent(f.path)}&s=${i}">${esc(s.title)}</a>`).join('')}
+      ${(secs.length ? secs : [{ title: '本文' }]).map((s, i) => `<a class="row sec" href="#/read?f=${encodeURIComponent(f.path)}&s=${i}">${esc(s.title)}${audioFor(f.path, i) ? ' <span class="badge audio">♪ 音声</span>' : ''}</a>`).join('')}
     </details>`;
   }).join('');
   const eds = b.editions.map(e => `<tr><td>${esc(e.title)}</td><td>${esc(e.publisher || '')}</td><td>${e.year || ''}</td><td>${esc(e.owned || '')}</td><td>${e.notion ? `<a href="${esc(e.notion)}" target="_blank" rel="noopener">Notion</a>` : ''}${e.amazon ? ` <a href="${esc(e.amazon)}" target="_blank" rel="noopener">Amazon</a>` : ''}</td></tr>`).join('');
@@ -351,7 +355,7 @@ function fmt(line) {
   return h;
 }
 const prefs = { size: +(localStorage.size || 18), vert: localStorage.vert === '1' };
-async function renderRead(path, s, p) {
+async function renderRead(path, s, p, autoplay) {
   const b = bookOfPath(path);
   const lines = await getLines(path);
   const secs = state.sections[path] && state.sections[path].length ? state.sections[path] : [{ title: '本文', line: 0 }];
@@ -420,6 +424,7 @@ async function renderRead(path, s, p) {
   const tgt = prefs.vert ? reader : window;
   tgt.addEventListener('scroll', remember, { passive: true });
   state.cleanup = () => tgt.removeEventListener('scroll', remember);
+  await attachPlayer(path, s, autoplay);
 }
 
 boot();

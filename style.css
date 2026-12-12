@@ -83,3 +83,17 @@ form.search { display: flex; gap: 6px; } form.search input { flex: 1; font-size:
 .reader.vert .text p::before { left: 0; right: 0; top: -12px; bottom: auto; height: 4px; width: auto; }
 .reader.vert .secnav { position: sticky; left: 0; }
 .panel { position: fixed; top: calc(env(safe-area-inset-top) + 52px); right: 8px; z-index: 6; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px; box-shadow: 0 4px 16px rgba(0,0,0,.15); }
+/* 聞く */
+.badge.audio { background: var(--accent2); }
+.row.sec .badge.audio { font-size: 10px; }
+::highlight(tts) { background-color: var(--mark); }
+.reader .text p.speaking { background: color-mix(in srgb, var(--mark) 35%, transparent); }
+body.playing .reader { padding-bottom: 140px; }
+body.playing .reader.vert { height: calc(100vh - 60px - 110px - env(safe-area-inset-top) - env(safe-area-inset-bottom)); padding-bottom: 8px; }
+.player { position: fixed; left: 0; right: 0; bottom: 0; z-index: 6; background: var(--card); border-top: 1px solid var(--line);
+  padding: 6px 12px calc(env(safe-area-inset-bottom) + 6px); box-shadow: 0 -4px 12px rgba(0,0,0,.06); }
+.player input[type=range] { width: 100%; accent-color: var(--accent2); margin: 2px 0 4px; }
+.pctl { display: flex; align-items: center; gap: 4px; }
+.pctl .icon { font-size: 15px; color: var(--ink); min-width: 44px; min-height: 40px; }
+.pctl .pmain { font-size: 22px; background: var(--accent); color: #fff; border-radius: 22px; min-width: 52px; }
+.ptime { flex: 1; text-align: center; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }

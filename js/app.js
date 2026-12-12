@@ -1,0 +1,425 @@
+// シュタイナー図書館：探す・読む（試作1）
+// データは Mac が作る「図書館データ.json.gz」を取り込み、この端末の IndexedDB にだけ置く。
+'use strict';
+
+const $ = (s, r = document) => r.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const view = $('#view');
+const state = { cat: null, books: [], byId: {}, ga: [], gaById: {}, sections: {}, textCache: new Map(),
+  filters: { who: 'all', owned: 'all', text: 'all', sort: 'ga' }, gaFilter: 'books', q: '' };
+
+// ---------- 起動 ----------
+async function boot() {
+  const cat = await DB.get('data', 'catalog');
+  if (cat) setCatalog(cat);
+  window.addEventListener('hashchange', route);
+  $('#back').onclick = () => history.back();
+  route();
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+}
+function setCatalog(cat) {
+  state.cat = cat;
+  state.books = cat.books;
+  state.byId = Object.fromEntries(cat.books.map(b => [b.id, b]));
+  state.ga = cat.ga;
+  state.gaById = Object.fromEntries(cat.ga.map(g => [g.ga, g]));
+  state.sections = cat.sections || {};
+}
+
+// ---------- 画面の切り替え ----------
+function route() {
+  if (state.cleanup) { state.cleanup(); state.cleanup = null; }
+  const h = location.hash.slice(1) || '/';
+  const [path, query] = h.split('?');
+  const parts = path.split('/').filter(Boolean).map(decodeURIComponent);
+  const params = new URLSearchParams(query || '');
+  const tab = { '': 'home', books: 'books', book: 'books', ga: 'ga', search: 'search', read: 'books' }[parts[0] || ''] || 'home';
+  document.querySelectorAll('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.tab === tab));
+  $('#back').hidden = parts.length < 2 && parts[0] !== 'read' && parts[0] !== 'settings';
+  $('#topright').innerHTML = '';
+  document.body.classList.toggle('reading', parts[0] === 'read');
+  if (!state.cat && parts[0] !== 'settings') return renderImport();
+  window.scrollTo(0, 0);
+  switch (parts[0]) {
+    case undefined: return renderHome();
+    case 'books': return renderBooks();
+    case 'book': return renderBook(parts[1]);
+    case 'ga': return parts[1] ? renderGA(parts[1]) : renderGAList();
+    case 'search': return renderSearch(params.get('q') || state.q);
+    case 'read': return renderRead(params.get('f'), +params.get('s') || 0, params.get('p'));
+    case 'settings': return renderSettings();
+  }
+}
+function setTitle(t) { $('#title').textContent = t; document.title = t === 'シュタイナー図書館' ? t : `${t}｜シュタイナー図書館`; }
+function go(h) { location.hash = h; }
+
+// ---------- 取り込み ----------
+function renderImport(msg) {
+  setTitle('シュタイナー図書館');
+  view.innerHTML = `
+    <section class="pad">
+      <h2>はじめに図書館データを取り込みます</h2>
+      <p>iCloud Drive の「シュタイナー読み上げ／図書館」にある <b>図書館データ.json.gz</b> を選んでください。本文はこの端末の中にだけ保存され、どこにも送りません。</p>
+      <label class="btn primary file">ファイルを選ぶ<input type="file" id="pick" accept=".gz,.json,application/gzip,application/json"></label>
+      <p id="msg" class="muted">${esc(msg || '')}</p>
+    </section>`;
+  $('#pick').onchange = e => importFile(e.target.files[0]);
+}
+async function importFile(file) {
+  if (!file) return;
+  const msg = $('#msg') || {};
+  try {
+    msg.textContent = '読み込み中…';
+    let stream = file.stream();
+    if (/\.gz$/i.test(file.name)) {
+      if (!('DecompressionStream' in window)) throw new Error('この端末のブラウザは .gz を開けません。.json 版を選んでください。');
+      stream = stream.pipeThrough(new DecompressionStream('gzip'));
+    }
+    const text = await new Response(stream).text();
+    msg.textContent = '整理中…';
+    const data = JSON.parse(text);
+    if (!data.books || !data.bodies) throw new Error('図書館データの形ではありません。');
+    const sections = {};
+    for (const [p, t] of Object.entries(data.texts || {})) sections[p] = t.sections;
+    const cat = { version: data.version, built: data.built, books: data.books, ga: data.ga, sections };
+    await DB.clear('data');
+    await DB.putMany('data', Object.entries(data.bodies).map(([p, t]) => ['text:' + p, t]));
+    await DB.put('data', 'catalog', cat);
+    state.textCache.clear();
+    setCatalog(cat);
+    go('#/');
+    route();
+  } catch (e) {
+    msg.textContent = '取り込めませんでした：' + e.message;
+  }
+}
+function renderSettings() {
+  setTitle('設定');
+  const c = state.cat;
+  view.innerHTML = `
+    <section class="pad">
+      <h2>図書館データ</h2>
+      <p>${c ? `作成日時 ${esc(c.built)}／本 ${c.books.length} 冊（本文あり ${c.books.filter(b => b.files.length).length} 冊）／GA ${c.ga.length} 巻` : 'まだ取り込んでいません。'}</p>
+      <label class="btn primary file">新しいデータを取り込む<input type="file" id="pick" accept=".gz,.json,application/gzip,application/json"></label>
+      <p id="msg" class="muted">しおりと読んだ位置は取り込み直しても消えません。</p>
+      <h2>しおりの控え</h2>
+      <p>しおりと読んだ位置をファイルに書き出して、iCloud に控えを置けます。</p>
+      <button class="btn" id="exp">しおりを書き出す</button>
+      <label class="btn file">しおりを読み込む<input type="file" id="imp" accept=".json"></label>
+    </section>`;
+  $('#pick').onchange = e => importFile(e.target.files[0]);
+  $('#exp').onclick = async () => {
+    const st = { marks: await getMarks(), recent: await getRecent() };
+    const blob = new Blob([JSON.stringify(st, null, 1)], { type: 'application/json' });
+    const f = new File([blob], `図書館しおり_${new Date().toISOString().slice(0, 10)}.json`, { type: 'application/json' });
+    if (navigator.canShare && navigator.canShare({ files: [f] })) navigator.share({ files: [f] }).catch(() => {});
+    else { const a = document.createElement('a'); a.href = URL.createObjectURL(f); a.download = f.name; a.click(); }
+  };
+  $('#imp').onchange = async e => {
+    const st = JSON.parse(await e.target.files[0].text());
+    if (st.marks) await DB.put('state', 'marks', st.marks);
+    if (st.recent) await DB.put('state', 'recent', st.recent);
+    $('#msg').textContent = 'しおりを読み込みました。';
+  };
+}
+
+// ---------- 続きから ----------
+const getMarks = async () => (await DB.get('state', 'marks')) || [];
+const getRecent = async () => (await DB.get('state', 'recent')) || [];
+function bookOfPath(path) { return state.books.find(b => b.files.some(f => f.path === path)); }
+function secTitle(path, s) { const ss = state.sections[path] || []; return ss[s] ? ss[s].title : ''; }
+async function renderHome() {
+  setTitle('シュタイナー図書館');
+  $('#topright').innerHTML = `<a class="icon" href="#/settings" aria-label="設定">⚙︎</a>`;
+  const ok = r => r.path && bookOfPath(r.path);
+  const recent = (await getRecent()).filter(ok), marks = (await getMarks()).filter(ok);
+  const item = (r, extra = '') => {
+    const b = bookOfPath(r.path);
+    return `<a class="row" href="#/read?f=${encodeURIComponent(r.path)}&s=${r.s}&p=${r.p || 0}">
+      <div class="t">${esc(b ? b.title : r.path)}</div>
+      <div class="sub">${esc(secTitle(r.path, r.s))}${extra}</div></a>`;
+  };
+  view.innerHTML = `
+    <section><h2 class="pad-x">最近読んだ本</h2>
+      ${recent.length ? recent.slice(0, 15).map(r => item(r, ` ・ ${ago(r.at)}`)).join('') : '<p class="pad muted">まだありません。「本」か「GA一覧」から探して開いてください。</p>'}
+    </section>
+    <section><h2 class="pad-x">しおり</h2>
+      ${marks.length ? marks.slice().reverse().map(m => item(m, `<br><span class="snip">${esc(m.snip)}</span>`)).join('') : '<p class="pad muted">読書中に段落の左端をタップすると、しおりが付きます。</p>'}
+    </section>`;
+}
+function ago(t) {
+  const d = (Date.now() - t) / 60000;
+  if (d < 60) return `${Math.max(1, Math.round(d))}分前`;
+  if (d < 1440) return `${Math.round(d / 60)}時間前`;
+  return `${Math.round(d / 1440)}日前`;
+}
+
+// ---------- 本の一覧 ----------
+const gaNum = g => parseInt(g.replace(/\D/g, ''), 10) || 9999;
+function firstGA(b) { return b.ga.length ? Math.min(...b.ga.map(gaNum)) : 9999; }
+function bookBadges(b) {
+  const out = [];
+  if (b.files.length) out.push('<span class="badge text">本文</span>');
+  if (b.owned === '持っている') out.push('<span class="badge own">所蔵</span>');
+  else if (b.owned === '欲しい') out.push('<span class="badge want">欲しい</span>');
+  return out.join('');
+}
+function bookRow(b) {
+  const ga = b.ga.length ? b.ga.slice(0, 3).join('・') + (b.ga.length > 3 ? '…' : '') : '';
+  const who = b.steiner ? (b.translators.join('・') ? b.translators.join('・') + ' 訳' : '') : b.authors.join('・');
+  const year = b.editions.length ? b.editions.map(e => e.year).filter(Boolean)[0] || '' : '';
+  return `<a class="row" href="#/book/${b.id}">
+    <div class="t">${esc(b.title)}</div>
+    <div class="sub">${ga ? `<span class="ga">${esc(ga)}</span>` : ''}${esc(who)}${year ? ` ・ ${year}` : ''} ${bookBadges(b)}</div></a>`;
+}
+function filterBooks() {
+  const f = state.filters;
+  let list = state.books.filter(b =>
+    (f.who === 'all' || (f.who === 'steiner') === b.steiner) &&
+    (f.owned === 'all' || (f.owned === 'own' ? b.owned === '持っている' : b.owned !== '持っている')) &&
+    (f.text === 'all' || (f.text === 'yes') === b.files.length > 0));
+  const by = {
+    ga: (a, b) => firstGA(a) - firstGA(b) || a.title.localeCompare(b.title, 'ja'),
+    title: (a, b) => a.title.localeCompare(b.title, 'ja'),
+    tr: (a, b) => (a.translators[0] || a.authors[0] || '～').localeCompare(b.translators[0] || b.authors[0] || '～', 'ja'),
+    year: (a, b) => ((b.editions[0] || {}).year || 0) - ((a.editions[0] || {}).year || 0),
+  }[f.sort];
+  return list.sort(by);
+}
+function seg(name, cur, opts) {
+  return `<div class="seg" data-name="${name}">${opts.map(([v, l]) => `<button data-v="${v}" class="${v === cur ? 'on' : ''}">${l}</button>`).join('')}</div>`;
+}
+function renderBooks() {
+  setTitle('本');
+  const f = state.filters;
+  const list = filterBooks();
+  view.innerHTML = `
+    <div class="filters pad">
+      ${seg('who', f.who, [['all', 'すべての著者'], ['steiner', 'シュタイナー'], ['other', 'ほかの著者']])}
+      ${seg('owned', f.owned, [['all', '所蔵すべて'], ['own', '持っている'], ['not', '持っていない']])}
+      ${seg('text', f.text, [['all', '本文すべて'], ['yes', '本文あり'], ['no', '本文なし']])}
+      ${seg('sort', f.sort, [['ga', 'GA順'], ['title', '題名順'], ['tr', '訳者・著者順'], ['year', '新しい順']])}
+      <div class="muted count">${list.length} 冊</div>
+    </div>
+    <div id="list">${list.map(bookRow).join('')}</div>`;
+  view.querySelectorAll('.seg').forEach(s => s.onclick = e => {
+    const v = e.target.dataset.v; if (!v) return;
+    state.filters[s.dataset.name] = v; renderBooks();
+  });
+}
+
+// ---------- 本の詳しい情報 ----------
+function renderBook(id) {
+  const b = state.byId[id];
+  if (!b) return go('#/books');
+  setTitle(b.title);
+  const gaChips = b.ga.map(g => `<a class="chip" href="#/ga/${g}">${g}${state.gaById[g] && state.gaById[g].ja ? ` ${esc(state.gaById[g].ja)}` : ''}</a>`).join('');
+  const files = b.files.map(f => {
+    const secs = state.sections[f.path] || [];
+    const label = (f.translator ? `${f.translator} 訳` : '本文') + (f.bilingual ? '（独日対訳）' : '');
+    return `<details class="file" ${b.files.length === 1 ? 'open' : ''}>
+      <summary><span class="t">${esc(label)}</span><span class="muted"> ${(f.chars / 10000).toFixed(1)}万字・${secs.length || 1}区分</span></summary>
+      ${(secs.length ? secs : [{ title: '本文' }]).map((s, i) => `<a class="row sec" href="#/read?f=${encodeURIComponent(f.path)}&s=${i}">${esc(s.title)}</a>`).join('')}
+    </details>`;
+  }).join('');
+  const eds = b.editions.map(e => `<tr><td>${esc(e.title)}</td><td>${esc(e.publisher || '')}</td><td>${e.year || ''}</td><td>${esc(e.owned || '')}</td><td>${e.notion ? `<a href="${esc(e.notion)}" target="_blank" rel="noopener">Notion</a>` : ''}${e.amazon ? ` <a href="${esc(e.amazon)}" target="_blank" rel="noopener">Amazon</a>` : ''}</td></tr>`).join('');
+  view.innerHTML = `
+    <article class="pad book">
+      <h2>${esc(b.title)}</h2>
+      <p class="who">${esc(b.authors.join('・'))}${b.translators.length ? ` ／ ${esc(b.translators.join('・'))} 訳` : ''}</p>
+      <p>${bookBadges(b)} ${b.ga_from_file ? '<span class="muted">GAはファイル名から補いました</span>' : ''}</p>
+      ${gaChips ? `<div class="chips">${gaChips}</div>` : ''}
+      ${b.files.length ? `<h3>本文</h3>${files}` : '<p class="muted">この本の本文はまだ図書館にありません。</p>'}
+      ${b.summary ? `<h3>内容</h3><p class="summary">${esc(b.summary)}</p>` : ''}
+      ${b.toc ? `<h3>目次（Notion）</h3><p class="toc">${esc(b.toc).replace(/\n/g, '<br>').replace(/；/g, '<br>')}</p>` : ''}
+      ${eds ? `<h3>版</h3><div class="tablewrap"><table><tr><th>題</th><th>出版社</th><th>年</th><th>所蔵</th><th></th></tr>${eds}</table></div>` : ''}
+    </article>`;
+}
+
+// ---------- GA一覧 ----------
+const GA_GROUPS = [[1, 50, '著作（GA1〜50）'], [51, 87, '公開講演（GA51〜87）'], [88, 270, '会員向け講演（GA88〜270）'], [271, 354, '専門分野の講演と講座（GA271〜354）']];
+function renderGAList() {
+  setTitle('GA一覧');
+  const only = state.gaFilter;
+  const rows = g => {
+    const nb = g.books.length, nt = g.books.filter(id => state.byId[id] && state.byId[id].files.length).length;
+    return `<a class="row ga-row" href="#/ga/${g.ga}">
+      <div class="t"><span class="ga">${g.ga}</span>${esc(g.ja || g.de)}</div>
+      <div class="sub">${esc(g.year)}${g.place ? ` ・ ${esc(g.place)}` : ''}${nb ? ` ・ 本 ${nb}冊` : ''}${nt ? ' <span class="badge text">本文</span>' : ''}</div></a>`;
+  };
+  const keep = g => only === 'all' || (only === 'books' ? g.books.length : g.books.some(id => state.byId[id] && state.byId[id].files.length));
+  view.innerHTML = `
+    <div class="filters pad">${seg('gaf', only, [['books', '本のあるGA'], ['text', '本文のあるGA'], ['all', 'すべてのGA']])}</div>
+    ${GA_GROUPS.map(([lo, hi, name]) => {
+      const gs = state.ga.filter(g => gaNum(g.ga) >= lo && gaNum(g.ga) <= hi && keep(g));
+      return gs.length ? `<details open><summary class="group">${name}<span class="muted"> ${gs.length}</span></summary>${gs.map(rows).join('')}</details>` : '';
+    }).join('')}`;
+  $('.seg').onclick = e => { if (e.target.dataset.v) { state.gaFilter = e.target.dataset.v; renderGAList(); } };
+}
+function renderGA(id) {
+  const g = state.gaById[id];
+  if (!g) return go('#/ga');
+  setTitle(g.ga);
+  const books = g.books.map(i => state.byId[i]).filter(Boolean).sort((a, b) => b.files.length - a.files.length);
+  view.innerHTML = `
+    <article class="pad">
+      <h2><span class="ga">${g.ga}</span>${esc(g.ja)}</h2>
+      <p class="de">${esc(g.de)}</p>
+      <p>${esc(g.year)}${g.place ? ` ・ ${esc(g.place)}` : ''}</p>
+      <p class="muted small">題と年の出典：${esc(g.source)}。日本語題は Claude による仮の訳です。</p>
+      <h3>このGAを収めた本</h3>
+    </article>
+    ${books.length ? books.map(bookRow).join('') : '<p class="pad muted">Notion の書誌に、このGAを収めた本はありません。</p>'}`;
+}
+
+// ---------- 検索 ----------
+let searchSeq = 0;
+function renderSearch(q) {
+  setTitle('検索');
+  view.innerHTML = `
+    <form class="pad search" id="sf"><input type="search" id="q" placeholder="題名・訳者・GA番号・本文の言葉" value="${esc(q)}" enterkeyhint="search"><button class="btn primary">探す</button></form>
+    <div id="res"></div>`;
+  $('#sf').onsubmit = e => { e.preventDefault(); const v = $('#q').value.trim(); state.q = v; history.replaceState(null, '', '#/search?q=' + encodeURIComponent(v)); doSearch(v); };
+  if (q) doSearch(q); else $('#q').focus();
+}
+const nf = s => (s || '').normalize('NFKC').toLowerCase();
+async function doSearch(q) {
+  const seq = ++searchSeq;
+  const res = $('#res');
+  if (!q) { res.innerHTML = ''; return; }
+  const nq = nf(q);
+  const gaq = /^ga\s*0*(\d+[a-z]?)$/i.exec(nq.replace(/\s/g, ''));
+  // 1) 目録
+  const hits = state.books.filter(b => {
+    if (gaq) return b.ga.includes('GA' + gaq[1]);
+    const hay = nf([b.title, b.authors.join(' '), b.translators.join(' '), b.summary, b.toc, b.ga.join(' '),
+      b.ga.map(g => state.gaById[g] ? state.gaById[g].ja + ' ' + state.gaById[g].de : '').join(' '),
+      b.editions.map(e => e.title + ' ' + (e.publisher || '') + ' ' + (e.series || '')).join(' ')].join(' '));
+    return hay.includes(nq);
+  }).sort((a, b) => b.files.length - a.files.length || firstGA(a) - firstGA(b));
+  const gaHits = gaq ? [] : state.ga.filter(g => nf(g.ja + ' ' + g.de).includes(nq)).slice(0, 20);
+  res.innerHTML = `
+    <h2 class="pad-x">本 <span class="muted">${hits.length}</span></h2>${hits.slice(0, 50).map(bookRow).join('') || '<p class="pad muted">ありません。</p>'}
+    ${gaHits.length ? `<h2 class="pad-x">GA <span class="muted">${gaHits.length}</span></h2>${gaHits.map(g => `<a class="row" href="#/ga/${g.ga}"><div class="t"><span class="ga">${g.ga}</span>${esc(g.ja)}</div><div class="sub">${esc(g.de)}</div></a>`).join('')}` : ''}
+    <h2 class="pad-x">本文 <span class="muted" id="tcount">探しています…</span></h2><div id="thits"></div>`;
+  if (gaq) { $('#tcount').textContent = ''; return; }
+  // 2) 本文（本ごとに最大5件、全体で300件まで）
+  const out = $('#thits');
+  let total = 0, shownBooks = 0;
+  const textBooks = state.books.filter(b => b.files.length);
+  for (const b of textBooks) {
+    for (const f of b.files) {
+      if (seq !== searchSeq) return;
+      const lines = await getLines(f.path);
+      const found = [];
+      for (let i = 0; i < lines.length && found.length < 200; i++) {
+        if (lines[i].length > 1 && nf(lines[i]).includes(nq)) found.push(i);
+      }
+      if (!found.length) continue;
+      total += found.length; shownBooks++;
+      const secs = state.sections[f.path] || [];
+      const secOf = i => { let s = 0; for (let k = 0; k < secs.length; k++) if (secs[k].line <= i) s = k; return s; };
+      out.insertAdjacentHTML('beforeend', `<details class="hitbook"><summary><span class="t">${esc(b.title)}</span> <span class="muted">${f.translator ? esc(f.translator) + ' 訳 ・ ' : ''}${found.length}${found.length >= 200 ? '+' : ''} 件</span></summary>
+        ${found.slice(0, 30).map(i => `<a class="row hit" href="#/read?f=${encodeURIComponent(f.path)}&s=${secOf(i)}&p=L${i}"><div class="sub">${esc(secs[secOf(i)] ? secs[secOf(i)].title : '')}</div><div class="snip">${snippet(lines[i], q)}</div></a>`).join('')}</details>`);
+      $('#tcount').textContent = `${shownBooks} 冊・${total} 件…`;
+      await new Promise(r => setTimeout(r));
+    }
+  }
+  if (seq === searchSeq) $('#tcount').textContent = total ? `${shownBooks} 冊・${total} 件` : 'ありません';
+}
+function snippet(line, q) {
+  const L = nf(line), i = Math.max(0, L.indexOf(nf(q)));
+  const a = Math.max(0, i - 40), s = line.slice(a, i + q.length + 60);
+  const k = nf(s).indexOf(nf(q));
+  return (a ? '…' : '') + (k >= 0 ? esc(s.slice(0, k)) + '<mark>' + esc(s.slice(k, k + q.length)) + '</mark>' + esc(s.slice(k + q.length)) : esc(s)) + '…';
+}
+
+// ---------- 読む ----------
+async function getLines(path) {
+  if (state.textCache.has(path)) return state.textCache.get(path);
+  const t = (await DB.get('data', 'text:' + path)) || '';
+  const lines = t.replace(/\r\n/g, '\n').split('\n');
+  if (state.textCache.size > 6) state.textCache.delete(state.textCache.keys().next().value);
+  state.textCache.set(path, lines);
+  return lines;
+}
+const SEP = /^[\s　]*│{2,}・│{2,}[\s　]*$/;
+function fmt(line) {
+  let h = esc(line);
+  h = h.replace(/【([^【】]*)】/g, '<strong>$1</strong>');
+  h = h.replace(/([一-鿿々〆ヶ]+)《([^》]+)》/g, '<ruby>$1<rt>$2</rt></ruby>');
+  return h;
+}
+const prefs = { size: +(localStorage.size || 18), vert: localStorage.vert === '1' };
+async function renderRead(path, s, p) {
+  const b = bookOfPath(path);
+  const lines = await getLines(path);
+  const secs = state.sections[path] && state.sections[path].length ? state.sections[path] : [{ title: '本文', line: 0 }];
+  s = Math.min(Math.max(0, s), secs.length - 1);
+  const from = s === 0 ? 0 : secs[s].line, to = s + 1 < secs.length ? secs[s + 1].line : lines.length;
+  setTitle(b ? b.title : '本文');
+  $('#topright').innerHTML = `<button class="icon" id="aa" aria-label="表示">Aa</button>`;
+  const marks = (await getMarks()).filter(m => m.path === path);
+  const paras = [];
+  for (let i = from; i < to; i++) {
+    const L = lines[i];
+    if (!L.trim() || SEP.test(L)) continue;
+    const isHead = i === secs[s].line && s > 0;
+    paras.push(`<p data-l="${i}" class="${isHead ? 'h' : ''}${marks.some(m => m.line === i) ? ' marked' : ''}">${fmt(L.replace(/^[　 ]+/, isHead ? '' : '　'))}</p>`);
+  }
+  const nav = `<div class="secnav">
+      <button class="btn" ${s > 0 ? '' : 'disabled'} data-s="${s - 1}">‹ 前へ</button>
+      <select id="secsel">${secs.map((x, i) => `<option value="${i}" ${i === s ? 'selected' : ''}>${esc(x.title.slice(0, 40))}</option>`).join('')}</select>
+      <button class="btn" ${s + 1 < secs.length ? '' : 'disabled'} data-s="${s + 1}">次へ ›</button></div>`;
+  view.innerHTML = `<div class="reader ${prefs.vert ? 'vert' : ''}" style="--fs:${prefs.size}px">${nav}<div class="text">${paras.join('')}</div>${nav}</div>
+    <div id="aapanel" hidden class="panel">
+      <div>文字 <button class="btn" data-fs="-1">小</button><button class="btn" data-fs="1">大</button></div>
+      <div><button class="btn" id="vt">${prefs.vert ? '横書きにする' : '縦書きにする'}</button></div>
+    </div>`;
+  const reader = $('.reader');
+  view.querySelectorAll('.secnav').forEach(n => {
+    n.onclick = e => { if (e.target.dataset.s) go(`#/read?f=${encodeURIComponent(path)}&s=${e.target.dataset.s}`); };
+    n.querySelector('select').onchange = e => go(`#/read?f=${encodeURIComponent(path)}&s=${e.target.value}`);
+  });
+  $('#aa').onclick = () => { $('#aapanel').hidden = !$('#aapanel').hidden; };
+  $('#aapanel').onclick = e => {
+    if (e.target.dataset.fs) { prefs.size = Math.min(30, Math.max(13, prefs.size + 2 * e.target.dataset.fs)); localStorage.size = prefs.size; reader.style.setProperty('--fs', prefs.size + 'px'); }
+    if (e.target.id === 'vt') { prefs.vert = !prefs.vert; localStorage.vert = prefs.vert ? '1' : '0'; route(); }
+  };
+  // しおり：段落の左端（縦書きでは上端）をタップ
+  $('.text').onclick = async e => {
+    const el = e.target.closest('p'); if (!el) return;
+    const r = el.getBoundingClientRect();
+    const edge = prefs.vert ? e.clientY - r.top < 28 : e.clientX - r.left < 28;
+    if (!edge) return;
+    const line = +el.dataset.l;
+    let all = await getMarks();
+    if (all.some(m => m.path === path && m.line === line)) all = all.filter(m => !(m.path === path && m.line === line));
+    else all.push({ path, s, line, p: 'L' + line, snip: lines[line].trim().slice(0, 60), at: Date.now() });
+    await DB.put('state', 'marks', all);
+    el.classList.toggle('marked');
+  };
+  // 開いた位置へ
+  const target = p && p.startsWith('L') ? view.querySelector(`p[data-l="${p.slice(1)}"]`) : null;
+  if (target) { target.scrollIntoView({ block: 'center', inline: 'center' }); target.classList.add('flash'); }
+  else if (prefs.vert) reader.scrollLeft = reader.scrollWidth;
+  // 読んでいる位置を覚える
+  let timer;
+  const remember = () => {
+    clearTimeout(timer);
+    timer = setTimeout(async () => {
+      const ps = view.querySelectorAll('.text p');
+      let cur = ps[0];
+      for (const el of ps) { const r = el.getBoundingClientRect(); if (prefs.vert ? r.right <= innerWidth : r.top >= 60) { cur = el; break; } }
+      const rec = (await getRecent()).filter(r => r.path !== path);
+      rec.unshift({ path, s, p: cur ? 'L' + cur.dataset.l : 0, at: Date.now() });
+      await DB.put('state', 'recent', rec.slice(0, 30));
+    }, 600);
+  };
+  remember();
+  const tgt = prefs.vert ? reader : window;
+  tgt.addEventListener('scroll', remember, { passive: true });
+  state.cleanup = () => tgt.removeEventListener('scroll', remember);
+}
+
+boot();

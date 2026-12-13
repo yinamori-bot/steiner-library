@@ -15,7 +15,7 @@
    "sentences": [
     {
      "de": "Eine Ankündigung, daß der Geheimschüler die im vorigen Kapitel beschriebene Stufe der Entwickelung erreicht hat oder doch bald erreichen werde, ist die Veränderung, die mit seinem Traumleben vorgeht.",
-     "ja": "神秘学徒が前の章で述べた発達段階に達したこと、あるいはまもなく達するだろうことを告げるのは、その人の夢の生活に起こる変化である。",
+     "ja": "神秘学徒が前の章で述べた発達段階に達したこと、あるいはまもなく達するだろうことは、夢の生活に起こる変化によって告げられる。",
      "chunks": [
       [
        "Eine Ankündigung,",
@@ -34,13 +34,15 @@
        "その人の夢の生活に起こる変化だ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Eine Ankündigung, daß …, ist ～「〜ということの告知は〜である」。werde は接続法1式。vorgehen「起こる」。"
+     ],
      "words": [
       {
        "w": "Ankündigung",
        "lemma": "die Ankündigung",
        "pos": "名 女",
-       "ja": "告げるもの、予告",
+       "ja": "告知、前ぶれ",
        "aid": "w_176262d468"
       },
       {
@@ -88,7 +90,9 @@
        "いまやそれは規則正しい性格をとりはじめる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "anfangen, … anzunehmen「とりはじめる」。"
+     ],
      "words": []
     },
     {
@@ -104,7 +108,9 @@
        "日常生活の表象のように。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "zusammenhängend「つながりのある」（現在分詞）。"
+     ],
      "words": [
       {
        "w": "sinnvoll",
@@ -148,7 +154,7 @@
     },
     {
      "de": "Während man vorher nur Nachklänge des täglichen Lebens, umgeformte Eindrücke der Umgebung oder der eigenen Körperzustände wahrnimmt, treten jetzt Bilder aus einer Welt auf, mit der man vorher unbekannt war.",
-     "ja": "以前は日々の生活の余韻や、まわりの印象や自分の体の状態が形を変えたものしか知覚しなかったのに、いまや以前には知らなかった世界からの像が現れる。",
+     "ja": "以前は、日々の生活の余韻や、まわりの印象、自分の体の状態が形を変えたものしか知覚していなかったのに、いまや、それまで知らなかった世界からの像が現れてくる。",
      "chunks": [
       [
        "Während man vorher nur Nachklänge des täglichen Lebens,",
@@ -167,12 +173,14 @@
        "以前には知らなかった（世界からの）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Während …, treten jetzt ～「〜であったのに対し、いまや〜」。mit et.³ unbekannt sein「〜を知らない」。"
+     ],
      "words": [
       {
        "w": "Nachklänge",
        "lemma": "der Nachklang",
-       "pos": "名 男 -klänge",
+       "pos": "名 男",
        "ja": "余韻",
        "aid": "w_e8a61f8fcd"
       },
@@ -194,7 +202,7 @@
     },
     {
      "de": "Zunächst bleibt allerdings der allgemeine Charakter des Traumlebens bestehen, insofern sich der Traum vom wachen Vorstellen dadurch unterscheidet, daß er sinnbildlich dasjenige gibt, was er ausdrücken will.",
-     "ja": "もっとも、夢が表現したいことを象徴的に与えるという点で目覚めた表象と区別されるかぎり、夢の生活の一般的な性格はさしあたり残る。",
+     "ja": "もっとも、夢の生活の一般的な性格は、さしあたりそのまま残る。夢は、表現したいことを象徴によって示すという点で、目覚めているときの表象と区別されるのである。",
      "chunks": [
       [
        "Zunächst bleibt allerdings der allgemeine Charakter des Traumlebens bestehen,",
@@ -209,7 +217,9 @@
        "表現したいことを象徴的に与えることによって。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "bestehen bleiben「残る」。insofern …「〜するかぎり、〜という点で」。sich dadurch unterscheiden, daß …「〜という点で区別される」。"
+     ],
      "words": [
       {
        "w": "insofern",
@@ -240,7 +250,9 @@
        "この象徴性は見逃せない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "jm. entgehen「〜に見逃される」。"
+     ],
      "words": [
       {
        "w": "Beurteiler",
@@ -278,7 +290,9 @@
        "醜い動物をつかまえて手に不快な感じがする（夢を）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "davon träumen, daß …「〜という夢を見る」。gefangen hat「つかまえた」。"
+     ],
      "words": [
       {
        "w": "häßliches",
@@ -309,7 +323,9 @@
        "掛け布団の端を手に握っていることに。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "umschlossen halten「握っている」。"
+     ],
      "words": [
       {
        "w": "Zipfel",
@@ -378,7 +394,9 @@
        "そのとき不安を感じる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "vor jm. fliehen「〜から逃げる」。"
+     ],
      "words": [
       {
        "w": "Verfolger",
@@ -402,7 +420,9 @@
        "眠っているあいだに動悸に襲われていたことが。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "es zeigt sich, daß …「〜であることがわかる」。von et.³ befallen sein「〜に襲われている」。"
+     ],
      "words": [
       {
        "w": "Herzklopfen",
@@ -464,7 +484,9 @@
        "夢の中で象徴として映る。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich spiegeln「映る」。"
+     ],
      "words": [
       {
        "w": "spiegeln",
@@ -488,7 +510,9 @@
        "太鼓の音とともに行進していく（一隊の）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "der は Soldatentrupp を受ける。bei Trommelschlag「太鼓の音とともに」。"
+     ],
      "words": [
       {
        "w": "Soldatentrupps",
@@ -519,7 +543,9 @@
        "その音が銃声として映る（ドラマの）、など。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "in dem は Traumdrama を受ける。sich als … widerspiegeln「〜として映る」。"
+     ],
      "words": [
       {
        "w": "Veranlassung",
@@ -541,6 +567,13 @@
        "pos": "動 分離",
        "ja": "sich widerspiegeln 映る",
        "aid": "w_30a529fd60"
+      },
+      {
+       "w": "umfallender",
+       "lemma": "umfallen",
+       "pos": "動 自 分離",
+       "ja": "倒れる（現在分詞）",
+       "aid": "w_74ead81664"
       }
      ]
     },
@@ -561,7 +594,9 @@
        "エーテル体が発達しはじめた（人の）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "目的語 Diese … Art が文頭、主語は der geregelte Traum。dessen は Menschen を受ける。"
+     ],
      "words": []
     },
     {
@@ -577,7 +612,9 @@
        "あるいは自分の感覚的な体の事実だけを映すことをやめる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "er は Traum。aufhören, … zu ～「〜するのをやめる」。"
+     ],
      "words": []
     },
     {
@@ -601,7 +638,9 @@
        "別の世界の事物や関係を表現する（像が）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "So wie …, so ～。et.³ seinen Ursprung verdanken「〜に由来する」。sich einmischen「混じる」。"
+     ],
      "words": [
       {
        "w": "Ursprung",
@@ -632,7 +671,9 @@
        "ふつうの昼の意識には近づけない（経験が）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "werden … gemacht は受動。jm. unzugänglich sein「〜には近づけない」。"
+     ],
      "words": [
       {
        "w": "Tagesbewußtsein",
@@ -652,7 +693,7 @@
     },
     {
      "de": "– Nun darf man keineswegs glauben, daß irgendein wahrer Mystiker die Dinge, die er in solcher Art traumhaft erlebt, zur Grundlage irgendwelcher maßgebenden Mitteilungen einer höheren Welt schon macht.",
-     "ja": "とはいえ、真の神秘家が、このように夢の中で体験したことを、高次の世界についての何らかの権威ある伝達の基礎にするなどと思ってはならない。",
+     "ja": "とはいえ、真の神秘家が、こうして夢の中で体験したことを、高次の世界について何かを確かなこととして伝えるための基礎にする、などと考えてはならない。",
      "chunks": [
       [
        "– Nun darf man keineswegs glauben,",
@@ -667,7 +708,9 @@
        "高次の世界の何らかの権威ある伝達の基礎にするなどと。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "zur Grundlage machen「基礎にする」。maßgebend「権威ある、基準となる」。"
+     ],
      "words": [
       {
        "w": "Mystiker",
@@ -705,7 +748,9 @@
        "こうした夢の体験をみなすべきだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "hat … zu betrachten「みなさなければならない」。Nur als …「〜としてのみ」が文頭。"
+     ],
      "words": [
       {
        "w": "Anzeichen",
@@ -718,7 +763,7 @@
     },
     {
      "de": "– Bald tritt auch als weitere Folge die Tatsache ein, daß die Bilder des träumenden Geheimschülers nicht mehr wie früher der Leitung des besonnenen Verstandes entzogen sind, sondern von diesem geregelt und ordnungsgemäß überschaut werden wie die Vorstellungen und Empfindungen des Wachbewußtseins.",
-     "ja": "まもなくさらにその結果として、夢を見ている神秘学徒の像が、以前のように思慮深い知性の導きから外れているのではなく、目覚めた意識の表象や感情のように、知性によって整えられ、秩序正しく見渡されるという事実も現れる。",
+     "ja": "まもなくさらにその結果として、夢を見ている神秘学徒の像が、以前のように思慮深い知性の導きから外れたままではなく、目覚めた意識の表象や感情と同じように、知性によって整えられ、秩序立てて見渡されるようになる。",
      "chunks": [
       [
        "– Bald tritt auch als weitere Folge die Tatsache ein,",
@@ -741,7 +786,9 @@
        "目覚めた意識の表象や感情のように。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "eintreten「現れる」。der Leitung entzogen sein「導きから外れている」。werden geregelt und überschaut は受動。"
+     ],
      "words": [
       {
        "w": "besonnenen",
@@ -786,7 +833,9 @@
        "夢の意識とこの目覚めた状態の。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "主語 der Unterschied が後ろに置かれている。immer mehr und mehr「ますます」。"
+     ],
      "words": [
       {
        "w": "Wachzustand",
@@ -810,7 +859,9 @@
        "つまり自分の像的な表象の主人であり導き手だと感じる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "das heißt「つまり」。sich als … fühlen「自分を〜と感じる」。"
+     ],
      "words": [
       {
        "w": "Träumende",
@@ -847,7 +898,9 @@
        "物質的な感覚世界とは異なる（世界に）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "derjenigen seiner physischen Sinne「彼の物質的な感覚の（世界）」。"
+     ],
      "words": [
       {
        "w": "befindet",
@@ -871,7 +924,9 @@
        "この世界について特徴づけた混乱した表象しか形づくれない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "vermag … zu bilden「形づくることができる」。keine anderen als ～「〜以外の何も〜ない」。"
+     ],
      "words": [
       {
        "w": "unentwickelten",
@@ -884,7 +939,7 @@
     },
     {
      "de": "Sie ist für ihn nur so vorhanden, wie die sinnliche Welt für ein Wesen da wäre, das höchstens die allerersten Anlagen von Augen hat.",
-     "ja": "この世界は、せいぜい目のごく最初の素質しかもたない存在にとって感覚世界があるような仕方でしか、その人にとって存在しない。",
+     "ja": "この世界は、その人にとっては、せいぜい目のごく最初の芽しかもたない生き物にとって感覚世界があるような、そんな仕方でしか存在しない。",
      "chunks": [
       [
        "Sie ist für ihn nur so vorhanden,",
@@ -899,7 +954,9 @@
        "せいぜい目のごく最初の素質しかもたない（存在に）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "so …, wie ～「〜のように」。da wäre は接続法2式「あるだろう」。"
+     ],
      "words": [
       {
        "w": "höchstens",
@@ -923,12 +980,14 @@
        "ふつうの生活の残像や映し以外は。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "nichts …, als ～「〜以外何も〜ない」。"
+     ],
      "words": [
       {
        "w": "Nachbilder",
        "lemma": "das Nachbild",
-       "pos": "名 中 -er",
+       "pos": "名 中",
        "ja": "残像",
        "aid": "w_3f4a68f926"
       },
@@ -943,7 +1002,7 @@
     },
     {
      "de": "Diese kann er aber aus dem Grunde im Traume sehen, weil seine Seele ihre Tageswahrnehmungen selbst als Bilder in den Stoff hineinmalt, aus dem jene andere Welt besteht.",
-     "ja": "けれどもそれを夢の中で見られるのは、魂が昼の知覚そのものを、あの別の世界をなす素材の中に像として描きこむからである。",
+     "ja": "けれどもそれが夢の中で見えるのは、魂が昼間の知覚そのものを、あの別の世界をつくっている素材の中に、像として描きこむからである。",
      "chunks": [
       [
        "Diese kann er aber aus dem Grunde im Traume sehen,",
@@ -959,7 +1018,8 @@
       ]
      ],
      "grammar": [
-      "原文（rsarchive）の Tageswahmehmungen を Tageswahrnehmungen に直した。"
+      "原文（rsarchive）の Tageswahmehmungen を Tageswahrnehmungen に直した。",
+      "aus dem Grunde …, weil ～「〜という理由で」。hineinmalen「描きこむ」。aus dem は Stoff を受ける。"
      ],
      "words": [
       {
@@ -1002,7 +1062,9 @@
        "もう一つの無意識の（生活を）ほのめかした別の世界で送っていることを。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich³ über et.⁴ klar sein「〜をはっきりわかっている」。ein zweites, unbewußtes の後に Leben が省かれている。"
+     ],
      "words": [
       {
        "w": "Tagesleben",
@@ -1026,7 +1088,9 @@
        "彼は刻印としてこの世界に刻みこむ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "eingraben「刻みこむ」が gräbt … ein と分かれる。"
+     ],
      "words": [
       {
        "w": "gräbt",
@@ -1038,7 +1102,7 @@
       {
        "w": "Abdrücken",
        "lemma": "der Abdruck",
-       "pos": "名 男 -drücke",
+       "pos": "名 男",
        "ja": "刻印、跡",
        "aid": "w_fa33928398"
       }
@@ -1109,7 +1173,9 @@
        "昼間に星が見えないのと。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "aus einem ähnlichen Grunde, warum …「〜であるのと似た理由から」。"
+     ],
      "words": []
     },
     {
@@ -1121,7 +1187,9 @@
        "星は強く働く太陽の光に対して知覚にのぼってこない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "gegenüber et.³ aufkommen「〜に対抗して現れる」の否定。"
+     ],
      "words": [
       {
        "w": "kommen",
@@ -1145,7 +1213,9 @@
        "物質的な感覚の力強い印象に対して効力を発揮しない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "zur Geltung kommen「効力を発揮する、目立つ」。"
+     ],
      "words": [
       {
        "w": "Geltung",
@@ -1169,7 +1239,9 @@
        "この印象が混乱しながら光りだす。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Wenn …, so ～。aufleuchten「光りだす」。"
+     ],
      "words": [
       {
        "w": "Tore",
@@ -1218,7 +1290,9 @@
        "自ら霊界に刻みこんだもの（以上では）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "nichts weiter als ～「〜以上ではない」。das an die physischen Sinne gebundene Vorstellen は冠飾句。"
+     ],
      "words": []
     },
     {
@@ -1238,19 +1312,21 @@
        "そこに書きこまれることを。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "machen es möglich, daß …「〜を可能にする」。werden verzeichnet は受動。"
+     ],
      "words": [
       {
        "w": "Kundgebungen",
        "lemma": "die Kundgebung",
-       "pos": "名 女 -en",
-       "ja": "告知、表明",
+       "pos": "名 女",
+       "ja": "告知",
        "aid": "w_a3ee16ea86"
       },
       {
        "w": "verzeichnet",
        "lemma": "verzeichnen",
-       "pos": "動 他",
+       "pos": "動 他 非分離",
        "ja": "書きこむ（過去分詞）",
        "aid": "w_d5dcba91f4"
       }
@@ -1269,12 +1345,14 @@
        "別の世界に由来するこの書きこみについての。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "diesen aus anderen Welten herrührenden Einzeichnungen は冠飾句「別の世界から来るこの書きこみ」。"
+     ],
      "words": [
       {
        "w": "Einzeichnungen",
        "lemma": "die Einzeichnung",
-       "pos": "名 女 -en",
+       "pos": "名 女",
        "ja": "書きこみ",
        "aid": "w_fecfcd779c"
       }
@@ -1310,7 +1388,7 @@
       {
        "w": "Anleitungen",
        "lemma": "die Anleitung",
-       "pos": "名 女 -en",
+       "pos": "名 女",
        "ja": "手引き",
        "aid": "w_0e491ef7c3"
       },
@@ -1336,7 +1414,9 @@
        "目覚めているときのように完全に夢の中でなされた観察に気づくことが。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "es muß jm. möglich werden, … zu ～「〜が…できるようにならなければならない」。gewahren「気づく」。"
+     ],
      "words": [
       {
        "w": "gewahren",
@@ -1364,7 +1444,9 @@
        "同じ観察をふつうの目覚めた状態でもすることへ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Hat er …, so ～。zu et.³ führen「〜へ導く」の受動。"
+     ],
      "words": []
     },
     {
@@ -1384,7 +1466,9 @@
        "それと並んで、それとともにいつももっていられるように。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wird … geregelt は受動。so …, daß …, sondern daß ～「〜ではなく〜するように」。"
+     ],
      "words": [
       {
        "w": "immerfort",
@@ -1418,7 +1502,9 @@
        "前の章で描いた（絵の）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Hat …, dann ～：wenn を省いた条件文。etwas von dem Gemälde「その絵の何か」。"
+     ],
      "words": []
     },
     {
@@ -1434,7 +1520,9 @@
        "物質の世界の原因として霊界にあるものを。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "als die Ursache für die physische「物質の（世界の）原因として」。"
+     ],
      "words": []
     },
     {
@@ -1470,7 +1558,9 @@
        "それにふさわしくふるまうことだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "hineinwachsen「中へ成長していく」。das heißt「つまり」。als … ansehen「〜とみなす」。"
+     ],
      "words": [
       {
        "w": "hineinzuwachsen",
@@ -1505,7 +1595,9 @@
        "もはや高い自我の道具にすぎないという。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "davon, daß …「〜ということについての」。nur mehr「もはや〜にすぎない」。"
+     ],
      "words": [
       {
        "w": "Werkzeug",
@@ -1533,7 +1625,9 @@
        "自分の使う道具や乗り物に対してもつような。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "eine Empfindung …, wie es … hat：es は Empfindung を受ける。der auf die Sinnenwelt beschränkte Mensch は冠飾句。sich et.² bedienen「〜を使う」、deren はその2格。"
+     ],
      "words": [
       {
        "w": "beschränkte",
@@ -1579,7 +1673,9 @@
        "本来「私は自分の体を戸口から運びこむ」という表象をもつ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "So wie …, so ～。zu et.³ rechnen「〜に数える」。"
+     ],
      "words": [
       {
        "w": "rechnet",
@@ -1592,7 +1688,7 @@
     },
     {
      "de": "Nur muß das für ihn ein so selbstverständlicher Begriff sein, daß er nicht einen Augenblick den festen Boden der physischen Welt verliert, daß niemals ein Gefühl von Entfremdung deshalb gegenüber der Sinnenwelt auftritt.",
-     "ja": "ただしそれは、その人にとって、一瞬も物質の世界の確かな地面を失わず、そのために感覚世界に対して疎外感が生じることも決してないほど、当たり前の概念でなければならない。",
+     "ja": "ただしそれは、その人にとってまったく当たり前の考えになっていなければならない。一瞬たりとも物質の世界の確かな地面を失わず、そのために感覚世界をよそよそしく感じることなど決してないほどに。",
      "chunks": [
       [
        "Nur muß das für ihn ein so selbstverständlicher Begriff sein,",
@@ -1607,20 +1703,22 @@
        "そのために感覚世界に対して疎外感が決して生じないほど。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "so …, daß …, daß ～「〜で、〜であるほどに」と daß 節が二つ並ぶ。"
+     ],
      "words": [
       {
        "w": "Entfremdung",
        "lemma": "die Entfremdung",
        "pos": "名 女",
-       "ja": "疎外",
+       "ja": "疎外感",
        "aid": "w_8154e8c5b7"
       }
      ]
     },
     {
      "de": "Soll der Geheimschüler nicht zum Schwärmer oder Phantasten werden, so muß er durch das höhere Bewußtsein sein Leben in der physischen Welt nicht verarmen, sondern bereichern, so wie es derjenige bereichert, der sich statt seiner Beine eines Eisenbahnzuges bedient, um einen Weg zu machen.",
-     "ja": "神秘学徒が夢想家や空想家にならないためには、高い意識によって物質の世界での生活を貧しくするのではなく、豊かにしなければならない。道を行くのに自分の脚の代わりに汽車を使う人が、その生活を豊かにするのと同じように。",
+     "ja": "神秘学徒が夢想家や空想家にならないためには、高い意識によって物質の世界での生活を貧しくするのではなく、豊かにしなければならない。道を行くのに自分の脚の代わりに汽車を使う人が、それで生活を豊かにするのと同じように。",
      "chunks": [
       [
        "Soll der Geheimschüler nicht zum Schwärmer oder Phantasten werden,",
@@ -1639,7 +1737,9 @@
        "道を行くのに脚の代わりに汽車を使う（人が）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Soll …, so ～：wenn を省いた条件文。nicht verarmen, sondern bereichern。sich et.² bedienen「〜を使う」。statt seiner Beine「自分の脚の代わりに」。"
+     ],
      "words": [
       {
        "w": "Phantasten",
@@ -1679,7 +1779,7 @@
    "sentences": [
     {
      "de": "Hat es der Geheimschüler zu einem solchen Leben in seinem höheren Ich gebracht, dann – oder vielmehr schon während der Aneignung des höheren Bewußtseins – wird ihm klar, wie er die geistige Wahrnehmungskraft in dem in der Herzgegend erzeugten Organ zum Dasein erwecken und durch die in den vorigen Kapiteln charakterisierten Strömungen leiten kann.",
-     "ja": "神秘学徒が高い自我の中でのこうした生活に至ると、あるいはむしろ高い意識を身につけている最中にすでに、心臓のあたりにつくられた器官の中で霊的な知覚力を目覚めさせ、前の章で特徴づけた流れによって導く方法がはっきりしてくる。",
+     "ja": "神秘学徒が高い自我の中でのこうした生き方に至ると、あるいはむしろ高い意識を身につけている途中ですでに、心臓のあたりにつくられた器官の中で霊的な知覚の力を目覚めさせ、それを前の章で述べた流れによって導くにはどうすればよいかが、はっきりしてくる。",
      "chunks": [
       [
        "Hat es der Geheimschüler zu einem solchen Leben in seinem höheren Ich gebracht,",
@@ -1702,7 +1802,9 @@
        "前の章で特徴づけた流れによって導くことができる方法が。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Hat es …zu … gebracht, dann ～：es zu et.³ bringen「〜に至る」。zum Dasein erwecken「目覚めさせる、生み出す」。"
+     ],
      "words": [
       {
        "w": "Aneignung",
@@ -1715,7 +1817,7 @@
        "w": "Wahrnehmungskraft",
        "lemma": "die Wahrnehmungskraft",
        "pos": "名 女",
-       "ja": "知覚力",
+       "ja": "知覚の力",
        "aid": "w_8a6068d75c"
       },
       {
@@ -1729,7 +1831,7 @@
     },
     {
      "de": "Diese Wahrnehmungskraft ist ein Element von höherer Stofflichkeit, das von dem genannten Organ ausgeht und in leuchtender Schönheit durch die sich bewegenden Lotusblumen und auch durch die anderen Kanäle des ausgebildeten Ätherleibes strömt.",
-     "ja": "この知覚力は、より高い物質性をもつ要素で、いま挙げた器官から出て、輝くような美しさで、動いている蓮華を通り、また育成されたエーテル体のほかの通路をも通って流れる。",
+     "ja": "この知覚の力は、より高次の素材からなる要素である。それはいま述べた器官から出て、動いている蓮華を通り、また育成されたエーテル体のほかの通路をも通って、輝くような美しさで流れていく。",
      "chunks": [
       [
        "Diese Wahrnehmungskraft ist ein Element von höherer Stofflichkeit,",
@@ -1748,19 +1850,21 @@
        "育成されたエーテル体のほかの通路をも通って流れる（要素）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "von höherer Stofflichkeit「より高次の素材性をもった」。die sich bewegenden Lotusblumen は冠飾句。"
+     ],
      "words": [
       {
        "w": "Stofflichkeit",
        "lemma": "die Stofflichkeit",
        "pos": "名 女",
-       "ja": "物質性",
+       "ja": "素材性、物質性",
        "aid": "w_88c037c187"
       },
       {
        "w": "Kanäle",
        "lemma": "der Kanal",
-       "pos": "名 男 Kanäle",
+       "pos": "名 男",
        "ja": "通路",
        "aid": "w_e70f52f5a2"
       }
@@ -1783,7 +1887,9 @@
        "外から物に当たる太陽の光が物を物質的に見えるようにするように。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "ausstrahlen ではなく strahlen（放射する）。das … fallende Sonnenlicht は冠飾句。sie は Welt、diese は Gegenstände。"
+     ],
      "words": [
       {
        "w": "umgebende",
@@ -1813,7 +1919,9 @@
        "育成そのものの中で少しずつしか理解できない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Wie …, das kann ～：wie 節を das で受け直す。kann … verstanden werden は受動。im Ausbilden「育成すること自体の中で」。"
+     ],
      "words": [
       {
        "w": "Herzorgane",
@@ -1832,7 +1940,7 @@
    "sentences": [
     {
      "de": "Deutlich als Gegenstände und Wesen wahrnehmbar wird die geistige Welt eigentlich erst für einen Menschen, der in solcher Art das charakterisierte Wahrnehmungsorgan durch seinen Ätherleib und nach der Außenwelt senden kann, um damit die Gegenstände zu beleuchten.",
-     "ja": "霊界が対象や存在としてはっきり知覚できるようになるのは、本来、特徴づけた知覚器官をこのようにエーテル体を通して外界へ送り、それで対象を照らすことのできる人にとってだけである。",
+     "ja": "霊界が、対象や存在としてはっきり知覚できるものになるのは、本来、ここに述べた知覚器官をこのようにエーテル体を通して外の世界へ送り出し、それで対象を照らすことのできる人にとってだけである。",
      "chunks": [
       [
        "Deutlich als Gegenstände und Wesen wahrnehmbar",
@@ -1856,7 +1964,8 @@
       ]
      ],
      "grammar": [
-      "原文（rsarchive）の Wahmehmungsorgan を Wahrnehmungsorgan に直した（この段落で2か所）。"
+      "原文（rsarchive）の Wahmehmungsorgan を Wahrnehmungsorgan に直した（この段落で2か所）。",
+      "述語 Deutlich … wahrnehmbar が文頭。erst für einen Menschen, der …「〜する人にとって初めて」。um damit … zu beleuchten「それで照らすために」。"
      ],
      "words": [
       {
@@ -1896,7 +2005,9 @@
        "人間自身が霊の光をそれに投げかけるという。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "unter der Bedingung, daß …「〜という条件のもとで」。ihn は Gegenstand を受ける。"
+     ],
      "words": [
       {
        "w": "Geisteslicht",
@@ -1931,7 +2042,9 @@
        "示したようにその外にある。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wie gezeigt worden ist「示されたように」。desselben は Körper を受ける。"
+     ],
      "words": [
       {
        "w": "Menschenkörper",
@@ -1955,7 +2068,9 @@
        "人間が外からこの霊的な光の器官に火をともす（場所）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "von außen her「外から」。entfachen「火をともす」。"
+     ],
      "words": [
       {
        "w": "Lichtorgan",
@@ -1967,7 +2082,7 @@
       {
        "w": "entfacht",
        "lemma": "entfachen",
-       "pos": "動 他",
+       "pos": "動 他 非分離",
        "ja": "火をともす",
        "aid": "w_e14ae1f598"
       }
@@ -1990,12 +2105,14 @@
        "物質の世界とつながりをもたないだろう。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Würde …, so hätten ～：接続法2式。nicht A, sondern B。die durch dasselbe zustande gebrachten … Wahrnehmungen は冠飾句。"
+     ],
      "words": [
       {
        "w": "entzünden",
        "lemma": "entzünden",
-       "pos": "動 他",
+       "pos": "動 他 非分離",
        "ja": "火をつける",
        "aid": "w_f8fa5d7dc5"
       }
@@ -2014,7 +2131,9 @@
        "自分を通して後者に働きこませるべきなのだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "auf et.⁴ beziehen「〜に関係づける」。hereinwirken lassen「働きこませる」。die letztere「後者」＝物質の世界。"
+     ],
      "words": [
       {
        "w": "hereinwirken",
@@ -2027,7 +2146,7 @@
     },
     {
      "de": "Das Herzorgan ist gerade dasjenige, durch welches das höhere Ich das sinnliche Selbst zu seinem Werkzeug macht und von dem aus dies letztere gehandhabt wird.",
-     "ja": "心臓の器官こそ、高い自我が感覚的な自己を自分の道具にし、そこからこの感覚的な自己を操る器官である。",
+     "ja": "心臓の器官こそ、高い自我が感覚的な自己を自分の道具とし、そこからこの感覚的な自己を動かすための器官なのである。",
      "chunks": [
       [
        "Das Herzorgan ist gerade dasjenige,",
@@ -2042,7 +2161,9 @@
        "そこからこの後者が操られる（器官）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "dasjenige, durch welches …「それによって〜するもの」。von dem aus「そこから」。wird gehandhabt は受動。"
+     ],
      "words": [
       {
        "w": "gehandhabt",
@@ -2076,7 +2197,9 @@
        "感覚の人が物質の世界に対してもつ（感じ方とは）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "eine andere als die, welche …「〜するものとは別のもの」。jm. eigen sein「〜に固有である」。"
+     ],
      "words": [
       {
        "w": "Sinnenmenschen",
@@ -2107,7 +2230,9 @@
        "知覚された対象は彼にとって「外」にある。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Der letztere「後者」＝感覚の人。"
+     ],
      "words": []
     },
     {
@@ -2127,7 +2252,9 @@
        "その「内」にいるように。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wie vereinigt「一つになったように」。desselben は Gegenstande を受ける。"
+     ],
      "words": [
       {
        "w": "vereinigt",
@@ -2153,7 +2280,7 @@
        "w": "wandelt",
        "lemma": "wandeln",
        "pos": "動 自",
-       "ja": "歩く、さまよう",
+       "ja": "歩く",
        "aid": "w_7135889107"
       },
       {
@@ -2201,7 +2328,9 @@
        "さしあたりどこにも住まいがない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "zu Hause sein「住まいがある、くつろいでいる」。"
+     ],
      "words": [
       {
        "w": "nirgends",
@@ -2225,7 +2354,9 @@
        "霊の空間のどの対象も本当には定められないだろう。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Bliebe …, dann könnte ～：接続法2式。bei et.³ bleiben「〜にとどまる」。"
+     ],
      "words": [
       {
        "w": "Wanderschaft",
@@ -2253,7 +2384,9 @@
        "到達した別の世界でもそうでなければならない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Wie … dadurch bestimmt, daß …, so ～「〜することで定めるように」。der Fall sein「そうである」。"
+     ],
      "words": []
     },
     {
@@ -2273,7 +2406,9 @@
        "霊的に自分のものにする（場所を）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich³ einen Ort suchen「（自分のために）場所を探す」。in Besitz nehmen「自分のものにする」。"
+     ],
      "words": [
       {
        "w": "erforscht",
@@ -2304,7 +2439,9 @@
        "ほかのすべてをこの故郷と関係づけなければならない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich³ eine Heimat gründen「故郷を築く」。zu et.³ in ein Verhältnis setzen「〜と関係づける」。"
+     ],
      "words": [
       {
        "w": "Heimat",
@@ -2335,7 +2472,9 @@
        "自分の物質の故郷の表象がもたらすように。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "der in der physischen Welt lebende Mensch は冠飾句。mit sich bringen「もたらす、伴う」。"
+     ],
      "words": []
     },
     {
@@ -2367,7 +2506,9 @@
        "ただし霊の故郷は物質の故郷とはやはり違う。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "es ist mit A anders als mit B「AについてはBとは事情が違う」。"
+     ],
      "words": []
     },
     {
@@ -2387,13 +2528,15 @@
        "それ以後すべてがそれによって知らず知らず照らされる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "in et.⁴ hineingeboren sein「〜に生まれついている」。ohne sein Zutun「自分の関与なしに」。von denen は Vorstellungen を受ける。fortan「それ以後」。"
+     ],
      "words": [
       {
        "w": "Zutun",
        "lemma": "das Zutun",
        "pos": "名 中",
-       "ja": "関与",
+       "ja": "関与、助力",
        "aid": "w_8f0bb48d47"
       },
       {
@@ -2428,7 +2571,9 @@
        "これに対して霊の故郷は十分な意識をもって自分で形づくった。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich³ selbst bilden「自分で形づくる」。"
+     ],
      "words": []
     },
     {
@@ -2440,7 +2585,9 @@
        "ですからそこから出発して完全に明るい自由のうちに判断する。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "von ihr ausgehend「それから出発して」（現在分詞構文）。"
+     ],
      "words": [
       {
        "w": "lichter",
@@ -2498,7 +2645,9 @@
        "それがいわゆるアストラル界にあるかぎり。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich auf et.⁴ erstrecken「〜に及ぶ」。soweit「〜するかぎり」。"
+     ],
      "words": [
       {
        "w": "erstreckt",
@@ -2510,7 +2659,7 @@
       {
        "w": "Gegenbilder",
        "lemma": "das Gegenbild",
-       "pos": "名 中 -er",
+       "pos": "名 中",
        "ja": "対応像",
        "aid": "w_3b9450cece"
       },
@@ -2536,7 +2685,9 @@
        "その本質からして人間の衝動、感情、欲望、情熱と同じであるものが。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "seinem Wesen nach「その本質からして」。gleich＋3格「〜と同じ」。"
+     ],
      "words": []
     },
     {
@@ -2552,7 +2703,9 @@
        "こうした人間の（力）と類縁の（力が）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "zu et.³ gehören「〜にそなわる、属する」。den Menschen umgebenden は冠飾句。mit et.³ verwandt sein「〜と類縁である」。"
+     ],
      "words": [
       {
        "w": "Sinnesdingen",
@@ -2587,7 +2740,9 @@
        "人間の中で働く衝動のように。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wird … gegossen は受動「鋳こまれる」。sich ausnehmen wie ～「〜のように見える」。"
+     ],
      "words": [
       {
        "w": "Kristall",
@@ -2625,7 +2780,9 @@
        "花が開かれ、種の莢がはじけさせられる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wird geleitet, werden gebracht は受動。zur Entfaltung bringen「開かせる」、zum Aufspringen bringen「はじけさせる」。"
+     ],
      "words": [
       {
        "w": "Saft",
@@ -2637,7 +2794,7 @@
       {
        "w": "Gefäße",
        "lemma": "das Gefäß",
-       "pos": "名 中 -e",
+       "pos": "名 中",
        "ja": "管",
        "aid": "w_6edfdc6cac"
       },
@@ -2651,7 +2808,7 @@
       {
        "w": "Samenkapseln",
        "lemma": "die Samenkapsel",
-       "pos": "名 女 -n",
+       "pos": "名 女",
        "ja": "種の莢",
        "aid": "w_6928e423f6"
       },
@@ -2678,7 +2835,8 @@
       ]
      ],
      "grammar": [
-      "原文（rsarchive）の Wahmehmungsorgane を Wahrnehmungsorgane に直した。"
+      "原文（rsarchive）の Wahmehmungsorgane を Wahrnehmungsorgane に直した。",
+      "Form und Farbe gewinnen「形と色を得る」。"
      ],
      "words": []
     },
@@ -2695,7 +2853,9 @@
        "結晶や植物だけでなく特徴づけた霊的な力も。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "nicht nur …, sondern auch ～。"
+     ],
      "words": []
     },
     {
@@ -2724,7 +2884,7 @@
       {
        "w": "Lebensäußerungen",
        "lemma": "die Lebensäußerung",
-       "pos": "名 女 -en",
+       "pos": "名 女",
        "ja": "生命の表れ",
        "aid": "w_45d414c7d1"
       }
@@ -2743,7 +2903,9 @@
        "その存在が包まれるアストラルの雲、オーラになる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "zu et.³ werden「〜になる」。in welche … eingehüllt wird は受動「包まれる」。"
+     ],
      "words": [
       {
        "w": "Leidenschaftswelt",
@@ -2755,7 +2917,7 @@
       {
        "w": "eingehüllt",
        "lemma": "einhüllen",
-       "pos": "動 分離",
+       "pos": "動 他 分離",
        "ja": "包む（過去分詞）",
        "aid": "w_3f6f1c330c"
       },
@@ -2787,7 +2949,9 @@
        "感覚的なとらえ方からほとんど、あるいは完全に逃れている（事物を）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich et.³ entziehen「〜から逃れる」。fast oder vollständig「ほとんど、あるいは完全に」。"
+     ],
      "words": [
       {
        "w": "Auffassung",
@@ -2800,7 +2964,7 @@
     },
     {
      "de": "Er kann zum Beispiel den astralen Unterschied merken zwischen einem Raume, der zum großen Teile mit niedrig gesinnten Menschen erfüllt ist, und einem solchen, in dem hochgesinnte Personen anwesend sind.",
-     "ja": "たとえば、低い心根の人々で大部分が満たされた部屋と、高い心根の人々がいる部屋とのアストラルな違いに気づくことができる。",
+     "ja": "たとえば、低い心持ちの人々でほとんどいっぱいの部屋と、気高い心持ちの人々がいる部屋とでは、アストラルな違いがあることに気づくことができる。",
      "chunks": [
       [
        "Er kann zum Beispiel den astralen Unterschied merken",
@@ -2815,7 +2979,9 @@
        "高い心根の人々がいる部屋との。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "zwischen A und B「AとBのあいだの」。einem solchen の後に Raume が省かれている。niedrig gesinnt「低い心根の」。"
+     ],
      "words": [
       {
        "w": "gesinnten",
@@ -2853,7 +3019,9 @@
        "霊的な雰囲気もダンスホールとは違う。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "eine andere als ～「〜とは違う」。die physische の後に Atmosphäre が省かれている。"
+     ],
      "words": [
       {
        "w": "Krankenhause",
@@ -2912,7 +3080,8 @@
       ]
      ],
      "grammar": [
-      "原文（rsarchive）の Wahmehmungsvermögen を Wahrnehmungsvermögen に直した。"
+      "原文（rsarchive）の Wahmehmungsvermögen を Wahrnehmungsvermögen に直した。",
+      "wird … entwickelt sein は未来形（状態）。des hellsehend gewordenen Menschen は冠飾句。"
      ],
      "words": [
       {
@@ -2937,7 +3106,9 @@
        "感覚の人の夢の意識が目覚めた意識に対するように。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich zu et.³ verhalten wie ～「〜に対して〜のような関係にある」。"
+     ],
      "words": [
       {
        "w": "verhalten",
@@ -2957,7 +3128,9 @@
        "けれどもしだいにこの段階でも完全に目覚めるだろう。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "erwachen「目覚める」。voll「完全に」。"
+     ],
      "words": [
       {
        "w": "erwachen",
@@ -2976,7 +3149,7 @@
    "sentences": [
     {
      "de": "Die höchste Errungenschaft des Hellsehers, der den charakterisierten Grad des Schauens erreicht hat, ist diejenige, auf welcher sich ihm die astralen Gegenwirkungen der tierischen und menschlichen Triebe und Leidenschaften zeigen.",
-     "ja": "特徴づけた程度の直観に達した霊視者の最高の成果は、動物や人間の衝動と情熱のアストラルな反作用が示される段階である。",
+     "ja": "ここに述べた程度の直観に達した霊視者がこの段階で到達する最高のものは、動物や人間の衝動や情熱がアストラル界に引き起こす反作用が見えるようになることである。",
      "chunks": [
       [
        "Die höchste Errungenschaft des Hellsehers,",
@@ -2995,7 +3168,9 @@
        "動物や人間の衝動と情熱のアストラルな反作用が。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "diejenige (Errungenschaft), auf welcher …「そこで〜するもの」。sich jm. zeigen「〜に示される」。"
+     ],
      "words": [
       {
        "w": "Grad",
@@ -3007,7 +3182,7 @@
       {
        "w": "Gegenwirkungen",
        "lemma": "die Gegenwirkung",
-       "pos": "名 女 -en",
+       "pos": "名 女",
        "ja": "反作用",
        "aid": "w_563bf26fc6"
       }
@@ -3026,7 +3201,9 @@
        "憎しみから出る行いとは。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "eine andere …, als eine solche, die ～「〜するものとは違う」。"
+     ],
      "words": [
       {
        "w": "liebevolle",
@@ -3053,7 +3230,7 @@
     },
     {
      "de": "Die sinnlose Begierde stellt außer sich selbst noch ein häßliches astrales Gegenbild dar, die auf Hohes gerichtete Empfindung dagegen ein schönes.",
-     "ja": "意味のない欲望は、自分自身のほかにさらに醜いアストラルな対応像を示し、これに対して高いものへ向かう感情は美しい対応像を示す。",
+     "ja": "意味のない欲望は、自分自身の姿のほかに、さらに醜いアストラルな対応像を示す。これに対して、高いものへ向かう感情は美しい対応像を示す。",
      "chunks": [
       [
        "Die sinnlose Begierde stellt außer sich selbst noch ein häßliches astrales Gegenbild dar,",
@@ -3064,7 +3241,9 @@
        "これに対して高いものへ向かう感情は美しい（対応像を）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "darstellen「示す」が stellt … dar と分かれる。die auf Hohes gerichtete Empfindung は冠飾句。ein schönes の後に Gegenbild が省かれている。"
+     ],
      "words": [
       {
        "w": "sinnlose",
@@ -3091,7 +3270,9 @@
        "これらの対応像は物質的な人生のあいだは弱くしか見えない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sind … zu sehen「見られうる」（sein＋zu 不定詞）。"
+     ],
      "words": []
     },
     {
@@ -3103,20 +3284,22 @@
        "その強さが物質の世界での生活によって損なわれるから。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "beeinträchtigen「損なう」。wird … beeinträchtigt は受動。"
+     ],
      "words": [
       {
        "w": "beeinträchtigt",
        "lemma": "beeinträchtigen",
        "pos": "動 他",
-       "ja": "損なう（過去分詞）",
+       "ja": "損なう",
        "aid": "w_963f1a50e4"
       }
      ]
     },
     {
      "de": "Ein Wunsch nach einem Gegenstande erzeugt zum Beispiel ein solches Spiegelbild außer dem, als welches dieser Wunsch selbst in der astralen Welt erscheint.",
-     "ja": "たとえば、ある対象への願いは、その願い自体がアストラル界に現れる姿のほかに、こうした鏡像をつくり出す。",
+     "ja": "たとえば、ある対象を求める願いは、その願い自体がアストラル界に現れる姿のほかに、こうした鏡像をも生み出す。",
      "chunks": [
       [
        "Ein Wunsch nach einem Gegenstande erzeugt zum Beispiel ein solches Spiegelbild",
@@ -3127,7 +3310,9 @@
        "この願い自体がアストラル界に現れる姿のほかに。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "außer dem, als welches …「〜として現れるもののほかに」。"
+     ],
      "words": []
     },
     {
@@ -3147,7 +3332,9 @@
        "対応像はごく弱い輝きにすぎないだろう。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Wird …, oder ist …, so ～：wenn を省いた条件文が二つ。"
+     ],
      "words": [
       {
        "w": "Schein",
@@ -3160,7 +3347,7 @@
     },
     {
      "de": "Zu seiner vollen Geltung gelangt es erst nach dem Tode des Menschen, wenn die Seele noch immer, ihrer Natur nach, solchen Wunsch hegen muß, ihn aber nicht mehr befriedigen kann, weil der Gegenstand und auch das physische Organ dazu fehlen.",
-     "ja": "それが十分に効力を発揮するのは、人間の死後になってからである。魂はその本性からしてなおそうした願いを抱かずにいられないのに、対象もそのための物質の器官もないので、もはやそれを満たせないときである。",
+     "ja": "対応像がその力を十分に発揮するのは、人間が死んでからである。そのとき魂は、その本性からしてなおそうした願いを抱かずにいられないのに、対象もそれを満たす体の器官もないので、もはやそれを満たすことができない。",
      "chunks": [
       [
        "Zu seiner vollen Geltung gelangt es erst nach dem Tode des Menschen,",
@@ -3179,7 +3366,9 @@
        "対象もそのための物質の器官もないので。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "zu seiner vollen Geltung gelangen「十分に効力を発揮する」。es は Gegenbild。ihrer Natur nach「その本性からして」。"
+     ],
      "words": []
     },
     {
@@ -3195,7 +3384,9 @@
        "たとえば舌の楽しみへの渇望をもつだろう。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sinnlich veranlagt「感覚的な素質の」。Gier nach et.³「〜への渇望」。"
+     ],
      "words": [
       {
        "w": "veranlagte",
@@ -3233,13 +3424,15 @@
        "もう舌がないので。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "da …「〜なので」。doch「なにしろ」。"
+     ],
      "words": [
       {
        "w": "Gaumen",
        "lemma": "der Gaumen",
        "pos": "名 男",
-       "ja": "口蓋、舌",
+       "ja": "口蓋、味覚",
        "aid": "w_92accbc740"
       }
      ]
@@ -3261,7 +3454,9 @@
        "魂はそれに苦しめられる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "zur Folge haben, daß …「〜という結果になる」。von dem … gequält wird は受動。"
+     ],
      "words": [
       {
        "w": "heftiges",
@@ -3285,7 +3480,9 @@
        "魂の国での体験、とくに欲望の場所での体験と呼ぶ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "nennen A B「AをBと呼ぶ」。"
+     ],
      "words": [
       {
        "w": "Seelennatur",
@@ -3316,7 +3513,9 @@
        "魂が物質の世界へ向かうあらゆる欲望から浄められたとき。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich läutern von et.³「〜から浄められる」。nach et.³ hinzielend「〜へ向かう」。"
+     ],
      "words": [
       {
        "w": "hinzielenden",
@@ -3336,7 +3535,9 @@
        "そのとき初めてこの魂はより高い領域（霊界）へ昇る。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "aufsteigen「昇る」が steigt … auf と分かれる。"
+     ],
      "words": [
       {
        "w": "Gebiet",
@@ -3364,7 +3565,9 @@
        "彗星に尾がついてまわるように。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Wenn auch …「〜であっても」。jn. begleiten「〜についてまわる」。den Kometen は4格、sein Schweif が主語。"
+     ],
      "words": [
       {
        "w": "Begierden-Anlage",
@@ -3376,7 +3579,7 @@
       {
        "w": "Kometen",
        "lemma": "der Komet",
-       "pos": "名 男 -en",
+       "pos": "名 男",
        "ja": "彗星",
        "aid": "w_f7fac36a20"
       },
@@ -3424,7 +3627,9 @@
        "神秘学徒は描いた段階を生きている。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "in allen denen, welche …「〜するあらゆるものの中で」。das beschrieben worden ist は受動の現在完了。"
+     ],
      "words": [
       {
        "w": "Stadium",
@@ -3448,7 +3653,9 @@
        "この発達段階ではまだ至れない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "es bis zu et.³ bringen「〜にまで至る」。"
+     ],
      "words": []
     },
     {
@@ -3460,7 +3667,9 @@
        "そこからさらに上へ昇らねばならない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "von da an「そこから」。"
+     ],
      "words": [
       {
        "w": "aufwärts",

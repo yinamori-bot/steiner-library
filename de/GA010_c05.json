@@ -26,7 +26,9 @@
        "だれかが勝手に定めるようなものではない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "solche, die …「〜であるようなもの」。von … festgesetzt werden は受動。durch Willkür「勝手に」。"
+     ],
      "words": [
       {
        "w": "Bedingungen",
@@ -45,7 +47,7 @@
       {
        "w": "festgesetzt",
        "lemma": "festsetzen",
-       "pos": "動 分離",
+       "pos": "動 他 分離",
        "ja": "定める（過去分詞）",
        "aid": "w_356544a9e7"
       }
@@ -60,7 +62,9 @@
        "それは神秘学の知の本質から生じる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich aus et.³ ergeben「〜から生じる」。"
+     ],
      "words": [
       {
        "w": "Geheimwissens",
@@ -96,7 +100,9 @@
        "神秘学の師が必要な要求として示すことを。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Wie …, so ～「〜のように、そのように〜」。der keinen Pinsel … は Mensch を、der nicht erfüllen will は niemand を受ける。"
+     ],
      "words": [
       {
        "w": "Maler",
@@ -122,7 +128,7 @@
       {
        "w": "Forderung",
        "lemma": "die Forderung",
-       "pos": "名 女 -en",
+       "pos": "名 女",
        "ja": "要求",
        "aid": "w_9393947fc9"
       }
@@ -137,12 +143,14 @@
        "根本的に神秘学の師は助言しか与えられない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "nichts … als ～「〜以外は何も〜ない」。"
+     ],
      "words": [
       {
        "w": "Ratschläge",
        "lemma": "der Ratschlag",
-       "pos": "名 男 -schläge",
+       "pos": "名 男",
        "ja": "助言",
        "aid": "w_dc644c8a1b"
       }
@@ -157,7 +165,9 @@
        "そして彼の言うことはすべてその意味で受け取られるべきだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "ist … aufzunehmen「受け取られるべきだ」（sein＋zu 不定詞）。alles, was er sagt が主語。"
+     ],
      "words": [
       {
        "w": "aufzunehmen",
@@ -177,7 +187,9 @@
        "彼は高次の世界を認識するための準備の道をくぐり抜けた。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "zum Erkennen「認識するための」（動詞の名詞化）。durchmachen「くぐり抜ける」の現在完了。"
+     ],
      "words": [
       {
        "w": "vorbereitenden",
@@ -213,7 +225,9 @@
        "同じ道を歩もうとするかどうかは。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "von et.³ abhängen「〜にかかっている」が hängt … ab と分かれる。ob … oder nicht「〜かどうか」。"
+     ],
      "words": [
       {
        "w": "wandeln",
@@ -249,7 +263,10 @@
        "絵の描き方を教えてくれ、しかし絵筆に触れることは免除してくれ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wollte, ließe, gliche は接続法2式（仮定）。zukommen lassen「授ける」。et.³ gleichen「〜に似ている」、der はその3格の指示代名詞（Forderung を受ける）。",
+      "命令形 lehre, befreie。jn. von et.³ befreien「〜を免除する」。"
+     ],
      "words": [
       {
        "w": "zukommen",
@@ -294,7 +311,9 @@
        "受け取る人の自由な意志が彼に応えなければ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "jm. entgegenkommen「〜に歩み寄る、応える」。des Aufnehmenden「受け取る人の」（現在分詞の名詞化）。"
+     ],
      "words": [
       {
        "w": "bieten",
@@ -332,7 +351,9 @@
        "高次の知を求める一般的な願いだけでは足りないことが。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Wunsch nach et.³「〜を求める願い」。"
+     ],
      "words": [
       {
        "w": "genügt",
@@ -372,7 +393,9 @@
        "その人にはさしあたり何も達成されえない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Wer …, von dem kann … erreicht werden：wer 節を von dem で受ける。auf et.⁴ eingehen「〜に取り組む」。"
+     ],
      "words": [
       {
        "w": "eingehen",
@@ -400,7 +423,9 @@
        "神秘修行がやさしくないと。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "diejenigen, die …「〜する人たち」。sich über et.⁴ beklagen「〜について不平を言う」。"
+     ],
      "words": [
       {
        "w": "beklagen",
@@ -424,13 +449,15 @@
        "さしあたり神秘修行をあきらめるしかない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "auf et.⁴ verzichten「〜をあきらめる」。vorläufig「さしあたり」。"
+     ],
      "words": [
       {
        "w": "verzichten",
        "lemma": "verzichten",
        "pos": "動 自",
-       "ja": "auf et.⁴ verzichten 〜をあきらめる",
+       "ja": "（auf et.⁴）あきらめる",
        "aid": "w_7484c9ebd1"
       }
      ]
@@ -452,7 +479,9 @@
        "そうでなければならないからだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Zwar …, aber ～「たしかに〜だが」。nicht nur …, sondern sogar ～「〜だけでなく、〜でさえ」。"
+     ],
      "words": [
       {
        "w": "streng",
@@ -493,7 +522,9 @@
        "魂や良心への強制のように見えやすい。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Wer …, für den ～：wer 節を für den で受ける。als … erscheinen「〜のように見える」。"
+     ],
      "words": [
       {
        "w": "Gewissenszwang",
@@ -521,12 +552,14 @@
        "この内的な生活に関わる（助言を）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "auf et.³ beruhen「〜にもとづく」。sich auf et.⁴ beziehen「〜に関わる」。"
+     ],
      "words": [
       {
        "w": "erteilen",
        "lemma": "erteilen",
-       "pos": "動 他",
+       "pos": "動 他 非分離",
        "ja": "与える",
        "aid": "w_81e68d0af2"
       },
@@ -552,7 +585,9 @@
        "自由な決断から流れ出るものとして求められることは。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "kann … aufgefaßt werden は受動。als Ausfluß「流れ出るものとして」。"
+     ],
      "words": [
       {
        "w": "Zwang",
@@ -572,7 +607,7 @@
        "w": "Ausfluß",
        "lemma": "der Ausfluß",
        "pos": "名 男",
-       "ja": "流れ出たもの、表れ",
+       "ja": "流出、あらわれ",
        "aid": "w_6661f1261c"
       }
      ]
@@ -598,7 +633,9 @@
        "彼はまったく不可能なことを求めている。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "forderte は接続法2式（仮定）。命令形 teile … mit（mitteilen）、lasse。jn. bei et.³ lassen「〜のままにしておく」。"
+     ],
      "words": [
       {
        "w": "Unmögliches",
@@ -622,7 +659,9 @@
        "知識欲を満たすこと以外は。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "nichts weiter als ～「〜以外は何も」。"
+     ],
      "words": [
       {
        "w": "Wissenstrieb",
@@ -648,7 +687,7 @@
        "w": "Gesinnung",
        "lemma": "die Gesinnung",
        "pos": "名 女",
-       "ja": "心構え、志操",
+       "ja": "心構え",
        "aid": "w_5c25545835"
       }
      ]
@@ -672,7 +711,9 @@
        "神秘学徒のための条件を展開しよう。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Es sollen … entwickelt werden（受動＋sollen）。der Reihe nach「順に」。"
+     ],
      "words": [
       {
        "w": "Reihe",
@@ -700,7 +741,9 @@
        "ただそうした遂行への努力が（求められていることが）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "nicht A, sondern lediglich B「Aではなく、ただBだけ」。einer solchen の後に Erfüllung が省かれている。"
+     ],
      "words": [
       {
        "w": "vollständige",
@@ -731,7 +774,9 @@
        "しかしその遂行への道に踏み出すことはだれにでもできる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "目的語・不定詞が文頭に出る倒置。sich auf den Weg begeben「道に踏み出す」。"
+     ],
      "words": [
       {
        "w": "begeben",
@@ -755,7 +800,9 @@
        "この道に踏み出そうとする（意志、心構えだけが）大切だ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Nur auf …, kommt es an「〜だけが大切だ」。es kommt auf et.⁴ an。"
+     ],
      "words": []
     }
    ],
@@ -781,13 +828,15 @@
        "身体と霊の健康を促進することに。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "richte は接続法1式の要求「向けよ」。sein Augenmerk auf et.⁴ richten「〜に注意を向ける」。"
+     ],
      "words": [
       {
        "w": "Augenmerk",
        "lemma": "das Augenmerk",
        "pos": "名 中",
-       "ja": "注意（sein Augenmerk auf et.⁴ richten 〜に注意を向ける）",
+       "ja": "注意",
        "aid": "w_7c6cf32152"
       },
       {
@@ -812,7 +861,9 @@
        "もちろんさしあたり本人しだいではない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Wie gesund …, das hängt … ab：wie 節を das で受ける。"
+     ],
      "words": []
     },
     {
@@ -828,7 +879,9 @@
        "それはだれにでもできる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "nach et.³ trachten「〜を求めて努める」。不定詞句を das で受け直す。"
+     ],
      "words": [
       {
        "w": "trachten",
@@ -868,7 +921,9 @@
        "学徒が健康に生きる意志をもつことを。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "zurückweisen「拒む」が weist … zurück と分かれる。habe は接続法1式（要求の内容）。"
+     ],
      "words": [
       {
        "w": "weist",
@@ -888,7 +943,9 @@
        "その点で人間はできるかぎりの自立を得ねばならない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "die möglichste「できるかぎりの」。"
+     ],
      "words": [
       {
        "w": "möglichste",
@@ -923,7 +980,9 @@
        "ふつうまったく余計だ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "jm. zukommen「〜に寄せられる」。ungefragt「頼まれもせずに」。"
+     ],
      "words": [
       {
        "w": "zumeist",
@@ -950,7 +1009,9 @@
        "だれもが自分で自分に気を配るよう努めねばならない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich bestreben, … zu ～「〜するよう努める」。auf sich achten「自分に気を配る」。"
+     ],
      "words": [
       {
        "w": "bestreben",
@@ -974,7 +1035,9 @@
        "有害な影響を遠ざけることが、ほかのことよりも。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "es handelt sich darum, … zu ～, als um anderes「ほかのことより〜することが問題だ」。"
+     ],
      "words": [
       {
        "w": "abzuhalten",
@@ -1002,7 +1065,9 @@
        "健康のためにならない（物事を）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "et.³ förderlich sein「〜のためになる」。"
+     ],
      "words": [
       {
        "w": "förderlich",
@@ -1026,7 +1091,9 @@
        "義務を健康への配慮より上に置くことを。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "verstehen, … zu ～「〜するすべを心得ている」。höher stellen als ～「〜より上に置く」。"
+     ],
      "words": [
       {
        "w": "Sorge",
@@ -1050,7 +1117,9 @@
        "少しの善意があれば。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "was kann nicht alles …!「何とたくさんのことが〜できることか」（感嘆）。"
+     ],
      "words": []
     },
     {
@@ -1070,7 +1139,9 @@
        "快楽は神秘学徒においては決してそうであってはならない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "der Genuß darf es … nie の es は höher stehen を受ける。"
+     ],
      "words": [
       {
        "w": "Genuß",
@@ -1106,7 +1177,9 @@
        "自分自身に対してまったく正直で誠実であることが。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sei は接続法1式。"
+     ],
      "words": [
       {
        "w": "ehrlich",
@@ -1137,7 +1210,9 @@
        "それがほかの快楽と似た動機から出ているなら。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Nichts nützt es, … zu ～「〜しても何の役にも立たない」。aus et.³ entspringen「〜から出る」。"
+     ],
      "words": [
       {
        "w": "asketisches",
@@ -1149,7 +1224,7 @@
       {
        "w": "Beweggründen",
        "lemma": "der Beweggrund",
-       "pos": "名 男 -gründe",
+       "pos": "名 男",
        "ja": "動機",
        "aid": "w_9777603495"
       },
@@ -1175,7 +1250,9 @@
        "ほかの人がワインを飲むことに（喜びを感じる）ように。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "an et.³ Wohlgefallen haben「〜に喜びを感じる」。am Weintrinken の後に hat が省かれている。"
+     ],
      "words": [
       {
        "w": "Asketismus",
@@ -1206,7 +1283,9 @@
        "この禁欲主義が高次の認識に何か役立つと。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "nütze は接続法1式（間接話法）。"
+     ],
      "words": []
     },
     {
@@ -1226,7 +1305,9 @@
        "自分の生活の境遇に。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "et.⁴ auf et.⁴ schieben「〜を〜のせいにする」。"
+     ],
      "words": [
       {
        "w": "schieben",
@@ -1273,7 +1354,9 @@
        "神秘修行のためにはだれもそうする必要はない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "mag「〜かもしれない」。brauchen … zu ～ の否定「〜する必要はない」。"
+     ],
      "words": [
       {
        "w": "wünschenswert",
@@ -1301,7 +1384,9 @@
        "できるかぎりのことを。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "brauchen nur … zu ～「〜しさえすればよい」。so viel …, als möglich ist「できるかぎり」。"
+     ],
      "words": []
     },
     {
@@ -1329,13 +1414,15 @@
        "私は別のことのために召されている。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "es ist viel größer, … zu ～, als zu ～「〜するほうが〜するよりはるかに偉大だ」。sich³ klarmachen「はっきりさせる」。"
+     ],
      "words": [
       {
        "w": "kleinliche",
        "lemma": "kleinlich",
        "pos": "形",
-       "ja": "つまらない、こまごました",
+       "ja": "つまらない、こせこせした",
        "aid": "w_cc2229b897"
       },
       {
@@ -1383,7 +1470,9 @@
        "どんな場合にも高次の認識への道からそれさせる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "abbringen「それさせる」が bringt … ab と分かれる。auf alle Fälle「どんな場合にも」。"
+     ],
      "words": [
       {
        "w": "Gemüts",
@@ -1442,7 +1531,9 @@
        "神経質、熱狂、狂信への（傾向）ほど。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "ferner liegen als ～「〜より遠くにある」。Nichts …「〜ほど〜なものはない」。"
+     ],
      "words": [
       {
        "w": "aufgeregten",
@@ -1455,7 +1546,7 @@
        "w": "Exaltation",
        "lemma": "die Exaltation",
        "pos": "名 女",
-       "ja": "熱狂、高揚",
+       "ja": "熱狂、極度の興奮",
        "aid": "w_4315685565"
       },
       {
@@ -1481,10 +1572,12 @@
       ],
       [
        "ruhig soll er die Dinge zu sich sprechen und auf sich wirken lassen.",
-       "物事を自分に語らせ作用させるのを落ち着いて受けとめるべきだ。"
+       "落ち着いて物事を自分に語りかけさせ、作用させるべきだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich³ et.⁴ aneignen「身につける」。sich zurechtfinden「道を見出す」。lassen＋不定詞「〜させる」。"
+     ],
      "words": [
       {
        "w": "zurechtfinden",
@@ -1508,7 +1601,9 @@
        "人生に正しく応えることを。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "jm./et.³ gerecht werden「〜に正しく応える」。"
+     ],
      "words": [
       {
        "w": "gerecht",
@@ -1532,7 +1627,9 @@
        "彼の判断と感覚において避けられるべきだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "soll … vermieden werden は受動。Überspanntes「度を越したもの」は形容詞の名詞化。"
+     ],
      "words": [
       {
        "w": "Überspannte",
@@ -1571,7 +1668,9 @@
        "真理の代わりにお気に入りの意見が彼のもとで幅をきかせるだろう。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Würde …, so käme ～：接続法2式の条件文。diejenige は Welt を受ける。sich geltend machen「幅をきかせる」。"
+     ],
      "words": [
       {
        "w": "Einbildungskraft",
@@ -1617,6 +1716,13 @@
        "pos": "形",
        "ja": "熱狂的な",
        "aid": "w_85e5702ec0"
+      },
+      {
+       "w": "nüchtern",
+       "lemma": "nüchtern",
+       "pos": "形",
+       "ja": "しらふの、冷静な",
+       "aid": "w_78e1bfe61a"
       }
      ]
     }
@@ -1635,8 +1741,18 @@
        "第二の条件は自分を生命全体の一員として感じることだ。"
       ]
      ],
-     "grammar": [],
-     "words": []
+     "grammar": [
+      "Die zweite Bedingung ist, … zu fühlen「第二の条件は〜と感じることだ」。sich als … fühlen「自分を〜として感じる」。"
+     ],
+     "words": [
+      {
+       "w": "Glied",
+       "lemma": "das Glied",
+       "pos": "名 中",
+       "ja": "一員、肢体",
+       "aid": "w_2cb5b15444"
+      }
+     ]
     },
     {
      "de": "In der Erfüllung dieser Bedingung ist viel eingeschlossen.",
@@ -1647,7 +1763,9 @@
        "この条件の遂行には多くが含まれている。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "ist … eingeschlossen は状態受動「含まれている」。"
+     ],
      "words": []
     },
     {
@@ -1679,7 +1797,9 @@
        "自分自身に向けるべきだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Bin ich …, so ～：wenn を省いた条件文。後半の und mein Zögling entspricht … は動詞が2番目のまま。et.³ entsprechen「〜に合う」。nicht A, sondern B。"
+     ],
      "words": [
       {
        "w": "Erzieher",
@@ -1691,7 +1811,7 @@
       {
        "w": "Zögling",
        "lemma": "der Zögling",
-       "pos": "名 男 -e",
+       "pos": "名 男",
        "ja": "教え子",
        "aid": "w_744a6cf86d"
       }
@@ -1718,7 +1838,9 @@
        "私自身の行いの結果ではないか、と。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "so weit …, daß ～「〜するほどに」。sich als eins mit jm. fühlen「〜と一体だと感じる」。"
+     ],
      "words": []
     },
     {
@@ -1742,7 +1864,9 @@
        "今後教え子が私の求めによりよく応えられるように。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Statt … zu ～「〜する代わりに」。damit … könne「〜できるように」（接続法1式）。"
+     ],
      "words": [
       {
        "w": "verhalten",
@@ -1766,7 +1890,9 @@
        "人間の考え方全体が少しずつ変わる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "aus … heraus「〜から」。sich ändern「変わる」。"
+     ],
      "words": [
       {
        "w": "Gesinnungsart",
@@ -1786,7 +1912,9 @@
        "それは最も小さなことにも最も大きなことにも当てはまる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "gelten für ～「〜に当てはまる」。das Kleinste, das Größte は形容詞最上級の名詞化。"
+     ],
      "words": [
       {
        "w": "gilt",
@@ -1810,7 +1938,9 @@
        "それがない場合とは。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "ansehen「見る」が sehe … an と分かれる。dieselbe は Gesinnung を受ける。"
+     ],
      "words": [
       {
        "w": "Verbrecher",
@@ -1849,7 +1979,9 @@
        "もしかするとそれだけが私を彼の運命から守ったのだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "mit et.³ zurückhalten「〜を控える」。jm. werden「〜に与えられる」（古い用法）。jn. vor et.³ bewahren「〜から守る」。"
+     ],
      "words": []
     },
     {
@@ -1873,7 +2005,9 @@
        "それを彼に与えていたなら。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wäre … geworden, hätten … lassen は接続法2式過去「〜だっただろう、〜していたなら」。jm. et.⁴ angedeihen lassen「〜に（恵みを）与える」。sie は Mühe を受ける。"
+     ],
      "words": [
       {
        "w": "Menschenbruder",
@@ -1926,7 +2060,9 @@
        "それが彼から奪われたという（事情の）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "jm. zuteil werden「〜に与えられる」。jm. entziehen「〜から奪う」。et.⁴ et.³ verdanken「〜を〜のおかげとする」。"
+     ],
      "words": [
       {
        "w": "entzogen",
@@ -1934,6 +2070,13 @@
        "pos": "動 他",
        "ja": "奪う（過去分詞）",
        "aid": "w_f49d8af137"
+      },
+      {
+       "w": "verdanke",
+       "lemma": "verdanken",
+       "pos": "動 他 非分離",
+       "ja": "おかげである",
+       "aid": "w_d578dfe167"
       }
      ]
     },
@@ -1954,7 +2097,9 @@
        "起こるすべてに共に責任があるという（考えも）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "jm. ferne liegen「〜にとって遠い」。mitverantwortlich「共に責任がある」。"
+     ],
      "words": [
       {
        "w": "mitverantwortlich",
@@ -1978,7 +2123,9 @@
        "そうした考えがすぐに外的な扇動的行為に移されるべきだとは。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Es soll … gesagt werden は受動。sich in et.⁴ umsetzen「〜に移される、変わる」。"
+     ],
      "words": [
       {
        "w": "agitatorische",
@@ -2005,7 +2152,9 @@
        "しかし静かに魂の中でそれは育てられるべきだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "soll … gepflegt werden は受動「育てられるべきだ」。"
+     ],
      "words": []
     },
     {
@@ -2017,7 +2166,9 @@
        "そうすればそれはごく少しずつ人間の外的なふるまいに表れる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich ausprägen「表れる」。"
+     ],
      "words": []
     },
     {
@@ -2029,7 +2180,9 @@
        "そしてこうした事柄ではだれもが自分自身から改革を始めるほかない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "doch「なんといっても」。bei sich selbst「自分自身のところで」。"
+     ],
      "words": [
       {
        "w": "reformieren",
@@ -2053,13 +2206,15 @@
        "人類に一般的な要求を突きつけても何の実りもない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Nichts fruchtet es, … zu ～「〜しても何の実りもない」。"
+     ],
      "words": [
       {
        "w": "fruchtet",
        "lemma": "fruchten",
        "pos": "動 自",
-       "ja": "実りをもたらす、効く",
+       "ja": "実を結ぶ、効く",
        "aid": "w_e5f0053f39"
       }
      ]
@@ -2081,7 +2236,9 @@
        "しかし神秘学徒は表面ではなく深みで働く。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Wie …: darüber ist … gebildet：wie 節を darüber で受け直す。ist gebildet は状態受動。"
+     ],
      "words": [
       {
        "w": "Oberfläche",
@@ -2113,7 +2270,9 @@
        "霊の修行が何の関係ももちえない（要求と）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Es wäre …, wenn … brächte：接続法2式。et.⁴ mit et.³ in Verbindung bringen「〜と結びつける」。etwa gar「ましてや」。"
+     ],
      "words": [
       {
        "w": "unrichtig",
@@ -2155,12 +2314,14 @@
        "自分自身への要求は彼らにはあまり話題にならない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "was … zu fordern ist「要求されるべきこと」（sein＋zu 不定詞）。von et.³ ist die Rede「〜が話題になる」。"
+     ],
      "words": [
       {
        "w": "Agitatoren",
        "lemma": "der Agitator",
-       "pos": "名 男 -en",
+       "pos": "名 男",
        "ja": "扇動家",
        "aid": "w_f70f6b2e24"
       }
@@ -2181,7 +2342,9 @@
        "そしてそれと神秘修行の第三の条件がじかにつながっている。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "mit et.³ zusammenhängen「〜とつながっている」が hängt … zusammen と分かれる。damit は「それと」。"
+     ],
      "words": [
       {
        "w": "hängt",
@@ -2209,14 +2372,16 @@
        "自分の行為と（同じように）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich zu et.³ emporringen「〜にまで奮闘して昇る」。ebenso …, wie ～「〜と同じように」。"
+     ],
      "words": [
       {
        "w": "emporringen",
-       "lemma": "emporringen",
-       "pos": "動 再帰",
-       "ja": "sich emporringen 奮闘して昇る",
-       "aid": "w_9350b83a09"
+       "lemma": "sich emporringen",
+       "pos": "動 再 分離",
+       "ja": "奮闘して昇る",
+       "aid": "w_ad8537cbbb"
       }
      ]
     },
@@ -2237,7 +2402,9 @@
        "私が彼をなぐるのと（同じように）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Es muß erkannt werden は受動。ebenso …, wenn A, wie wenn B「Aすることは、Bするのと同じように」。"
+     ],
      "words": [
       {
        "w": "verderblich",
@@ -2279,7 +2446,9 @@
        "自分を完成させるとき、世界のためにも（何かをする）という。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "nicht nur für mich …, sondern auch für die Welt「自分のためだけでなく世界のためにも」。wenn 節が間に入っている。"
+     ],
      "words": []
     },
     {
@@ -2295,7 +2464,9 @@
        "世界は私のよいふるまいからと同じだけの益を引き出す。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Nutzen ziehen aus et.³「〜から益を引き出す」。ebensolchen「同じだけの」。"
+     ],
      "words": [
       {
        "w": "Nutzen",
@@ -2326,7 +2497,9 @@
        "そのあいだ私は神秘学徒に向いていない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Solange …, so lange ～「〜のうちは、そのあいだは」。zu et.³ taugen「〜に向いている」。"
+     ],
      "words": [
       {
        "w": "Weltbedeutung",
@@ -2339,7 +2512,7 @@
        "w": "tauge",
        "lemma": "taugen",
        "pos": "動 自",
-       "ja": "zu et.³ taugen 〜に向いている",
+       "ja": "向いている、役に立つ",
        "aid": "w_2ce2a02b5f"
       }
      ]
@@ -2365,7 +2538,9 @@
        "それが少なくともあらゆる外的なものと同じくらい現実的であるかのように。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Erst dann …, wenn ～「〜するときに初めて」。von et.³ erfüllt sein「〜に満たされている」。als wenn … wäre「あたかも〜であるかのように」（接続法2式）。"
+     ],
      "words": [
       {
        "w": "Glauben",
@@ -2396,7 +2571,9 @@
        "私の感情が私の手の働きと同じように作用をもつことを。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "zugeben「認める」。ebenso …, wie ～。"
+     ],
      "words": [
       {
        "w": "zugeben",
@@ -2434,13 +2611,15 @@
        "外的なものの中ではなく内面にあるという（見方を）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "ist … ausgesprochen は状態受動。des Menschen eigentliche Wesenheit は die eigentliche Wesenheit des Menschen の古い語順。nicht A, sondern B。"
+     ],
      "words": [
       {
        "w": "Aneignung",
        "lemma": "die Aneignung",
        "pos": "名 女",
-       "ja": "身につけること、習得",
+       "ja": "身につけること",
        "aid": "w_b8b0c0aeb2"
       }
      ]
@@ -2463,7 +2642,8 @@
       ]
      ],
      "grammar": [
-      "es zu et.³ bringen「〜を成し遂げる」。"
+      "es zu et.³ bringen「〜を成し遂げる」。",
+      "sich als … ansehen「自分を〜と見なす」。"
      ],
      "words": [
       {
@@ -2488,7 +2668,9 @@
        "そうした修行の一つの基礎だ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "不定詞句 Sich … fühlen が主語。"
+     ],
      "words": []
     },
     {
@@ -2508,7 +2690,9 @@
        "内的な義務と外的な成功とを。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Wer …, der ist ～。zu et.³ vordringen「〜にまで進む」。zwischen A und B unterscheiden「AとBを見分ける」。"
+     ],
      "words": [
       {
        "w": "Verpflichtung",
@@ -2532,7 +2716,9 @@
        "一方を他方でじかに測ることはできないと。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "kann … gemessen werden は受動。an et.³ messen「〜で測る」。das eine … dem anderen「一方を他方で」。"
+     ],
      "words": [
       {
        "w": "gemessen",
@@ -2560,7 +2746,9 @@
        "自分のふるまいとして正しいと認識することとのあいだに。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "die rechte Mitte「正しい中庸」。zwischen dem, was …, und dem, was ～「〜することと〜することのあいだ」。"
+     ],
      "words": [
       {
        "w": "Mitte",
@@ -2572,7 +2760,7 @@
       {
        "w": "vorschreiben",
        "lemma": "vorschreiben",
-       "pos": "動 分離",
+       "pos": "動 他 分離",
        "ja": "指図する",
        "aid": "w_8b2222c3c5"
       }
@@ -2599,12 +2787,14 @@
        "まわりに認められうることだけをしたいという。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "jm. et.⁴ aufdrängen「押しつける」。wofür は etwas を受ける（für et.⁴ Verständnis haben）。frei von et.³「〜から自由な」。"
+     ],
      "words": [
       {
        "w": "aufdrängen",
        "lemma": "aufdrängen",
-       "pos": "動 分離",
+       "pos": "動 他 分離",
        "ja": "押しつける",
        "aid": "w_4d2b20725f"
       },
@@ -2612,7 +2802,7 @@
        "w": "Sucht",
        "lemma": "die Sucht",
        "pos": "名 女",
-       "ja": "欲求、癖",
+       "ja": "欲求、病的な癖",
        "aid": "w_b245b32f32"
       },
       {
@@ -2641,7 +2831,9 @@
        "認識を求めて奮闘する魂の声の中に求めなければならない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "nach Erkenntnis ringenden は冠飾句「認識を求めて奮闘する」。"
+     ],
      "words": [
       {
        "w": "Anerkennung",
@@ -2672,7 +2864,9 @@
        "何がまわりのためになり役に立つかを見つけ出すために。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "lernen が文頭に出て強調。soviel er nur irgend kann「できるかぎり」。jm. frommen「〜のためになる」（古語）。ihr は Umgebung。"
+     ],
      "words": [
       {
        "w": "frommt",
@@ -2696,7 +2890,9 @@
        "神秘学で「霊的な天秤」と呼ばれるものを。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "das, was man … nennt「〜と呼ばれるもの」。"
+     ],
      "words": [
       {
        "w": "Waage",
@@ -2724,7 +2920,9 @@
        "もう一方には「内的な確かさと揺るがない粘り強さ」が。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "auf der anderen の後に Waageschale と liegt が省かれている。"
+     ],
      "words": [
       {
        "w": "Waageschalen",
@@ -2746,6 +2944,13 @@
        "pos": "形",
        "ja": "揺るがない",
        "aid": "w_9291acd500"
+      },
+      {
+       "w": "Ausdauer",
+       "lemma": "die Ausdauer",
+       "pos": "名 女",
+       "ja": "粘り強さ",
+       "aid": "w_d2d47e597a"
       }
      ]
     }
@@ -2768,7 +2973,9 @@
        "いったん下した決断を守り通す不屈さ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "ist … gedeutet は受動「示されている」。auf et.⁴ deuten「〜を指し示す」。einmal gefaßt「いったん下した」。"
+     ],
      "words": [
       {
        "w": "gedeutet",
@@ -2781,7 +2988,7 @@
        "w": "Befolgung",
        "lemma": "die Befolgung",
        "pos": "名 女",
-       "ja": "守ること、遵守",
+       "ja": "守ること",
        "aid": "w_7ca92eb2cf"
       },
       {
@@ -2810,7 +3017,9 @@
        "自分が誤りにとらわれているという洞察のほかには。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "jn. dazu bringen, … zu ～「〜に…させる」。Nichts …, als lediglich ～「〜以外の何ものも〜ない」。von et.³ abkommen「〜から離れる」。"
+     ],
      "words": [
       {
        "w": "abzukommen",
@@ -2842,7 +3051,9 @@
        "それはそれなりの仕方で働く。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wenn … auch「たとえ〜でも」。wohin sie … gewandt ist「それが向けられたところで」。主節は sie wirkt …（wenn 節が先にあるが動詞は2番目のまま）。"
+     ],
      "words": [
       {
        "w": "gewandt",
@@ -2866,7 +3077,9 @@
        "欲望から行為をなすとき。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "nur …, wenn ～「〜するときだけ」。"
+     ],
      "words": [
       {
        "w": "entscheidend",
@@ -2890,7 +3103,9 @@
        "高次の世界に対しては無価値だ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "gegenüber et.³「〜に対して」（後置されることもある）。"
+     ],
      "words": []
     },
     {
@@ -2903,7 +3118,15 @@
       ]
      ],
      "grammar": [],
-     "words": []
+     "words": [
+      {
+       "w": "entscheidet",
+       "lemma": "entscheiden",
+       "pos": "動 他",
+       "ja": "決める、決め手になる",
+       "aid": "w_99ee2a4d0b"
+      }
+     ]
     },
     {
      "de": "In dieser Liebe soll sich ausleben alles, was den Geheimschüler zu einer Handlung treibt.",
@@ -2918,7 +3141,9 @@
        "神秘学徒を行為へと駆り立てるものすべてが。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich ausleben「生き尽くされる、思うさま表れる」。主語は alles, was …（後置）。"
+     ],
      "words": [
       {
        "w": "ausleben",
@@ -2953,13 +3178,15 @@
        "それがどれほど何度失敗していても。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "erlahmen「疲れる、力を失う」。wie oft … auch … mag「どれほど何度〜しても」。jm. mißlingen「〜にとって失敗する」。"
+     ],
      "words": [
       {
        "w": "erlahmen",
        "lemma": "erlahmen",
        "pos": "動 自",
-       "ja": "疲れる、衰える",
+       "ja": "疲れる、萎える",
        "aid": "w_35f509a309"
       },
       {
@@ -2995,7 +3222,9 @@
        "行為そのものに満足することに。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "dazu kommen, … zu ～「〜するようになる」。nicht erst …, sondern ～。sich an et.³ befriedigen「〜に満足する」。"
+     ],
      "words": []
     },
     {
@@ -3011,7 +3240,9 @@
        "世界がその犠牲をどう受けとめるにせよ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wie auch immer … mag「どのように〜しようとも」。diese は die Welt。"
+     ],
      "words": [
       {
        "w": "opfern",
@@ -3042,7 +3273,9 @@
        "神秘学徒になろうとする人は。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich zu et.³ bereit erklären「〜への用意があると表明する」。主語は wer … will（後置）。"
+     ],
      "words": [
       {
        "w": "Opferdienst",
@@ -3079,7 +3312,9 @@
        "人間に与えられるすべてのものに対する。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "gegenüber allem, was …「〜するすべてのものに対する」。jm. zukommen「〜に与えられる」。"
+     ],
      "words": [
       {
        "w": "Dankbarkeit",
@@ -3114,6 +3349,13 @@
        "pos": "名 中 -e",
        "ja": "贈り物",
        "aid": "w_47383106eb"
+      },
+      {
+       "w": "Weltalls",
+       "lemma": "das Weltall",
+       "pos": "名 中",
+       "ja": "宇宙",
+       "aid": "w_255e287319"
       }
      ]
     },
@@ -3130,13 +3372,15 @@
        "私たち一人ひとりが存在を受け取り保てるために。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Was ist alles notwendig, damit …!「〜するために何と多くのものが必要なことか」（感嘆）。fristen「（暮らしを）保つ」。"
+     ],
      "words": [
       {
        "w": "fristen",
        "lemma": "fristen",
        "pos": "動 他",
-       "ja": "（生活を）保つ、しのぐ",
+       "ja": "（命を）保つ、細々と続ける",
        "aid": "w_6f31d7ca38"
       }
      ]
@@ -3150,7 +3394,9 @@
        "私たちは自然とほかの人々に何と多くを負っていることか。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Was verdanken wir …!「何と多くを負っていることか」（感嘆）。"
+     ],
      "words": []
     },
     {
@@ -3166,7 +3412,9 @@
        "神秘修行を望む人たちは。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "zu et.³ geneigt sein「〜に心が傾いている」。diejenigen, die …「〜する人たち」。"
+     ],
      "words": [
       {
        "w": "geneigt",
@@ -3194,7 +3442,9 @@
        "高次の認識に至るのに必要な（愛を）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich et.³ hingeben「〜に身をゆだねる」。ihnen は Gedanken。vermag … zu entwickeln「育てることができる」。"
+     ],
      "words": [
       {
        "w": "Alliebe",
@@ -3214,7 +3464,9 @@
        "私が愛さないものは私に姿を現せない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich jm. offenbaren「〜に姿を現す」。"
+     ],
      "words": []
     },
     {
@@ -3230,7 +3482,9 @@
        "それによって私は豊かになるのだから。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "mit Dank erfüllen「感謝で満たす」。muß「〜せずにはいない」。"
+     ],
      "words": [
       {
        "w": "Dank",
@@ -3264,7 +3518,9 @@
        "条件が求める（意味で）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich vereinigen「一つになる」。einer siebenten の後に Bedingung が省かれている。コロンの後の不定詞句がその中身。"
+     ],
      "words": [
       {
        "w": "vereinigen",
@@ -3295,7 +3551,9 @@
        "自分の人生に統一ある刻印を与える（可能性を）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich³ et.⁴ schaffen「（自分のために）つくり出す」。"
+     ],
      "words": [
       {
        "w": "einheitliches",
@@ -3319,7 +3577,9 @@
        "矛盾しないだろう。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "im Einklang stehen「調和している」、im Widerspruche stehen「矛盾している」。"
+     ],
      "words": [
       {
        "w": "Lebensäußerungen",
@@ -3357,7 +3617,9 @@
        "神秘修行の最初の歩みのあいだに達しなければならない（安らぎへの）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "zu et.³ vorbereitet sein「〜への準備ができている」。zu welcher は Ruhe を受ける。"
+     ],
      "words": [
       {
        "w": "vorbereitet",
@@ -3391,7 +3653,9 @@
        "その人は霊の修行を決心してよい。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Hat jemand …, dann ～：wenn を省いた条件文。mag「〜してよい」。"
+     ],
      "words": []
     },
     {
@@ -3407,7 +3671,9 @@
        "挙げた助言に従う（気に）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich bereitfinden, … zu ～「〜する気になる」。"
+     ],
      "words": [
       {
        "w": "bereitfinden",
@@ -3431,7 +3697,9 @@
        "外的なもののように思えるかもしれない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Es mag … erscheinen「〜のように思えるかもしれない」。gar manchem「少なからぬ人に」（3格）。"
+     ],
      "words": []
     },
     {
@@ -3447,7 +3715,9 @@
        "修行がもっと厳しくない形で進むものと期待していたと。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "er hätte erwartet：接続法2式過去で間接話法「期待していた（と）」。verlaufen「進む」。"
+     ],
      "words": [
       {
        "w": "verlaufen",
@@ -3467,7 +3737,9 @@
        "しかし内的なものはすべて外的なものの中で生き表されねばならない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich ausleben「生き表される」。"
+     ],
      "words": []
     },
     {
@@ -3487,7 +3759,9 @@
        "神秘修行も外的な表現なしにはありえない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "ebensowenig, wie …, ebensowenig ～「〜でないのと同じく、〜でもない」。"
+     ],
      "words": [
       {
        "w": "existiert",
@@ -3518,7 +3792,9 @@
        "外的なものの中に内的なものが表現されねばならないことを知らない（人たち）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "gering achten「軽んじる」。zum Ausdruck kommen「表現される」。"
+     ],
      "words": [
       {
        "w": "achten",
@@ -3542,7 +3818,9 @@
        "形ではなく。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "es kommt auf A an und nicht auf B「大切なのはAであってBではない」。"
+     ],
      "words": []
     },
     {
@@ -3562,7 +3840,9 @@
        "自分に形をつくり出さなければ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "so wie …, so ～「〜であるように、そのように」。wäre, erschüfe は接続法2式。"
+     ],
      "words": [
       {
        "w": "nichtig",
@@ -3575,7 +3855,7 @@
        "w": "tatenlos",
        "lemma": "tatenlos",
        "pos": "形",
-       "ja": "何もしない",
+       "ja": "何も行わない",
        "aid": "w_8bf25771fe"
       },
       {
@@ -3614,7 +3894,9 @@
        "霊の修行が彼に課さねばならない（要求を）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "geeignet sein, … zu ～「〜するのにふさわしい」。stark genug …, um … zu ～「〜できるほど十分強く」。Forderungen an jn. stellen「〜に要求を課す」。"
+     ],
      "words": []
     },
     {
@@ -3630,12 +3912,14 @@
        "新しい要求のたびにためらって立ちすくむだろう。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Fehlen …, dann ～：wenn を省いた条件文。mit Bedenken stehen「ためらって立ちすくむ」。"
+     ],
      "words": [
       {
        "w": "Anforderung",
        "lemma": "die Anforderung",
-       "pos": "名 女 -en",
+       "pos": "名 女",
        "ja": "要求",
        "aid": "w_f7e7544adc"
       }
@@ -3654,7 +3938,9 @@
        "彼に必要な（信頼を）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Vertrauen zu jm.「〜への信頼」。das は Vertrauen を受ける。"
+     ],
      "words": []
     },
     {
@@ -3670,7 +3956,9 @@
        "真理へのあらゆる努力は築かれていなければならない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "muß … gebaut sein は状態受動。auf et.⁴ bauen「〜の上に築く」。"
+     ],
      "words": [
       {
        "w": "Menschenliebe",
@@ -3705,7 +3993,9 @@
        "ただ自分の魂の力から湧き出るしかないとしても。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "obgleich「〜ではあるが」。nicht …, sondern nur ～。quellen「湧き出る」。"
+     ],
      "words": [
       {
        "w": "obgleich",
@@ -3725,7 +4015,7 @@
     },
     {
      "de": "Und die Menschenliebe muß sich allmählich erweitern zur Liebe zu allen Wesen, ja zu allem Dasein.",
-     "ja": "そして人間愛は、少しずつ、すべての存在への愛、いやあらゆる存在への愛へと広がっていかなければならない。",
+     "ja": "そして人間愛は、少しずつ、あらゆる存在者への愛、いや存在するものすべてへの愛へと広がっていかなければならない。",
      "chunks": [
       [
        "Und die Menschenliebe muß sich allmählich erweitern",
@@ -3733,10 +4023,12 @@
       ],
       [
        "zur Liebe zu allen Wesen, ja zu allem Dasein.",
-       "すべての存在への愛、いやあらゆる存在への（愛へと）。"
+       "あらゆる存在者への愛、いや存在するものすべてへの（愛へと）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich erweitern zu et.³「〜へと広がる」。Wesen「存在者」と Dasein「存在するもの、現存」。"
+     ],
      "words": [
       {
        "w": "erweitern",
@@ -3764,7 +4056,9 @@
        "またあらゆる破壊や滅ぼすことをそれ自体として控える傾向も。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "die Neigung … も wird nicht … haben の目的語。als solche「それ自体として」。"
+     ],
      "words": [
       {
        "w": "Zerstörung",
@@ -3777,7 +4071,7 @@
        "w": "Vernichten",
        "lemma": "vernichten",
        "pos": "動 他",
-       "ja": "滅ぼす（名詞化）",
+       "ja": "滅ぼす",
        "aid": "w_29efec7a55"
       }
      ]
@@ -3799,7 +4093,9 @@
        "行為においてだけでなく、言葉、感情、思考においても。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "so werden, daß …「〜するようになる」。um et.² willen「〜のために」。nicht in …, aber auch nicht in ～「〜でも〜でもなく」。"
+     ],
      "words": []
     },
     {
@@ -3823,7 +4119,9 @@
        "破壊から、破壊を通して新しい生命を育てることが。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "es gibt Freude an et.³「〜への喜びがある」。zu et.³ die Hand bieten「〜に手を貸す」。nur dann …, wenn ～。"
+     ],
      "words": [
       {
        "w": "Werden",
@@ -3862,7 +4160,9 @@
        "それによって悪を善に変えられる（面を）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "ist … gemeint「意味されている」。zusehen, wie …「〜するのを見ている」。in et.⁴ wandeln「〜に変える」。"
+     ],
      "words": [
       {
        "w": "zusehen",
@@ -3904,7 +4204,9 @@
        "善と完全なものを創り出すことだと。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich³ über et.⁴ klar werden「〜がはっきりわかる」。"
+     ],
      "words": [
       {
        "w": "Unvollkommenen",
@@ -3928,7 +4230,9 @@
        "不完全なものは完全なものに変えられうることを。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "kann … geschaffen werden, kann … umgewandelt werden は受動。"
+     ],
      "words": [
       {
        "w": "umgewandelt",
@@ -3956,12 +4260,14 @@
        "悪に対して正しくふるまう（能力を）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Wer …, der ～。sich jm. gegenüber verhalten「〜に対してふるまう」。"
+     ],
      "words": []
     }
    ],
    "n": 12,
-   "free": "課された条件は、霊の修行が神秘学徒にさらに課さなければならない要求をも果たせるほど、その人を強くするのにふさわしいものです。この条件が欠けていれば、新しい要求のたびに、ためらって立ちすくむでしょう。それがなければ、自分に必要な人々への信頼をもつことができないでしょう。そして真理へのあらゆる努力は、信頼と本当の人間愛の上に築かれていなければなりません。そこから生まれ出ることはできず、ただ自分自身の魂の力から湧き出るしかないのだとしても、その上に築かれていなければならないのです。そして人間愛は、少しずつ、すべての存在への愛、いやあらゆる存在への愛へと広がっていかなければなりません。述べた条件を果たさない人は、あらゆる築き上げること、あらゆる創造することへの完全な愛も、あらゆる破壊、あらゆる滅ぼすことをそれ自体として控える傾向も、もたないでしょう。神秘学徒は、行為においてだけでなく、言葉、感情、思考においても、決して破壊のための破壊をしないようにならなければなりません。その人には、生まれること、生成することへの喜びがあるべきです。破壊から、破壊を通して新しい生命を育てることができるときにだけ、破壊に手を貸してよいのです。悪がはびこるのを黙って見ていてよい、という意味ではありません。むしろ、悪の中にさえ、それを善に変えられる面を探すべきなのです。悪と不完全なものと戦う最も正しい方法は、善と完全なものを創り出すことだ、ということが、ますますはっきりしてきます。神秘学徒は、無から何かをつくることはできないけれども、不完全なものを完全なものに変えることはできる、と知っています。自分の中に創造への傾向を育てる人は、悪に対して正しくふるまう能力も、まもなく見出します。"
+   "free": "課された条件は、霊の修行が神秘学徒にさらに課さなければならない要求をも果たせるほど、その人を強くするのにふさわしいものです。この条件が欠けていれば、新しい要求のたびに、ためらって立ちすくむでしょう。それがなければ、自分に必要な人々への信頼をもつことができないでしょう。そして真理へのあらゆる努力は、信頼と本当の人間愛の上に築かれていなければなりません。そこから生まれ出ることはできず、ただ自分自身の魂の力から湧き出るしかないのだとしても、その上に築かれていなければならないのです。そして人間愛は、少しずつ、あらゆる存在者への愛、いや存在するものすべてへの愛へと広がっていかなければなりません。述べた条件を果たさない人は、あらゆる築き上げること、あらゆる創造することへの完全な愛も、あらゆる破壊、あらゆる滅ぼすことをそれ自体として控える傾向も、もたないでしょう。神秘学徒は、行為においてだけでなく、言葉、感情、思考においても、決して破壊のための破壊をしないようにならなければなりません。その人には、生まれること、生成することへの喜びがあるべきです。破壊から、破壊を通して新しい生命を育てることができるときにだけ、破壊に手を貸してよいのです。悪がはびこるのを黙って見ていてよい、という意味ではありません。むしろ、悪の中にさえ、それを善に変えられる面を探すべきなのです。悪と不完全なものと戦う最も正しい方法は、善と完全なものを創り出すことだ、ということが、ますますはっきりしてきます。神秘学徒は、無から何かをつくることはできないけれども、不完全なものを完全なものに変えることはできる、と知っています。自分の中に創造への傾向を育てる人は、悪に対して正しくふるまう能力も、まもなく見出します。"
   },
   {
    "sentences": [
@@ -3982,7 +4288,9 @@
        "それによって築かれるべきであって壊されるべきでないことを。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich in et.⁴ einlassen「〜に関わる」。soll … gebaut und nicht zerstört werden は主語のない受動（「築かれるべきだ」）。"
+     ],
      "words": [
       {
        "w": "einläßt",
@@ -4006,7 +4314,9 @@
        "批判や破壊への（意志）ではなく。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "den Willen zur …, nicht zur ～「〜への意志であって〜へのではない」。mitbringen「たずさえてくる」。"
+     ],
      "words": [
       {
        "w": "hingebungsvollen",
@@ -4037,7 +4347,9 @@
        "なぜならまだ知らないことを学ぶべきなのだから。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "et.² fähig sein「〜ができる」（2格）。der Andacht は2格。"
+     ],
      "words": []
     },
     {
@@ -4049,14 +4361,16 @@
        "開かれてくるものを敬虔に見つめるべきだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "zu et.³ blicken「〜を見つめる」。sich erschließen「開かれる」。"
+     ],
      "words": [
       {
        "w": "erschließt",
-       "lemma": "erschließen",
-       "pos": "動 再帰",
-       "ja": "sich erschließen 開かれる",
-       "aid": "w_4497a7ae13"
+       "lemma": "sich erschließen",
+       "pos": "動 再 非分離",
+       "ja": "開かれる",
+       "aid": "w_88d917ddb7"
       }
      ]
     },
@@ -4073,7 +4387,9 @@
        "神秘学徒に求められねばならない（感情）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "die von … gefordert werden müssen は受動。"
+     ],
      "words": [
       {
        "w": "Grundgefühle",
@@ -4101,7 +4417,9 @@
        "自分の見るところでは休みなく活動しているのに。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "trotzdem は obwohl の意「〜にもかかわらず」。nach seiner Ansicht「自分の見るところでは」。"
+     ],
      "words": [
       {
        "w": "vorwärtskommt",
@@ -4132,7 +4450,9 @@
        "働きと敬虔さを正しい意味でつかんでいないことから。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "von et.³ herkommen「〜から来る」が kommt … her と分かれる。"
+     ],
      "words": [
       {
        "w": "erfaßt",
@@ -4164,7 +4484,9 @@
        "敬虔さなしに進む（学びは）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Diejenige …, die ～「〜するような（働き）」。um et.² willen「〜のために」。"
+     ],
      "words": [
       {
        "w": "vorwärtsbringen",
@@ -4185,7 +4507,15 @@
       ]
      ],
      "grammar": [],
-     "words": []
+     "words": [
+      {
+       "w": "vorwärts",
+       "lemma": "vorwärts",
+       "pos": "副",
+       "ja": "前へ",
+       "aid": "w_731b01fc19"
+      }
+     ]
     },
     {
      "de": "Und wenn der Lernende gesundes Denken und sicheres Urteilen sucht, so braucht er sich nicht durch Zweifel und Mißtrauen die Andacht zu verkümmern.",
@@ -4200,7 +4530,9 @@
        "疑いや不信によって敬虔さをしぼませる必要はない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "brauchen … nicht zu ～「〜する必要はない」。sich³ et.⁴ verkümmern「（自分の）〜をしぼませる」。"
+     ],
      "words": [
       {
        "w": "Mißtrauen",
@@ -4213,7 +4545,7 @@
        "w": "verkümmern",
        "lemma": "verkümmern",
        "pos": "動 他",
-       "ja": "しぼませる、損なう",
+       "ja": "しぼませる、萎えさせる",
        "aid": "w_345727cb6a"
       }
      ]
@@ -4245,7 +4577,9 @@
        "静かな敬虔さと献身をもって向き合っても。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "brauchen nicht zu ～「〜する必要はない」。jm./et.³ et.⁴ entgegenbringen「〜に〜をもって向き合う」。nicht A, sondern B。"
+     ],
      "words": [
       {
        "w": "sklavischer",
@@ -4287,13 +4621,15 @@
        "静かな傾聴と消化にすべてを負っていることを。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Diejenigen, welche …「〜した人たち」。et.³ alles verdanken「〜にすべてを負う」。"
+     ],
      "words": [
       {
        "w": "eigensinnigen",
        "lemma": "eigensinnig",
        "pos": "形",
-       "ja": "我を張った、強情な",
+       "ja": "我を張った",
        "aid": "w_12a50fd9d2"
       },
       {
@@ -4340,7 +4676,9 @@
        "もはやまったく学べない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Will man …, so ～：wenn を省いた条件文。"
+     ],
      "words": []
     },
     {
@@ -4352,7 +4690,9 @@
        "しかし神秘修行では学ぶことが大切だ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "es kommt auf et.⁴ an「〜が大切だ」。"
+     ],
      "words": []
     },
     {
@@ -4364,7 +4704,9 @@
        "そこではすっかり学ぶ者であろうとする意志をもつべきだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "ein Lernender「学ぶ者」（現在分詞の名詞化）。"
+     ],
      "words": []
     },
     {
@@ -4380,7 +4722,9 @@
        "断罪するよりもむしろまったく判断しないほうがよい。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Kann man …, dann ～。urteile, verurteile は接続法1式の要求。lieber A, als daß B「BよりむしろA」。"
+     ],
      "words": [
       {
        "w": "verurteile",
@@ -4400,7 +4744,9 @@
        "そのときは理解を後の時期にとっておけ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "lasse sich は接続法1式の要求「とっておけ」。"
+     ],
      "words": []
     },
     {
@@ -4454,7 +4800,9 @@
        "物質世界での生活に比べて。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Alles Erkennen …, alles Leben und Handeln … が主語。im Vergleich mit et.³「〜に比べて」。"
+     ],
      "words": [
       {
        "w": "subtil",
@@ -4485,7 +4833,9 @@
        "行うべき働きは細やかになる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "je …, desto ～。hat vorzunehmen「行わねばならない」。"
+     ],
      "words": [
       {
        "w": "Kreise",
@@ -4513,7 +4863,9 @@
        "これほどさまざまな「見解」や「立場」に。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Weil …, deshalb ～「〜なので、だから」。"
+     ],
      "words": [
       {
        "w": "Standpunkten",
@@ -4533,7 +4885,9 @@
        "しかし高次の真理についても実際には一つの意見しかない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Allein「しかし」（接続詞）。"
+     ],
      "words": [
       {
        "w": "Allein",
@@ -4561,7 +4915,9 @@
        "真理を本当に見るところまで。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich dazu erheben, … zu ～「〜するところまで自分を高める」。"
+     ],
      "words": [
       {
        "w": "erhoben",
@@ -4593,12 +4949,14 @@
        "お気に入りの考えやなじんだ思考などにもとづいて判断する（人だけが）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Nur derjenige …, der ～「〜する人だけが」。der の節が後ろに離れている。von et.³ abweichen「〜からそれる」。"
+     ],
      "words": [
       {
        "w": "abweicht",
        "lemma": "abweichen",
-       "pos": "動 分離",
+       "pos": "動 自 分離",
        "ja": "それる",
        "aid": "w_048df77f3f"
       },
@@ -4624,7 +4982,9 @@
        "高次の世界の事柄についても。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Wie …, so auch ～「〜のように、〜もまた」。"
+     ],
      "words": [
       {
        "w": "mathematischen",
@@ -4675,7 +5035,9 @@
        "意外なものをもたないだろう。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wollte, würden は接続法2式。etwas Überraschendes「意外なもの」。"
+     ],
      "words": [
       {
        "w": "Überraschendes",
@@ -4703,7 +5065,9 @@
        "だれもが自分でそれを見つけられ、見つけねばならないことは。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Es ist richtig, daß … und daß ～。sie は Wahrheit と Leben を受ける（複数）。"
+     ],
      "words": []
     },
     {
@@ -4719,7 +5083,9 @@
        "深い坑道から汲み上げられうる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "können … heraufgeholt werden は受動。nach Hinwegräumung「取りのけたあとで」。"
+     ],
      "words": [
       {
        "w": "Hinwegräumung",
@@ -4731,8 +5097,8 @@
       {
        "w": "Schächten",
        "lemma": "der Schacht",
-       "pos": "名 男 Schächte",
-       "ja": "坑道、縦穴",
+       "pos": "名 男",
+       "ja": "坑道",
        "aid": "w_e1ad075b81"
       },
       {
@@ -4757,7 +5123,9 @@
        "それについては神秘学に経験のある人だけが助言できる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Wie …, darüber ～：wie 節を darüber で受け直す。主語は wer … hat。"
+     ],
      "words": [
       {
        "w": "raten",
@@ -4812,12 +5180,14 @@
        "しかし道を示す。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "aufdrängen「押しつける」が drängt … auf と分かれる。"
+     ],
      "words": [
       {
        "w": "verkündet",
        "lemma": "verkünden",
-       "pos": "動 他",
+       "pos": "動 他 非分離",
        "ja": "告げ知らせる",
        "aid": "w_7a5816797e"
       },
@@ -4851,7 +5221,9 @@
        "神秘修行で得られるものは。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Zwar könnte …; doch ～「たしかに〜できるだろうが、しかし」。es ist …, was ～「〜するものは〜である」。"
+     ],
      "words": [
       {
        "w": "Verkürzung",
@@ -4883,7 +5255,9 @@
        "霊的な働きによって促される（世界の中で）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "auf dem は Punkte を受け、wo は Welten を受ける。werden … gefördert は受動。"
+     ],
      "words": [
       {
        "w": "mitwirken",
@@ -4920,7 +5294,9 @@
        "高次の世界経験を得ることについてさしあたり伝えるべき（事柄が）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sind … angedeutet は受動。welche … mitgeteilt werden sollen「伝えられるべき（事柄）」。"
+     ],
      "words": [
       {
        "w": "Erlangung",
@@ -4959,7 +5335,9 @@
        "この発達のあいだに。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sollen … fortgesetzt werden は受動。dadurch, daß …「〜することによって」。vorgehen「起こる」。"
+     ],
      "words": [
       {
        "w": "Ausführungen",
@@ -5011,7 +5389,9 @@
        "より深い意味でそこへ入っていけるだろう。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "in eine neue Beleuchtung rücken「新しい光のもとに置く」。es wird … eingedrungen werden können は主語のない受動の未来形「入っていけるだろう」。"
+     ],
      "words": [
       {
        "w": "Beleuchtung",

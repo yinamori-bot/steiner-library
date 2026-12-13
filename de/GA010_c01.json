@@ -2876,7 +2876,7 @@
      "struct": [
       "主文 | 主 Solche Kinder | 定 wachsen | 末 heran | : heranwachsen（分離動詞）。前つづり heran が文末。zu … heranwachsen「成長して〜になる」。",
       "関係文 → Jünglingen und Jungfrauen | 接 denen | 3 denen | 主 es | 定 wohltut | : jm. wohltun「人にとって心地よい」。es の中身が wenn 文。",
-      "副文（wenn） → wohltut | 接 wenn | 主 sie#2 | 前 zu irgend etwas Verehrungsvollem | 末 aufsehen | 定 können"
+      "副文（wenn） → wohltut | 接 wenn | 主 sie | 前 zu irgend etwas Verehrungsvollem | 末 aufsehen | 定 können"
      ],
      "words": [
       {
@@ -3010,7 +3010,7 @@
       "zu不定詞句 → Scheu | 前 auf die Klinke | 末 zu drücken | : Scheu の中身「取っ手を押すことへのおそれ」。",
       "zu不定詞句（um … zu） → drücken | 接 um | 前 in das Zimmer | 末 zu treten",
       "関係文 → Zimmer | 接 das#2 | 主 das#2 | 述 ein «Heiligtum» | 定 ist",
-      "主文 | 定 hat#2 | 4 sich | 主 ein Gefühl | 末 geäußert | : sich äußern「現れる」。",
+      "主文 | 定 hat | 4 sich | 主 ein Gefühl | 末 geäußert | : sich äußern「現れる」。",
       "関係文 → Gefühl | 接 das#3 | 主 das#3 | 述 der Keim | 末 sein | 定 kann | : für deine spätere Geheimschülerschaft は Keim にかかり、文末に回されている。"
      ],
      "words": [
@@ -3747,7 +3747,7 @@
      "struct": [
       "主文 | 定 weiß | 主 man | : ebenso が文頭。中身は daß 文で、途中に wenn 文がはさまる。",
       "副文（wenn） → weiß | 接 wenn | 主 man#2 | 4 die Anfangsgründe der Geheimwissenschaft | 定 kennt",
-      "副文（daß） → weiß | 接 daß | 主 jedes in der Seele entwickelte Gefühl von wahrer Devotion | 4 eine Kraft | 定 entwickelt#2 | : in der Seele entwickelte「魂の中で育てられた」が Gefühl にかかる冠飾句。",
+      "副文（daß） → weiß | 接 daß | 主 jedes in der Seele entwickelte Gefühl von wahrer Devotion | 4 eine Kraft | 定 entwickelt | : in der Seele entwickelte「魂の中で育てられた」が Gefühl にかかる冠飾句。",
       "関係文 → Kraft | 接 die#2 | 主 die#2 | 末 weiter führen | 定 kann | : in der Erkenntnis「認識において」。früher oder später「遅かれ早かれ」。"
      ],
      "words": [
@@ -4465,7 +4465,7 @@
      ],
      "struct": [
       "主文 | 4 das eine | 定 muß | 主 jeder | 3 sich | 末 klarmachen | : sich³ et.⁴ klarmachen「〜をはっきり悟る」。das eine「ひとつのこと」の中身が daß 文。",
-      "副文（daß） → das eine | 接 daß | 主 derjenige | 4 es | 述 sehr schwer | 定 hat#2 | : es schwer haben「苦労する」。",
+      "副文（daß） → das eine | 接 daß | 主 derjenige | 4 es | 述 sehr schwer | 定 hat | : es schwer haben「苦労する」。",
       "関係文 → derjenige | 接 der | 主 der | 定 steckt | : in et.³ darinnen stecken「〜にどっぷりつかっている」。",
       "zu不定詞句 → schwer hat | 前 zur Erkenntnis der höheren Welten | 末 vorzudringen"
      ],
@@ -4565,7 +4565,7 @@
       "sein＋zu 不定詞「〜されうる」。war … zu erreichen「達せられた」。"
      ],
      "struct": [
-      "主文 | 定 war#2 | 主 geistiger Aufschwung | 述 leichter | 末 zu erreichen | : sein＋zu 不定詞「〜されうる」。In einer Zeit が文頭。",
+      "主文 | 定 war | 主 geistiger Aufschwung | 述 leichter | 末 zu erreichen | : sein＋zu 不定詞「〜されうる」。In einer Zeit が文頭。",
       "関係文 → Zeit | 接 in der | 主 die Verhältnisse des materiellen Lebens | 述 einfache | 定 waren"
      ],
      "words": [
@@ -7202,7 +7202,7 @@
      ],
      "struct": [
       "関係文（主語になる） → gibt | 接 Erst was | 4 was | 主 wir | 定 erleben | : Erst was …「…するものこそが初めて」。この文が主文の主語。",
-      "主文 | 定 gibt | 3 uns#2 | 4 den Schlüssel zu den Schönheiten der Außenwelt"
+      "主文 | 定 gibt | 3 uns | 4 den Schlüssel zu den Schönheiten der Außenwelt"
      ],
      "words": [
       {
@@ -9821,7 +9821,7 @@
      "struct": [
       "主文 | 前 zum Ziele | 定 führt | 主 sie | : nur, wenn「〜する場合にだけ」。",
       "副文（wenn） → nur | 接 wenn | 主 sie#2 | 末 angefaßt | 定 wird | : 受動「取り組まれる」。ebenso … wie「〜と同じほど」。",
-      "副文（wie） → ebenso | 接 wie | 主 sie#3 | 述 einfach#2 | 定 ist"
+      "副文（wie） → ebenso | 接 wie | 主 sie#3 | 述 einfach | 定 ist"
      ],
      "words": [
       {
@@ -11393,7 +11393,7 @@
       "関係文 → jeden | 接 der | 主 der | 定 verfährt | : so verfahren「そのようにふるまう」。",
       "関係文 → Tag | 接 wo | 主 es | 述 geistig hell | 定 wird | : wo は時を表す関係副詞。es wird hell「明るくなる」。um ihn herum「彼のまわりが」。",
       "関係文 → Tag | 接 wo#2 | 4 sich | 3 einem Auge | 主 eine ganz neue Welt | 末 erschließen | 定 wird#2 | : sich jm. erschließen「〜に開かれる」。",
-      "関係文 → Auge | 接 das | 4 das | 主 er#2 | 末 gekannt | 定 hat | : bis dahin「そのときまで」。"
+      "関係文 → Auge | 接 das | 4 das | 主 er | 末 gekannt | 定 hat | : bis dahin「そのときまで」。"
      ],
      "words": [
       {
@@ -12111,7 +12111,7 @@
       "主文 | 主 er | 定 weiß | : 中身は daß 文が二つ。",
       "副文（daß） → weiß | 接 daß | 4 ihn | 主 die Zaghaftigkeit | 前 zu einer schlechten Leistung | 末 veranlassen | 定 könnte | : jn. zu et.³ veranlassen「〜に〜させる」。",
       "副文（daß） → weiß | 接 daß#2 | 主 diese Zaghaftigkeit | 4 nichts | 末 beitragen | 定 kann | : zu et.³ beitragen「〜に役立つ」。zur Verbesserung dessen が文末に回されている。",
-      "関係文 → dessen | 接 was | 主 was | 3 ihm#2 | 定 obliegt | : jm. obliegen「〜の務めである」。"
+      "関係文 → dessen | 接 was | 主 was | 3 ihm | 定 obliegt | : jm. obliegen「〜の務めである」。"
      ],
      "words": [
       {
@@ -15163,7 +15163,7 @@
      ],
      "struct": [
       "主文 | 主 Die Geistsucher | 定 haben | 4 die Gedanken der göttlichen Wissenschaft | 末 niedergelegt | : niederlegen「書き記す」。in solchen Schriften。",
-      "主文（セミコロンの後） | 主 der Geist | 定 hat#2 | 4 sie | 3 der Welt | 末 verkündigen lassen | : 二重不定詞「告げ知らせさせた」。durch seine Boten「その使者たちによって」。"
+      "主文（セミコロンの後） | 主 der Geist | 定 hat | 4 sie | 3 der Welt | 末 verkündigen lassen | : 二重不定詞「告げ知らせさせた」。durch seine Boten「その使者たちによって」。"
      ],
      "words": [
       {
@@ -15928,7 +15928,7 @@
       "副文（daß） → finden | 接 daß | 主 diejenigen | 述 die bescheidensten Menschen | 定 sind",
       "関係文 → diejenigen | 接 die | 主 die | 定 wissen",
       "副文（daß） → finden | 接 daß#2 | 3 ihnen | 主 nichts | 述 ferner | 定 liegt | : jm. fern liegen「〜には縁遠い」。nichts … ferner als「〜ほど縁遠いものはない」。",
-      "関係文 → dasjenige | 接 was | 4 was | 主 die Menschen#2 | 述 Machtgelüste | 定 nennen | : A⁴ B⁴ nennen。"
+      "関係文 → dasjenige | 接 was | 4 was | 主 die Menschen | 述 Machtgelüste | 定 nennen | : A⁴ B⁴ nennen。"
      ],
      "words": [
       {

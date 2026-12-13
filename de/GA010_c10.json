@@ -1,0 +1,4003 @@
+{
+ "id": "GA010_c10",
+ "ga": "GA010",
+ "title_de": "Wie erlangt man Erkenntnisse der höheren Welten?",
+ "title_ja": "いかにして高次の世界の認識を得るか",
+ "date": "1904–1905",
+ "place": "",
+ "source": "Rudolf Steiner Online Archiv のテキスト（rsarchive.org/Books/GA010/German/）。明らかな読み取りの乱れは直しました。",
+ "ja_book": "f-233e99e5",
+ "part_de": "Kapitel 10: Der Hüter der Schwelle",
+ "part_ja": "第10章 境域の守護者",
+ "annotator": "Claude",
+ "paragraphs": [
+  {
+   "sentences": [
+    {
+     "de": "Wichtige Erlebnisse beim Erheben in die höheren Welten sind die Begegnungen mit dem «Hüter der Schwelle».",
+     "ja": "高次の世界へ昇るときの重要な体験は、「境域の守護者」との出会いである。",
+     "chunks": [
+      [
+       "Wichtige Erlebnisse beim Erheben in die höheren Welten",
+       "高次の世界へ昇るときの重要な体験は"
+      ],
+      [
+       "sind die Begegnungen mit dem «Hüter der Schwelle».",
+       "「境域の守護者」との出会いだ。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Erheben",
+       "lemma": "erheben",
+       "pos": "動 再帰",
+       "ja": "sich erheben 昇る（名詞化）",
+       "aid": "w_ce0f081f0d"
+      }
+     ]
+    },
+    {
+     "de": "Es gibt nicht nur einen, sondern im wesentlichen zwei, einen «kleineren» und einen «größeren» «Hüter der Schwelle».",
+     "ja": "守護者は一人ではなく、本質的には二人、「小さな」守護者と「大きな」「境域の守護者」がいる。",
+     "chunks": [
+      [
+       "Es gibt nicht nur einen, sondern im wesentlichen zwei,",
+       "一人だけでなく本質的には二人いる、"
+      ],
+      [
+       "einen «kleineren» und einen «größeren» «Hüter der Schwelle».",
+       "「小さな」と「大きな」「境域の守護者」が。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "Dem ersteren begegnet der Mensch dann, wenn sich die Verbindungsfäden zwischen Willen, Denken und Fühlen innerhalb der feineren Leiber (des Astral- und Ätherleibes) so zu lösen beginnen, wie das im vorigen Kapitel gekennzeichnet worden ist.",
+     "ja": "前者に出会うのは、前の章で特徴づけたように、より繊細な体（アストラル体とエーテル体）の中で意志、思考、感情のあいだの結びつきの糸が解けはじめるときである。",
+     "chunks": [
+      [
+       "Dem ersteren begegnet der Mensch dann,",
+       "前者に人が出会うのはそのときだ、"
+      ],
+      [
+       "wenn sich die Verbindungsfäden zwischen Willen, Denken und Fühlen",
+       "意志、思考、感情のあいだの結びつきの糸が"
+      ],
+      [
+       "innerhalb der feineren Leiber (des Astral- und Ätherleibes) so zu lösen beginnen,",
+       "より繊細な体（アストラル体とエーテル体）の中でそのように解けはじめるとき、"
+      ],
+      [
+       "wie das im vorigen Kapitel gekennzeichnet worden ist.",
+       "前の章で特徴づけたように。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Verbindungsfäden",
+       "lemma": "der Verbindungsfaden",
+       "pos": "名 男 -fäden",
+       "ja": "結びつきの糸",
+       "aid": "w_38e67df152"
+      }
+     ]
+    },
+    {
+     "de": "Dem «größeren Hüter der Schwelle» tritt der Mensch gegenüber, wenn sich die Auflösung der Verbindungen auch auf die physischen Teile des Leibes (namentlich zunächst das Gehirn) erstreckt.",
+     "ja": "「大きな境域の守護者」に向き合うのは、結びつきの解消が体の物質的な部分（とくにまず脳）にも及ぶときである。",
+     "chunks": [
+      [
+       "Dem «größeren Hüter der Schwelle» tritt der Mensch gegenüber,",
+       "「大きな境域の守護者」に人が向き合うのは、"
+      ],
+      [
+       "wenn sich die Auflösung der Verbindungen auch auf die physischen Teile des Leibes",
+       "結びつきの解消が体の物質的な部分にも"
+      ],
+      [
+       "(namentlich zunächst das Gehirn) erstreckt.",
+       "（とくにまず脳に）及ぶときだ。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Auflösung",
+       "lemma": "die Auflösung",
+       "pos": "名 女",
+       "ja": "解消",
+       "aid": "w_bd3de1cad1"
+      },
+      {
+       "w": "namentlich",
+       "lemma": "namentlich",
+       "pos": "副",
+       "ja": "とくに",
+       "aid": "w_c64a0437ab"
+      }
+     ]
+    }
+   ],
+   "n": 1,
+   "free": "高次の世界へ昇るときの重要な体験は、「境域の守護者」との出会いです。守護者は一人ではなく、本質的には二人、「小さな」守護者と「大きな」守護者がいます。前者に出会うのは、前の章で特徴づけたように、より繊細な体（アストラル体とエーテル体）の中で意志、思考、感情のあいだの結びつきの糸が解けはじめるときです。「大きな境域の守護者」に向き合うのは、結びつきの解消が体の物質的な部分（とくにまず脳）にも及ぶときです。"
+  },
+  {
+   "sentences": [
+    {
+     "de": "Der «kleinere Hüter der Schwelle» ist ein selbständiges Wesen.",
+     "ja": "「小さな境域の守護者」は自立した存在である。",
+     "chunks": [
+      [
+       "Der «kleinere Hüter der Schwelle» ist ein selbständiges Wesen.",
+       "「小さな境域の守護者」は自立した存在だ。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "Dieses ist für den Menschen nicht vorhanden, bevor die entsprechende Entwickelungsstufe von ihm erreicht ist.",
+     "ja": "それは、人がそれに応じた発達段階に達するまでは、その人にとって存在しない。",
+     "chunks": [
+      [
+       "Dieses ist für den Menschen nicht vorhanden,",
+       "それは人にとって存在しない、"
+      ],
+      [
+       "bevor die entsprechende Entwickelungsstufe von ihm erreicht ist.",
+       "その人がそれに応じた発達段階に達するまでは。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "Nur einige der wesentlichsten Eigentümlichkeiten desselben können hier verzeichnet werden.",
+     "ja": "ここでは、そのもっとも本質的な特徴のいくつかだけを記すことができる。",
+     "chunks": [
+      [
+       "Nur einige der wesentlichsten Eigentümlichkeiten desselben",
+       "そのもっとも本質的な特徴のいくつかだけが"
+      ],
+      [
+       "können hier verzeichnet werden.",
+       "ここで記されうる。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    }
+   ],
+   "n": 2,
+   "free": "「小さな境域の守護者」は自立した存在です。それは、人がそれに応じた発達段階に達するまでは、その人にとって存在しません。ここでは、そのもっとも本質的な特徴のいくつかだけを記すことができます。"
+  },
+  {
+   "sentences": [
+    {
+     "de": "Es soll zunächst versucht werden, in erzählender Form die Begegnung des Geheimschülers mit dem Hüter der Schwelle darzustellen.",
+     "ja": "まず、秘教の弟子と境域の守護者との出会いを物語の形で描いてみよう。",
+     "chunks": [
+      [
+       "Es soll zunächst versucht werden,",
+       "まず試みよう、"
+      ],
+      [
+       "in erzählender Form die Begegnung des Geheimschülers mit dem Hüter der Schwelle darzustellen.",
+       "物語の形で秘教の弟子と境域の守護者との出会いを描くことを。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "erzählender",
+       "lemma": "erzählend",
+       "pos": "形",
+       "ja": "物語の",
+       "aid": "w_2574df5555"
+      }
+     ]
+    },
+    {
+     "de": "Erst durch diese Begegnung wird der Schüler gewahr, daß Denken, Fühlen und Wollen bei ihm sich aus ihrer ihnen eingepflanzten Verbindung gelöst haben.",
+     "ja": "この出会いによって初めて、弟子は、自分のもとで思考、感情、意志が植えこまれた結びつきから解けたことに気づく。",
+     "chunks": [
+      [
+       "Erst durch diese Begegnung wird der Schüler gewahr,",
+       "この出会いによって初めて弟子は気づく、"
+      ],
+      [
+       "daß Denken, Fühlen und Wollen bei ihm sich aus ihrer ihnen eingepflanzten Verbindung gelöst haben.",
+       "自分のもとで思考、感情、意志が植えこまれた結びつきから解けたことに。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    }
+   ],
+   "n": 3,
+   "free": "まず、秘教の弟子と境域の守護者との出会いを物語の形で描いてみましょう。この出会いによって初めて、弟子は、自分のもとで思考、感情、意志が植えこまれた結びつきから解けたことに気づきます。"
+  },
+  {
+   "sentences": [
+    {
+     "de": "Ein allerdings schreckliches, gespenstisches Wesen steht vor dem Schüler.",
+     "ja": "たしかに恐ろしい、幽霊のような存在が弟子の前に立つ。",
+     "chunks": [
+      [
+       "Ein allerdings schreckliches, gespenstisches Wesen steht vor dem Schüler.",
+       "たしかに恐ろしい幽霊のような存在が弟子の前に立つ。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "schreckliches",
+       "lemma": "schrecklich",
+       "pos": "形",
+       "ja": "恐ろしい",
+       "aid": "w_db7b31bca1"
+      },
+      {
+       "w": "gespenstisches",
+       "lemma": "gespenstisch",
+       "pos": "形",
+       "ja": "幽霊のような",
+       "aid": "w_f0157a16cf"
+      }
+     ]
+    },
+    {
+     "de": "Dieser hat alle Geistesgegenwart und alles Vertrauen in die Sicherheit seines Erkenntnisweges notwendig, die er sich während seiner bisherigen Geheimschülerschaft aber hinlänglich aneignen konnte.",
+     "ja": "弟子には、とっさの判断力と、自分の認識の道の確かさへの信頼のすべてが必要である。もっともそれは、これまでの秘教の修行のあいだに十分に身につけることができたものである。",
+     "chunks": [
+      [
+       "Dieser hat alle Geistesgegenwart und alles Vertrauen in die Sicherheit seines Erkenntnisweges notwendig,",
+       "弟子にはとっさの判断力と認識の道の確かさへの信頼のすべてが必要だ、"
+      ],
+      [
+       "die er sich während seiner bisherigen Geheimschülerschaft aber hinlänglich aneignen konnte.",
+       "それはこれまでの秘教の修行のあいだに十分に身につけられたものだが。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Erkenntnisweges",
+       "lemma": "der Erkenntnisweg",
+       "pos": "名 男",
+       "ja": "認識の道",
+       "aid": "w_3d96b1fce6"
+      },
+      {
+       "w": "hinlänglich",
+       "lemma": "hinlänglich",
+       "pos": "副",
+       "ja": "十分に",
+       "aid": "w_b229eb1d49"
+      }
+     ]
+    }
+   ],
+   "n": 4,
+   "free": "たしかに恐ろしい、幽霊のような存在が弟子の前に立ちます。弟子には、とっさの判断力と、自分の認識の道の確かさへの信頼のすべてが必要です。もっともそれは、これまでの秘教の修行のあいだに十分に身につけることができたものです。"
+  },
+  {
+   "sentences": [
+    {
+     "de": "Der «Hüter» gibt seine Bedeutung etwa in folgenden Worten kund:",
+     "ja": "「守護者」は、おおよそ次のような言葉で自分の意味を告げる。",
+     "chunks": [
+      [
+       "Der «Hüter» gibt seine Bedeutung etwa in folgenden Worten kund:",
+       "「守護者」はおおよそ次の言葉で自分の意味を告げる。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "kund",
+       "lemma": "kundgeben",
+       "pos": "動 分離",
+       "ja": "告げる",
+       "aid": "w_b5c5f2cf1f"
+      }
+     ]
+    },
+    {
+     "de": "«Über dir walteten bisher Mächte, welche dir unsichtbar waren.",
+     "ja": "「これまでおまえの上には、おまえには見えない力が支配していた。",
+     "chunks": [
+      [
+       "«Über dir walteten bisher Mächte, welche dir unsichtbar waren.",
+       "「これまでおまえの上には、おまえに見えない力が支配していた。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "walteten",
+       "lemma": "walten",
+       "pos": "動 自",
+       "ja": "支配する",
+       "aid": "w_30b3616bca"
+      }
+     ]
+    },
+    {
+     "de": "Sie bewirkten, daß während deiner bisherigen Lebensläufe jede deiner guten Taten ihren Lohn und jede deiner üblen Handlungen ihre schlimmen Folgen hatten.",
+     "ja": "その力は、これまでのおまえの人生の歩みのあいだ、おまえのよい行いにはそれぞれ報いがあり、悪い行いにはそれぞれ悪い結果があるようにしてきた。",
+     "chunks": [
+      [
+       "Sie bewirkten, daß während deiner bisherigen Lebensläufe",
+       "その力は引き起こした、これまでのおまえの人生の歩みのあいだ"
+      ],
+      [
+       "jede deiner guten Taten ihren Lohn",
+       "おまえのよい行いにはそれぞれ報いがあり、"
+      ],
+      [
+       "und jede deiner üblen Handlungen ihre schlimmen Folgen hatten.",
+       "悪い行いにはそれぞれ悪い結果があることを。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Lebensläufe",
+       "lemma": "der Lebenslauf",
+       "pos": "名 男 -läufe",
+       "ja": "人生の歩み",
+       "aid": "w_2982ee65f1"
+      },
+      {
+       "w": "Lohn",
+       "lemma": "der Lohn",
+       "pos": "名 男",
+       "ja": "報い",
+       "aid": "w_021c7b3b3c"
+      },
+      {
+       "w": "üblen",
+       "lemma": "übel",
+       "pos": "形",
+       "ja": "悪い",
+       "aid": "w_e00b182a77"
+      }
+     ]
+    },
+    {
+     "de": "Durch ihren Einfluß baute sich dein Charakter aus deinen Lebenserfahrungen und aus deinen Gedanken auf.",
+     "ja": "その影響によって、おまえの性格はおまえの人生の経験と思考から築かれた。",
+     "chunks": [
+      [
+       "Durch ihren Einfluß baute sich dein Charakter",
+       "その影響によっておまえの性格は築かれた、"
+      ],
+      [
+       "aus deinen Lebenserfahrungen und aus deinen Gedanken auf.",
+       "おまえの人生の経験と思考から。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Lebenserfahrungen",
+       "lemma": "die Lebenserfahrung",
+       "pos": "名 女 -en",
+       "ja": "人生の経験",
+       "aid": "w_576489e18c"
+      }
+     ]
+    },
+    {
+     "de": "Sie verursachten dein Schicksal.",
+     "ja": "その力がおまえの運命を引き起こした。",
+     "chunks": [
+      [
+       "Sie verursachten dein Schicksal.",
+       "その力がおまえの運命を引き起こした。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "Sie bestimmten das Maß von Lust und Schmerz, das dir in einer deiner Verkörperungen zugemessen war, nach deinem Verhalten in früheren Verkörperungen.",
+     "ja": "おまえの受肉の一つに割り当てられた喜びと苦しみの量を、以前の受肉でのふるまいに従って定めた。",
+     "chunks": [
+      [
+       "Sie bestimmten das Maß von Lust und Schmerz,",
+       "その力は喜びと苦しみの量を定めた、"
+      ],
+      [
+       "das dir in einer deiner Verkörperungen zugemessen war,",
+       "おまえの受肉の一つにおまえに割り当てられた（量を）、"
+      ],
+      [
+       "nach deinem Verhalten in früheren Verkörperungen.",
+       "以前の受肉でのおまえのふるまいに従って。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Verkörperungen",
+       "lemma": "die Verkörperung",
+       "pos": "名 女 -en",
+       "ja": "受肉、体を得ること",
+       "aid": "w_a20ea5709c"
+      },
+      {
+       "w": "zugemessen",
+       "lemma": "zumessen",
+       "pos": "動 分離",
+       "ja": "割り当てる（過去分詞）",
+       "aid": "w_092a2422f3"
+      }
+     ]
+    },
+    {
+     "de": "Sie herrschten über dir in Form des allumfassenden Karmagesetzes.",
+     "ja": "それは、すべてを包むカルマの法則の形でおまえの上に支配していた。",
+     "chunks": [
+      [
+       "Sie herrschten über dir in Form des allumfassenden Karmagesetzes.",
+       "それはすべてを包むカルマの法則の形でおまえの上に支配していた。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "allumfassenden",
+       "lemma": "allumfassend",
+       "pos": "形",
+       "ja": "すべてを包む",
+       "aid": "w_eba8565cd6"
+      }
+     ]
+    },
+    {
+     "de": "Diese Mächte werden nun einen Teil ihrer Zügel von dir loslösen.",
+     "ja": "この力はいま、その手綱の一部をおまえから外すだろう。",
+     "chunks": [
+      [
+       "Diese Mächte werden nun einen Teil ihrer Zügel von dir loslösen.",
+       "この力はいまその手綱の一部をおまえから外すだろう。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "loslösen",
+       "lemma": "loslösen",
+       "pos": "動 分離",
+       "ja": "外す",
+       "aid": "w_33c4c450b0"
+      }
+     ]
+    },
+    {
+     "de": "Und etwas von der Arbeit, die sie an dir getan haben, mußt du nun selbst tun.",
+     "ja": "そして、その力がおまえに対してしてきた仕事の一部を、いまやおまえ自身がしなければならない。",
+     "chunks": [
+      [
+       "Und etwas von der Arbeit, die sie an dir getan haben,",
+       "そしてその力がおまえに対してしてきた仕事の一部を"
+      ],
+      [
+       "mußt du nun selbst tun.",
+       "いまやおまえ自身がしなければならない。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "Dich traf bisher mancher schwere Schicksalsschlag.",
+     "ja": "これまでおまえには、多くのつらい運命の打撃が降りかかった。",
+     "chunks": [
+      [
+       "Dich traf bisher mancher schwere Schicksalsschlag.",
+       "これまでおまえには多くのつらい運命の打撃が降りかかった。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Schicksalsschlag",
+       "lemma": "der Schicksalsschlag",
+       "pos": "名 男",
+       "ja": "運命の打撃",
+       "aid": "w_0ccf5881de"
+      }
+     ]
+    },
+    {
+     "de": "Du wußtest nicht warum?",
+     "ja": "なぜなのか、おまえは知らなかったのか。",
+     "chunks": [
+      [
+       "Du wußtest nicht warum?",
+       "なぜなのかおまえは知らなかったのか。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "Es war die Folge einer schädlichen Tat in einem deiner vorhergehenden Lebensläufe.",
+     "ja": "それは、おまえの前の人生の一つでの有害な行いの結果だった。",
+     "chunks": [
+      [
+       "Es war die Folge einer schädlichen Tat in einem deiner vorhergehenden Lebensläufe.",
+       "それはおまえの前の人生の一つでの有害な行いの結果だった。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "Du fandest Glück und Freude und nahmest sie hin.",
+     "ja": "おまえは幸福と喜びを見出し、それを受け取った。",
+     "chunks": [
+      [
+       "Du fandest Glück und Freude und nahmest sie hin.",
+       "おまえは幸福と喜びを見出しそれを受け取った。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "nahmest",
+       "lemma": "hinnehmen",
+       "pos": "動 分離",
+       "ja": "受け取る（過去形）",
+       "aid": "w_8c80e0823d"
+      }
+     ]
+    },
+    {
+     "de": "Auch sie waren die Wirkung früherer Taten.",
+     "ja": "それもまた以前の行いの作用だった。",
+     "chunks": [
+      [
+       "Auch sie waren die Wirkung früherer Taten.",
+       "それもまた以前の行いの作用だった。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "Du hast in deinem Charakter manche schöne Seiten, manche häßliche Flecken.",
+     "ja": "おまえの性格には、多くの美しい面と、多くの醜いしみがある。",
+     "chunks": [
+      [
+       "Du hast in deinem Charakter manche schöne Seiten, manche häßliche Flecken.",
+       "おまえの性格には多くの美しい面と多くの醜いしみがある。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Flecken",
+       "lemma": "der Flecken",
+       "pos": "名 男 -",
+       "ja": "しみ",
+       "aid": "w_17eae58925"
+      }
+     ]
+    },
+    {
+     "de": "Du hast beides selbst verursacht durch vorhergehende Erlebnisse und Gedanken.",
+     "ja": "おまえはその両方を、前の体験と思考によって自分で引き起こした。",
+     "chunks": [
+      [
+       "Du hast beides selbst verursacht durch vorhergehende Erlebnisse und Gedanken.",
+       "おまえはその両方を前の体験と思考によって自分で引き起こした。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "Du hast bisher die letzteren nicht gekannt; nur die Wirkungen waren dir offenbar.",
+     "ja": "これまでおまえは後者を知らなかった。作用だけがおまえに明らかだった。",
+     "chunks": [
+      [
+       "Du hast bisher die letzteren nicht gekannt;",
+       "これまでおまえは後者を知らなかった。"
+      ],
+      [
+       "nur die Wirkungen waren dir offenbar.",
+       "作用だけがおまえに明らかだった。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "offenbar",
+       "lemma": "offenbar",
+       "pos": "形",
+       "ja": "明らかな",
+       "aid": "w_078c578c65"
+      }
+     ]
+    },
+    {
+     "de": "Sie aber, die karmischen Mächte, sahen alle deine vormaligen Lebenstaten, deine verborgensten Gedanken und Gefühle.",
+     "ja": "けれどもカルマの力は、おまえの以前の人生の行いすべてを、おまえのもっとも隠れた思考と感情を見ていた。",
+     "chunks": [
+      [
+       "Sie aber, die karmischen Mächte, sahen alle deine vormaligen Lebenstaten,",
+       "けれどもそれ、カルマの力はおまえの以前の人生の行いすべてを見ていた、"
+      ],
+      [
+       "deine verborgensten Gedanken und Gefühle.",
+       "おまえのもっとも隠れた思考と感情を。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "karmischen",
+       "lemma": "karmisch",
+       "pos": "形",
+       "ja": "カルマの",
+       "aid": "w_c0869279c0"
+      },
+      {
+       "w": "vormaligen",
+       "lemma": "vormalig",
+       "pos": "形",
+       "ja": "以前の",
+       "aid": "w_004920ad7d"
+      },
+      {
+       "w": "Lebenstaten",
+       "lemma": "die Lebenstat",
+       "pos": "名 女 -en",
+       "ja": "人生の行い",
+       "aid": "w_b5130174c7"
+      }
+     ]
+    },
+    {
+     "de": "Und sie haben danach bestimmt, wie du jetzt bist und wie du jetzt lebst.",
+     "ja": "そしてそれに従って、おまえがいまどうあり、どう生きているかを定めたのだ。",
+     "chunks": [
+      [
+       "Und sie haben danach bestimmt,",
+       "そしてそれに従って定めた、"
+      ],
+      [
+       "wie du jetzt bist und wie du jetzt lebst.",
+       "おまえがいまどうあり、どう生きているかを。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    }
+   ],
+   "n": 5,
+   "free": "「守護者」は、おおよそ次のような言葉で自分の意味を告げます。「これまでおまえの上には、おまえには見えない力が支配していた。その力は、これまでのおまえの人生の歩みのあいだ、おまえのよい行いにはそれぞれ報いがあり、悪い行いにはそれぞれ悪い結果があるようにしてきた。その影響によって、おまえの性格はおまえの人生の経験と思考から築かれた。その力がおまえの運命を引き起こした。おまえの受肉の一つに割り当てられた喜びと苦しみの量を、以前の受肉でのふるまいに従って定めた。それは、すべてを包むカルマの法則の形でおまえの上に支配していた。この力はいま、その手綱の一部をおまえから外すだろう。そして、その力がおまえに対してしてきた仕事の一部を、いまやおまえ自身がしなければならない。これまでおまえには、多くのつらい運命の打撃が降りかかった。なぜなのか、おまえは知らなかったのか。それは、おまえの前の人生の一つでの有害な行いの結果だった。おまえは幸福と喜びを見出し、それを受け取った。それもまた以前の行いの作用だった。おまえの性格には、多くの美しい面と、多くの醜いしみがある。おまえはその両方を、前の体験と思考によって自分で引き起こした。これまでおまえは後者を知らなかった。作用だけがおまえに明らかだった。けれどもカルマの力は、おまえの以前の人生の行いすべてを、おまえのもっとも隠れた思考と感情を見ていた。そしてそれに従って、おまえがいまどうあり、どう生きているかを定めたのだ。"
+  },
+  {
+   "sentences": [
+    {
+     "de": "Nun aber sollen dir selbst offenbar werden alle die guten und alle die schlimmen Seiten deiner vergangenen Lebensläufe.",
+     "ja": "けれどもいまや、おまえの過ぎ去った人生の歩みのよい面と悪い面のすべてが、おまえ自身に明らかになる。",
+     "chunks": [
+      [
+       "Nun aber sollen dir selbst offenbar werden",
+       "けれどもいまやおまえ自身に明らかになる、"
+      ],
+      [
+       "alle die guten und alle die schlimmen Seiten deiner vergangenen Lebensläufe.",
+       "おまえの過ぎ去った人生の歩みのよい面と悪い面のすべてが。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "Sie waren bis jetzt in deine eigene Wesenheit hineinverwoben, sie waren in dir, und du konntest sie nicht sehen, wie du physisch dein eigenes Gehirn nicht sehen kannst.",
+     "ja": "それはこれまでおまえ自身の本質の中に織りこまれていた。おまえの中にあって、物質的に自分の脳を見られないように、おまえはそれを見られなかった。",
+     "chunks": [
+      [
+       "Sie waren bis jetzt in deine eigene Wesenheit hineinverwoben,",
+       "それはこれまでおまえ自身の本質の中に織りこまれていた、"
+      ],
+      [
+       "sie waren in dir, und du konntest sie nicht sehen,",
+       "おまえの中にあり、おまえはそれを見られなかった、"
+      ],
+      [
+       "wie du physisch dein eigenes Gehirn nicht sehen kannst.",
+       "物質的に自分の脳を見られないように。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "hineinverwoben",
+       "lemma": "hineinverweben",
+       "pos": "動 分離",
+       "ja": "織りこむ（過去分詞）",
+       "aid": "w_e17e85a208"
+      }
+     ]
+    },
+    {
+     "de": "Jetzt aber lösen sie sich von dir los, sie treten aus deiner Persönlichkeit heraus.",
+     "ja": "けれどもいまそれはおまえから離れ、おまえの人格から出ていく。",
+     "chunks": [
+      [
+       "Jetzt aber lösen sie sich von dir los,",
+       "けれどもいまそれはおまえから離れ、"
+      ],
+      [
+       "sie treten aus deiner Persönlichkeit heraus.",
+       "おまえの人格から出ていく。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "Sie nehmen eine selbständige Gestalt an, die du sehen kannst, wie du die Steine und Pflanzen der Außenwelt siehst.",
+     "ja": "外界の石や植物を見るように見ることのできる、自立した姿をとる。",
+     "chunks": [
+      [
+       "Sie nehmen eine selbständige Gestalt an, die du sehen kannst,",
+       "おまえが見られる自立した姿をとる、"
+      ],
+      [
+       "wie du die Steine und Pflanzen der Außenwelt siehst.",
+       "外界の石や植物を見るように。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "Und – ich bin es selbst, die Wesenheit, die sich einen Leib gebildet hat aus deinen edlen und deinen üblen Verrichtungen.",
+     "ja": "そして、それは私自身なのだ。おまえの気高い営みと悪い営みから体をつくった存在なのだ。",
+     "chunks": [
+      [
+       "Und – ich bin es selbst, die Wesenheit,",
+       "そして、それは私自身なのだ、存在なのだ、"
+      ],
+      [
+       "die sich einen Leib gebildet hat aus deinen edlen und deinen üblen Verrichtungen.",
+       "おまえの気高い営みと悪い営みから体をつくった（存在）。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "Meine gespenstige Gestalt ist aus dem Kontobuche deines eigenen Lebens gewoben.",
+     "ja": "私の幽霊のような姿は、おまえ自身の人生の帳簿から織られている。",
+     "chunks": [
+      [
+       "Meine gespenstige Gestalt ist aus dem Kontobuche deines eigenen Lebens gewoben.",
+       "私の幽霊のような姿はおまえ自身の人生の帳簿から織られている。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "gespenstige",
+       "lemma": "gespenstig",
+       "pos": "形",
+       "ja": "幽霊のような",
+       "aid": "w_c47fa7e423"
+      },
+      {
+       "w": "Kontobuche",
+       "lemma": "das Kontobuch",
+       "pos": "名 中",
+       "ja": "帳簿",
+       "aid": "w_027130a125"
+      },
+      {
+       "w": "gewoben",
+       "lemma": "weben",
+       "pos": "動 他",
+       "ja": "織る（過去分詞）",
+       "aid": "w_6464217fe8"
+      }
+     ]
+    },
+    {
+     "de": "Unsichtbar hast du mich bisher in dir selbst getragen.",
+     "ja": "これまでおまえは、見えないまま私を自分の中に担っていた。",
+     "chunks": [
+      [
+       "Unsichtbar hast du mich bisher in dir selbst getragen.",
+       "見えないままおまえはこれまで私を自分の中に担っていた。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "Aber es war wohltätig für dich, daß es so war.",
+     "ja": "けれどもそうであったことは、おまえにとって恵みだった。",
+     "chunks": [
+      [
+       "Aber es war wohltätig für dich, daß es so war.",
+       "けれどもそうであったことはおまえにとって恵みだった。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "wohltätig",
+       "lemma": "wohltätig",
+       "pos": "形",
+       "ja": "恵み深い",
+       "aid": "w_d3843c8bfc"
+      }
+     ]
+    },
+    {
+     "de": "Denn die Weisheit deines dir verborgenen Geschickes hat deshalb auch bisher an der Auslöschung der häßlichen Flecken in meiner Gestalt in dir gearbeitet.",
+     "ja": "おまえに隠されたおまえの運命の叡智が、それゆえこれまで、おまえの中で私の姿の醜いしみを消すことに取り組んできたからだ。",
+     "chunks": [
+      [
+       "Denn die Weisheit deines dir verborgenen Geschickes",
+       "なぜならおまえに隠された運命の叡智が"
+      ],
+      [
+       "hat deshalb auch bisher an der Auslöschung der häßlichen Flecken in meiner Gestalt in dir gearbeitet.",
+       "それゆえこれまでおまえの中で私の姿の醜いしみを消すことに取り組んできたから。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Geschickes",
+       "lemma": "das Geschick",
+       "pos": "名 中",
+       "ja": "運命",
+       "aid": "w_57acd95d27"
+      },
+      {
+       "w": "Auslöschung",
+       "lemma": "die Auslöschung",
+       "pos": "名 女",
+       "ja": "消すこと",
+       "aid": "w_b8032b3647"
+      }
+     ]
+    },
+    {
+     "de": "Jetzt, da ich aus dir herausgetreten bin, ist auch diese verborgene Weisheit von dir gewichen.",
+     "ja": "いま私がおまえから出てきたので、この隠れた叡智もおまえから去った。",
+     "chunks": [
+      [
+       "Jetzt, da ich aus dir herausgetreten bin,",
+       "いま私がおまえから出てきたので、"
+      ],
+      [
+       "ist auch diese verborgene Weisheit von dir gewichen.",
+       "この隠れた叡智もおまえから去った。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "gewichen",
+       "lemma": "weichen",
+       "pos": "動 自",
+       "ja": "去る、退く（過去分詞）",
+       "aid": "w_827e14bd59"
+      }
+     ]
+    },
+    {
+     "de": "Sie wird sich fernerhin nicht mehr um dich kümmern.",
+     "ja": "それはこれからはもうおまえを気にかけない。",
+     "chunks": [
+      [
+       "Sie wird sich fernerhin nicht mehr um dich kümmern.",
+       "それはこれからはもうおまえを気にかけない。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "fernerhin",
+       "lemma": "fernerhin",
+       "pos": "副",
+       "ja": "これからは",
+       "aid": "w_601af3248d"
+      },
+      {
+       "w": "kümmern",
+       "lemma": "kümmern",
+       "pos": "動 再帰",
+       "ja": "sich um jn. kümmern 〜を気にかける",
+       "aid": "w_9de392e300"
+      }
+     ]
+    },
+    {
+     "de": "Sie wird die Arbeit dann nur in deine eigenen Hände legen.",
+     "ja": "仕事をただおまえ自身の手に委ねるだろう。",
+     "chunks": [
+      [
+       "Sie wird die Arbeit dann nur in deine eigenen Hände legen.",
+       "仕事をただおまえ自身の手に委ねるだろう。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "Ich muß zu einer in sich vollkommenen, herrlichen Wesenheit werden, wenn ich nicht dem Verderben anheimfallen soll.",
+     "ja": "私は、滅びに陥らないためには、それ自体で完全な、すばらしい存在にならなければならない。",
+     "chunks": [
+      [
+       "Ich muß zu einer in sich vollkommenen, herrlichen Wesenheit werden,",
+       "私はそれ自体で完全なすばらしい存在にならなければならない、"
+      ],
+      [
+       "wenn ich nicht dem Verderben anheimfallen soll.",
+       "滅びに陥らないためには。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "herrlichen",
+       "lemma": "herrlich",
+       "pos": "形",
+       "ja": "すばらしい",
+       "aid": "w_ee231770d5"
+      },
+      {
+       "w": "Verderben",
+       "lemma": "das Verderben",
+       "pos": "名 中",
+       "ja": "滅び",
+       "aid": "w_cacf186da4"
+      }
+     ]
+    },
+    {
+     "de": "Und geschähe das letztere, so würde ich auch dich selbst mit mir hinabziehen in eine dunkle, verderbte Welt.",
+     "ja": "そしてもし滅びることになれば、私はおまえ自身をも、暗く堕落した世界へ道連れに引きずりこむだろう。",
+     "chunks": [
+      [
+       "Und geschähe das letztere,",
+       "そしてもし後者が起これば、"
+      ],
+      [
+       "so würde ich auch dich selbst mit mir hinabziehen in eine dunkle, verderbte Welt.",
+       "私はおまえ自身をも道連れに暗く堕落した世界へ引きずりこむだろう。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "hinabziehen",
+       "lemma": "hinabziehen",
+       "pos": "動 分離",
+       "ja": "引きずりこむ",
+       "aid": "w_0ba86ad71a"
+      },
+      {
+       "w": "verderbte",
+       "lemma": "verderbt",
+       "pos": "形",
+       "ja": "堕落した",
+       "aid": "w_8d03667305"
+      }
+     ]
+    },
+    {
+     "de": "– Deine eigene Weisheit muß nun, wenn das letztere verhindert werden soll, so groß sein, daß sie die Aufgabe jener von dir gewichenen verborgenen Weisheit übernehmen kann.",
+     "ja": "それを防ぐには、おまえ自身の叡智が、おまえから去ったあの隠れた叡智の課題を引き受けられるほど大きくなければならない。",
+     "chunks": [
+      [
+       "– Deine eigene Weisheit muß nun, wenn das letztere verhindert werden soll,",
+       "それを防ぐにはおまえ自身の叡智は"
+      ],
+      [
+       "so groß sein, daß sie die Aufgabe jener von dir gewichenen verborgenen Weisheit übernehmen kann.",
+       "おまえから去ったあの隠れた叡智の課題を引き受けられるほど大きくなければならない。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "– Ich werde, wenn du meine Schwelle überschritten hast, keinen Augenblick mehr als dir sichtbare Gestalt von deiner Seite weichen.",
+     "ja": "おまえが私の境域を越えたなら、私は一瞬たりとも、見える姿としておまえのそばを離れないだろう。",
+     "chunks": [
+      [
+       "– Ich werde, wenn du meine Schwelle überschritten hast,",
+       "おまえが私の境域を越えたなら、"
+      ],
+      [
+       "keinen Augenblick mehr als dir sichtbare Gestalt von deiner Seite weichen.",
+       "私は一瞬たりとも見える姿としておまえのそばを離れないだろう。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "überschritten",
+       "lemma": "überschreiten",
+       "pos": "動 非分離",
+       "ja": "越える（過去分詞）",
+       "aid": "w_91f9a813d9"
+      }
+     ]
+    },
+    {
+     "de": "Und wenn du fortan Unrichtiges tust oder denkst, so wirst du sogleich deine Schuld als eine häßliche, dämonische Verzerrung an dieser meiner Gestalt wahrnehmen.",
+     "ja": "そしてこれからおまえが正しくないことをしたり考えたりすれば、すぐにおまえは自分の負い目を、この私の姿の醜い悪魔的なゆがみとして知覚するだろう。",
+     "chunks": [
+      [
+       "Und wenn du fortan Unrichtiges tust oder denkst,",
+       "そしてこれからおまえが正しくないことをしたり考えたりすれば、"
+      ],
+      [
+       "so wirst du sogleich deine Schuld",
+       "すぐにおまえは自分の負い目を"
+      ],
+      [
+       "als eine häßliche, dämonische Verzerrung an dieser meiner Gestalt wahrnehmen.",
+       "この私の姿の醜い悪魔的なゆがみとして知覚するだろう。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Schuld",
+       "lemma": "die Schuld",
+       "pos": "名 女",
+       "ja": "負い目",
+       "aid": "w_fb7142bc24"
+      },
+      {
+       "w": "dämonische",
+       "lemma": "dämonisch",
+       "pos": "形",
+       "ja": "悪魔的な",
+       "aid": "w_3f30933724"
+      },
+      {
+       "w": "Verzerrung",
+       "lemma": "die Verzerrung",
+       "pos": "名 女",
+       "ja": "ゆがみ",
+       "aid": "w_fdf21ee601"
+      }
+     ]
+    },
+    {
+     "de": "Erst wenn du all dein vergangenes Unrichtiges gutgemacht und dich so geläutert hast, daß dir weiter Übles ganz unmöglich ist, dann wird sich mein Wesen in leuchtende Schönheit verwandelt haben.",
+     "ja": "おまえが過去の正しくないことをすべて償い、もはや悪がまったく不可能なほど自分を浄めたときに初めて、私の本質は輝く美しさへと変わっているだろう。",
+     "chunks": [
+      [
+       "Erst wenn du all dein vergangenes Unrichtiges gutgemacht",
+       "おまえが過去の正しくないことをすべて償い、"
+      ],
+      [
+       "und dich so geläutert hast, daß dir weiter Übles ganz unmöglich ist,",
+       "もはや悪がまったく不可能なほど自分を浄めたときに初めて、"
+      ],
+      [
+       "dann wird sich mein Wesen in leuchtende Schönheit verwandelt haben.",
+       "私の本質は輝く美しさへと変わっているだろう。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "gutgemacht",
+       "lemma": "gutmachen",
+       "pos": "動 分離",
+       "ja": "償う（過去分詞）",
+       "aid": "w_af4f94cd3e"
+      }
+     ]
+    },
+    {
+     "de": "Und dann werde ich mich zum Heile deiner ferneren Wirksamkeit wieder mit dir zu einem Wesen vereinigen können.",
+     "ja": "そしてそのとき、おまえのこれからの働きの幸いのために、私はふたたびおまえと一つの存在に結びつくことができるだろう。",
+     "chunks": [
+      [
+       "Und dann werde ich mich zum Heile deiner ferneren Wirksamkeit",
+       "そしてそのときおまえのこれからの働きの幸いのために"
+      ],
+      [
+       "wieder mit dir zu einem Wesen vereinigen können.",
+       "私はふたたびおまえと一つの存在に結びつけるだろう。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Heile",
+       "lemma": "das Heil",
+       "pos": "名 中",
+       "ja": "幸い",
+       "aid": "w_d077abde59"
+      },
+      {
+       "w": "ferneren",
+       "lemma": "ferner",
+       "pos": "形",
+       "ja": "これからの",
+       "aid": "w_d4fb78a25b"
+      }
+     ]
+    }
+   ],
+   "n": 6,
+   "free": "けれどもいまや、おまえの過ぎ去った人生の歩みのよい面と悪い面のすべてが、おまえ自身に明らかになる。それはこれまでおまえ自身の本質の中に織りこまれていた。おまえの中にあって、物質的に自分の脳を見られないように、おまえはそれを見られなかった。けれどもいまそれはおまえから離れ、おまえの人格から出ていく。外界の石や植物を見るように見ることのできる、自立した姿をとる。そして、それは私自身なのだ。おまえの気高い営みと悪い営みから体をつくった存在なのだ。私の幽霊のような姿は、おまえ自身の人生の帳簿から織られている。これまでおまえは、見えないまま私を自分の中に担っていた。けれどもそうであったことは、おまえにとって恵みだった。おまえに隠されたおまえの運命の叡智が、それゆえこれまで、おまえの中で私の姿の醜いしみを消すことに取り組んできたからだ。いま私がおまえから出てきたので、この隠れた叡智もおまえから去った。それはこれからはもうおまえを気にかけない。仕事をただおまえ自身の手に委ねるだろう。私は、滅びに陥らないためには、それ自体で完全な、すばらしい存在にならなければならない。そしてもし滅びることになれば、私はおまえ自身をも、暗く堕落した世界へ道連れに引きずりこむだろう。それを防ぐには、おまえ自身の叡智が、おまえから去ったあの隠れた叡智の課題を引き受けられるほど大きくなければならない。おまえが私の境域を越えたなら、私は一瞬たりとも、見える姿としておまえのそばを離れないだろう。そしてこれからおまえが正しくないことをしたり考えたりすれば、すぐにおまえは自分の負い目を、この私の姿の醜い悪魔的なゆがみとして知覚するだろう。おまえが過去の正しくないことをすべて償い、もはや悪がまったく不可能なほど自分を浄めたときに初めて、私の本質は輝く美しさへと変わっているだろう。そしてそのとき、おまえのこれからの働きの幸いのために、私はふたたびおまえと一つの存在に結びつくことができるだろう。"
+  },
+  {
+   "sentences": [
+    {
+     "de": "Meine Schwelle aber ist gezimmert aus einem jeglichen Furchtgefühl, das noch in dir ist, und aus einer jeglichen Scheu vor der Kraft, die volle Verantwortung für all dein Tun und Denken selbst zu übernehmen.",
+     "ja": "けれども私の境域は、おまえの中にまだあるあらゆる恐れの感情と、おまえのすべての行いと思考の全責任を自分で引き受ける力に対するあらゆるためらいから組み立てられている。",
+     "chunks": [
+      [
+       "Meine Schwelle aber ist gezimmert aus einem jeglichen Furchtgefühl, das noch in dir ist,",
+       "けれども私の境域はおまえの中にまだあるあらゆる恐れの感情から組み立てられている、"
+      ],
+      [
+       "und aus einer jeglichen Scheu vor der Kraft,",
+       "そして力に対するあらゆるためらいから、"
+      ],
+      [
+       "die volle Verantwortung für all dein Tun und Denken selbst zu übernehmen.",
+       "おまえのすべての行いと思考の全責任を自分で引き受ける（力に対する）。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "gezimmert",
+       "lemma": "zimmern",
+       "pos": "動 他",
+       "ja": "組み立てる（過去分詞）",
+       "aid": "w_14b6cb7d75"
+      },
+      {
+       "w": "Furchtgefühl",
+       "lemma": "das Furchtgefühl",
+       "pos": "名 中",
+       "ja": "恐れの感情",
+       "aid": "w_0dc06b857f"
+      },
+      {
+       "w": "Scheu",
+       "lemma": "die Scheu",
+       "pos": "名 女",
+       "ja": "ためらい",
+       "aid": "w_8e0523abfc"
+      }
+     ]
+    },
+    {
+     "de": "Solange du noch irgendeine Furcht vor der selbsteigenen Lenkung deines Geschickes hast, so lange ist in diese Schwelle nicht alles hineingebaut, was sie erhalten muß.",
+     "ja": "自分の運命を自分で舵取りすることに何らかの恐れがまだあるかぎり、この境域には、それが受け取るべきすべてが組みこまれてはいない。",
+     "chunks": [
+      [
+       "Solange du noch irgendeine Furcht vor der selbsteigenen Lenkung deines Geschickes hast,",
+       "自分の運命を自分で舵取りすることに何らかの恐れがまだあるかぎり、"
+      ],
+      [
+       "so lange ist in diese Schwelle nicht alles hineingebaut, was sie erhalten muß.",
+       "この境域にはそれが受け取るべきすべてが組みこまれてはいない。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "selbsteigenen",
+       "lemma": "selbsteigen",
+       "pos": "形",
+       "ja": "自分自身の",
+       "aid": "w_41fb40dbb6"
+      },
+      {
+       "w": "Lenkung",
+       "lemma": "die Lenkung",
+       "pos": "名 女",
+       "ja": "舵取り",
+       "aid": "w_eddd024fa2"
+      },
+      {
+       "w": "hineingebaut",
+       "lemma": "hineinbauen",
+       "pos": "動 分離",
+       "ja": "組みこむ（過去分詞）",
+       "aid": "w_2511a19934"
+      }
+     ]
+    },
+    {
+     "de": "Und solange ihr ein einziger Baustein noch fehlt, so lange müßtest du wie gebannt an dieser Schwelle stehenbleiben oder stolpern.",
+     "ja": "そしてその礎石が一つでも欠けているかぎり、おまえは呪縛されたようにこの境域に立ちつくすか、つまずくにちがいない。",
+     "chunks": [
+      [
+       "Und solange ihr ein einziger Baustein noch fehlt,",
+       "そしてその礎石が一つでも欠けているかぎり、"
+      ],
+      [
+       "so lange müßtest du wie gebannt an dieser Schwelle stehenbleiben oder stolpern.",
+       "おまえは呪縛されたようにこの境域に立ちつくすかつまずくにちがいない。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Baustein",
+       "lemma": "der Baustein",
+       "pos": "名 男",
+       "ja": "礎石",
+       "aid": "w_a445107471"
+      },
+      {
+       "w": "gebannt",
+       "lemma": "gebannt",
+       "pos": "形",
+       "ja": "呪縛された",
+       "aid": "w_7c65b32521"
+      },
+      {
+       "w": "stolpern",
+       "lemma": "stolpern",
+       "pos": "動 自",
+       "ja": "つまずく",
+       "aid": "w_087cf07dfd"
+      }
+     ]
+    },
+    {
+     "de": "Versuche nicht früher diese Schwelle zu überschreiten, bis du ganz frei von Furcht und bereit zu höchster Verantwortlichkeit dich fühlst.",
+     "ja": "恐れからまったく自由になり、最高の責任を負う用意ができたと感じるまでは、この境域を越えようとしてはならない。",
+     "chunks": [
+      [
+       "Versuche nicht früher diese Schwelle zu überschreiten,",
+       "それより前にこの境域を越えようとしてはならない、"
+      ],
+      [
+       "bis du ganz frei von Furcht und bereit zu höchster Verantwortlichkeit dich fühlst.",
+       "恐れからまったく自由で最高の責任を負う用意ができたと感じるまでは。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    }
+   ],
+   "n": 7,
+   "free": "けれども私の境域は、おまえの中にまだあるあらゆる恐れの感情と、おまえのすべての行いと思考の全責任を自分で引き受ける力に対するあらゆるためらいから組み立てられている。自分の運命を自分で舵取りすることに何らかの恐れがまだあるかぎり、この境域には、それが受け取るべきすべてが組みこまれてはいない。そしてその礎石が一つでも欠けているかぎり、おまえは呪縛されたようにこの境域に立ちつくすか、つまずくにちがいない。恐れからまったく自由になり、最高の責任を負う用意ができたと感じるまでは、この境域を越えようとしてはならない。"
+  },
+  {
+   "sentences": [
+    {
+     "de": "Bisher trat ich nur aus deiner eigenen Persönlichkeit heraus, wenn der Tod dich von einem irdischen Lebenslauf abberief.",
+     "ja": "これまで私は、死がおまえを地上の人生の歩みから呼び去るときにだけ、おまえ自身の人格から出てきた。",
+     "chunks": [
+      [
+       "Bisher trat ich nur aus deiner eigenen Persönlichkeit heraus,",
+       "これまで私はおまえ自身の人格から出てきた、"
+      ],
+      [
+       "wenn der Tod dich von einem irdischen Lebenslauf abberief.",
+       "死がおまえを地上の人生の歩みから呼び去るときにだけ。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "irdischen",
+       "lemma": "irdisch",
+       "pos": "形",
+       "ja": "地上の",
+       "aid": "w_ed02421061"
+      },
+      {
+       "w": "abberief",
+       "lemma": "abberufen",
+       "pos": "動 分離",
+       "ja": "呼び去る（過去形）",
+       "aid": "w_d57ac691be"
+      }
+     ]
+    },
+    {
+     "de": "Aber auch da war meine Gestalt dir verschleiert.",
+     "ja": "けれどもそのときも、私の姿はおまえにはおおい隠されていた。",
+     "chunks": [
+      [
+       "Aber auch da war meine Gestalt dir verschleiert.",
+       "けれどもそのときも私の姿はおまえにおおい隠されていた。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "verschleiert",
+       "lemma": "verschleiern",
+       "pos": "動 他",
+       "ja": "おおい隠す（過去分詞）",
+       "aid": "w_29a7a02988"
+      }
+     ]
+    },
+    {
+     "de": "Nur die Schicksalsmächte, welche über dir walteten, sahen mich und konnten, nach meinem Aussehen, in den Zwischenpausen zwischen dem Tode und einer neuen Geburt, dir Kraft und Fähigkeit ausbilden, damit du in einem neuen Erdenleben an der Verschönerung meiner Gestalt zum Heile deines Fortkommens arbeiten konntest.",
+     "ja": "おまえの上に支配していた運命の力だけが私を見て、死と新しい誕生のあいだの休止のあいだに、私の姿に応じて、おまえに力と能力を育てることができた。おまえが新しい地上の生で、自分の前進の幸いのために私の姿を美しくすることに取り組めるように。",
+     "chunks": [
+      [
+       "Nur die Schicksalsmächte, welche über dir walteten, sahen mich",
+       "おまえの上に支配していた運命の力だけが私を見て、"
+      ],
+      [
+       "und konnten, nach meinem Aussehen,",
+       "私の姿に応じて、"
+      ],
+      [
+       "in den Zwischenpausen zwischen dem Tode und einer neuen Geburt,",
+       "死と新しい誕生のあいだの休止のあいだに"
+      ],
+      [
+       "dir Kraft und Fähigkeit ausbilden,",
+       "おまえに力と能力を育てることができた、"
+      ],
+      [
+       "damit du in einem neuen Erdenleben an der Verschönerung meiner Gestalt",
+       "おまえが新しい地上の生で私の姿を美しくすることに"
+      ],
+      [
+       "zum Heile deines Fortkommens arbeiten konntest.",
+       "自分の前進の幸いのために取り組めるように。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Schicksalsmächte",
+       "lemma": "die Schicksalsmacht",
+       "pos": "名 女 -mächte",
+       "ja": "運命の力",
+       "aid": "w_02c047a3bc"
+      },
+      {
+       "w": "Zwischenpausen",
+       "lemma": "die Zwischenpause",
+       "pos": "名 女 -n",
+       "ja": "あいだの休止",
+       "aid": "w_a8bd8bd031"
+      },
+      {
+       "w": "Erdenleben",
+       "lemma": "das Erdenleben",
+       "pos": "名 中",
+       "ja": "地上の生",
+       "aid": "w_13aaa51ef2"
+      },
+      {
+       "w": "Verschönerung",
+       "lemma": "die Verschönerung",
+       "pos": "名 女",
+       "ja": "美しくすること",
+       "aid": "w_3533248acf"
+      },
+      {
+       "w": "Fortkommens",
+       "lemma": "das Fortkommen",
+       "pos": "名 中",
+       "ja": "前進",
+       "aid": "w_5a49cb0a07"
+      }
+     ]
+    },
+    {
+     "de": "Ich selbst war es auch, dessen Unvollkommenheit die Schicksalsmächte immer wieder dazu zwang, dich in eine neue Verkörperung auf die Erde zurückzuführen.",
+     "ja": "運命の力をくり返し、おまえを新しい受肉で地上へ連れ戻さざるをえなくさせたのも、私自身だった。その不完全さによって。",
+     "chunks": [
+      [
+       "Ich selbst war es auch, dessen Unvollkommenheit die Schicksalsmächte immer wieder dazu zwang,",
+       "その不完全さが運命の力をくり返しそうせざるをえなくさせたのも私自身だった、"
+      ],
+      [
+       "dich in eine neue Verkörperung auf die Erde zurückzuführen.",
+       "おまえを新しい受肉で地上へ連れ戻すことを。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Unvollkommenheit",
+       "lemma": "die Unvollkommenheit",
+       "pos": "名 女",
+       "ja": "不完全さ",
+       "aid": "w_7724d3065d"
+      },
+      {
+       "w": "zurückzuführen",
+       "lemma": "zurückführen",
+       "pos": "動 分離",
+       "ja": "連れ戻す",
+       "aid": "w_f1cdf78de5"
+      }
+     ]
+    },
+    {
+     "de": "Starbest du, so war ich da; und meinetwegen bestimmten die Lenker des Karma deine Wiedergeburt.",
+     "ja": "おまえが死ぬと、私はそこにいた。そして私のために、カルマの導き手たちはおまえの再生を定めた。",
+     "chunks": [
+      [
+       "Starbest du, so war ich da;",
+       "おまえが死ぬと私はそこにいた。"
+      ],
+      [
+       "und meinetwegen bestimmten die Lenker des Karma deine Wiedergeburt.",
+       "そして私のためにカルマの導き手たちはおまえの再生を定めた。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Starbest",
+       "lemma": "sterben",
+       "pos": "動 自",
+       "ja": "死ぬ（過去形、古い形）",
+       "aid": "w_26e63c3c20"
+      },
+      {
+       "w": "meinetwegen",
+       "lemma": "meinetwegen",
+       "pos": "副",
+       "ja": "私のために",
+       "aid": "w_ca4476242d"
+      },
+      {
+       "w": "Lenker",
+       "lemma": "der Lenker",
+       "pos": "名 男",
+       "ja": "導き手",
+       "aid": "w_4196b0a0ed"
+      },
+      {
+       "w": "Wiedergeburt",
+       "lemma": "die Wiedergeburt",
+       "pos": "名 女",
+       "ja": "再生",
+       "aid": "w_c382f6a801"
+      }
+     ]
+    },
+    {
+     "de": "Erst wenn du durch immer wieder erneuerte Leben in dieser Art mich unbewußt ganz zur Vollkommenheit umgeschaffen gehabt hättest, wärest du nicht den Todesmächten verfallen, sondern du hättest dich ganz mit mir vereint und wärest in Einheit mit mir in die Unsterblichkeit hinübergegangen.",
+     "ja": "くり返し新たにされる人生によって、このように無意識に私をすっかり完全なものにつくり変えたときに初めて、おまえは死の力に陥ることなく、私とすっかり一つになり、私と一体になって不死へと移っていっただろう。",
+     "chunks": [
+      [
+       "Erst wenn du durch immer wieder erneuerte Leben in dieser Art",
+       "くり返し新たにされる人生によってこのように"
+      ],
+      [
+       "mich unbewußt ganz zur Vollkommenheit umgeschaffen gehabt hättest,",
+       "無意識に私をすっかり完全なものにつくり変えたときに初めて、"
+      ],
+      [
+       "wärest du nicht den Todesmächten verfallen,",
+       "おまえは死の力に陥らず、"
+      ],
+      [
+       "sondern du hättest dich ganz mit mir vereint",
+       "私とすっかり一つになり、"
+      ],
+      [
+       "und wärest in Einheit mit mir in die Unsterblichkeit hinübergegangen.",
+       "私と一体になって不死へと移っていっただろう。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "umgeschaffen",
+       "lemma": "umschaffen",
+       "pos": "動 分離",
+       "ja": "つくり変える（過去分詞）",
+       "aid": "w_f519df6745"
+      },
+      {
+       "w": "Todesmächten",
+       "lemma": "die Todesmacht",
+       "pos": "名 女 -mächte",
+       "ja": "死の力",
+       "aid": "w_260afd0d9a"
+      },
+      {
+       "w": "Unsterblichkeit",
+       "lemma": "die Unsterblichkeit",
+       "pos": "名 女",
+       "ja": "不死",
+       "aid": "w_2e0a0b4aba"
+      },
+      {
+       "w": "hinübergegangen",
+       "lemma": "hinübergehen",
+       "pos": "動 分離",
+       "ja": "移っていく（過去分詞）",
+       "aid": "w_ed7bea2558"
+      }
+     ]
+    }
+   ],
+   "n": 8,
+   "free": "これまで私は、死がおまえを地上の人生の歩みから呼び去るときにだけ、おまえ自身の人格から出てきた。けれどもそのときも、私の姿はおまえにはおおい隠されていた。おまえの上に支配していた運命の力だけが私を見て、死と新しい誕生のあいだの休止のあいだに、私の姿に応じて、おまえに力と能力を育てることができた。おまえが新しい地上の生で、自分の前進の幸いのために私の姿を美しくすることに取り組めるように。運命の力をくり返し、おまえを新しい受肉で地上へ連れ戻さざるをえなくさせたのも、私自身の不完全さだった。おまえが死ぬと、私はそこにいた。そして私のために、カルマの導き手たちはおまえの再生を定めた。くり返し新たにされる人生によって、このように無意識に私をすっかり完全なものにつくり変えたときに初めて、おまえは死の力に陥ることなく、私とすっかり一つになり、私と一体になって不死へと移っていっただろう。"
+  },
+  {
+   "sentences": [
+    {
+     "de": "So stehe ich heute sichtbar vor dir, wie ich stets unsichtbar neben dir in der Sterbestunde gestanden habe.",
+     "ja": "こうして私は今日、死の時にいつも見えないままおまえのそばに立っていたように、見える姿でおまえの前に立っている。",
+     "chunks": [
+      [
+       "So stehe ich heute sichtbar vor dir,",
+       "こうして私は今日見える姿でおまえの前に立っている、"
+      ],
+      [
+       "wie ich stets unsichtbar neben dir in der Sterbestunde gestanden habe.",
+       "死の時にいつも見えないままおまえのそばに立っていたように。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Sterbestunde",
+       "lemma": "die Sterbestunde",
+       "pos": "名 女",
+       "ja": "死の時",
+       "aid": "w_bfebf01652"
+      }
+     ]
+    },
+    {
+     "de": "Wenn du meine Schwelle überschritten haben wirst, so betrittst du die Reiche, die du sonst nach dem physischen Tode betreten hast.",
+     "ja": "おまえが私の境域を越えたなら、ふだんは物質の死のあとで足を踏み入れていた国々に入る。",
+     "chunks": [
+      [
+       "Wenn du meine Schwelle überschritten haben wirst,",
+       "おまえが私の境域を越えたなら、"
+      ],
+      [
+       "so betrittst du die Reiche, die du sonst nach dem physischen Tode betreten hast.",
+       "ふだんは物質の死のあとで足を踏み入れていた国々に入る。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Reiche",
+       "lemma": "das Reich",
+       "pos": "名 中 -e",
+       "ja": "国",
+       "aid": "w_c2ec633018"
+      }
+     ]
+    },
+    {
+     "de": "Du betrittst sie mit vollem Wissen und wirst fortan, indem du äußerlich sichtbar auf Erden wandelst, zugleich im Reiche des Todes, das ist aber im Reiche des ewigen Lebens, wandeln.",
+     "ja": "おまえはそこに十分な知をもって入り、これからは、外から見えるかたちで地上を歩みながら、同時に死の国、つまり永遠の生命の国を歩むだろう。",
+     "chunks": [
+      [
+       "Du betrittst sie mit vollem Wissen",
+       "おまえはそこに十分な知をもって入り、"
+      ],
+      [
+       "und wirst fortan, indem du äußerlich sichtbar auf Erden wandelst,",
+       "これからは外から見えるかたちで地上を歩みながら、"
+      ],
+      [
+       "zugleich im Reiche des Todes, das ist aber im Reiche des ewigen Lebens, wandeln.",
+       "同時に死の国、つまり永遠の生命の国を歩むだろう。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "ewigen",
+       "lemma": "ewig",
+       "pos": "形",
+       "ja": "永遠の",
+       "aid": "w_1a12abda46"
+      }
+     ]
+    },
+    {
+     "de": "Ich bin wirklich auch der Todesengel; aber ich, ich bin zugleich der Bringer eines nie versiegenden höheren Lebens.",
+     "ja": "私は本当に死の天使でもある。けれども私は同時に、決して尽きることのない高い生命をもたらす者でもある。",
+     "chunks": [
+      [
+       "Ich bin wirklich auch der Todesengel;",
+       "私は本当に死の天使でもある。"
+      ],
+      [
+       "aber ich, ich bin zugleich der Bringer eines nie versiegenden höheren Lebens.",
+       "けれども私は同時に決して尽きない高い生命をもたらす者だ。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Todesengel",
+       "lemma": "der Todesengel",
+       "pos": "名 男",
+       "ja": "死の天使",
+       "aid": "w_316ffde0a9"
+      },
+      {
+       "w": "Bringer",
+       "lemma": "der Bringer",
+       "pos": "名 男",
+       "ja": "もたらす者",
+       "aid": "w_98d1dced60"
+      },
+      {
+       "w": "versiegenden",
+       "lemma": "versiegen",
+       "pos": "動 自",
+       "ja": "尽きる（現在分詞）",
+       "aid": "w_54c1ebaf76"
+      }
+     ]
+    },
+    {
+     "de": "Beim lebendigen Leibe wirst du durch mich sterben, um die Wiedergeburt zum unzerstörbaren Dasein zu erleben.",
+     "ja": "生きた体のまま、おまえは私によって死ぬだろう。滅びることのない存在への再生を体験するために。",
+     "chunks": [
+      [
+       "Beim lebendigen Leibe wirst du durch mich sterben,",
+       "生きた体のままおまえは私によって死ぬだろう、"
+      ],
+      [
+       "um die Wiedergeburt zum unzerstörbaren Dasein zu erleben.",
+       "滅びない存在への再生を体験するために。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "unzerstörbaren",
+       "lemma": "unzerstörbar",
+       "pos": "形",
+       "ja": "滅びることのない",
+       "aid": "w_e9b80fca84"
+      }
+     ]
+    }
+   ],
+   "n": 9,
+   "free": "こうして私は今日、死の時にいつも見えないままおまえのそばに立っていたように、見える姿でおまえの前に立っている。おまえが私の境域を越えたなら、ふだんは物質の死のあとで足を踏み入れていた国々に入る。おまえはそこに十分な知をもって入り、これからは、外から見えるかたちで地上を歩みながら、同時に死の国、つまり永遠の生命の国を歩むだろう。私は本当に死の天使でもある。けれども私は同時に、決して尽きることのない高い生命をもたらす者でもある。生きた体のまま、おまえは私によって死ぬだろう。滅びることのない存在への再生を体験するために。"
+  },
+  {
+   "sentences": [
+    {
+     "de": "Das Reich, das du nunmehr betrittst, wird dich bekannt machen mit Wesen übersinnlicher Art.",
+     "ja": "おまえがいま入る国は、おまえを超感覚的な種類の存在と知り合わせるだろう。",
+     "chunks": [
+      [
+       "Das Reich, das du nunmehr betrittst,",
+       "おまえがいま入る国は"
+      ],
+      [
+       "wird dich bekannt machen mit Wesen übersinnlicher Art.",
+       "おまえを超感覚的な種類の存在と知り合わせるだろう。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "Die Seligkeit wird dein Anteil in diesem Reiche sein.",
+     "ja": "この国では至福がおまえの分け前となるだろう。",
+     "chunks": [
+      [
+       "Die Seligkeit wird dein Anteil in diesem Reiche sein.",
+       "この国では至福がおまえの分け前となるだろう。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Anteil",
+       "lemma": "der Anteil",
+       "pos": "名 男",
+       "ja": "分け前",
+       "aid": "w_081c405d24"
+      }
+     ]
+    },
+    {
+     "de": "Aber die erste Bekanntschaft mit dieser Welt muß ich selbst sein, ich, der ich dein eigenes Geschöpf bin.",
+     "ja": "けれども、この世界との最初の知り合いは、私自身でなければならない。おまえ自身の被造物である私だ。",
+     "chunks": [
+      [
+       "Aber die erste Bekanntschaft mit dieser Welt muß ich selbst sein,",
+       "けれどもこの世界との最初の知り合いは私自身でなければならない、"
+      ],
+      [
+       "ich, der ich dein eigenes Geschöpf bin.",
+       "おまえ自身の被造物である私だ。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Bekanntschaft",
+       "lemma": "die Bekanntschaft",
+       "pos": "名 女",
+       "ja": "知り合い",
+       "aid": "w_7d66db44dc"
+      },
+      {
+       "w": "Geschöpf",
+       "lemma": "das Geschöpf",
+       "pos": "名 中",
+       "ja": "被造物",
+       "aid": "w_296b427fd0"
+      }
+     ]
+    },
+    {
+     "de": "Früher lebte ich von deinem eigenen Leben; aber jetzt bin ich durch dich zu einem eigenen Dasein erwacht und stehe vor dir als sichtbares Richtmaß deiner künftigen Taten, vielleicht auch als dein immerwährender Vorwurf.",
+     "ja": "以前は私はおまえ自身の生命によって生きていた。けれどもいまや私はおまえによって自分自身の存在へと目覚め、おまえのこれからの行いの目に見える物差しとして、もしかするとおまえへのたえまない非難として、おまえの前に立っている。",
+     "chunks": [
+      [
+       "Früher lebte ich von deinem eigenen Leben;",
+       "以前は私はおまえ自身の生命によって生きていた。"
+      ],
+      [
+       "aber jetzt bin ich durch dich zu einem eigenen Dasein erwacht",
+       "けれどもいまや私はおまえによって自分自身の存在へと目覚め、"
+      ],
+      [
+       "und stehe vor dir als sichtbares Richtmaß deiner künftigen Taten,",
+       "おまえのこれからの行いの目に見える物差しとしておまえの前に立つ、"
+      ],
+      [
+       "vielleicht auch als dein immerwährender Vorwurf.",
+       "もしかするとおまえへのたえまない非難として。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Richtmaß",
+       "lemma": "das Richtmaß",
+       "pos": "名 中",
+       "ja": "物差し",
+       "aid": "w_d0ebd0e5c6"
+      },
+      {
+       "w": "künftigen",
+       "lemma": "künftig",
+       "pos": "形",
+       "ja": "これからの",
+       "aid": "w_721da7484c"
+      },
+      {
+       "w": "Vorwurf",
+       "lemma": "der Vorwurf",
+       "pos": "名 男",
+       "ja": "非難",
+       "aid": "w_938316357d"
+      }
+     ]
+    },
+    {
+     "de": "Du konntest mich schaffen; aber du hast damit auch zugleich die Pflicht übernommen, mich umzuschaffen.»",
+     "ja": "おまえは私をつくることができた。けれどもそれによって同時に、私をつくり変える義務も引き受けたのだ。」",
+     "chunks": [
+      [
+       "Du konntest mich schaffen;",
+       "おまえは私をつくることができた。"
+      ],
+      [
+       "aber du hast damit auch zugleich die Pflicht übernommen, mich umzuschaffen.»",
+       "けれどもそれによって同時に私をつくり変える義務も引き受けたのだ。」"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    }
+   ],
+   "n": 10,
+   "free": "おまえがいま入る国は、おまえを超感覚的な種類の存在と知り合わせるだろう。この国では至福がおまえの分け前となるだろう。けれども、この世界との最初の知り合いは、私自身でなければならない。おまえ自身の被造物である私だ。以前は私はおまえ自身の生命によって生きていた。けれどもいまや私はおまえによって自分自身の存在へと目覚め、おまえのこれからの行いの目に見える物差しとして、もしかするとおまえへのたえまない非難として、おまえの前に立っている。おまえは私をつくることができた。けれどもそれによって同時に、私をつくり変える義務も引き受けたのだ。」"
+  },
+  {
+   "sentences": [
+    {
+     "de": "Was hier, in eine Erzählung gekleidet, angedeutet ist, hat man sich nicht etwa als etwas Sinnbildliches vorzustellen, sondern als ein im höchsten Grade wirkliches Erlebnis des Geheimschülers.",
+     "ja": "ここで物語の形にしてほのめかしたことは、象徴的なものとしてではなく、秘教の弟子のきわめて現実的な体験として思い描かなければならない。",
+     "chunks": [
+      [
+       "Was hier, in eine Erzählung gekleidet, angedeutet ist,",
+       "ここで物語の形にしてほのめかしたことは、"
+      ],
+      [
+       "hat man sich nicht etwa als etwas Sinnbildliches vorzustellen,",
+       "象徴的なものとして思い描くのではなく、"
+      ],
+      [
+       "sondern als ein im höchsten Grade wirkliches Erlebnis des Geheimschülers.",
+       "秘教の弟子のきわめて現実的な体験として（思い描かねばならない）。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Erzählung",
+       "lemma": "die Erzählung",
+       "pos": "名 女",
+       "ja": "物語",
+       "aid": "w_1281f0033b"
+      },
+      {
+       "w": "gekleidet",
+       "lemma": "kleiden",
+       "pos": "動 他",
+       "ja": "包む、形にする（過去分詞）",
+       "aid": "w_8894cb3ef0"
+      }
+     ]
+    },
+    {
+     "de": "Es ist aus obigem klar, daß der geschilderte «Hüter der Schwelle» eine solche (astrale) Gestalt ist, welche dem erwachenden höheren Schauen des Geheimschülers sich offenbart.",
+     "ja": "（著者の注）上のことから、描いた「境域の守護者」が、秘教の弟子の目覚めつつある高い直観に現れる（アストラルな）姿であることは明らかである。",
+     "chunks": [
+      [
+       "Es ist aus obigem klar,",
+       "上のことから明らかだ、"
+      ],
+      [
+       "daß der geschilderte «Hüter der Schwelle» eine solche (astrale) Gestalt ist,",
+       "描いた「境域の守護者」がそうした（アストラルな）姿であることは、"
+      ],
+      [
+       "welche dem erwachenden höheren Schauen des Geheimschülers sich offenbart.",
+       "秘教の弟子の目覚めつつある高い直観に現れる（姿）。"
+      ]
+     ],
+     "grammar": [
+      "原書では脚注（注番号「1」は外した）。"
+     ],
+     "words": [
+      {
+       "w": "erwachenden",
+       "lemma": "erwachend",
+       "pos": "形",
+       "ja": "目覚めつつある",
+       "aid": "w_fd21f7eeca"
+      }
+     ]
+    },
+    {
+     "de": "Und zu dieser übersinnlichen Begegnung führt die Geheimwissenschaft.",
+     "ja": "（著者の注）そして秘教学は、この超感覚的な出会いへと導く。",
+     "chunks": [
+      [
+       "Und zu dieser übersinnlichen Begegnung führt die Geheimwissenschaft.",
+       "そしてこの超感覚的な出会いへと秘教学は導く。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "Es ist eine Verrichtung niederer Magie, den «Hüter der Schwelle» auch sinnlich sichtbar zu machen.",
+     "ja": "（著者の注）「境域の守護者」を感覚的にも見えるようにするのは、低い魔術の行いである。",
+     "chunks": [
+      [
+       "Es ist eine Verrichtung niederer Magie,",
+       "それは低い魔術の行いだ、"
+      ],
+      [
+       "den «Hüter der Schwelle» auch sinnlich sichtbar zu machen.",
+       "「境域の守護者」を感覚的にも見えるようにすることは。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Magie",
+       "lemma": "die Magie",
+       "pos": "名 女",
+       "ja": "魔術",
+       "aid": "w_15c1b2b163"
+      }
+     ]
+    },
+    {
+     "de": "Dabei handelte es sich um die Herstellung einer Wolke feinen Stoffes, eines Räucherwerkes, das aus einer Reihe von Stoffen in bestimmter Mischung hergestellt wird.",
+     "ja": "（著者の注）その場合には、一連の物質を特定の配合で混ぜてつくる香、つまり繊細な物質の雲をつくることが問題であった。",
+     "chunks": [
+      [
+       "Dabei handelte es sich um die Herstellung einer Wolke feinen Stoffes,",
+       "その場合には繊細な物質の雲をつくることが問題だった、"
+      ],
+      [
+       "eines Räucherwerkes, das aus einer Reihe von Stoffen in bestimmter Mischung hergestellt wird.",
+       "一連の物質を特定の配合でつくる香を。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Herstellung",
+       "lemma": "die Herstellung",
+       "pos": "名 女",
+       "ja": "つくること",
+       "aid": "w_5d8a6f05fa"
+      },
+      {
+       "w": "Räucherwerkes",
+       "lemma": "das Räucherwerk",
+       "pos": "名 中",
+       "ja": "香",
+       "aid": "w_4ab7e7e12c"
+      },
+      {
+       "w": "Mischung",
+       "lemma": "die Mischung",
+       "pos": "名 女",
+       "ja": "配合",
+       "aid": "w_d87d095c85"
+      }
+     ]
+    },
+    {
+     "de": "Die entwickelte Kraft des Magiers ist dann imstande, gestaltend auf das Räucherwerk zu wirken und dessen Substanz mit dem noch unausgeglichenen Karma des Menschen zu beleben.",
+     "ja": "（著者の注）魔術師の発達した力は、その香に形を与えるように働きかけ、その物質を人間のまだ清算されていないカルマで生かすことができる。",
+     "chunks": [
+      [
+       "Die entwickelte Kraft des Magiers ist dann imstande,",
+       "魔術師の発達した力はできる、"
+      ],
+      [
+       "gestaltend auf das Räucherwerk zu wirken",
+       "その香に形を与えるように働きかけ、"
+      ],
+      [
+       "und dessen Substanz mit dem noch unausgeglichenen Karma des Menschen zu beleben.",
+       "その物質を人間のまだ清算されていないカルマで生かすことが。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Magiers",
+       "lemma": "der Magier",
+       "pos": "名 男",
+       "ja": "魔術師",
+       "aid": "w_850d99d125"
+      },
+      {
+       "w": "unausgeglichenen",
+       "lemma": "unausgeglichen",
+       "pos": "形",
+       "ja": "清算されていない",
+       "aid": "w_2b8f2b05e7"
+      },
+      {
+       "w": "beleben",
+       "lemma": "beleben",
+       "pos": "動 他",
+       "ja": "生かす",
+       "aid": "w_ad348b3f75"
+      }
+     ]
+    },
+    {
+     "de": "— Wer genügend vorbereitet für das höhere Schauen ist, braucht dergleichen sinnliche Anschauung nicht mehr; und wem sein noch unausgeglichenes Karma ohne genügende Vorbereitung als sinnlich lebendiges Wesen vor Augen träte, der liefe Gefahr, in schlimme Abwege zu geraten.",
+     "ja": "（著者の注）高い直観に十分に準備のできた人は、そうした感覚的な直観をもう必要としない。そして、まだ清算されていないカルマが、十分な準備なしに感覚的に生きた存在として目の前に現れる人は、ひどい脇道に陥る危険があるだろう。",
+     "chunks": [
+      [
+       "— Wer genügend vorbereitet für das höhere Schauen ist,",
+       "高い直観に十分に準備のできた人は"
+      ],
+      [
+       "braucht dergleichen sinnliche Anschauung nicht mehr;",
+       "そうした感覚的な直観をもう必要としない。"
+      ],
+      [
+       "und wem sein noch unausgeglichenes Karma ohne genügende Vorbereitung",
+       "そしてまだ清算されていないカルマが十分な準備なしに"
+      ],
+      [
+       "als sinnlich lebendiges Wesen vor Augen träte,",
+       "感覚的に生きた存在として目の前に現れる人は、"
+      ],
+      [
+       "der liefe Gefahr, in schlimme Abwege zu geraten.",
+       "ひどい脇道に陥る危険があるだろう。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "dergleichen",
+       "lemma": "dergleichen",
+       "pos": "代",
+       "ja": "そうした",
+       "aid": "w_dc02928ad4"
+      }
+     ]
+    },
+    {
+     "de": "Er sollte nicht danach streben.",
+     "ja": "（著者の注）それを求めるべきではない。",
+     "chunks": [
+      [
+       "Er sollte nicht danach streben.",
+       "それを求めるべきではない。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "In Bulwers «Zanoni» wird romanhaft eine Darstellung dieses «Hüters der Schwelle» gegeben.",
+     "ja": "（著者の注）ブルワーの『ザノーニ』には、この「境域の守護者」の描写が小説の形で与えられている。",
+     "chunks": [
+      [
+       "In Bulwers «Zanoni» wird romanhaft",
+       "ブルワーの『ザノーニ』には小説の形で"
+      ],
+      [
+       "eine Darstellung dieses «Hüters der Schwelle» gegeben.",
+       "この「境域の守護者」の描写が与えられている。"
+      ]
+     ],
+     "grammar": [
+      "ブルワー＝リットン（1803–1873）の小説『ザノーニ』（1842）。"
+     ],
+     "words": [
+      {
+       "w": "romanhaft",
+       "lemma": "romanhaft",
+       "pos": "副",
+       "ja": "小説の形で",
+       "aid": "w_e82afc3100"
+      }
+     ]
+    }
+   ],
+   "n": 11,
+   "free": "ここで物語の形にしてほのめかしたことは、象徴的なものとしてではなく、秘教の弟子のきわめて現実的な体験として思い描かなければなりません。（著者の注）上のことから、描いた「境域の守護者」が、秘教の弟子の目覚めつつある高い直観に現れる（アストラルな）姿であることは明らかです。そして秘教学は、この超感覚的な出会いへと導きます。「境域の守護者」を感覚的にも見えるようにするのは、低い魔術の行いです。その場合には、一連の物質を特定の配合で混ぜてつくる香、つまり繊細な物質の雲をつくることが問題でした。魔術師の発達した力は、その香に形を与えるように働きかけ、その物質を人間のまだ清算されていないカルマで生かすことができるのです。高い直観に十分に準備のできた人は、そうした感覚的な直観をもう必要としません。そして、まだ清算されていないカルマが、十分な準備なしに感覚的に生きた存在として目の前に現れる人は、ひどい脇道に陥る危険があるでしょう。それを求めるべきではありません。ブルワーの『ザノーニ』には、この「境域の守護者」の描写が小説の形で与えられています。"
+  },
+  {
+   "sentences": [
+    {
+     "de": "Der Hüter soll ihn warnen, ja nicht weiter zu gehen, wenn er nicht die Kraft in sich fühlt, den Forderungen zu entsprechen, die in der obigen Anrede enthalten sind.",
+     "ja": "守護者は、上の語りかけにふくまれる要求に応える力を自分のうちに感じないなら、決して先へ進まないよう弟子に警告するのである。",
+     "chunks": [
+      [
+       "Der Hüter soll ihn warnen, ja nicht weiter zu gehen,",
+       "守護者は彼に決して先へ進まないよう警告するのだ、"
+      ],
+      [
+       "wenn er nicht die Kraft in sich fühlt,",
+       "力を自分のうちに感じないなら、"
+      ],
+      [
+       "den Forderungen zu entsprechen, die in der obigen Anrede enthalten sind.",
+       "上の語りかけにふくまれる要求に応える（力を）。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "warnen",
+       "lemma": "warnen",
+       "pos": "動 他",
+       "ja": "警告する",
+       "aid": "w_1f16809892"
+      },
+      {
+       "w": "Forderungen",
+       "lemma": "die Forderung",
+       "pos": "名 女 -en",
+       "ja": "要求",
+       "aid": "w_9393947fc9"
+      },
+      {
+       "w": "Anrede",
+       "lemma": "die Anrede",
+       "pos": "名 女",
+       "ja": "語りかけ",
+       "aid": "w_705989994b"
+      }
+     ]
+    },
+    {
+     "de": "So schrecklich die Gestalt dieses Hüters auch ist, sie ist doch nur die Wirkung des eigenen vergangenen Lebens des Schülers, ist nur sein eigener Charakter, zu selbständigem Leben außer ihm erweckt.",
+     "ja": "この守護者の姿がどれほど恐ろしくても、それは弟子自身の過去の人生の作用にすぎず、弟子自身の性格が外で自立した生命へと目覚めさせられたものにすぎない。",
+     "chunks": [
+      [
+       "So schrecklich die Gestalt dieses Hüters auch ist,",
+       "この守護者の姿がどれほど恐ろしくても、"
+      ],
+      [
+       "sie ist doch nur die Wirkung des eigenen vergangenen Lebens des Schülers,",
+       "それは弟子自身の過去の人生の作用にすぎず、"
+      ],
+      [
+       "ist nur sein eigener Charakter, zu selbständigem Leben außer ihm erweckt.",
+       "外で自立した生命へと目覚めさせられた彼自身の性格にすぎない。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "Und diese Erweckung geschieht durch die Auseinanderlösung von Wille, Denken und Gefühl.",
+     "ja": "そしてこの目覚めは、意志、思考、感情の分離によって起こる。",
+     "chunks": [
+      [
+       "Und diese Erweckung geschieht durch die Auseinanderlösung von Wille, Denken und Gefühl.",
+       "そしてこの目覚めは意志、思考、感情の分離によって起こる。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Erweckung",
+       "lemma": "die Erweckung",
+       "pos": "名 女",
+       "ja": "目覚め",
+       "aid": "w_74cb87acb1"
+      },
+      {
+       "w": "Auseinanderlösung",
+       "lemma": "die Auseinanderlösung",
+       "pos": "名 女",
+       "ja": "分離",
+       "aid": "w_02cf8dd91a"
+      }
+     ]
+    },
+    {
+     "de": "– Schon das ist ein Erlebnis von tief bedeutungsvoller Art, daß man zum ersten Male fühlt, man habe einem geistigen Wesen selbst den Ursprung gegeben.",
+     "ja": "自分が霊的な存在そのものに起源を与えたのだと初めて感じること、それだけでもすでに深く意味深い種類の体験である。",
+     "chunks": [
+      [
+       "– Schon das ist ein Erlebnis von tief bedeutungsvoller Art,",
+       "それだけでもすでに深く意味深い種類の体験だ、"
+      ],
+      [
+       "daß man zum ersten Male fühlt,",
+       "初めて感じること、"
+      ],
+      [
+       "man habe einem geistigen Wesen selbst den Ursprung gegeben.",
+       "自分が霊的な存在そのものに起源を与えたと。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "– Es muß nun die Vorbereitung des Geheimschülers dahin zielen, daß er ohne eine jegliche Scheu den schrecklichen Anblick aushält und daß er im Augenblicke der Begegnung seine Kraft wirklich so gewachsen fühlt, daß er es auf sich nehmen kann, die Verschönung des «Hüters» mit vollem Wissen auf sich zu laden.",
+     "ja": "秘教の弟子の準備は、少しのためらいもなくこの恐ろしい光景に耐え、出会いの瞬間に、「守護者」を美しくすることを十分な知をもって引き受けられるほど、自分の力が本当に育っていると感じることを目指さなければならない。",
+     "chunks": [
+      [
+       "– Es muß nun die Vorbereitung des Geheimschülers dahin zielen,",
+       "秘教の弟子の準備はそこを目指さなければならない、"
+      ],
+      [
+       "daß er ohne eine jegliche Scheu den schrecklichen Anblick aushält",
+       "少しのためらいもなく恐ろしい光景に耐え、"
+      ],
+      [
+       "und daß er im Augenblicke der Begegnung seine Kraft wirklich so gewachsen fühlt,",
+       "出会いの瞬間に自分の力が本当にそれほど育っていると感じることを、"
+      ],
+      [
+       "daß er es auf sich nehmen kann,",
+       "引き受けられるほどに、"
+      ],
+      [
+       "die Verschönung des «Hüters» mit vollem Wissen auf sich zu laden.",
+       "「守護者」を美しくすることを十分な知をもって背負うことを。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "zielen",
+       "lemma": "zielen",
+       "pos": "動 自",
+       "ja": "目指す",
+       "aid": "w_98acfef680"
+      },
+      {
+       "w": "aushält",
+       "lemma": "aushalten",
+       "pos": "動 分離",
+       "ja": "耐える",
+       "aid": "w_74efa77221"
+      },
+      {
+       "w": "Verschönung",
+       "lemma": "die Verschönung",
+       "pos": "名 女",
+       "ja": "美しくすること",
+       "aid": "w_f1fe5a823e"
+      },
+      {
+       "w": "laden",
+       "lemma": "laden",
+       "pos": "動 他",
+       "ja": "auf sich laden 背負う",
+       "aid": "w_6566acabef"
+      }
+     ]
+    }
+   ],
+   "n": 12,
+   "free": "守護者は、上の語りかけにふくまれる要求に応える力を自分のうちに感じないなら、決して先へ進まないよう弟子に警告するのです。この守護者の姿がどれほど恐ろしくても、それは弟子自身の過去の人生の作用にすぎず、弟子自身の性格が外で自立した生命へと目覚めさせられたものにすぎません。そしてこの目覚めは、意志、思考、感情の分離によって起こります。自分が霊的な存在そのものに起源を与えたのだと初めて感じること、それだけでもすでに深く意味深い種類の体験です。秘教の弟子の準備は、少しのためらいもなくこの恐ろしい光景に耐え、出会いの瞬間に、「守護者」を美しくすることを十分な知をもって引き受けられるほど、自分の力が本当に育っていると感じることを目指さなければなりません。"
+  },
+  {
+   "sentences": [
+    {
+     "de": "Eine Folge der glücklich überstandenen Begegnung mit dem «Hüter der Schwelle» ist, daß der nächste physische Tod dann für den Geheimschüler ein ganz anderes Ereignis ist, als vorher die Tode waren.",
+     "ja": "「境域の守護者」との出会いを無事に乗り越えた結果の一つは、次の肉体の死が、秘教の弟子にとって、それまでの死とはまったく違う出来事になることである。",
+     "chunks": [
+      [
+       "Eine Folge der glücklich überstandenen Begegnung mit dem «Hüter der Schwelle» ist,",
+       "「境域の守護者」との無事に乗り越えた出会いの結果の一つは、"
+      ],
+      [
+       "daß der nächste physische Tod dann für den Geheimschüler ein ganz anderes Ereignis ist,",
+       "次の肉体の死が秘教の弟子にとってまったく違う出来事になることだ、"
+      ],
+      [
+       "als vorher die Tode waren.",
+       "以前の死とは。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "überstandenen",
+       "lemma": "überstehen",
+       "pos": "動 非分離",
+       "ja": "乗り越える（過去分詞）",
+       "aid": "w_9efd1d064d"
+      },
+      {
+       "w": "Ereignis",
+       "lemma": "das Ereignis",
+       "pos": "名 中 -se",
+       "ja": "出来事",
+       "aid": "w_fe113e565f"
+      }
+     ]
+    },
+    {
+     "de": "Er erlebt bewußt das Sterben, indem er den physischen Körper ablegt, wie man ein Kleid ablegt, das abgenutzt oder vielleicht auch durch einen plötzlichen Riß unbrauchbar geworden ist.",
+     "ja": "弟子は、すり切れたか、あるいは急に裂けて使えなくなった衣を脱ぐように肉体を脱いで、死ぬことを意識して体験する。",
+     "chunks": [
+      [
+       "Er erlebt bewußt das Sterben,",
+       "彼は死ぬことを意識して体験する、"
+      ],
+      [
+       "indem er den physischen Körper ablegt,",
+       "肉体を脱ぐことで、"
+      ],
+      [
+       "wie man ein Kleid ablegt,",
+       "衣を脱ぐように、"
+      ],
+      [
+       "das abgenutzt oder vielleicht auch durch einen plötzlichen Riß unbrauchbar geworden ist.",
+       "すり切れたか、急に裂けて使えなくなった（衣を）。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "ablegt",
+       "lemma": "ablegen",
+       "pos": "動 分離",
+       "ja": "脱ぐ",
+       "aid": "w_bf583186c7"
+      },
+      {
+       "w": "abgenutzt",
+       "lemma": "abnutzen",
+       "pos": "動 分離",
+       "ja": "すり減らす（過去分詞）",
+       "aid": "w_df66308e35"
+      },
+      {
+       "w": "Riß",
+       "lemma": "der Riß",
+       "pos": "名 男",
+       "ja": "裂け目（新正書法 Riss）",
+       "aid": "w_608c79fbb3"
+      },
+      {
+       "w": "unbrauchbar",
+       "lemma": "unbrauchbar",
+       "pos": "形",
+       "ja": "使えない",
+       "aid": "w_bdbcdbac35"
+      }
+     ]
+    },
+    {
+     "de": "Dieser sein physischer Tod ist dann sozusagen eine erhebliche Tatsache nur für die anderen, welche mit ihm leben und die mit ihren Wahrnehmungen noch ganz auf die Sinnenwelt beschränkt sind.",
+     "ja": "この肉体の死は、いわば、弟子とともに生き、知覚がまだすっかり感覚の世界に限られている他の人にとってだけ、大きな事実である。",
+     "chunks": [
+      [
+       "Dieser sein physischer Tod ist dann sozusagen eine erhebliche Tatsache nur für die anderen,",
+       "この彼の肉体の死はいわば他の人にとってだけ大きな事実だ、"
+      ],
+      [
+       "welche mit ihm leben",
+       "彼とともに生き、"
+      ],
+      [
+       "und die mit ihren Wahrnehmungen noch ganz auf die Sinnenwelt beschränkt sind.",
+       "知覚がまだすっかり感覚の世界に限られている（人々）。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "erhebliche",
+       "lemma": "erheblich",
+       "pos": "形",
+       "ja": "大きな、重大な",
+       "aid": "w_729f717bfc"
+      },
+      {
+       "w": "beschränkt",
+       "lemma": "beschränken",
+       "pos": "動 他",
+       "ja": "限る（過去分詞）",
+       "aid": "w_f990c64d06"
+      }
+     ]
+    },
+    {
+     "de": "Für sie «stirbt» der Geheimschüler.",
+     "ja": "彼らにとって秘教の弟子は「死ぬ」。",
+     "chunks": [
+      [
+       "Für sie «stirbt» der Geheimschüler.",
+       "彼らにとって秘教の弟子は「死ぬ」。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "Für ihn ändert sich nichts von Bedeutung in seiner ganzen Umgebung.",
+     "ja": "弟子にとっては、まわり全体で意味のあることは何も変わらない。",
+     "chunks": [
+      [
+       "Für ihn ändert sich nichts von Bedeutung in seiner ganzen Umgebung.",
+       "彼にとってはまわり全体で意味のあることは何も変わらない。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Umgebung",
+       "lemma": "die Umgebung",
+       "pos": "名 女",
+       "ja": "まわり、環境",
+       "aid": "w_0ca09f3bae"
+      }
+     ]
+    },
+    {
+     "de": "Die ganze übersinnliche Welt, in die er eingetreten ist, stand vor dem Tode schon in entsprechender Art vor ihm, und dieselbe Welt wird auch nach dem Tode vor ihm stehen.",
+     "ja": "弟子が入った超感覚の世界全体は、死の前にもすでにふさわしい形で目の前にあったし、同じ世界が死の後にも目の前にあるだろう。",
+     "chunks": [
+      [
+       "Die ganze übersinnliche Welt, in die er eingetreten ist,",
+       "彼が入った超感覚の世界全体は、"
+      ],
+      [
+       "stand vor dem Tode schon in entsprechender Art vor ihm,",
+       "死の前にすでにふさわしい形で目の前にあった、"
+      ],
+      [
+       "und dieselbe Welt wird auch nach dem Tode vor ihm stehen.",
+       "そして同じ世界が死の後にも目の前にあるだろう。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "Nun hängt der «Hüter der Schwelle» aber noch mit anderem zusammen.",
+     "ja": "けれども「境域の守護者」は、さらに別のこととも結びついている。",
+     "chunks": [
+      [
+       "Nun hängt der «Hüter der Schwelle» aber noch mit anderem zusammen.",
+       "けれども「境域の守護者」はさらに別のこととも結びついている。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "hängt",
+       "lemma": "zusammenhängen",
+       "pos": "動 分離",
+       "ja": "結びついている",
+       "aid": "w_ad3591d8f8"
+      }
+     ]
+    },
+    {
+     "de": "Der Mensch gehört einer Familie, einem Volke, einer Rasse an; sein Wirken in dieser Welt hängt von seiner Zugehörigkeit zu einer solchen Gesamtheit ab.",
+     "ja": "人は家族、民族、人種に属しており、この世界での働きは、そうした全体への所属に左右される。",
+     "chunks": [
+      [
+       "Der Mensch gehört einer Familie, einem Volke, einer Rasse an;",
+       "人は家族、民族、人種に属している。"
+      ],
+      [
+       "sein Wirken in dieser Welt hängt von seiner Zugehörigkeit zu einer solchen Gesamtheit ab.",
+       "この世界での彼の働きはそうした全体への所属に左右される。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "gehört",
+       "lemma": "angehören",
+       "pos": "動 分離",
+       "ja": "属する（3格）",
+       "aid": "w_b86346a9c8"
+      },
+      {
+       "w": "Zugehörigkeit",
+       "lemma": "die Zugehörigkeit",
+       "pos": "名 女",
+       "ja": "所属",
+       "aid": "w_54f1a4d944"
+      },
+      {
+       "w": "Gesamtheit",
+       "lemma": "die Gesamtheit",
+       "pos": "名 女",
+       "ja": "全体",
+       "aid": "w_81a22c7d33"
+      },
+      {
+       "w": "hängt",
+       "lemma": "abhängen",
+       "pos": "動 分離",
+       "ja": "～に左右される（von）",
+       "aid": "w_1d98f877dc"
+      }
+     ]
+    },
+    {
+     "de": "Auch sein besonderer Charakter steht damit im Zusammenhange.",
+     "ja": "人の特別な性格も、それと結びついている。",
+     "chunks": [
+      [
+       "Auch sein besonderer Charakter steht damit im Zusammenhange.",
+       "彼の特別な性格もそれと結びついている。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "Und das bewußte Wirken der einzelnen Menschen ist keineswegs alles, womit man bei einer Familie, einem Stamme, Volke, einer Rasse zu rechnen hat.",
+     "ja": "そして、家族、部族、民族、人種について考えに入れなければならないのは、個々の人の意識的な働きだけでは決してない。",
+     "chunks": [
+      [
+       "Und das bewußte Wirken der einzelnen Menschen ist keineswegs alles,",
+       "そして個々の人の意識的な働きは決してすべてではない、"
+      ],
+      [
+       "womit man bei einer Familie, einem Stamme, Volke, einer Rasse zu rechnen hat.",
+       "家族、部族、民族、人種について考えに入れなければならないものの。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Stamme",
+       "lemma": "der Stamm",
+       "pos": "名 男",
+       "ja": "部族",
+       "aid": "w_407738cfc0"
+      },
+      {
+       "w": "rechnen",
+       "lemma": "rechnen",
+       "pos": "動 自",
+       "ja": "mit … rechnen 考えに入れる",
+       "aid": "w_bb176c9728"
+      }
+     ]
+    },
+    {
+     "de": "Es gibt ein Familien-, Volks- (und so weiter) Schicksal, wie es einen Familien-, Rassen- (und so weiter) Charakter gibt.",
+     "ja": "家族の（など）性格があるように、家族の、民族の（など）運命がある。",
+     "chunks": [
+      [
+       "Es gibt ein Familien-, Volks- (und so weiter) Schicksal,",
+       "家族の、民族の（など）運命がある、"
+      ],
+      [
+       "wie es einen Familien-, Rassen- (und so weiter) Charakter gibt.",
+       "家族の、人種の（など）性格があるように。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "Für den Menschen, der auf seine Sinne beschränkt ist, bleiben diese Dinge allgemeine Begriffe, und der materialistische Denker in seinem Vorurteil wird verächtlich auf den Geheimwissenschafter herabsehen, wenn er hört, daß für diesen letzteren der Familien- oder der Volkscharakter, das Stammes- oder Rassenschicksal ebenso wirklichen Wesen zukommen, wie der Charakter und das Schicksal des einzelnen Menschen einer wirklichen Persönlichkeit zukommen.",
+     "ja": "感覚に限られている人にとっては、こうしたことは一般的な概念にとどまる。そして唯物論的な思想家は、秘教学者にとっては家族や民族の性格、部族や人種の運命が、個々の人の性格と運命が現実の人格に属するのと同じように現実の存在に属すると聞くと、偏見から秘教学者を見下すだろう。",
+     "chunks": [
+      [
+       "Für den Menschen, der auf seine Sinne beschränkt ist,",
+       "感覚に限られている人にとっては、"
+      ],
+      [
+       "bleiben diese Dinge allgemeine Begriffe,",
+       "こうしたことは一般的な概念にとどまる、"
+      ],
+      [
+       "und der materialistische Denker in seinem Vorurteil",
+       "そして唯物論的な思想家は偏見から"
+      ],
+      [
+       "wird verächtlich auf den Geheimwissenschafter herabsehen,",
+       "秘教学者を軽蔑して見下すだろう、"
+      ],
+      [
+       "wenn er hört, daß für diesen letzteren",
+       "聞くと、後者（秘教学者）にとっては"
+      ],
+      [
+       "der Familien- oder der Volkscharakter, das Stammes- oder Rassenschicksal",
+       "家族や民族の性格、部族や人種の運命が"
+      ],
+      [
+       "ebenso wirklichen Wesen zukommen,",
+       "同じように現実の存在に属すると、"
+      ],
+      [
+       "wie der Charakter und das Schicksal des einzelnen Menschen",
+       "個々の人の性格と運命が"
+      ],
+      [
+       "einer wirklichen Persönlichkeit zukommen.",
+       "現実の人格に属するのと。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "materialistische",
+       "lemma": "materialistisch",
+       "pos": "形",
+       "ja": "唯物論的な",
+       "aid": "w_8d927b5efc"
+      },
+      {
+       "w": "Vorurteil",
+       "lemma": "das Vorurteil",
+       "pos": "名 中 -e",
+       "ja": "偏見",
+       "aid": "w_2a21fccb3d"
+      },
+      {
+       "w": "verächtlich",
+       "lemma": "verächtlich",
+       "pos": "副",
+       "ja": "軽蔑して",
+       "aid": "w_5d2e62d9b4"
+      },
+      {
+       "w": "herabsehen",
+       "lemma": "herabsehen",
+       "pos": "動 分離",
+       "ja": "見下す（auf）",
+       "aid": "w_9b97917da9"
+      },
+      {
+       "w": "zukommen",
+       "lemma": "zukommen",
+       "pos": "動 分離",
+       "ja": "～に属する（3格）",
+       "aid": "w_8dfcca93d3"
+      }
+     ]
+    },
+    {
+     "de": "Der Geheimwissenschafter lernt eben höhere Welten kennen, von denen die einzelnen Persönlichkeiten ebenso Glieder sind, wie Arme, Beine und Kopf Glieder des Menschen sind.",
+     "ja": "秘教学者はまさに、高い世界を知るのであり、個々の人格はその世界の部分なのである。腕や脚や頭が人の部分であるのと同じように。",
+     "chunks": [
+      [
+       "Der Geheimwissenschafter lernt eben höhere Welten kennen,",
+       "秘教学者はまさに高い世界を知る、"
+      ],
+      [
+       "von denen die einzelnen Persönlichkeiten ebenso Glieder sind,",
+       "個々の人格がその部分であるような（世界を）、"
+      ],
+      [
+       "wie Arme, Beine und Kopf Glieder des Menschen sind.",
+       "腕や脚や頭が人の部分であるのと同じように。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Glieder",
+       "lemma": "das Glied",
+       "pos": "名 中 -er",
+       "ja": "部分、肢体",
+       "aid": "w_2cb5b15444"
+      }
+     ]
+    },
+    {
+     "de": "Und in dem Leben einer Familie, eines Volkes, einer Rasse wirken außer den einzelnen Menschen auch die ganz wirklichen Familienseelen, Volksseelen, Rassengeister.",
+     "ja": "そして家族、民族、人種の生活の中では、個々の人のほかに、まったく現実の家族の魂、民族の魂、人種の霊も働いている。",
+     "chunks": [
+      [
+       "Und in dem Leben einer Familie, eines Volkes, einer Rasse",
+       "そして家族、民族、人種の生活の中では"
+      ],
+      [
+       "wirken außer den einzelnen Menschen",
+       "個々の人のほかに働いている、"
+      ],
+      [
+       "auch die ganz wirklichen Familienseelen, Volksseelen, Rassengeister.",
+       "まったく現実の家族の魂、民族の魂、人種の霊も。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Volksseelen",
+       "lemma": "die Volksseele",
+       "pos": "名 女 -n",
+       "ja": "民族の魂",
+       "aid": "w_f3c311abda"
+      },
+      {
+       "w": "Rassengeister",
+       "lemma": "der Rassengeist",
+       "pos": "名 男 -er",
+       "ja": "人種の霊",
+       "aid": "w_0965760dce"
+      }
+     ]
+    },
+    {
+     "de": "Ja, in einem gewissen Sinne sind die einzelnen Menschen nur die ausführenden Organe dieser Familienseelen, Rassengeister und so weiter.",
+     "ja": "それどころか、ある意味では、個々の人はこうした家族の魂、人種の霊などの実行する器官にすぎない。",
+     "chunks": [
+      [
+       "Ja, in einem gewissen Sinne sind die einzelnen Menschen",
+       "それどころかある意味では個々の人は"
+      ],
+      [
+       "nur die ausführenden Organe dieser Familienseelen, Rassengeister und so weiter.",
+       "こうした家族の魂、人種の霊などの実行する器官にすぎない。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "ausführenden",
+       "lemma": "ausführend",
+       "pos": "形",
+       "ja": "実行する",
+       "aid": "w_ed1182492d"
+      }
+     ]
+    },
+    {
+     "de": "In voller Wahrheit kann man davon sprechen, daß sich zum Beispiel eine Volksseele des einzelnen zu ihrem Volke gehörigen Menschen bedient, um gewisse Arbeiten auszuführen.",
+     "ja": "たとえば民族の魂が、ある仕事を行うために、その民族に属する個々の人を使うと言っても、まったくの真実である。",
+     "chunks": [
+      [
+       "In voller Wahrheit kann man davon sprechen,",
+       "まったくの真実としてそう言える、"
+      ],
+      [
+       "daß sich zum Beispiel eine Volksseele des einzelnen zu ihrem Volke gehörigen Menschen bedient,",
+       "たとえば民族の魂がその民族に属する個々の人を使うと、"
+      ],
+      [
+       "um gewisse Arbeiten auszuführen.",
+       "ある仕事を行うために。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "bedient",
+       "lemma": "bedienen (sich)",
+       "pos": "動 再帰",
+       "ja": "～を使う（2格）",
+       "aid": "w_e19fac6f68"
+      },
+      {
+       "w": "gehörigen",
+       "lemma": "gehörig",
+       "pos": "形",
+       "ja": "属する",
+       "aid": "w_650ed6b18b"
+      }
+     ]
+    },
+    {
+     "de": "Die Volksseele steigt nicht bis zur sinnlichen Wirklichkeit herab.",
+     "ja": "民族の魂は感覚の現実にまで降りてはこない。",
+     "chunks": [
+      [
+       "Die Volksseele steigt nicht bis zur sinnlichen Wirklichkeit herab.",
+       "民族の魂は感覚の現実にまで降りてはこない。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "steigt",
+       "lemma": "herabsteigen",
+       "pos": "動 分離",
+       "ja": "降りる",
+       "aid": "w_f914d95529"
+      }
+     ]
+    },
+    {
+     "de": "Sie wandelt in höheren Welten.",
+     "ja": "それは高い世界を歩んでいる。",
+     "chunks": [
+      [
+       "Sie wandelt in höheren Welten.",
+       "それは高い世界を歩んでいる。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "wandelt",
+       "lemma": "wandeln",
+       "pos": "動 自",
+       "ja": "歩む",
+       "aid": "w_7135889107"
+      }
+     ]
+    },
+    {
+     "de": "Und um in der physisch-sinnlichen Welt zu wirken, bedient sie sich der physischen Organe des einzelnen Menschen.",
+     "ja": "そして肉体と感覚の世界で働くために、個々の人の肉体の器官を使う。",
+     "chunks": [
+      [
+       "Und um in der physisch-sinnlichen Welt zu wirken,",
+       "そして肉体と感覚の世界で働くために、"
+      ],
+      [
+       "bedient sie sich der physischen Organe des einzelnen Menschen.",
+       "それは個々の人の肉体の器官を使う。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "Es ist in einem höheren Sinne gerade so, wie wenn sich ein Bautechniker zur Ausführung der Einzelheiten des Baues der Arbeiter bedient.",
+     "ja": "それは高い意味で、ちょうど建築技師が建物の細部をつくるのに職人を使うのと同じである。",
+     "chunks": [
+      [
+       "Es ist in einem höheren Sinne gerade so,",
+       "それは高い意味でちょうど同じだ、"
+      ],
+      [
+       "wie wenn sich ein Bautechniker zur Ausführung der Einzelheiten des Baues der Arbeiter bedient.",
+       "建築技師が建物の細部をつくるのに職人を使うのと。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Bautechniker",
+       "lemma": "der Bautechniker",
+       "pos": "名 男",
+       "ja": "建築技師",
+       "aid": "w_a77aa12584"
+      },
+      {
+       "w": "Einzelheiten",
+       "lemma": "die Einzelheit",
+       "pos": "名 女 -en",
+       "ja": "細部",
+       "aid": "w_147ae30c6e"
+      }
+     ]
+    },
+    {
+     "de": "– Jeder Mensch erhält im wahrsten Sinne des Wortes seine Arbeit von der Familien-, Volks- oder Rassenseele zugeteilt.",
+     "ja": "どの人も、言葉のもっとも本当の意味で、自分の仕事を家族の魂、民族の魂、人種の魂から割り当てられている。",
+     "chunks": [
+      [
+       "– Jeder Mensch erhält im wahrsten Sinne des Wortes",
+       "どの人も言葉のもっとも本当の意味で"
+      ],
+      [
+       "seine Arbeit von der Familien-, Volks- oder Rassenseele zugeteilt.",
+       "自分の仕事を家族、民族、人種の魂から割り当てられる。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "zugeteilt",
+       "lemma": "zuteilen",
+       "pos": "動 分離",
+       "ja": "割り当てる（過去分詞）",
+       "aid": "w_56810157e9"
+      }
+     ]
+    },
+    {
+     "de": "Nun wird der Sinnesmensch jedoch keineswegs in den höheren Plan seiner Arbeit eingeweiht.",
+     "ja": "けれども感覚の人は、自分の仕事の高い計画を決して知らされていない。",
+     "chunks": [
+      [
+       "Nun wird der Sinnesmensch jedoch keineswegs in den höheren Plan seiner Arbeit eingeweiht.",
+       "けれども感覚の人は自分の仕事の高い計画を決して知らされていない。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "eingeweiht",
+       "lemma": "einweihen",
+       "pos": "動 分離",
+       "ja": "秘密を明かす、知らせる（過去分詞）",
+       "aid": "w_0ee1523251"
+      }
+     ]
+    },
+    {
+     "de": "Er arbeitet unbewußt an den Zielen der Volks-, Rassenseelen und so weiter mit.",
+     "ja": "彼は民族の魂、人種の魂などの目標に、無意識に協力している。",
+     "chunks": [
+      [
+       "Er arbeitet unbewußt an den Zielen der Volks-, Rassenseelen und so weiter mit.",
+       "彼は民族、人種の魂などの目標に無意識に協力している。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "arbeitet",
+       "lemma": "mitarbeiten",
+       "pos": "動 分離",
+       "ja": "協力する（an）",
+       "aid": "w_36cf7061b1"
+      }
+     ]
+    },
+    {
+     "de": "Von dem Zeitpunkte an, wo der Geheimschüler dem Hüter der Schwelle begegnet, hat er nicht bloß seine eigenen Aufgaben als Persönlichkeit zu kennen, sondern er muß wissentlich mitarbeiten an denen seines Volkes, seiner Rasse.",
+     "ja": "秘教の弟子は、境域の守護者に出会った時点から、人格としての自分自身の課題を知るだけでなく、自分の民族、自分の人種の課題に、知ったうえで協力しなければならない。",
+     "chunks": [
+      [
+       "Von dem Zeitpunkte an, wo der Geheimschüler dem Hüter der Schwelle begegnet,",
+       "秘教の弟子が境域の守護者に出会った時点から、"
+      ],
+      [
+       "hat er nicht bloß seine eigenen Aufgaben als Persönlichkeit zu kennen,",
+       "彼は人格としての自分の課題を知るだけでなく、"
+      ],
+      [
+       "sondern er muß wissentlich mitarbeiten an denen seines Volkes, seiner Rasse.",
+       "自分の民族、人種の（課題）に知ったうえで協力しなければならない。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "wissentlich",
+       "lemma": "wissentlich",
+       "pos": "副",
+       "ja": "知ったうえで",
+       "aid": "w_5d9f3c2bdb"
+      }
+     ]
+    },
+    {
+     "de": "Jede Erweiterung seines Gesichtskreises legt ihm unbedingt auch erweiterte Pflichten auf.",
+     "ja": "視野が広がるたびに、必ず広がった義務も課される。",
+     "chunks": [
+      [
+       "Jede Erweiterung seines Gesichtskreises legt ihm unbedingt auch erweiterte Pflichten auf.",
+       "視野のどの広がりも彼に必ず広がった義務も課す。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Erweiterung",
+       "lemma": "die Erweiterung",
+       "pos": "名 女",
+       "ja": "広がり",
+       "aid": "w_975c2e53b2"
+      },
+      {
+       "w": "Gesichtskreises",
+       "lemma": "der Gesichtskreis",
+       "pos": "名 男",
+       "ja": "視野",
+       "aid": "w_0f71e4b8c9"
+      },
+      {
+       "w": "legt",
+       "lemma": "auflegen",
+       "pos": "動 分離",
+       "ja": "課す（legt … auf）",
+       "aid": "w_79c1671376"
+      }
+     ]
+    },
+    {
+     "de": "Der wirkliche Vorgang dabei ist der, daß der Geheimschüler seinem feineren Seelenkörper einen neuen hinzufügt.",
+     "ja": "そのとき実際に起こっていることは、秘教の弟子が自分の繊細な魂の体に新しい体をつけ加えるということである。",
+     "chunks": [
+      [
+       "Der wirkliche Vorgang dabei ist der,",
+       "そのとき実際に起こっていることはこうだ、"
+      ],
+      [
+       "daß der Geheimschüler seinem feineren Seelenkörper einen neuen hinzufügt.",
+       "秘教の弟子が繊細な魂の体に新しい（体）をつけ加える。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "hinzufügt",
+       "lemma": "hinzufügen",
+       "pos": "動 分離",
+       "ja": "つけ加える",
+       "aid": "w_7f633295a9"
+      }
+     ]
+    },
+    {
+     "de": "Er zieht ein Kleid mehr an.",
+     "ja": "彼は衣をもう一枚着るのである。",
+     "chunks": [
+      [
+       "Er zieht ein Kleid mehr an.",
+       "彼は衣をもう一枚着る。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "zieht",
+       "lemma": "anziehen",
+       "pos": "動 分離",
+       "ja": "着る",
+       "aid": "w_6f7e3417d5"
+      }
+     ]
+    },
+    {
+     "de": "Bisher schritt er durch die Welt mit den Hüllen, welche seine Persönlichkeit einkleiden.",
+     "ja": "これまで彼は、自分の人格を包む覆いをまとって世界を歩んできた。",
+     "chunks": [
+      [
+       "Bisher schritt er durch die Welt mit den Hüllen,",
+       "これまで彼は覆いとともに世界を歩んできた、"
+      ],
+      [
+       "welche seine Persönlichkeit einkleiden.",
+       "自分の人格を包む（覆い）。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "schritt",
+       "lemma": "schreiten",
+       "pos": "動 自",
+       "ja": "歩む（過去）",
+       "aid": "w_6390fa1b5c"
+      },
+      {
+       "w": "einkleiden",
+       "lemma": "einkleiden",
+       "pos": "動 分離",
+       "ja": "包む、着せる",
+       "aid": "w_152835768b"
+      }
+     ]
+    },
+    {
+     "de": "Und was er für seine Gemeinsamkeit, für sein Volk, seine Rasse und so weiter zu tun hatte, dafür sorgten die höheren Geister, die sich seiner Persönlichkeit bedienten.",
+     "ja": "そして、共同体のため、民族や人種などのためにしなければならなかったことは、彼の人格を使う高い霊たちが引き受けていた。",
+     "chunks": [
+      [
+       "Und was er für seine Gemeinsamkeit, für sein Volk, seine Rasse und so weiter zu tun hatte,",
+       "そして共同体、民族、人種などのためにしなければならなかったことは、"
+      ],
+      [
+       "dafür sorgten die höheren Geister, die sich seiner Persönlichkeit bedienten.",
+       "彼の人格を使う高い霊たちが引き受けていた。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Gemeinsamkeit",
+       "lemma": "die Gemeinsamkeit",
+       "pos": "名 女",
+       "ja": "共同体、共同性",
+       "aid": "w_a7cb66bb3d"
+      }
+     ]
+    },
+    {
+     "de": "– Eine weitere Enthüllung, die ihm nun der «Hüter der Schwelle» macht, ist die, daß fernerhin diese Geister ihre Hand von ihm abziehen werden.",
+     "ja": "「境域の守護者」がいま弟子に明かすもう一つのことは、これから先、こうした霊たちが彼から手を引くということである。",
+     "chunks": [
+      [
+       "– Eine weitere Enthüllung, die ihm nun der «Hüter der Schwelle» macht,",
+       "「境域の守護者」がいま彼に行うもう一つの開示は、"
+      ],
+      [
+       "ist die, daß fernerhin diese Geister ihre Hand von ihm abziehen werden.",
+       "これから先こうした霊たちが彼から手を引くということだ。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Enthüllung",
+       "lemma": "die Enthüllung",
+       "pos": "名 女",
+       "ja": "明かすこと、開示",
+       "aid": "w_ff11e30161"
+      },
+      {
+       "w": "fernerhin",
+       "lemma": "fernerhin",
+       "pos": "副",
+       "ja": "これから先",
+       "aid": "w_601af3248d"
+      },
+      {
+       "w": "abziehen",
+       "lemma": "abziehen",
+       "pos": "動 分離",
+       "ja": "引っこめる",
+       "aid": "w_45e770ead0"
+      }
+     ]
+    },
+    {
+     "de": "Er muß aus der Gemeinsamkeit ganz heraustreten.",
+     "ja": "彼は共同体からすっかり出なければならない。",
+     "chunks": [
+      [
+       "Er muß aus der Gemeinsamkeit ganz heraustreten.",
+       "彼は共同体からすっかり出なければならない。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "heraustreten",
+       "lemma": "heraustreten",
+       "pos": "動 分離",
+       "ja": "出る",
+       "aid": "w_55aff86a6b"
+      }
+     ]
+    },
+    {
+     "de": "Und er würde sich als Einzelner vollständig in sich verhärten, er würde dem Verderben entgegengehen, wenn er nun nicht selbst sich die Kräfte erwürbe, welche den Volks- und Rassengeistern eigen sind.",
+     "ja": "そして、民族や人種の霊がもつ力をいま自分で身につけないなら、彼は個人として自分のうちですっかり固まり、滅びに向かうだろう。",
+     "chunks": [
+      [
+       "Und er würde sich als Einzelner vollständig in sich verhärten,",
+       "そして彼は個人として自分のうちですっかり固まるだろう、"
+      ],
+      [
+       "er würde dem Verderben entgegengehen,",
+       "滅びに向かうだろう、"
+      ],
+      [
+       "wenn er nun nicht selbst sich die Kräfte erwürbe,",
+       "いま自分で力を身につけないなら、"
+      ],
+      [
+       "welche den Volks- und Rassengeistern eigen sind.",
+       "民族や人種の霊に固有の（力を）。"
+      ]
+     ],
+     "grammar": [
+      "原文の OCR「Rassengeistem」を Rassengeistern に直した。"
+     ],
+     "words": [
+      {
+       "w": "verhärten",
+       "lemma": "verhärten (sich)",
+       "pos": "動 再帰",
+       "ja": "固まる",
+       "aid": "w_67c12d5f25"
+      },
+      {
+       "w": "Verderben",
+       "lemma": "das Verderben",
+       "pos": "名 中",
+       "ja": "滅び",
+       "aid": "w_cacf186da4"
+      },
+      {
+       "w": "entgegengehen",
+       "lemma": "entgegengehen",
+       "pos": "動 分離",
+       "ja": "～に向かう（3格）",
+       "aid": "w_3e8a78ff5a"
+      },
+      {
+       "w": "erwürbe",
+       "lemma": "erwerben",
+       "pos": "動 他",
+       "ja": "身につける（接続法2式）",
+       "aid": "w_7deb19808d"
+      }
+     ]
+    },
+    {
+     "de": "– Zwar werden viele Menschen sagen: «Oh, ich habe mich ganz frei gemacht von allen Stammes- und Rassenzusammenhängen; ich will nur \"Mensch\" und \"nichts als Mensch\" sein.»",
+     "ja": "たしかに多くの人は言うだろう。「ああ、わたしは部族や人種のあらゆる結びつきからすっかり自由になった。ただ『人間』で、『人間以外の何ものでもない』ものでありたいだけだ」と。",
+     "chunks": [
+      [
+       "– Zwar werden viele Menschen sagen:",
+       "たしかに多くの人は言うだろう、"
+      ],
+      [
+       "«Oh, ich habe mich ganz frei gemacht von allen Stammes- und Rassenzusammenhängen;",
+       "「ああ、わたしは部族や人種のあらゆる結びつきからすっかり自由になった。"
+      ],
+      [
+       "ich will nur \"Mensch\" und \"nichts als Mensch\" sein.»",
+       "ただ『人間』で『人間以外の何ものでもない』ものでありたい」と。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Rassenzusammenhängen",
+       "lemma": "der Rassenzusammenhang",
+       "pos": "名 男 -e",
+       "ja": "人種の結びつき",
+       "aid": "w_588e5fb8dd"
+      }
+     ]
+    },
+    {
+     "de": "Ihnen muß man aber sagen: Wer hat dich zu dieser Freiheit gebracht?",
+     "ja": "けれども彼らにはこう言わなければならない。だれがあなたをこの自由へ導いたのか。",
+     "chunks": [
+      [
+       "Ihnen muß man aber sagen:",
+       "けれども彼らにはこう言わなければならない、"
+      ],
+      [
+       "Wer hat dich zu dieser Freiheit gebracht?",
+       "だれがあなたをこの自由へ導いたのか。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "Hat dich nicht deine Familie so hineingestellt in die Welt, wie du jetzt darinnen stehst?",
+     "ja": "いまあなたが世界の中に立っているように、あなたを世界の中に置いたのは家族ではないか。",
+     "chunks": [
+      [
+       "Hat dich nicht deine Familie so hineingestellt in die Welt,",
+       "あなたの家族があなたをそのように世界の中に置いたのではないか、"
+      ],
+      [
+       "wie du jetzt darinnen stehst?",
+       "いまあなたがその中に立っているように。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "hineingestellt",
+       "lemma": "hineinstellen",
+       "pos": "動 分離",
+       "ja": "中に置く（過去分詞）",
+       "aid": "w_1685ad7da9"
+      }
+     ]
+    },
+    {
+     "de": "Hat dich nicht dein Stamm, dein Volk, deine Rasse zu dem gemacht, was du bist?",
+     "ja": "あなたの部族、民族、人種が、あなたをいまのあなたにしたのではないか。",
+     "chunks": [
+      [
+       "Hat dich nicht dein Stamm, dein Volk, deine Rasse zu dem gemacht, was du bist?",
+       "あなたの部族、民族、人種があなたをいまのあなたにしたのではないか。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "Sie haben dich erzogen; und wenn du über alle Vorurteile erhaben, einer der Lichtbringer und Wohltäter deines Stammes oder selbst deiner Rasse bist, du verdankst das ihrer Erziehung.",
+     "ja": "それらがあなたを教育したのだ。そして、もしあなたがあらゆる偏見を超えて、自分の部族や人種そのものの光をもたらす人、恩人の一人であるとしても、あなたはそれをそれらの教育に負っている。",
+     "chunks": [
+      [
+       "Sie haben dich erzogen;",
+       "それらがあなたを教育したのだ。"
+      ],
+      [
+       "und wenn du über alle Vorurteile erhaben,",
+       "そしてもしあなたがあらゆる偏見を超えて、"
+      ],
+      [
+       "einer der Lichtbringer und Wohltäter deines Stammes oder selbst deiner Rasse bist,",
+       "自分の部族や人種そのものの光をもたらす人、恩人の一人であるとしても、"
+      ],
+      [
+       "du verdankst das ihrer Erziehung.",
+       "あなたはそれをそれらの教育に負っている。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "erzogen",
+       "lemma": "erziehen",
+       "pos": "動 他",
+       "ja": "教育する（過去分詞）",
+       "aid": "w_89bd2cf8b6"
+      },
+      {
+       "w": "erhaben",
+       "lemma": "erhaben",
+       "pos": "形",
+       "ja": "超えた（über）",
+       "aid": "w_cd885f57a1"
+      },
+      {
+       "w": "Lichtbringer",
+       "lemma": "der Lichtbringer",
+       "pos": "名 男",
+       "ja": "光をもたらす人",
+       "aid": "w_72ad5ebc12"
+      },
+      {
+       "w": "Wohltäter",
+       "lemma": "der Wohltäter",
+       "pos": "名 男",
+       "ja": "恩人",
+       "aid": "w_d64cb4d2ca"
+      },
+      {
+       "w": "verdankst",
+       "lemma": "verdanken",
+       "pos": "動 他",
+       "ja": "負う、おかげである",
+       "aid": "w_d578dfe167"
+      }
+     ]
+    },
+    {
+     "de": "Ja, auch wenn du von dir sagst, du seiest «nichts als Mensch»: selbst daß du so geworden bist, verdankst du den Geistern deiner Gemeinschaften.",
+     "ja": "それどころか、あなたが自分のことを「人間以外の何ものでもない」と言うとしても、あなたがそうなったことさえ、あなたの共同体の霊たちのおかげなのだ。",
+     "chunks": [
+      [
+       "Ja, auch wenn du von dir sagst, du seiest «nichts als Mensch»:",
+       "それどころかあなたが自分は「人間以外の何ものでもない」と言うとしても、"
+      ],
+      [
+       "selbst daß du so geworden bist,",
+       "あなたがそうなったことさえ、"
+      ],
+      [
+       "verdankst du den Geistern deiner Gemeinschaften.",
+       "あなたの共同体の霊たちのおかげだ。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "seiest",
+       "lemma": "sein",
+       "pos": "動 自",
+       "ja": "～である（接続法1式）",
+       "aid": "w_af1f8d9839"
+      }
+     ]
+    },
+    {
+     "de": "– Erst der Geheimschüler lernt erkennen, was es heißt, ganz verlassen sein von Volks-, Stammes-, Rassengeistern.",
+     "ja": "秘教の弟子になって初めて、民族、部族、人種の霊にすっかり見捨てられているとはどういうことかを知るようになる。",
+     "chunks": [
+      [
+       "– Erst der Geheimschüler lernt erkennen,",
+       "秘教の弟子になって初めて知るようになる、"
+      ],
+      [
+       "was es heißt, ganz verlassen sein von Volks-, Stammes-, Rassengeistern.",
+       "民族、部族、人種の霊にすっかり見捨てられているとはどういうことかを。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "verlassen",
+       "lemma": "verlassen",
+       "pos": "動 非分離",
+       "ja": "見捨てる（過去分詞）",
+       "aid": "w_b5fbd02d2d"
+      }
+     ]
+    },
+    {
+     "de": "Erst er erfährt an sich selbst die Bedeutungslosigkeit aller solcher Erziehung für das Leben, das ihm nun bevorsteht.",
+     "ja": "弟子になって初めて、そうした教育がすべて、これから迎える生活にとって意味のないことを、自分自身で体験する。",
+     "chunks": [
+      [
+       "Erst er erfährt an sich selbst die Bedeutungslosigkeit aller solcher Erziehung",
+       "彼になって初めてあらゆるそうした教育の無意味さを自分自身で体験する、"
+      ],
+      [
+       "für das Leben, das ihm nun bevorsteht.",
+       "いま彼を待ち受ける生活にとっての。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Bedeutungslosigkeit",
+       "lemma": "die Bedeutungslosigkeit",
+       "pos": "名 女",
+       "ja": "意味のなさ",
+       "aid": "w_cb139afb21"
+      },
+      {
+       "w": "bevorsteht",
+       "lemma": "bevorstehen",
+       "pos": "動 分離",
+       "ja": "待ち受ける",
+       "aid": "w_802428d713"
+      }
+     ]
+    },
+    {
+     "de": "Denn alles, was an ihm herangezogen ist, löst sich vollständig auf durch das Zerreißen der Fäden zwischen Wille, Denken und Gefühl.",
+     "ja": "というのも、彼の中で育てられたものはすべて、意志、思考、感情のあいだの糸が裂けることで、すっかり解けてしまうからである。",
+     "chunks": [
+      [
+       "Denn alles, was an ihm herangezogen ist,",
+       "というのも彼の中で育てられたものはすべて、"
+      ],
+      [
+       "löst sich vollständig auf durch das Zerreißen der Fäden zwischen Wille, Denken und Gefühl.",
+       "意志、思考、感情のあいだの糸が裂けることですっかり解けるからだ。"
+      ]
+     ],
+     "grammar": [
+      "原文の OCR「v6llständig」を vollständig に直した。"
+     ],
+     "words": [
+      {
+       "w": "herangezogen",
+       "lemma": "heranziehen",
+       "pos": "動 分離",
+       "ja": "育てる（過去分詞）",
+       "aid": "w_847b2d121a"
+      },
+      {
+       "w": "löst",
+       "lemma": "auflösen (sich)",
+       "pos": "動 再帰",
+       "ja": "解ける",
+       "aid": "w_6933044201"
+      },
+      {
+       "w": "Zerreißen",
+       "lemma": "das Zerreißen",
+       "pos": "名 中",
+       "ja": "裂けること",
+       "aid": "w_b6b04e45b4"
+      },
+      {
+       "w": "Fäden",
+       "lemma": "der Faden",
+       "pos": "名 男 Fäden",
+       "ja": "糸",
+       "aid": "w_ebdecc100d"
+      }
+     ]
+    },
+    {
+     "de": "Er blickt auf die Ergebnisse aller bisherigen Erziehung zurück, wie man auf ein Haus blicken müßte, das in seinen einzelnen Ziegelsteinen auseinanderbröckelt und das man nun in neuer Form wieder aufbauen muß.",
+     "ja": "彼はそれまでのあらゆる教育の結果を振り返る。ちょうど、一つひとつのれんがにくずれていき、新しい形で建て直さなければならない家を見るように。",
+     "chunks": [
+      [
+       "Er blickt auf die Ergebnisse aller bisherigen Erziehung zurück,",
+       "彼はそれまでのあらゆる教育の結果を振り返る、"
+      ],
+      [
+       "wie man auf ein Haus blicken müßte,",
+       "家を見ざるをえないように、"
+      ],
+      [
+       "das in seinen einzelnen Ziegelsteinen auseinanderbröckelt",
+       "一つひとつのれんがにくずれていき、"
+      ],
+      [
+       "und das man nun in neuer Form wieder aufbauen muß.",
+       "いま新しい形で建て直さなければならない（家を）。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Ziegelsteinen",
+       "lemma": "der Ziegelstein",
+       "pos": "名 男 -e",
+       "ja": "れんが",
+       "aid": "w_4acd7d911d"
+      },
+      {
+       "w": "auseinanderbröckelt",
+       "lemma": "auseinanderbröckeln",
+       "pos": "動 分離",
+       "ja": "ばらばらにくずれる",
+       "aid": "w_0ae852d0c3"
+      }
+     ]
+    },
+    {
+     "de": "Es ist wieder mehr als ein bloßes Sinnbild, wenn man sagt: Nachdem der «Hüter der Schwelle» über seine ersten Forderungen sich ausgesprochen hat, dann erhebt sich von dem Orte aus, an dem er steht, ein Wirbelwind, der all die geistigen Leuchten zum Verlöschen bringt, die bisher den Lebensweg erhellt haben.",
+     "ja": "こう言っても、それはまたしても単なる象徴以上のものである。「境域の守護者」が最初の要求を語り終えると、彼の立っている場所からつむじ風が起こり、これまで人生の道を照らしてきた霊的な灯をすべて消してしまう。",
+     "chunks": [
+      [
+       "Es ist wieder mehr als ein bloßes Sinnbild, wenn man sagt:",
+       "こう言うとき、それはまた単なる象徴以上のものだ、"
+      ],
+      [
+       "Nachdem der «Hüter der Schwelle» über seine ersten Forderungen sich ausgesprochen hat,",
+       "「境域の守護者」が最初の要求を語り終えると、"
+      ],
+      [
+       "dann erhebt sich von dem Orte aus, an dem er steht, ein Wirbelwind,",
+       "彼の立つ場所からつむじ風が起こる、"
+      ],
+      [
+       "der all die geistigen Leuchten zum Verlöschen bringt,",
+       "霊的な灯をすべて消してしまう（つむじ風が）、"
+      ],
+      [
+       "die bisher den Lebensweg erhellt haben.",
+       "これまで人生の道を照らしてきた（灯を）。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "ausgesprochen",
+       "lemma": "aussprechen (sich)",
+       "pos": "動 再帰",
+       "ja": "語り尽くす（過去分詞）",
+       "aid": "w_283b9f9fcc"
+      },
+      {
+       "w": "Wirbelwind",
+       "lemma": "der Wirbelwind",
+       "pos": "名 男",
+       "ja": "つむじ風",
+       "aid": "w_44c574995e"
+      },
+      {
+       "w": "Leuchten",
+       "lemma": "die Leuchte",
+       "pos": "名 女 -n",
+       "ja": "灯",
+       "aid": "w_f8d49ac225"
+      },
+      {
+       "w": "Verlöschen",
+       "lemma": "das Verlöschen",
+       "pos": "名 中",
+       "ja": "消えること",
+       "aid": "w_f7a5bdce6c"
+      },
+      {
+       "w": "erhellt",
+       "lemma": "erhellen",
+       "pos": "動 他",
+       "ja": "照らす（過去分詞）",
+       "aid": "w_9b27bd5081"
+      }
+     ]
+    },
+    {
+     "de": "Und eine völlige Finsternis breitet sich vor dem Geheimschüler aus.",
+     "ja": "そして完全な闇が秘教の弟子の前に広がる。",
+     "chunks": [
+      [
+       "Und eine völlige Finsternis breitet sich vor dem Geheimschüler aus.",
+       "そして完全な闇が秘教の弟子の前に広がる。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Finsternis",
+       "lemma": "die Finsternis",
+       "pos": "名 女",
+       "ja": "闇",
+       "aid": "w_b03c2a1501"
+      },
+      {
+       "w": "breitet",
+       "lemma": "ausbreiten (sich)",
+       "pos": "動 再帰",
+       "ja": "広がる",
+       "aid": "w_cfbc296e6c"
+      }
+     ]
+    },
+    {
+     "de": "Sie wird nur unterbrochen von dem Schein, den der «Hüter der Schwelle» selbst ausstrahlt.",
+     "ja": "それをさえぎるのは、「境域の守護者」自身が放つ光だけである。",
+     "chunks": [
+      [
+       "Sie wird nur unterbrochen von dem Schein,",
+       "それはただ光によってさえぎられる、"
+      ],
+      [
+       "den der «Hüter der Schwelle» selbst ausstrahlt.",
+       "「境域の守護者」自身が放つ（光）。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "unterbrochen",
+       "lemma": "unterbrechen",
+       "pos": "動 非分離",
+       "ja": "さえぎる（過去分詞）",
+       "aid": "w_02723808cd"
+      },
+      {
+       "w": "ausstrahlt",
+       "lemma": "ausstrahlen",
+       "pos": "動 分離",
+       "ja": "放つ",
+       "aid": "w_6fe68ae1a2"
+      }
+     ]
+    },
+    {
+     "de": "Und aus der Dunkelheit heraus ertönen seine weiteren Ermahnungen:",
+     "ja": "そして闇の中から、彼のさらなる警告が響く。",
+     "chunks": [
+      [
+       "Und aus der Dunkelheit heraus ertönen seine weiteren Ermahnungen:",
+       "そして闇の中から彼のさらなる警告が響く。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "ertönen",
+       "lemma": "ertönen",
+       "pos": "動 自",
+       "ja": "響く",
+       "aid": "w_d00242e947"
+      },
+      {
+       "w": "Ermahnungen",
+       "lemma": "die Ermahnung",
+       "pos": "名 女 -en",
+       "ja": "戒め、警告",
+       "aid": "w_04bf604fd5"
+      }
+     ]
+    },
+    {
+     "de": "«Überschreite meine Schwelle nicht, bevor du dir klar bist, daß du die Finsternis vor dir selbst durchleuchten wirst; tue auch nicht einen einzigen Schritt vorwärts, wenn es dir nicht zur Gewißheit geworden ist, daß du Brennstoff genug in deiner eigenen Lampe hast.",
+     "ja": "「目の前の闇を自分で照らすだろうとはっきりわかるまで、わたしの境域を越えてはならない。自分のランプに燃料が十分にあると確かになっていないなら、ただの一歩も前へ進んではならない。",
+     "chunks": [
+      [
+       "«Überschreite meine Schwelle nicht,",
+       "「わたしの境域を越えてはならない、"
+      ],
+      [
+       "bevor du dir klar bist,",
+       "はっきりわかるまでは、"
+      ],
+      [
+       "daß du die Finsternis vor dir selbst durchleuchten wirst;",
+       "目の前の闇を自分で照らすだろうと。"
+      ],
+      [
+       "tue auch nicht einen einzigen Schritt vorwärts,",
+       "ただの一歩も前へ進んではならない、"
+      ],
+      [
+       "wenn es dir nicht zur Gewißheit geworden ist,",
+       "確かになっていないなら、"
+      ],
+      [
+       "daß du Brennstoff genug in deiner eigenen Lampe hast.",
+       "自分のランプに燃料が十分にあると。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Überschreite",
+       "lemma": "überschreiten",
+       "pos": "動 非分離",
+       "ja": "越える（命令形）",
+       "aid": "w_91f9a813d9"
+      },
+      {
+       "w": "durchleuchten",
+       "lemma": "durchleuchten",
+       "pos": "動 非分離",
+       "ja": "照らしとおす",
+       "aid": "w_c242223edf"
+      },
+      {
+       "w": "Gewißheit",
+       "lemma": "die Gewißheit",
+       "pos": "名 女",
+       "ja": "確かさ",
+       "aid": "w_9a20e9dcc8"
+      },
+      {
+       "w": "Brennstoff",
+       "lemma": "der Brennstoff",
+       "pos": "名 男",
+       "ja": "燃料",
+       "aid": "w_caa4e5abff"
+      }
+     ]
+    },
+    {
+     "de": "Die Lampen von Führern, welche du bisher hattest, werden dir in der Zukunft fehlen.»",
+     "ja": "これまでもっていた導き手たちのランプは、これから先はなくなるのだ」。",
+     "chunks": [
+      [
+       "Die Lampen von Führern, welche du bisher hattest,",
+       "これまでもっていた導き手たちのランプは、"
+      ],
+      [
+       "werden dir in der Zukunft fehlen.»",
+       "これから先はなくなるのだ」。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Führern",
+       "lemma": "der Führer",
+       "pos": "名 男",
+       "ja": "導き手",
+       "aid": "w_eea7bcb62c"
+      }
+     ]
+    },
+    {
+     "de": "Nach diesen Worten hat der Schüler sich umzuwenden und den Blick nach hinten zu wenden.",
+     "ja": "この言葉のあと、弟子は向きを変えて、うしろへ目を向けなければならない。",
+     "chunks": [
+      [
+       "Nach diesen Worten hat der Schüler sich umzuwenden",
+       "この言葉のあと弟子は向きを変え、"
+      ],
+      [
+       "und den Blick nach hinten zu wenden.",
+       "うしろへ目を向けなければならない。"
+      ]
+     ],
+     "grammar": [
+      "haben + zu 不定詞 =「～しなければならない」。"
+     ],
+     "words": [
+      {
+       "w": "umzuwenden",
+       "lemma": "umwenden (sich)",
+       "pos": "動 再帰",
+       "ja": "向きを変える",
+       "aid": "w_c18de2b977"
+      }
+     ]
+    },
+    {
+     "de": "Der «Hüter der Schwelle» zieht nunmehr einen Vorhang hinweg, der bisher tiefe Lebensgeheimnisse verhüllt hat.",
+     "ja": "「境域の守護者」はいま、これまで深い人生の秘密を覆っていた幕を取り払う。",
+     "chunks": [
+      [
+       "Der «Hüter der Schwelle» zieht nunmehr einen Vorhang hinweg,",
+       "「境域の守護者」はいま幕を取り払う、"
+      ],
+      [
+       "der bisher tiefe Lebensgeheimnisse verhüllt hat.",
+       "これまで深い人生の秘密を覆っていた（幕を）。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Vorhang",
+       "lemma": "der Vorhang",
+       "pos": "名 男",
+       "ja": "幕",
+       "aid": "w_f8b22b3248"
+      },
+      {
+       "w": "zieht",
+       "lemma": "hinwegziehen",
+       "pos": "動 分離",
+       "ja": "取り払う",
+       "aid": "w_feecd2302d"
+      },
+      {
+       "w": "verhüllt",
+       "lemma": "verhüllen",
+       "pos": "動 非分離",
+       "ja": "覆う（過去分詞）",
+       "aid": "w_fb89102dc5"
+      }
+     ]
+    },
+    {
+     "de": "Die Stammes-, Volks- und Rassengeister werden in ihrer vollen Wirksamkeit offenbar; und der Schüler sieht ebenso genau, wie er bisher geführt worden ist, als ihm anderseits klar wird, daß er nunmehr diese Führerschaft nicht mehr haben wird.",
+     "ja": "部族、民族、人種の霊が、その十分な働きのままに明らかになる。そして弟子は、これまでどのように導かれてきたかを正確に見ると同時に、これからはもうその導きがないことをはっきり知る。",
+     "chunks": [
+      [
+       "Die Stammes-, Volks- und Rassengeister werden in ihrer vollen Wirksamkeit offenbar;",
+       "部族、民族、人種の霊がその十分な働きのままに明らかになる。"
+      ],
+      [
+       "und der Schüler sieht ebenso genau, wie er bisher geführt worden ist,",
+       "そして弟子はこれまでどのように導かれてきたかを同じく正確に見る、"
+      ],
+      [
+       "als ihm anderseits klar wird,",
+       "他方で彼にはっきりするのと（同じく）、"
+      ],
+      [
+       "daß er nunmehr diese Führerschaft nicht mehr haben wird.",
+       "これからはもうこの導きがないことが。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Wirksamkeit",
+       "lemma": "die Wirksamkeit",
+       "pos": "名 女",
+       "ja": "働き",
+       "aid": "w_79209ca296"
+      },
+      {
+       "w": "Führerschaft",
+       "lemma": "die Führerschaft",
+       "pos": "名 女",
+       "ja": "導き",
+       "aid": "w_ee3e8c9f32"
+      }
+     ]
+    },
+    {
+     "de": "Dies ist eine zweite Warnung, welche der Mensch an der Schwelle durch ihren Hüter erlebt.",
+     "ja": "これが、人が境域でその守護者を通して体験する二つ目の警告である。",
+     "chunks": [
+      [
+       "Dies ist eine zweite Warnung,",
+       "これが二つ目の警告だ、"
+      ],
+      [
+       "welche der Mensch an der Schwelle durch ihren Hüter erlebt.",
+       "人が境域でその守護者を通して体験する（警告）。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Warnung",
+       "lemma": "die Warnung",
+       "pos": "名 女",
+       "ja": "警告",
+       "aid": "w_e41dcc8b25"
+      }
+     ]
+    }
+   ],
+   "n": 13,
+   "free": "「境域の守護者」との出会いを無事に乗り越えた結果、次の肉体の死は、秘教の弟子にとって以前の死とはまったく違う出来事になります。弟子は、すり切れたか、急に裂けて使えなくなった衣を脱ぐように肉体を脱ぎ、死ぬことを意識して体験します。その死は、感覚の世界に知覚が限られたまま弟子とともに生きる他の人にとってだけ大きな出来事であり、弟子のまわりでは意味のあることは何も変わりません。死の前にも後にも同じ超感覚の世界が目の前にあるのです。守護者はさらに別のこととも結びついています。人は家族、民族、人種に属し、その働きや性格もそこに結びついています。家族や民族の運命や性格は、感覚にとらわれた人には一般的な概念にすぎませんが、秘教学者にとっては現実の存在、つまり家族の魂、民族の魂、人種の霊に属するものです。個々の人はある意味でそれらの実行する器官であり、民族の魂は高い世界を歩みながら、建築技師が職人を使うように個々の人の肉体の器官を使って働きます。感覚の人は自分の仕事の高い計画を知らされず、無意識に協力しています。守護者に出会ってからの弟子は、自分の民族や人種の課題にも知ったうえで協力しなければなりません。弟子は衣をもう一枚着るのです。そして守護者が明かすのは、これからはそうした霊たちが手を引くということです。弟子は共同体から出なければならず、民族や人種の霊がもつ力を自分で身につけなければ、自分のうちで固まり滅びに向かうでしょう。「自分はあらゆる結びつきから自由で、ただの人間だ」と言う人も、その自由を家族、民族、人種の教育に負っています。秘教の弟子になって初めて、そうした霊たちに見捨てられるとはどういうことかを知り、その教育がこれからの生活には意味をもたないことを体験します。意志、思考、感情の糸が裂けて、育てられたものがすべて解けてしまうからです。守護者が最初の要求を語り終えると、そこからつむじ風が起こり、これまで人生の道を照らしてきた霊的な灯をすべて消してしまいます。完全な闇の中から守護者の警告が響きます。「闇を自分で照らすと確かになるまで、自分のランプに燃料が十分あると確かになるまで、わたしの境域を越えてはならない。これまでの導き手のランプは、これから先はないのだ」。そして弟子が振り返ると、守護者は幕を取り払い、部族、民族、人種の霊が十分な働きのままに現れます。弟子はこれまでどのように導かれてきたかと同時に、その導きがこれからはないことをはっきり知ります。これが境域で守護者を通して体験する二つ目の警告です。"
+  },
+  {
+   "sentences": [
+    {
+     "de": "Unvorbereitet könnte den hier angedeuteten Anblick allerdings niemand ertragen; aber die höhere Schulung, welche dem Menschen überhaupt möglich macht, bis zur Schwelle vorzudringen, setzt ihn zugleich in die Lage, im entsprechenden Augenblicke die notwendige Kraft zu finden.",
+     "ja": "ここでほのめかした光景には、準備なしにはたしかにだれも耐えられないだろう。けれども、そもそも人を境域まで進ませる高い修行は、同時に、ふさわしい瞬間に必要な力を見出せるようにもする。",
+     "chunks": [
+      [
+       "Unvorbereitet könnte den hier angedeuteten Anblick allerdings niemand ertragen;",
+       "ここでほのめかした光景には準備なしにはたしかにだれも耐えられないだろう。"
+      ],
+      [
+       "aber die höhere Schulung, welche dem Menschen überhaupt möglich macht,",
+       "けれども人にそもそも可能にする高い修行は、"
+      ],
+      [
+       "bis zur Schwelle vorzudringen,",
+       "境域まで進むことを、"
+      ],
+      [
+       "setzt ihn zugleich in die Lage,",
+       "同時にできるようにもする、"
+      ],
+      [
+       "im entsprechenden Augenblicke die notwendige Kraft zu finden.",
+       "ふさわしい瞬間に必要な力を見出すことを。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Unvorbereitet",
+       "lemma": "unvorbereitet",
+       "pos": "副",
+       "ja": "準備なしに",
+       "aid": "w_c7ba804192"
+      }
+     ]
+    },
+    {
+     "de": "Ja, diese Schulung kann eine so harmonische sein, daß dem Eintritt in das neue Leben jeder erregende oder tumultuarische Charakter genommen wird.",
+     "ja": "それどころか、この修行はとても調和のとれたものでありうるので、新しい生活への参入から、心をかき乱すような騒がしい性格がすっかり取り除かれる。",
+     "chunks": [
+      [
+       "Ja, diese Schulung kann eine so harmonische sein,",
+       "それどころかこの修行はとても調和のとれたものでありうるので、"
+      ],
+      [
+       "daß dem Eintritt in das neue Leben",
+       "新しい生活への参入から"
+      ],
+      [
+       "jeder erregende oder tumultuarische Charakter genommen wird.",
+       "心をかき乱すような騒がしい性格がすっかり取り除かれる。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "erregende",
+       "lemma": "erregend",
+       "pos": "形",
+       "ja": "心をかき乱す",
+       "aid": "w_9abae95447"
+      },
+      {
+       "w": "tumultuarische",
+       "lemma": "tumultuarisch",
+       "pos": "形",
+       "ja": "騒がしい",
+       "aid": "w_f7b2dcc6a8"
+      }
+     ]
+    },
+    {
+     "de": "Dann wird für den Geheimschüler das Erlebnis an der Schwelle von einem Vorgefühl jener Seligkeit begleitet sein, welche den Grundton seines neu erwachten Lebens bilden wird.",
+     "ja": "そうなると、秘教の弟子にとって境域での体験は、新たに目覚めた生活の基調となるあの至福の予感にともなわれるだろう。",
+     "chunks": [
+      [
+       "Dann wird für den Geheimschüler das Erlebnis an der Schwelle",
+       "そうなると秘教の弟子にとって境域での体験は"
+      ],
+      [
+       "von einem Vorgefühl jener Seligkeit begleitet sein,",
+       "あの至福の予感にともなわれるだろう、"
+      ],
+      [
+       "welche den Grundton seines neu erwachten Lebens bilden wird.",
+       "新たに目覚めた生活の基調となる（至福の）。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Vorgefühl",
+       "lemma": "das Vorgefühl",
+       "pos": "名 中",
+       "ja": "予感",
+       "aid": "w_43c01bdc12"
+      },
+      {
+       "w": "Grundton",
+       "lemma": "der Grundton",
+       "pos": "名 男",
+       "ja": "基調",
+       "aid": "w_b82860a128"
+      }
+     ]
+    },
+    {
+     "de": "Die Empfindung der neuen Freiheit wird alle anderen Gefühle überwiegen; und mit dieser Empfindung werden ihm die neuen Pflichten und die neue Verantwortung wie etwas erscheinen, das der Mensch auf einer Stufe des Lebens übernehmen muß.",
+     "ja": "新しい自由の感覚がほかのすべての感情にまさるだろう。そしてこの感覚とともに、新しい義務と新しい責任は、人生のある段階で人が引き受けなければならないもののように思えるだろう。",
+     "chunks": [
+      [
+       "Die Empfindung der neuen Freiheit wird alle anderen Gefühle überwiegen;",
+       "新しい自由の感覚がほかのすべての感情にまさるだろう。"
+      ],
+      [
+       "und mit dieser Empfindung werden ihm die neuen Pflichten und die neue Verantwortung",
+       "そしてこの感覚とともに新しい義務と新しい責任は彼に"
+      ],
+      [
+       "wie etwas erscheinen, das der Mensch auf einer Stufe des Lebens übernehmen muß.",
+       "人生のある段階で人が引き受けなければならないもののように思えるだろう。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "überwiegen",
+       "lemma": "überwiegen",
+       "pos": "動 非分離",
+       "ja": "まさる",
+       "aid": "w_66bf140993"
+      }
+     ]
+    }
+   ],
+   "n": 14,
+   "free": "ここでほのめかした光景には、準備なしにはたしかにだれも耐えられないでしょう。けれども、そもそも人を境域まで進ませる高い修行は、同時に、ふさわしい瞬間に必要な力を見出せるようにもします。それどころか、この修行はとても調和のとれたものでありうるので、新しい生活への参入から、心をかき乱すような騒がしい性格がすっかり取り除かれます。そうなると、秘教の弟子にとって境域での体験は、新たに目覚めた生活の基調となるあの至福の予感にともなわれるでしょう。新しい自由の感覚がほかのすべての感情にまさるでしょう。そしてこの感覚とともに、新しい義務と新しい責任は、人生のある段階で人が引き受けなければならないもののように思えるでしょう。"
+  }
+ ],
+ "total_paragraphs": 14
+}

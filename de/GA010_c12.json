@@ -1,0 +1,2818 @@
+{
+ "id": "GA010_c12",
+ "ga": "GA010",
+ "title_de": "Wie erlangt man Erkenntnisse der höheren Welten?",
+ "title_ja": "いかにして高次の世界の認識を得るか",
+ "date": "1904–1905",
+ "place": "",
+ "source": "Rudolf Steiner Online Archiv のテキスト（rsarchive.org/Books/GA010/German/）。明らかな読み取りの乱れは直しました。",
+ "ja_book": "f-233e99e5",
+ "part_de": "Kapitel 12: Nachwort zum achten bis elften Tausend",
+ "part_ja": "第12章 第8〜11千部へのあとがき",
+ "annotator": "Claude",
+ "paragraphs": [
+  {
+   "sentences": [
+    {
+     "de": "Der Weg zu übersinnlicher Erkenntnis, der in dieser Schrift gekennzeichnet wird, führt zu einem seelischen Erleben, demgegenüber es von ganz besonderer Wichtigkeit ist, daß, wer es anstrebt, sich keinen Täuschungen und Mißverständnissen über dasselbe hingibt.",
+     "ja": "この本で示した超感覚的な認識への道は、ある魂の体験へと導く。その体験に対しては、それを目指す人が、それについて思い違いや誤解に身をゆだねないことが、とりわけ大切である。",
+     "chunks": [
+      [
+       "Der Weg zu übersinnlicher Erkenntnis, der in dieser Schrift gekennzeichnet wird,",
+       "この本で示される超感覚的な認識への道は、"
+      ],
+      [
+       "führt zu einem seelischen Erleben,",
+       "ある魂の体験へと導く、"
+      ],
+      [
+       "demgegenüber es von ganz besonderer Wichtigkeit ist,",
+       "それに対してはとりわけ大切だ、"
+      ],
+      [
+       "daß, wer es anstrebt, sich keinen Täuschungen und Mißverständnissen über dasselbe hingibt.",
+       "それを目指す人がそれについて思い違いや誤解に身をゆだねないことが。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "gekennzeichnet",
+       "lemma": "kennzeichnen",
+       "pos": "動 非分離",
+       "ja": "示す、特徴づける（過去分詞）",
+       "aid": "w_b5737fc895"
+      },
+      {
+       "w": "demgegenüber",
+       "lemma": "demgegenüber",
+       "pos": "副",
+       "ja": "それに対して",
+       "aid": "w_74d6c97b4b"
+      },
+      {
+       "w": "anstrebt",
+       "lemma": "anstreben",
+       "pos": "動 分離",
+       "ja": "目指す",
+       "aid": "w_9cb4de1e93"
+      },
+      {
+       "w": "Täuschungen",
+       "lemma": "die Täuschung",
+       "pos": "名 女 -en",
+       "ja": "思い違い",
+       "aid": "w_10f9172acd"
+      },
+      {
+       "w": "Mißverständnissen",
+       "lemma": "das Missverständnis",
+       "pos": "名 中 -se",
+       "ja": "誤解",
+       "aid": "w_7db4ae7a3e"
+      }
+     ]
+    },
+    {
+     "de": "Und es liegt dem Menschen nahe, sich über dasjenige zu täuschen, was hier in Betracht kommt.",
+     "ja": "そして人は、ここで問題になることについて、思い違いをしやすい。",
+     "chunks": [
+      [
+       "Und es liegt dem Menschen nahe,",
+       "そして人にはありがちだ、"
+      ],
+      [
+       "sich über dasjenige zu täuschen, was hier in Betracht kommt.",
+       "ここで問題になることについて思い違いをすることが。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "liegt",
+       "lemma": "naheliegen",
+       "pos": "動 分離",
+       "ja": "ありがちである（3格に）",
+       "aid": "w_eaa16fa32b"
+      },
+      {
+       "w": "täuschen",
+       "lemma": "täuschen (sich)",
+       "pos": "動 再帰",
+       "ja": "思い違いをする",
+       "aid": "w_0d7b413765"
+      }
+     ]
+    },
+    {
+     "de": "Eine der Täuschungen, die besonders schwerwiegende, entsteht, wenn man das ganze Gebiet des Seelenerlebens, von dem in wahrer Geisteswissenschaft die Rede ist, so verschiebt, daß es in der Umgebung des Aberglaubens, des visionären Träumens, des Mediumismus und mancher anderer Entartungen des Menschenstrebens eingereiht erscheint.",
+     "ja": "思い違いの一つ、とくに重いものは、本当の霊学で語られる魂の体験の領域全体をずらして、迷信、幻を見る夢想、霊媒術、そのほか人間の努力の多くの堕落のそばに並べられているように見せてしまうときに生じる。",
+     "chunks": [
+      [
+       "Eine der Täuschungen, die besonders schwerwiegende, entsteht,",
+       "思い違いの一つ、とくに重いものは生じる、"
+      ],
+      [
+       "wenn man das ganze Gebiet des Seelenerlebens,",
+       "魂の体験の領域全体を、"
+      ],
+      [
+       "von dem in wahrer Geisteswissenschaft die Rede ist, so verschiebt,",
+       "本当の霊学で語られる（領域を）そうずらしてしまうとき、"
+      ],
+      [
+       "daß es in der Umgebung des Aberglaubens, des visionären Träumens, des Mediumismus",
+       "それが迷信、幻を見る夢想、霊媒術、"
+      ],
+      [
+       "und mancher anderer Entartungen des Menschenstrebens eingereiht erscheint.",
+       "そのほか人間の努力の多くの堕落のそばに並べられて見えるように。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "schwerwiegende",
+       "lemma": "schwerwiegend",
+       "pos": "形",
+       "ja": "重い、重大な",
+       "aid": "w_1364f42f62"
+      },
+      {
+       "w": "verschiebt",
+       "lemma": "verschieben",
+       "pos": "動 非分離",
+       "ja": "ずらす",
+       "aid": "w_521d8243b0"
+      },
+      {
+       "w": "Aberglaubens",
+       "lemma": "der Aberglaube",
+       "pos": "名 男",
+       "ja": "迷信",
+       "aid": "w_0aede88575"
+      },
+      {
+       "w": "Mediumismus",
+       "lemma": "der Mediumismus",
+       "pos": "名 男",
+       "ja": "霊媒術",
+       "aid": "w_c6e08d058d"
+      },
+      {
+       "w": "Entartungen",
+       "lemma": "die Entartung",
+       "pos": "名 女 -en",
+       "ja": "堕落、変質",
+       "aid": "w_b6f79efaeb"
+      },
+      {
+       "w": "eingereiht",
+       "lemma": "einreihen",
+       "pos": "動 分離",
+       "ja": "並べる（過去分詞）",
+       "aid": "w_2e944aeb04"
+      }
+     ]
+    },
+    {
+     "de": "Diese Verschiebung rührt oft davon her, daß Menschen, welche in ihrer von echtem Erkenntnisstreben abliegenden Art sich einen Weg in die übersinnliche Wirklichkeit suchen möchten und die dabei auf die genannten Entartungen verfallen, mit solchen verwechselt werden, die den in dieser Schrift gezeichneten Weg gehen wollen.",
+     "ja": "このずれはしばしば、本当の認識の努力からはずれたやり方で超感覚の現実への道を探そうとし、そのとき前に挙げた堕落に陥る人々が、この本で描いた道を行こうとする人と取り違えられることから来ている。",
+     "chunks": [
+      [
+       "Diese Verschiebung rührt oft davon her,",
+       "このずれはしばしばそこから来る、"
+      ],
+      [
+       "daß Menschen, welche in ihrer von echtem Erkenntnisstreben abliegenden Art",
+       "本当の認識の努力からはずれたやり方で"
+      ],
+      [
+       "sich einen Weg in die übersinnliche Wirklichkeit suchen möchten",
+       "超感覚の現実への道を探そうとし、"
+      ],
+      [
+       "und die dabei auf die genannten Entartungen verfallen,",
+       "そのとき挙げた堕落に陥る人々が、"
+      ],
+      [
+       "mit solchen verwechselt werden, die den in dieser Schrift gezeichneten Weg gehen wollen.",
+       "この本で描いた道を行こうとする人と取り違えられることから。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "rührt",
+       "lemma": "herrühren",
+       "pos": "動 分離",
+       "ja": "～から来る（von）",
+       "aid": "w_db4448b487"
+      },
+      {
+       "w": "abliegenden",
+       "lemma": "abliegend",
+       "pos": "形",
+       "ja": "はずれた",
+       "aid": "w_7e25911057"
+      },
+      {
+       "w": "verfallen",
+       "lemma": "verfallen",
+       "pos": "動 非分離",
+       "ja": "陥る（auf）",
+       "aid": "w_387ddb24e7"
+      },
+      {
+       "w": "verwechselt",
+       "lemma": "verwechseln",
+       "pos": "動 非分離",
+       "ja": "取り違える（過去分詞）",
+       "aid": "w_a3edfb9142"
+      }
+     ]
+    },
+    {
+     "de": "Was auf dem hier gemeinten Wege von der Menschenseele durchlebt wird, das verläuft durchaus im Felde rein geistig-seelischen Erfahrens.",
+     "ja": "ここで言う道で人間の魂が体験することは、まったく純粋に霊と魂の経験の領域で進む。",
+     "chunks": [
+      [
+       "Was auf dem hier gemeinten Wege von der Menschenseele durchlebt wird,",
+       "ここで言う道で人間の魂が体験することは、"
+      ],
+      [
+       "das verläuft durchaus im Felde rein geistig-seelischen Erfahrens.",
+       "まったく純粋に霊と魂の経験の領域で進む。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "durchlebt",
+       "lemma": "durchleben",
+       "pos": "動 非分離",
+       "ja": "体験する（過去分詞）",
+       "aid": "w_f7e865a123"
+      },
+      {
+       "w": "verläuft",
+       "lemma": "verlaufen",
+       "pos": "動 非分離",
+       "ja": "進む",
+       "aid": "w_bb396002d0"
+      }
+     ]
+    },
+    {
+     "de": "Es ist nur dadurch möglich, solches zu durchleben, daß sich der Mensch auch noch für andere innere Erfahrungen so frei und unabhängig von dem Leibesleben machen kann, wie er im Erleben des gewöhnlichen Bewußtseins nur ist, wenn er sich über das von außen Wahrgenommene oder das im Innern Gewünschte, Gefühlte, Gewollte Gedanken macht, die nicht aus dem Wahrgenommenen, Gefühlten, Gewollten selbst herrühren.",
+     "ja": "そうしたことを体験できるのは、人が、ふだんの意識の体験においては次のときにだけそうであるように、ほかの内的な経験についても肉体の生活から自由で独立できるときに限られる。それは、外から知覚したことや、内で望み、感じ、欲したことについて、知覚され、感じられ、欲されたものそのものからは出てこない思考をめぐらせるときである。",
+     "chunks": [
+      [
+       "Es ist nur dadurch möglich, solches zu durchleben,",
+       "そうしたことを体験できるのはそれによってだけだ、"
+      ],
+      [
+       "daß sich der Mensch auch noch für andere innere Erfahrungen",
+       "人がほかの内的な経験についても"
+      ],
+      [
+       "so frei und unabhängig von dem Leibesleben machen kann,",
+       "肉体の生活からそれほど自由で独立できることによって、"
+      ],
+      [
+       "wie er im Erleben des gewöhnlichen Bewußtseins nur ist,",
+       "ふだんの意識の体験ではそのときだけそうであるように、"
+      ],
+      [
+       "wenn er sich über das von außen Wahrgenommene oder das im Innern Gewünschte, Gefühlte, Gewollte Gedanken macht,",
+       "外から知覚したものや内で望み感じ欲したものについて思考をめぐらせるとき、"
+      ],
+      [
+       "die nicht aus dem Wahrgenommenen, Gefühlten, Gewollten selbst herrühren.",
+       "知覚され感じられ欲されたものそのものからは出てこない（思考を）。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Leibesleben",
+       "lemma": "das Leibesleben",
+       "pos": "名 中",
+       "ja": "肉体の生活",
+       "aid": "w_ede46dfe7e"
+      },
+      {
+       "w": "Wahrgenommene",
+       "lemma": "das Wahrgenommene",
+       "pos": "名 中",
+       "ja": "知覚されたもの",
+       "aid": "w_3c22c84fd6"
+      }
+     ]
+    },
+    {
+     "de": "Es gibt Menschen, die an das Vorhandensein solcher Gedanken überhaupt nicht glauben.",
+     "ja": "そうした思考があることを、まったく信じない人もいる。",
+     "chunks": [
+      [
+       "Es gibt Menschen, die an das Vorhandensein solcher Gedanken überhaupt nicht glauben.",
+       "そうした思考があることをまったく信じない人もいる。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "Diese meinen: der Mensch könne nichts denken, was er nicht aus der Wahrnehmung oder dem leiblich bedingten Innenleben herauszieht.",
+     "ja": "その人たちは、人は知覚や肉体に条件づけられた内面の生活から引き出したもの以外は何も考えられない、と考える。",
+     "chunks": [
+      [
+       "Diese meinen: der Mensch könne nichts denken,",
+       "その人たちは考える、人は何も考えられない、"
+      ],
+      [
+       "was er nicht aus der Wahrnehmung oder dem leiblich bedingten Innenleben herauszieht.",
+       "知覚や肉体に条件づけられた内面の生活から引き出したもの以外は。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "bedingten",
+       "lemma": "bedingt",
+       "pos": "形",
+       "ja": "条件づけられた",
+       "aid": "w_1e4f8c5147"
+      },
+      {
+       "w": "herauszieht",
+       "lemma": "herausziehen",
+       "pos": "動 分離",
+       "ja": "引き出す",
+       "aid": "w_7d837a485d"
+      }
+     ]
+    },
+    {
+     "de": "Und alle Gedanken seien nur gewissermaßen Schattenbilder von Wahrnehmungen oder von inneren Erlebnissen.",
+     "ja": "そして、思考はすべて、いわば知覚や内的体験の影の像にすぎない、と。",
+     "chunks": [
+      [
+       "Und alle Gedanken seien nur gewissermaßen Schattenbilder von Wahrnehmungen oder von inneren Erlebnissen.",
+       "そして思考はすべていわば知覚や内的体験の影の像にすぎない、と。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Schattenbilder",
+       "lemma": "das Schattenbild",
+       "pos": "名 中 -er",
+       "ja": "影の像",
+       "aid": "w_ecccf6ca72"
+      }
+     ]
+    },
+    {
+     "de": "Wer dieses behauptet, der tut es nur, weil er sich niemals zu der Fähigkeit gebracht hat, mit seiner Seele das reine, in sich beruhende Gedankenleben zu erleben.",
+     "ja": "こう主張する人がそうするのは、純粋な、それ自体にもとづく思考の生活を魂で体験する能力を、一度も身につけなかったからにすぎない。",
+     "chunks": [
+      [
+       "Wer dieses behauptet, der tut es nur,",
+       "こう主張する人がそうするのはただ、"
+      ],
+      [
+       "weil er sich niemals zu der Fähigkeit gebracht hat,",
+       "一度もその能力を身につけなかったからだ、"
+      ],
+      [
+       "mit seiner Seele das reine, in sich beruhende Gedankenleben zu erleben.",
+       "純粋な、それ自体にもとづく思考の生活を魂で体験する（能力を）。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "behauptet",
+       "lemma": "behaupten",
+       "pos": "動 他",
+       "ja": "主張する",
+       "aid": "w_893f765c07"
+      },
+      {
+       "w": "beruhende",
+       "lemma": "beruhend",
+       "pos": "形",
+       "ja": "もとづく",
+       "aid": "w_18cf5b756a"
+      }
+     ]
+    },
+    {
+     "de": "Wer aber solches erlebt hat, für den ist es Erfahrung geworden, daß überall, wo im Seelenleben Denken waltet, in dem Maße, als dieses Denken andere Seelenverrichtungen durchdringt, der Mensch in einer Tätigkeit begriffen ist, an deren Zustandekommen sein Leib unbeteiligt ist.",
+     "ja": "けれどもそれを体験した人には、魂の生活で思考が働くところではどこでも、その思考がほかの魂の働きにしみ通るのに応じて、人は肉体がその成り立ちに関わらない活動の中にいる、ということが経験になっている。",
+     "chunks": [
+      [
+       "Wer aber solches erlebt hat, für den ist es Erfahrung geworden,",
+       "けれどもそれを体験した人には経験になっている、"
+      ],
+      [
+       "daß überall, wo im Seelenleben Denken waltet,",
+       "魂の生活で思考が働くところではどこでも、"
+      ],
+      [
+       "in dem Maße, als dieses Denken andere Seelenverrichtungen durchdringt,",
+       "その思考がほかの魂の働きにしみ通るのに応じて、"
+      ],
+      [
+       "der Mensch in einer Tätigkeit begriffen ist,",
+       "人がある活動の中にいることが、"
+      ],
+      [
+       "an deren Zustandekommen sein Leib unbeteiligt ist.",
+       "その成り立ちに肉体が関わらない（活動の）。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "waltet",
+       "lemma": "walten",
+       "pos": "動 自",
+       "ja": "働く、支配する",
+       "aid": "w_30b3616bca"
+      },
+      {
+       "w": "Seelenverrichtungen",
+       "lemma": "die Seelenverrichtung",
+       "pos": "名 女 -en",
+       "ja": "魂の働き",
+       "aid": "w_dac6008a32"
+      },
+      {
+       "w": "begriffen",
+       "lemma": "begriffen",
+       "pos": "形",
+       "ja": "in … begriffen sein ～の最中である",
+       "aid": "w_732524fb13"
+      },
+      {
+       "w": "Zustandekommen",
+       "lemma": "das Zustandekommen",
+       "pos": "名 中",
+       "ja": "成り立ち",
+       "aid": "w_bb293ffc5f"
+      },
+      {
+       "w": "unbeteiligt",
+       "lemma": "unbeteiligt",
+       "pos": "形",
+       "ja": "関わらない",
+       "aid": "w_1604303d1e"
+      }
+     ]
+    },
+    {
+     "de": "im gewöhnlichen Seelenleben ist ja fast immer das Denken mit anderen Seelenverrichtungen: Wahrnehmen, Fühlen, Wollen und so weiter vermischt.",
+     "ja": "ふだんの魂の生活では、思考はたしかにほとんどいつも、ほかの魂の働き、つまり知覚、感情、意志などと混ざっている。",
+     "chunks": [
+      [
+       "im gewöhnlichen Seelenleben ist ja fast immer das Denken",
+       "ふだんの魂の生活ではたしかに思考はほとんどいつも"
+      ],
+      [
+       "mit anderen Seelenverrichtungen: Wahrnehmen, Fühlen, Wollen und so weiter vermischt.",
+       "ほかの魂の働き、知覚、感情、意志などと混ざっている。"
+      ]
+     ],
+     "grammar": [
+      "原文は文頭が小文字の im（印刷のまま）。"
+     ],
+     "words": [
+      {
+       "w": "vermischt",
+       "lemma": "vermischen",
+       "pos": "動 他",
+       "ja": "混ぜる（過去分詞）",
+       "aid": "w_3c1f37acf8"
+      }
+     ]
+    },
+    {
+     "de": "Diese anderen Verrichtungen kommen durch den Leib zustande.",
+     "ja": "こうしたほかの働きは、肉体を通して成り立つ。",
+     "chunks": [
+      [
+       "Diese anderen Verrichtungen kommen durch den Leib zustande.",
+       "こうしたほかの働きは肉体を通して成り立つ。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "kommen",
+       "lemma": "zustandekommen",
+       "pos": "動 分離",
+       "ja": "成り立つ",
+       "aid": "w_d2630fa378"
+      }
+     ]
+    },
+    {
+     "de": "Aber in sie spielt das Denken hinein.",
+     "ja": "けれども、そこに思考が入りこむ。",
+     "chunks": [
+      [
+       "Aber in sie spielt das Denken hinein.",
+       "けれどもそこに思考が入りこむ。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "spielt",
+       "lemma": "hineinspielen",
+       "pos": "動 分離",
+       "ja": "入りこむ",
+       "aid": "w_c0af0bca8a"
+      }
+     ]
+    },
+    {
+     "de": "Und in dem Maße, in dem es hineinspielt, geht in dem Menschen und durch den Menschen etwas vor sich, an dem der Leib nicht mitbeteiligt ist.",
+     "ja": "そして入りこむ分だけ、肉体がともに関わらない何かが、人の中で、人を通して起こる。",
+     "chunks": [
+      [
+       "Und in dem Maße, in dem es hineinspielt,",
+       "そして入りこむ分だけ、"
+      ],
+      [
+       "geht in dem Menschen und durch den Menschen etwas vor sich,",
+       "人の中で人を通して何かが起こる、"
+      ],
+      [
+       "an dem der Leib nicht mitbeteiligt ist.",
+       "肉体がともに関わらない（何かが）。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "geht",
+       "lemma": "vor sich gehen",
+       "pos": "動",
+       "ja": "起こる",
+       "aid": "w_e9fa50effc"
+      }
+     ]
+    },
+    {
+     "de": "Die Menschen, welche dieses in Abrede stellen, können nicht über die Täuschung hinauskommen, welche dadurch entsteht, daß sie die denkerische Betätigung immer mit anderen Verrichtungen vereinigt beobachten.",
+     "ja": "これを否定する人は、思考の働きをいつもほかの働きと結びついた形で観察することから生じる思い違いを越えられない。",
+     "chunks": [
+      [
+       "Die Menschen, welche dieses in Abrede stellen,",
+       "これを否定する人々は、"
+      ],
+      [
+       "können nicht über die Täuschung hinauskommen,",
+       "思い違いを越えられない、"
+      ],
+      [
+       "welche dadurch entsteht,",
+       "それによって生じる（思い違いを）、"
+      ],
+      [
+       "daß sie die denkerische Betätigung immer mit anderen Verrichtungen vereinigt beobachten.",
+       "思考の働きをいつもほかの働きと結びついた形で観察することによって。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Abrede",
+       "lemma": "die Abrede",
+       "pos": "名 女",
+       "ja": "in Abrede stellen 否定する",
+       "aid": "w_11b12a0758"
+      },
+      {
+       "w": "hinauskommen",
+       "lemma": "hinauskommen",
+       "pos": "動 分離",
+       "ja": "越える（über）",
+       "aid": "w_899b0a70a7"
+      },
+      {
+       "w": "denkerische",
+       "lemma": "denkerisch",
+       "pos": "形",
+       "ja": "思考の",
+       "aid": "w_85f3d1bfe7"
+      }
+     ]
+    },
+    {
+     "de": "Aber man kann im inneren Erleben sich seelisch dazu aufraffen, den denkerischen Teil des Innenlebens auch abgesondert von allem andern für sich zu erfahren.",
+     "ja": "けれども内的な体験の中で魂を奮い立たせ、内面の生活の思考の部分を、ほかのすべてから切り離してそれだけで経験することができる。",
+     "chunks": [
+      [
+       "Aber man kann im inneren Erleben sich seelisch dazu aufraffen,",
+       "けれども内的な体験の中で魂を奮い立たせることができる、"
+      ],
+      [
+       "den denkerischen Teil des Innenlebens auch abgesondert von allem andern für sich zu erfahren.",
+       "内面の生活の思考の部分をほかのすべてから切り離してそれだけで経験するように。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "aufraffen",
+       "lemma": "aufraffen (sich)",
+       "pos": "動 再帰",
+       "ja": "奮い立つ（zu）",
+       "aid": "w_03584ed4b8"
+      },
+      {
+       "w": "abgesondert",
+       "lemma": "absondern",
+       "pos": "動 分離",
+       "ja": "切り離す（過去分詞）",
+       "aid": "w_3f75655593"
+      }
+     ]
+    },
+    {
+     "de": "Man kann aus dem Umfange des Seelenlebens etwas herauslösen, das nur in reinen Gedanken besteht.",
+     "ja": "魂の生活の広がりから、純粋な思考だけでできた何かを取り出すことができる。",
+     "chunks": [
+      [
+       "Man kann aus dem Umfange des Seelenlebens etwas herauslösen,",
+       "魂の生活の広がりから何かを取り出すことができる、"
+      ],
+      [
+       "das nur in reinen Gedanken besteht.",
+       "純粋な思考だけでできた（何かを）。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Umfange",
+       "lemma": "der Umfang",
+       "pos": "名 男",
+       "ja": "広がり、範囲",
+       "aid": "w_24f54d6f63"
+      },
+      {
+       "w": "herauslösen",
+       "lemma": "herauslösen",
+       "pos": "動 分離",
+       "ja": "取り出す",
+       "aid": "w_f03dfc2755"
+      }
+     ]
+    },
+    {
+     "de": "In Gedanken, die in sich bestehen, aus denen alles ausgeschaltet ist, was Wahrnehmung oder leiblich bedingtes Innenleben geben.",
+     "ja": "それ自体で成り立つ思考、知覚や肉体に条件づけられた内面の生活が与えるものがすべて除かれた思考の中に。",
+     "chunks": [
+      [
+       "In Gedanken, die in sich bestehen,",
+       "それ自体で成り立つ思考の中に、"
+      ],
+      [
+       "aus denen alles ausgeschaltet ist,",
+       "すべてが除かれた（思考の）、"
+      ],
+      [
+       "was Wahrnehmung oder leiblich bedingtes Innenleben geben.",
+       "知覚や肉体に条件づけられた内面の生活が与えるものが。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "ausgeschaltet",
+       "lemma": "ausschalten",
+       "pos": "動 分離",
+       "ja": "除く（過去分詞）",
+       "aid": "w_dc38280f89"
+      }
+     ]
+    },
+    {
+     "de": "Solche Gedanken offenbaren sich durch sich selbst, durch das, was sie sind, als ein geistig, ein übersinnlich Wesenhaftes.",
+     "ja": "そうした思考は、それ自身によって、そのあるがままによって、霊的で超感覚的な実在として現れる。",
+     "chunks": [
+      [
+       "Solche Gedanken offenbaren sich durch sich selbst, durch das, was sie sind,",
+       "そうした思考はそれ自身によって、そのあるがままによって現れる、"
+      ],
+      [
+       "als ein geistig, ein übersinnlich Wesenhaftes.",
+       "霊的で超感覚的な実在として。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Wesenhaftes",
+       "lemma": "das Wesenhafte",
+       "pos": "名 中",
+       "ja": "実在",
+       "aid": "w_d82be2731c"
+      }
+     ]
+    },
+    {
+     "de": "Und die Seele, die mit solchen Gedanken sich vereinigt, indem sie während dieser Vereinigung alles Wahrnehmen, alles Erinnern, alles sonstige Innenleben ausschließt, weiß sich mit dem Denken selbst in einem übersinnlichen Gebiet und erlebt sich außerhalb des Leibes.",
+     "ja": "そしてそうした思考と一つになり、その結びつきのあいだ、あらゆる知覚、あらゆる記憶、そのほかのあらゆる内面の生活を締め出す魂は、思考とともに超感覚の領域にいると知り、肉体の外にいる自分を体験する。",
+     "chunks": [
+      [
+       "Und die Seele, die mit solchen Gedanken sich vereinigt,",
+       "そしてそうした思考と一つになる魂は、"
+      ],
+      [
+       "indem sie während dieser Vereinigung alles Wahrnehmen, alles Erinnern, alles sonstige Innenleben ausschließt,",
+       "その結びつきのあいだあらゆる知覚、記憶、そのほかの内面の生活を締め出しながら、"
+      ],
+      [
+       "weiß sich mit dem Denken selbst in einem übersinnlichen Gebiet",
+       "思考とともに超感覚の領域にいると知り、"
+      ],
+      [
+       "und erlebt sich außerhalb des Leibes.",
+       "肉体の外にいる自分を体験する。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "ausschließt",
+       "lemma": "ausschließen",
+       "pos": "動 分離",
+       "ja": "締め出す",
+       "aid": "w_cbc5e3ce62"
+      }
+     ]
+    },
+    {
+     "de": "Für denjenigen, welcher diesen ganzen Sachverhalt durchschaut, kann die Frage gar nicht mehr in Betracht kommen: gibt es ein Erleben der Seele in einem übersinnlichen Element außerhalb des Leibes?",
+     "ja": "この事情全体を見通す人には、魂が肉体の外の超感覚の要素の中で体験することはあるか、という問いはもうまったく問題になりえない。",
+     "chunks": [
+      [
+       "Für denjenigen, welcher diesen ganzen Sachverhalt durchschaut,",
+       "この事情全体を見通す人には、"
+      ],
+      [
+       "kann die Frage gar nicht mehr in Betracht kommen:",
+       "その問いはもうまったく問題になりえない、"
+      ],
+      [
+       "gibt es ein Erleben der Seele in einem übersinnlichen Element außerhalb des Leibes?",
+       "魂が肉体の外の超感覚の要素の中で体験することはあるか。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Sachverhalt",
+       "lemma": "der Sachverhalt",
+       "pos": "名 男",
+       "ja": "事情",
+       "aid": "w_0de1d85c86"
+      },
+      {
+       "w": "durchschaut",
+       "lemma": "durchschauen",
+       "pos": "動 非分離",
+       "ja": "見通す",
+       "aid": "w_59aa9f883c"
+      }
+     ]
+    },
+    {
+     "de": "Denn für ihn hieße es in Abrede stellen, was er aus der Erfahrung weiß.",
+     "ja": "というのも彼にとってそれは、経験から知っていることを否定することになるからである。",
+     "chunks": [
+      [
+       "Denn für ihn hieße es in Abrede stellen, was er aus der Erfahrung weiß.",
+       "というのも彼にとってそれは経験から知っていることを否定することになる。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "hieße",
+       "lemma": "heißen",
+       "pos": "動",
+       "ja": "～を意味する（接続法2式）",
+       "aid": "w_d2ac44a375"
+      }
+     ]
+    },
+    {
+     "de": "Für ihn gibt es nur die Frage: was verhindert die Menschen, eine solche sichere Tatsache anzuerkennen?",
+     "ja": "彼にとってあるのは、何が人々にこのような確かな事実を認めさせないのか、という問いだけである。",
+     "chunks": [
+      [
+       "Für ihn gibt es nur die Frage:",
+       "彼にとってあるのはその問いだけだ、"
+      ],
+      [
+       "was verhindert die Menschen, eine solche sichere Tatsache anzuerkennen?",
+       "何が人々にこのような確かな事実を認めさせないのか。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "verhindert",
+       "lemma": "verhindern",
+       "pos": "動 非分離",
+       "ja": "妨げる",
+       "aid": "w_ad0d78d4a1"
+      },
+      {
+       "w": "anzuerkennen",
+       "lemma": "anerkennen",
+       "pos": "動 分離",
+       "ja": "認める",
+       "aid": "w_2caa0cdaac"
+      }
+     ]
+    },
+    {
+     "de": "Und zu dieser Frage findet er die Antwort, daß die in Frage kommende Tatsache eine solche ist, die sich nicht offenbart, wenn der Mensch sich nicht vorher in eine solche Seelenverfassung versetzt, daß er die Offenbarung empfangen kann.",
+     "ja": "そしてこの問いに彼が見出す答えは、問題の事実は、人がまず、その現れを受け取れる魂の状態に身を置かなければ現れないような事実だ、ということである。",
+     "chunks": [
+      [
+       "Und zu dieser Frage findet er die Antwort,",
+       "そしてこの問いに彼は答えを見出す、"
+      ],
+      [
+       "daß die in Frage kommende Tatsache eine solche ist,",
+       "問題の事実はそうした事実だということ、"
+      ],
+      [
+       "die sich nicht offenbart,",
+       "現れない（事実）、"
+      ],
+      [
+       "wenn der Mensch sich nicht vorher in eine solche Seelenverfassung versetzt,",
+       "人が前もってそうした魂の状態に身を置かなければ、"
+      ],
+      [
+       "daß er die Offenbarung empfangen kann.",
+       "その現れを受け取れるような。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Seelenverfassung",
+       "lemma": "die Seelenverfassung",
+       "pos": "名 女",
+       "ja": "魂の状態",
+       "aid": "w_e512e99f39"
+      },
+      {
+       "w": "versetzt",
+       "lemma": "versetzen (sich)",
+       "pos": "動 再帰",
+       "ja": "身を置く",
+       "aid": "w_043978a648"
+      }
+     ]
+    },
+    {
+     "de": "Nun werden zunächst die Menschen mißtrauisch, wenn sie selbst etwas erst rein seelisch tun sollen, damit sich ihnen ein an sich von ihnen Unabhängiges offenbare.",
+     "ja": "さて人々はまず、自分から独立したものがそれ自体として現れるために、自分自身がまず純粋に魂のことを何かしなければならないとなると、疑いをもつ。",
+     "chunks": [
+      [
+       "Nun werden zunächst die Menschen mißtrauisch,",
+       "さて人々はまず疑いをもつ、"
+      ],
+      [
+       "wenn sie selbst etwas erst rein seelisch tun sollen,",
+       "自分でまず純粋に魂のことを何かしなければならないとなると、"
+      ],
+      [
+       "damit sich ihnen ein an sich von ihnen Unabhängiges offenbare.",
+       "それ自体として自分から独立したものが現れるために。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "mißtrauisch",
+       "lemma": "misstrauisch",
+       "pos": "形",
+       "ja": "疑い深い",
+       "aid": "w_c8d27089dd"
+      }
+     ]
+    },
+    {
+     "de": "Sie glauben da, weil sie sich vorbereiten müssen, die Offenbarung zu empfangen, sie machen den Inhalt der Offenbarung.",
+     "ja": "受け取る準備をしなければならないのだから、現れる内容は自分がつくっているのだ、と彼らは思う。",
+     "chunks": [
+      [
+       "Sie glauben da, weil sie sich vorbereiten müssen, die Offenbarung zu empfangen,",
+       "彼らは思う、現れを受け取る準備をしなければならないのだから、"
+      ],
+      [
+       "sie machen den Inhalt der Offenbarung.",
+       "自分が現れの内容をつくっているのだと。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "Sie wollen Erfahrungen, zu denen der Mensch nichts tut, gegenüber denen er ganz passiv bleibt.",
+     "ja": "彼らは、人が何もせず、それに対してまったく受け身のままでいられる経験を望む。",
+     "chunks": [
+      [
+       "Sie wollen Erfahrungen, zu denen der Mensch nichts tut,",
+       "彼らは人が何もしない経験を望む、"
+      ],
+      [
+       "gegenüber denen er ganz passiv bleibt.",
+       "それに対してまったく受け身のままでいる（経験を）。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "Sind solche Menschen außerdem noch unbekannt mit den einfachsten Anforderungen an wissenschaftliches Erfassen eines Tatbestandes, dann sehen sie in Seelen-Inhalten oder Seelen-Hervorbringungen, bei denen die Seele unter den Grad von bewußter Eigenbetätigung herabgedrückt ist, der im Sinneswahrnehmen und im willkürlichen Tun vorliegt, eine objektive Offenbarung eines nicht sinnlichen Wesenhaften.",
+     "ja": "そうした人がそのうえ、事実を学問的にとらえるためのもっとも簡単な要求も知らないと、魂が感覚の知覚や意図した行いに見られる意識的な自己活動の度合いより下に押し下げられたときの魂の内容や魂の産物に、感覚でない実在の客観的な現れを見てしまう。",
+     "chunks": [
+      [
+       "Sind solche Menschen außerdem noch unbekannt",
+       "そうした人がそのうえ知らないと、"
+      ],
+      [
+       "mit den einfachsten Anforderungen an wissenschaftliches Erfassen eines Tatbestandes,",
+       "事実を学問的にとらえるためのもっとも簡単な要求を、"
+      ],
+      [
+       "dann sehen sie in Seelen-Inhalten oder Seelen-Hervorbringungen,",
+       "魂の内容や魂の産物に見てしまう、"
+      ],
+      [
+       "bei denen die Seele unter den Grad von bewußter Eigenbetätigung herabgedrückt ist,",
+       "魂が意識的な自己活動の度合いより下に押し下げられた（内容や産物に）、"
+      ],
+      [
+       "der im Sinneswahrnehmen und im willkürlichen Tun vorliegt,",
+       "感覚の知覚や意図した行いに見られる（度合い）、"
+      ],
+      [
+       "eine objektive Offenbarung eines nicht sinnlichen Wesenhaften.",
+       "感覚でない実在の客観的な現れを。"
+      ]
+     ],
+     "grammar": [
+      "原文の OCR「SeelenInhalten」「Sinneswahmehmen」を Seelen-Inhalten、Sinneswahrnehmen に直した。"
+     ],
+     "words": [
+      {
+       "w": "Anforderungen",
+       "lemma": "die Anforderung",
+       "pos": "名 女 -en",
+       "ja": "要求",
+       "aid": "w_f7e7544adc"
+      },
+      {
+       "w": "Tatbestandes",
+       "lemma": "der Tatbestand",
+       "pos": "名 男",
+       "ja": "事実",
+       "aid": "w_35ae4bf3a1"
+      },
+      {
+       "w": "Hervorbringungen",
+       "lemma": "die Hervorbringung",
+       "pos": "名 女 -en",
+       "ja": "産物",
+       "aid": "w_e7842bf9ff"
+      },
+      {
+       "w": "Eigenbetätigung",
+       "lemma": "die Eigenbetätigung",
+       "pos": "名 女",
+       "ja": "自己活動",
+       "aid": "w_2d439d3700"
+      },
+      {
+       "w": "herabgedrückt",
+       "lemma": "herabdrücken",
+       "pos": "動 分離",
+       "ja": "押し下げる（過去分詞）",
+       "aid": "w_9fdf299d54"
+      },
+      {
+       "w": "willkürlichen",
+       "lemma": "willkürlich",
+       "pos": "形",
+       "ja": "意図した、随意の",
+       "aid": "w_dc0da59276"
+      }
+     ]
+    },
+    {
+     "de": "Solche Seelen-Inhalte sind die visionären Erlebnisse, die mediumistischen Offenbarungen.",
+     "ja": "そうした魂の内容が、幻の体験、霊媒の現れである。",
+     "chunks": [
+      [
+       "Solche Seelen-Inhalte sind die visionären Erlebnisse, die mediumistischen Offenbarungen.",
+       "そうした魂の内容が幻の体験、霊媒の現れだ。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "visionären",
+       "lemma": "visionär",
+       "pos": "形",
+       "ja": "幻の",
+       "aid": "w_828f524409"
+      },
+      {
+       "w": "mediumistischen",
+       "lemma": "mediumistisch",
+       "pos": "形",
+       "ja": "霊媒の",
+       "aid": "w_7d1bcca75a"
+      }
+     ]
+    },
+    {
+     "de": "– Was aber durch solche Offenbarungen zutage tritt, ist keine übersinnliche, es ist eine untersinnliche Welt.",
+     "ja": "けれども、そうした現れによって明るみに出るのは、超感覚の世界ではなく、感覚の下の世界である。",
+     "chunks": [
+      [
+       "– Was aber durch solche Offenbarungen zutage tritt,",
+       "けれどもそうした現れによって明るみに出るのは、"
+      ],
+      [
+       "ist keine übersinnliche, es ist eine untersinnliche Welt.",
+       "超感覚の世界ではなく感覚の下の世界だ。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "zutage",
+       "lemma": "zutage",
+       "pos": "副",
+       "ja": "zutage treten 明るみに出る",
+       "aid": "w_5164dc604c"
+      },
+      {
+       "w": "untersinnliche",
+       "lemma": "untersinnlich",
+       "pos": "形",
+       "ja": "感覚の下の",
+       "aid": "w_0a3a19e6b8"
+      }
+     ]
+    },
+    {
+     "de": "Das menschliche bewußte Wachleben verläuft nicht völlig in dem Leibe; es verläuft vor allem der bewußte Teil dieses Lebens an der Grenze zwischen Leib und physischer Außenwelt; so das Wahrnehmungsleben, bei dem, was in den Sinnesorganen vorgeht, ebensogut das Hineinragen eines außerleiblichen Vorganges in den Leib ist wie ein Durchdringen dieses Vorganges vom Leibe aus; und so das Willensleben, das auf einem Hineinstellen des menschlichen Wesens in das Weltenwesen beruht, so daß, was im Menschen durch seinen Willen geschieht, zugleich Glied des Weltgeschehens ist.",
+     "ja": "人間の意識的な目覚めた生活は、すっかり肉体の中で進むのではない。とくにこの生活の意識的な部分は、肉体と物質の外界との境で進む。知覚の生活もそうで、感覚器官で起こることは、肉体の外の出来事が肉体の中に入りこむことであると同時に、肉体の側からこの出来事にしみ通ることでもある。意志の生活もそうで、それは人間の本質を世界の本質の中に立たせることにもとづいており、そのため人の中で意志によって起こることは、同時に世界の出来事の一部である。",
+     "chunks": [
+      [
+       "Das menschliche bewußte Wachleben verläuft nicht völlig in dem Leibe;",
+       "人間の意識的な目覚めた生活はすっかり肉体の中で進むのではない。"
+      ],
+      [
+       "es verläuft vor allem der bewußte Teil dieses Lebens an der Grenze zwischen Leib und physischer Außenwelt;",
+       "とくにこの生活の意識的な部分は肉体と物質の外界との境で進む。"
+      ],
+      [
+       "so das Wahrnehmungsleben,",
+       "知覚の生活もそうで、"
+      ],
+      [
+       "bei dem, was in den Sinnesorganen vorgeht,",
+       "そこでは感覚器官で起こることは、"
+      ],
+      [
+       "ebensogut das Hineinragen eines außerleiblichen Vorganges in den Leib ist",
+       "肉体の外の出来事が肉体に入りこむことであると同時に"
+      ],
+      [
+       "wie ein Durchdringen dieses Vorganges vom Leibe aus;",
+       "肉体の側からこの出来事にしみ通ることでもある。"
+      ],
+      [
+       "und so das Willensleben,",
+       "意志の生活もそうで、"
+      ],
+      [
+       "das auf einem Hineinstellen des menschlichen Wesens in das Weltenwesen beruht,",
+       "人間の本質を世界の本質の中に立たせることにもとづいており、"
+      ],
+      [
+       "so daß, was im Menschen durch seinen Willen geschieht,",
+       "そのため人の中で意志によって起こることは、"
+      ],
+      [
+       "zugleich Glied des Weltgeschehens ist.",
+       "同時に世界の出来事の一部だ。"
+      ]
+     ],
+     "grammar": [
+      "原文の OCR「Wahmehmungsleben」を Wahrnehmungsleben に直した。"
+     ],
+     "words": [
+      {
+       "w": "Wachleben",
+       "lemma": "das Wachleben",
+       "pos": "名 中",
+       "ja": "目覚めた生活",
+       "aid": "w_eacb4c894e"
+      },
+      {
+       "w": "Hineinragen",
+       "lemma": "das Hineinragen",
+       "pos": "名 中",
+       "ja": "入りこむこと",
+       "aid": "w_fc4960cb5b"
+      },
+      {
+       "w": "außerleiblichen",
+       "lemma": "außerleiblich",
+       "pos": "形",
+       "ja": "肉体の外の",
+       "aid": "w_2b929df16f"
+      },
+      {
+       "w": "Weltgeschehens",
+       "lemma": "das Weltgeschehen",
+       "pos": "名 中",
+       "ja": "世界の出来事",
+       "aid": "w_6fa2db541b"
+      }
+     ]
+    },
+    {
+     "de": "In diesem an der Leibesgrenze verlaufenden seelischen Erleben ist der Mensch in hohem Grade abhängig von seiner Leibesorganisation; aber es spielt die denkerische Betätigung in dieses Erleben hinein, und in dem Maße, als das der Fall ist, macht sich in Sinneswahrnehmung und Wollen der Mensch vom Leibe unabhängig.",
+     "ja": "肉体の境で進むこの魂の体験では、人は自分の肉体の仕組みに大きく依存している。けれどもこの体験には思考の働きが入りこみ、そうである分だけ、人は感覚の知覚と意志において肉体から独立する。",
+     "chunks": [
+      [
+       "In diesem an der Leibesgrenze verlaufenden seelischen Erleben",
+       "肉体の境で進むこの魂の体験では"
+      ],
+      [
+       "ist der Mensch in hohem Grade abhängig von seiner Leibesorganisation;",
+       "人は肉体の仕組みに大きく依存している。"
+      ],
+      [
+       "aber es spielt die denkerische Betätigung in dieses Erleben hinein,",
+       "けれどもこの体験には思考の働きが入りこみ、"
+      ],
+      [
+       "und in dem Maße, als das der Fall ist,",
+       "そうである分だけ、"
+      ],
+      [
+       "macht sich in Sinneswahrnehmung und Wollen der Mensch vom Leibe unabhängig.",
+       "人は感覚の知覚と意志において肉体から独立する。"
+      ]
+     ],
+     "grammar": [
+      "原文の OCR「Sinneswahmehmung」を Sinneswahrnehmung に直した。"
+     ],
+     "words": [
+      {
+       "w": "Leibesorganisation",
+       "lemma": "die Leibesorganisation",
+       "pos": "名 女",
+       "ja": "肉体の仕組み",
+       "aid": "w_57984fd015"
+      }
+     ]
+    },
+    {
+     "de": "Im visionären Erleben und im mediumistischen Hervorbringen tritt der Mensch völlig in die Abhängigkeit vom Leibe ein.",
+     "ja": "幻の体験や霊媒の産出では、人はまったく肉体に依存するようになる。",
+     "chunks": [
+      [
+       "Im visionären Erleben und im mediumistischen Hervorbringen",
+       "幻の体験や霊媒の産出では"
+      ],
+      [
+       "tritt der Mensch völlig in die Abhängigkeit vom Leibe ein.",
+       "人はまったく肉体への依存に入る。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Abhängigkeit",
+       "lemma": "die Abhängigkeit",
+       "pos": "名 女",
+       "ja": "依存",
+       "aid": "w_c739ce5cdb"
+      }
+     ]
+    },
+    {
+     "de": "Er schaltet aus seinem Seelenleben dasjenige aus, was ihn in Wahrnehmung und Wollen vom Leibe unabhängig macht.",
+     "ja": "彼は、知覚と意志において自分を肉体から独立させるものを、魂の生活から締め出す。",
+     "chunks": [
+      [
+       "Er schaltet aus seinem Seelenleben dasjenige aus,",
+       "彼は魂の生活からそれを締め出す、"
+      ],
+      [
+       "was ihn in Wahrnehmung und Wollen vom Leibe unabhängig macht.",
+       "知覚と意志において彼を肉体から独立させるものを。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "Und dadurch werden Seelen-Inhalte und Seelen-Hervorbringungen bloße Offenbarungen des Leibeslebens.",
+     "ja": "そのため、魂の内容や魂の産物は、肉体の生活のただの現れになる。",
+     "chunks": [
+      [
+       "Und dadurch werden Seelen-Inhalte und Seelen-Hervorbringungen bloße Offenbarungen des Leibeslebens.",
+       "そのため魂の内容や魂の産物は肉体の生活のただの現れになる。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "Visionäres Erleben und mediumistisches Hervorbringen sind die Ergebnisse des Umstandes, daß der Mensch bei diesem Erleben und Hervorbringen mit seiner Seele weniger vom Leibe unabhängig ist als im gewöhnlichen Wahrnehmungs- und Willensleben.",
+     "ja": "幻の体験や霊媒の産出は、人がそうした体験や産出のときに、魂においてふだんの知覚や意志の生活よりも肉体から独立していない、という事情の結果である。",
+     "chunks": [
+      [
+       "Visionäres Erleben und mediumistisches Hervorbringen sind die Ergebnisse des Umstandes,",
+       "幻の体験や霊媒の産出はその事情の結果だ、"
+      ],
+      [
+       "daß der Mensch bei diesem Erleben und Hervorbringen mit seiner Seele weniger vom Leibe unabhängig ist",
+       "人がその体験と産出のとき魂において肉体から独立していないという、"
+      ],
+      [
+       "als im gewöhnlichen Wahrnehmungs- und Willensleben.",
+       "ふだんの知覚と意志の生活よりも。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Umstandes",
+       "lemma": "der Umstand",
+       "pos": "名 男",
+       "ja": "事情",
+       "aid": "w_f59f6890ce"
+      }
+     ]
+    },
+    {
+     "de": "Bei dem Erleben des Übersinnlichen, das in dieser Schrift gemeint ist, geht nun die Entwickelung des Seelen-Erlebens gerade nach der entgegengesetzten Richtung gegenüber der visionären oder mediumistischen.",
+     "ja": "この本で言う超感覚の体験では、魂の体験の発達は、幻や霊媒のものとはまさに反対の方向へ進む。",
+     "chunks": [
+      [
+       "Bei dem Erleben des Übersinnlichen, das in dieser Schrift gemeint ist,",
+       "この本で言う超感覚の体験では"
+      ],
+      [
+       "geht nun die Entwickelung des Seelen-Erlebens gerade nach der entgegengesetzten Richtung",
+       "魂の体験の発達はまさに反対の方向へ進む、"
+      ],
+      [
+       "gegenüber der visionären oder mediumistischen.",
+       "幻や霊媒の（発達）に対して。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "entgegengesetzten",
+       "lemma": "entgegengesetzt",
+       "pos": "形",
+       "ja": "反対の",
+       "aid": "w_858d7d67ed"
+      }
+     ]
+    },
+    {
+     "de": "Die Seele macht sich fortschreitend unabhängiger vom Leibe, als sie im Wahrnehmungs- und Willensleben ist.",
+     "ja": "魂は、知覚や意志の生活でそうであるよりも、しだいに肉体から独立していく。",
+     "chunks": [
+      [
+       "Die Seele macht sich fortschreitend unabhängiger vom Leibe,",
+       "魂はしだいに肉体から独立していく、"
+      ],
+      [
+       "als sie im Wahrnehmungs- und Willensleben ist.",
+       "知覚と意志の生活でそうであるよりも。"
+      ]
+     ],
+     "grammar": [
+      "原文の OCR「Willeusleben」を Willensleben に直した。"
+     ],
+     "words": [
+      {
+       "w": "fortschreitend",
+       "lemma": "fortschreitend",
+       "pos": "副",
+       "ja": "しだいに",
+       "aid": "w_542d68c536"
+      }
+     ]
+    },
+    {
+     "de": "Sie erreicht diejenige Unabhängigkeit, die im Erleben reiner Gedanken zu fassen ist, für eine viel breitere Seelenbetätigung.",
+     "ja": "魂は、純粋な思考の体験でとらえられる独立を、もっとずっと広い魂の働きのために手に入れる。",
+     "chunks": [
+      [
+       "Sie erreicht diejenige Unabhängigkeit,",
+       "魂はその独立に達する、"
+      ],
+      [
+       "die im Erleben reiner Gedanken zu fassen ist,",
+       "純粋な思考の体験でとらえられる（独立に）、"
+      ],
+      [
+       "für eine viel breitere Seelenbetätigung.",
+       "もっとずっと広い魂の働きのために。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Unabhängigkeit",
+       "lemma": "die Unabhängigkeit",
+       "pos": "名 女",
+       "ja": "独立",
+       "aid": "w_ecc21f3c67"
+      }
+     ]
+    }
+   ],
+   "n": 1,
+   "free": "この本で示した超感覚的な認識への道は、ある魂の体験へと導きます。それを目指す人がその体験について思い違いや誤解に身をゆだねないことは、とりわけ大切です。そして人は、ここで問題になることについて思い違いをしやすいのです。とくに重い思い違いの一つは、本当の霊学で語られる魂の体験の領域全体を、迷信、幻を見る夢想、霊媒術、そのほか人間の努力のさまざまな堕落と同じ並びに置いてしまうことです。これは、本当の認識の努力からはずれたやり方で超感覚の現実への道を探し、その堕落に陥る人々が、この本の道を行こうとする人と取り違えられることから起こります。この道で魂が体験するのは、まったく純粋に霊と魂の経験の領域でのことです。ふだんの意識では、外から知覚したことや内で望み、感じ、欲したことについて、知覚や感情や意志そのものからは出てこない思考をめぐらせるときだけ、人は肉体の生活から自由で独立しています。そうした自由をほかの内的な経験にも広げられるときにだけ、その体験は可能になります。そうした思考の存在を信じない人もいます。人は知覚や肉体に条件づけられた内面の生活から引き出したもの以外は考えられず、思考はすべて知覚や内的体験の影のようなものだ、というのです。けれどもそう言うのは、純粋な、それ自体にもとづく思考の生活を魂で体験する能力を、一度も身につけなかったからにすぎません。それを体験した人には、魂の生活で思考が働くところではどこでも、その思考がほかの魂の働きにしみ通るのに応じて、肉体の関わらない活動の中に人がいることが経験になっています。ふだんの魂の生活では、思考はほとんどいつも知覚、感情、意志などと混ざっています。それらは肉体を通して成り立ちますが、そこに思考が入りこみ、その分だけ、肉体が関わらない何かが人の中で、人を通して起こるのです。これを否定する人は、思考の働きをいつもほかの働きと結びついた形でしか観察しないことから生じる思い違いを越えられません。けれども内的な体験の中で魂を奮い立たせ、内面の生活の思考の部分を、ほかのすべてから切り離してそれだけで経験することができます。魂の生活の広がりから、純粋な思考だけでできた何か、知覚や肉体に条件づけられた内面の生活が与えるものをすべて除いた、それ自体で成り立つ思考を取り出せるのです。そうした思考は、それ自身によって、霊的で超感覚的な実在として現れます。そしてそうした思考と一つになり、その間あらゆる知覚、記憶、そのほかの内面の生活を締め出す魂は、思考とともに超感覚の領域にいると知り、肉体の外にいる自分を体験します。この事情全体を見通す人には、魂が肉体の外の超感覚の要素の中で体験することはあるか、という問いはもう問題になりません。それは経験から知っていることを否定することになるからです。彼にとって問題なのは、何が人々にこの確かな事実を認めさせないのか、という問いだけです。その答えは、この事実は、人がまずそれを受け取れる魂の状態に身を置かなければ現れない、ということです。人は、自分から独立したものが現れるために自分でまず純粋に魂のことをしなければならないと聞くと、疑いをもちます。受け取る準備をしなければならないのだから、現れる内容は自分がつくっているのだ、と思うのです。人が何もせず、まったく受け身でいられる経験を望むのです。さらに、事実を学問的にとらえるもっとも簡単な要求も知らないと、魂が感覚の知覚や意図した行いに見られる意識的な自己活動の度合いより下に押し下げられたときの魂の内容や産物に、感覚でない実在の客観的な現れを見てしまいます。それが幻の体験や霊媒の現れです。けれどもそこに現れるのは超感覚の世界ではなく、感覚の下の世界です。人間の意識的な目覚めた生活はすっかり肉体の中で進むのではなく、とくにその意識的な部分は肉体と物質の外界の境で進みます。知覚の生活では、感覚器官で起こることは、肉体の外の出来事が肉体に入りこむことであると同時に、肉体の側からその出来事にしみ通ることでもあります。意志の生活は人間を世界の本質の中に立たせることにもとづいていて、人の中で意志によって起こることは同時に世界の出来事の一部です。肉体の境で進むこの魂の体験では、人は肉体の仕組みに大きく依存していますが、そこへ思考の働きが入りこみ、その分だけ、人は感覚の知覚と意志において肉体から独立します。幻の体験や霊媒の産出では、人はまったく肉体に依存するようになります。知覚と意志において肉体から独立させるものを、魂の生活から締め出すのです。そのため魂の内容や産物は、肉体の生活のただの現れになります。幻の体験や霊媒の産出は、そのとき人が魂においてふだんの知覚や意志の生活よりも肉体から独立していないことの結果です。この本で言う超感覚の体験では、魂の体験の発達は、幻や霊媒とはまさに反対の方向へ進みます。魂は、知覚や意志の生活でそうであるよりも、しだいに肉体から独立していきます。純粋な思考の体験でとらえられる独立を、もっとずっと広い魂の働きのために手に入れるのです。"
+  },
+  {
+   "sentences": [
+    {
+     "de": "Für die hier gemeinte übersinnliche Seelenbetätigung ist es außerordentlich bedeutsam, in voller Klarheit das Erleben des reinen Denkens zu durchschauen.",
+     "ja": "ここで言う超感覚的な魂の働きにとって、純粋な思考の体験をまったくはっきりと見通すことは、きわめて大切である。",
+     "chunks": [
+      [
+       "Für die hier gemeinte übersinnliche Seelenbetätigung ist es außerordentlich bedeutsam,",
+       "ここで言う超感覚的な魂の働きにとってきわめて大切だ、"
+      ],
+      [
+       "in voller Klarheit das Erleben des reinen Denkens zu durchschauen.",
+       "純粋な思考の体験をまったくはっきりと見通すことは。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "außerordentlich",
+       "lemma": "außerordentlich",
+       "pos": "副",
+       "ja": "きわめて",
+       "aid": "w_7f91b27bdc"
+      }
+     ]
+    },
+    {
+     "de": "Denn im Grunde ist dieses Erleben selbst schon eine übersinnliche Seelenbetätigung.",
+     "ja": "というのも根本では、この体験そのものがすでに超感覚的な魂の働きだからである。",
+     "chunks": [
+      [
+       "Denn im Grunde ist dieses Erleben selbst schon eine übersinnliche Seelenbetätigung.",
+       "というのも根本ではこの体験そのものがすでに超感覚的な魂の働きだ。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "Nur eine solche, durch die man noch nichts Übersinnliches schaut.",
+     "ja": "ただ、それによってはまだ超感覚のものを何も見ない働きである。",
+     "chunks": [
+      [
+       "Nur eine solche, durch die man noch nichts Übersinnliches schaut.",
+       "ただそれによってはまだ超感覚のものを何も見ない（働き）だ。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "Man lebt mit dem reinen Denken im Übersinnlichen; aber man erlebt nur dieses auf eine übersinnliche Art; man erlebt noch nichts anderes Übersinnliches.",
+     "ja": "純粋な思考とともに人は超感覚の中に生きている。けれどもそれを超感覚的なしかたで体験するだけで、ほかの超感覚のものはまだ何も体験しない。",
+     "chunks": [
+      [
+       "Man lebt mit dem reinen Denken im Übersinnlichen;",
+       "純粋な思考とともに人は超感覚の中に生きている。"
+      ],
+      [
+       "aber man erlebt nur dieses auf eine übersinnliche Art;",
+       "けれどもそれだけを超感覚的なしかたで体験する。"
+      ],
+      [
+       "man erlebt noch nichts anderes Übersinnliches.",
+       "ほかの超感覚のものはまだ何も体験しない。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "Und das übersinnliche Erleben muß sein eine Fortsetzung desjenigen Seelen-Erlebens, das schon im Vereinigen mit dem reinen Denken erreicht werden kann.",
+     "ja": "そして超感覚の体験は、純粋な思考と一つになることですでに達せられる魂の体験の続きでなければならない。",
+     "chunks": [
+      [
+       "Und das übersinnliche Erleben muß sein eine Fortsetzung desjenigen Seelen-Erlebens,",
+       "そして超感覚の体験はその魂の体験の続きでなければならない、"
+      ],
+      [
+       "das schon im Vereinigen mit dem reinen Denken erreicht werden kann.",
+       "純粋な思考と一つになることですでに達せられる（体験の）。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Fortsetzung",
+       "lemma": "die Fortsetzung",
+       "pos": "名 女",
+       "ja": "続き",
+       "aid": "w_d99cf4d8a0"
+      }
+     ]
+    },
+    {
+     "de": "Deshalb ist es so bedeutungsvoll, diese Vereinigung richtig erfahren zu können.",
+     "ja": "だから、この結びつきを正しく経験できることは、とても大切なのである。",
+     "chunks": [
+      [
+       "Deshalb ist es so bedeutungsvoll, diese Vereinigung richtig erfahren zu können.",
+       "だからこの結びつきを正しく経験できることはとても大切だ。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "Denn von dem Verständnisse dieser Vereinigung aus leuchtet das Licht, das auch rechte Einsicht in das Wesen der übersinnlichen Erkenntnis bringen kann.",
+     "ja": "というのも、この結びつきの理解から、超感覚的な認識の本質への正しい洞察ももたらしうる光が差すからである。",
+     "chunks": [
+      [
+       "Denn von dem Verständnisse dieser Vereinigung aus leuchtet das Licht,",
+       "というのもこの結びつきの理解から光が差す、"
+      ],
+      [
+       "das auch rechte Einsicht in das Wesen der übersinnlichen Erkenntnis bringen kann.",
+       "超感覚的な認識の本質への正しい洞察ももたらしうる（光が）。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Einsicht",
+       "lemma": "die Einsicht",
+       "pos": "名 女",
+       "ja": "洞察",
+       "aid": "w_a0beb19fb9"
+      }
+     ]
+    },
+    {
+     "de": "Sobald das Seelen-Erleben unter die Bewußtseinsklarheit, die im Denken sich auslebt, heruntersinken würde, wäre sie für die wahre Erkenntnis der übersinnlichen Welt auf einem Irrwege.",
+     "ja": "魂の体験が、思考の中で生きる意識の明るさより下に沈んでしまえば、魂は超感覚の世界の本当の認識にとって迷い道にいることになるだろう。",
+     "chunks": [
+      [
+       "Sobald das Seelen-Erleben unter die Bewußtseinsklarheit,",
+       "魂の体験が意識の明るさより下に"
+      ],
+      [
+       "die im Denken sich auslebt, heruntersinken würde,",
+       "思考の中で生きる（明るさ）より下に沈むやいなや、"
+      ],
+      [
+       "wäre sie für die wahre Erkenntnis der übersinnlichen Welt auf einem Irrwege.",
+       "超感覚の世界の本当の認識にとって迷い道にいることになるだろう。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Bewußtseinsklarheit",
+       "lemma": "die Bewusstseinsklarheit",
+       "pos": "名 女",
+       "ja": "意識の明るさ",
+       "aid": "w_a7d9c5b0c1"
+      },
+      {
+       "w": "auslebt",
+       "lemma": "ausleben (sich)",
+       "pos": "動 再帰",
+       "ja": "生きる、発揮される",
+       "aid": "w_e5a70f8901"
+      },
+      {
+       "w": "heruntersinken",
+       "lemma": "heruntersinken",
+       "pos": "動 分離",
+       "ja": "沈む",
+       "aid": "w_e972231cc0"
+      },
+      {
+       "w": "Irrwege",
+       "lemma": "der Irrweg",
+       "pos": "名 男",
+       "ja": "迷い道",
+       "aid": "w_befa9ae56b"
+      }
+     ]
+    },
+    {
+     "de": "Sie würde erfaßt von den Leibesverrichtungen; was sie erlebt und hervorbringt, ist dann nicht Offenbarung des Übersinnlichen durch sie, sondern Leibesoffenbarung im Bereich der untersinnlichen Welt.",
+     "ja": "魂は肉体の働きにとらえられる。そのとき魂が体験し生み出すものは、魂を通した超感覚のものの現れではなく、感覚の下の世界の領域での肉体の現れである。",
+     "chunks": [
+      [
+       "Sie würde erfaßt von den Leibesverrichtungen;",
+       "魂は肉体の働きにとらえられるだろう。"
+      ],
+      [
+       "was sie erlebt und hervorbringt, ist dann nicht Offenbarung des Übersinnlichen durch sie,",
+       "そのとき魂が体験し生み出すものは魂を通した超感覚のものの現れではなく、"
+      ],
+      [
+       "sondern Leibesoffenbarung im Bereich der untersinnlichen Welt.",
+       "感覚の下の世界の領域での肉体の現れだ。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "erfaßt",
+       "lemma": "erfassen",
+       "pos": "動 非分離",
+       "ja": "とらえる（過去分詞）",
+       "aid": "w_3a72341ec3"
+      },
+      {
+       "w": "Leibesverrichtungen",
+       "lemma": "die Leibesverrichtung",
+       "pos": "名 女 -en",
+       "ja": "肉体の働き",
+       "aid": "w_c494df0fa4"
+      }
+     ]
+    }
+   ],
+   "n": 2,
+   "free": "ここで言う超感覚的な魂の働きにとって、純粋な思考の体験をまったくはっきりと見通すことは、きわめて大切です。というのも、この体験そのものがすでに、根本では超感覚的な魂の働きだからです。ただ、それによってはまだ超感覚のものを何も見ない働きです。純粋な思考とともに人は超感覚の中に生きていますが、その思考を超感覚的に体験するだけで、ほかの超感覚のものはまだ何も体験しません。そして超感覚の体験は、純粋な思考と一つになることですでに達せられる魂の体験の続きでなければなりません。ですから、この結びつきを正しく経験できることはとても大切です。その理解から、超感覚的な認識の本質への正しい洞察をもたらす光が差すからです。魂の体験が、思考の中で生きる意識の明るさより下に沈んでしまえば、魂は超感覚の世界の本当の認識にとって迷い道にいることになります。魂は肉体の働きにとらえられ、そのとき体験し生み出すものは、魂を通した超感覚のものの現れではなく、感覚の下の世界の領域での肉体の現れなのです。"
+  },
+  {
+   "sentences": [
+    {
+     "de": "Sobald die Seele mit ihren Erlebnissen in das Feld des Übersinnlichen eindringt, sind diese Erlebnisse von einer solchen Art, daß sich die sprachlichen Ausdrücke für sie nicht in so leichter Art finden lassen wie für die Erlebnisse im Bereiche der sinnlichen Welt.",
+     "ja": "魂がその体験とともに超感覚の領域に入るやいなや、その体験は、感覚の世界の領域での体験ほどたやすく言葉の表現が見つからない種類のものになる。",
+     "chunks": [
+      [
+       "Sobald die Seele mit ihren Erlebnissen in das Feld des Übersinnlichen eindringt,",
+       "魂がその体験とともに超感覚の領域に入るやいなや、"
+      ],
+      [
+       "sind diese Erlebnisse von einer solchen Art,",
+       "その体験はそうした種類のものになる、"
+      ],
+      [
+       "daß sich die sprachlichen Ausdrücke für sie nicht in so leichter Art finden lassen",
+       "それに対する言葉の表現がそれほどたやすく見つからないような、"
+      ],
+      [
+       "wie für die Erlebnisse im Bereiche der sinnlichen Welt.",
+       "感覚の世界の領域での体験に対してほど。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "eindringt",
+       "lemma": "eindringen",
+       "pos": "動 分離",
+       "ja": "入りこむ",
+       "aid": "w_003a78989d"
+      },
+      {
+       "w": "sprachlichen",
+       "lemma": "sprachlich",
+       "pos": "形",
+       "ja": "言葉の",
+       "aid": "w_0b3de1244d"
+      }
+     ]
+    },
+    {
+     "de": "Man muß oftmals bei Beschreibungen des übersinnlichen Erlebens sich bewußt sein, daß gewissermaßen die Entfernung des sprachlichen Ausdrucks von dem ausgedrückten wirklichen Tatbestande eine größere ist als im physischen Erleben.",
+     "ja": "超感覚の体験を描くときには、言葉の表現と表される現実の事実との隔たりが、物質の体験の場合よりいわば大きいことを、しばしば意識していなければならない。",
+     "chunks": [
+      [
+       "Man muß oftmals bei Beschreibungen des übersinnlichen Erlebens sich bewußt sein,",
+       "超感覚の体験を描くときにはしばしば意識していなければならない、"
+      ],
+      [
+       "daß gewissermaßen die Entfernung des sprachlichen Ausdrucks",
+       "いわば言葉の表現の隔たりが"
+      ],
+      [
+       "von dem ausgedrückten wirklichen Tatbestande eine größere ist als im physischen Erleben.",
+       "表される現実の事実から物質の体験の場合より大きいことを。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Entfernung",
+       "lemma": "die Entfernung",
+       "pos": "名 女",
+       "ja": "隔たり",
+       "aid": "w_39b9f5d131"
+      }
+     ]
+    },
+    {
+     "de": "Man muß sich ein Verständnis dafür erwerben, daß mancher Ausdruck wie eine Verbildlichung in zarter Weise auf das nur hinweist, auf das er sich bezieht.",
+     "ja": "多くの表現が、たとえのように繊細なしかたで、それが関わるものをただ指し示しているにすぎないことを、理解できるようにならなければならない。",
+     "chunks": [
+      [
+       "Man muß sich ein Verständnis dafür erwerben,",
+       "その理解を身につけなければならない、"
+      ],
+      [
+       "daß mancher Ausdruck wie eine Verbildlichung in zarter Weise",
+       "多くの表現がたとえのように繊細なしかたで"
+      ],
+      [
+       "auf das nur hinweist, auf das er sich bezieht.",
+       "それが関わるものをただ指し示しているにすぎないことの。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Verbildlichung",
+       "lemma": "die Verbildlichung",
+       "pos": "名 女",
+       "ja": "たとえ、像にすること",
+       "aid": "w_7d7ba2ce08"
+      },
+      {
+       "w": "zarter",
+       "lemma": "zart",
+       "pos": "形",
+       "ja": "繊細な",
+       "aid": "w_c557ea69de"
+      },
+      {
+       "w": "hinweist",
+       "lemma": "hinweisen",
+       "pos": "動 分離",
+       "ja": "指し示す（auf）",
+       "aid": "w_c6f7849f6c"
+      },
+      {
+       "w": "bezieht",
+       "lemma": "beziehen (sich)",
+       "pos": "動 再帰",
+       "ja": "関わる（auf）",
+       "aid": "w_186cd1552e"
+      }
+     ]
+    },
+    {
+     "de": "So ist es auf Seite 22 dieser Schrift gesagt: «Ursprünglich werden nämlich alle Regeln und Lehren der Geisteswissenschaft in einer sinnbildlichen Zeichensprache gegeben.»",
+     "ja": "そこでこの本の22ページには、「もともと霊学のすべての規則と教えは、象徴的な記号の言葉で与えられる」と書かれている。",
+     "chunks": [
+      [
+       "So ist es auf Seite 22 dieser Schrift gesagt:",
+       "そこでこの本の22ページにはこう書かれている、"
+      ],
+      [
+       "«Ursprünglich werden nämlich alle Regeln und Lehren der Geisteswissenschaft",
+       "「もともと霊学のすべての規則と教えは"
+      ],
+      [
+       "in einer sinnbildlichen Zeichensprache gegeben.»",
+       "象徴的な記号の言葉で与えられる」。"
+      ]
+     ],
+     "grammar": [
+      "ページ数は原書のもの。このアプリでは第1章の第18段落。"
+     ],
+     "words": [
+      {
+       "w": "Zeichensprache",
+       "lemma": "die Zeichensprache",
+       "pos": "名 女",
+       "ja": "記号の言葉",
+       "aid": "w_6317689d35"
+      }
+     ]
+    },
+    {
+     "de": "Und auf Seite 56 f. mußte von einem «bestimmten Schriftsystem» gesprochen werden.",
+     "ja": "また56ページ以下では、ある「文字の体系」について語らなければならなかった。",
+     "chunks": [
+      [
+       "Und auf Seite 56 f. mußte von einem «bestimmten Schriftsystem» gesprochen werden.",
+       "また56ページ以下ではある「文字の体系」について語らなければならなかった。"
+      ]
+     ],
+     "grammar": [
+      "ページ数は原書のもの。このアプリでは第3章「秘儀参入」の第9段落。"
+     ],
+     "words": [
+      {
+       "w": "Schriftsystem",
+       "lemma": "das Schriftsystem",
+       "pos": "名 中",
+       "ja": "文字の体系",
+       "aid": "w_e3197f5c88"
+      }
+     ]
+    },
+    {
+     "de": "Es kann nun leicht jemandem beikommen, solche Schrift in einer ähnlichen Art lernen zu wollen, wie man Lautzeichen und deren Zusammenfügungen für die Schrift einer gewöhnlichen physischen Sprache erlernt.",
+     "ja": "すると、ふつうの物質の言語の文字のために音の記号とその組み合わせを学ぶのと似たしかたで、そうした文字を学ぼうと思いつく人がいるかもしれない。",
+     "chunks": [
+      [
+       "Es kann nun leicht jemandem beikommen,",
+       "すると思いつく人がいるかもしれない、"
+      ],
+      [
+       "solche Schrift in einer ähnlichen Art lernen zu wollen,",
+       "そうした文字を似たしかたで学ぼうと、"
+      ],
+      [
+       "wie man Lautzeichen und deren Zusammenfügungen für die Schrift einer gewöhnlichen physischen Sprache erlernt.",
+       "ふつうの物質の言語の文字のために音の記号とその組み合わせを学ぶように。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "beikommen",
+       "lemma": "beikommen",
+       "pos": "動 分離",
+       "ja": "思いつく（3格に）",
+       "aid": "w_99da21cf63"
+      },
+      {
+       "w": "Lautzeichen",
+       "lemma": "das Lautzeichen",
+       "pos": "名 中",
+       "ja": "音の記号",
+       "aid": "w_ff25a18b02"
+      },
+      {
+       "w": "Zusammenfügungen",
+       "lemma": "die Zusammenfügung",
+       "pos": "名 女 -en",
+       "ja": "組み合わせ",
+       "aid": "w_12fedc03dd"
+      }
+     ]
+    },
+    {
+     "de": "Nun muß allerdings gesagt werden: es hat gegeben und gibt geisteswissenschaftliche Schulen und Vereinigungen, welche im Besitze symbolischer Zeichen sind, durch die sie übersinnliche Tatbestände zum Ausdruck bringen.",
+     "ja": "たしかにこう言わなければならない。超感覚の事実を表す象徴的な記号をもつ霊学の学派や結社は、かつてあったし、いまもある。",
+     "chunks": [
+      [
+       "Nun muß allerdings gesagt werden:",
+       "たしかにこう言わなければならない、"
+      ],
+      [
+       "es hat gegeben und gibt geisteswissenschaftliche Schulen und Vereinigungen,",
+       "霊学の学派や結社はかつてあったし、いまもある、"
+      ],
+      [
+       "welche im Besitze symbolischer Zeichen sind,",
+       "象徴的な記号をもつ（学派や結社が）、"
+      ],
+      [
+       "durch die sie übersinnliche Tatbestände zum Ausdruck bringen.",
+       "それによって超感覚の事実を表す（記号を）。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Vereinigungen",
+       "lemma": "die Vereinigung",
+       "pos": "名 女 -en",
+       "ja": "結社",
+       "aid": "w_046d288413"
+      },
+      {
+       "w": "Besitze",
+       "lemma": "der Besitz",
+       "pos": "名 男",
+       "ja": "所有",
+       "aid": "w_2e07912716"
+      }
+     ]
+    },
+    {
+     "de": "Und wer in die Bedeutung dieser Sinnbilder eingeweiht wird, der hat dadurch ein Mittel, sein Seelen-Erleben zu den in Frage kommenden übersinnlichen Wirklichkeiten hinzulenken.",
+     "ja": "そして、その象徴の意味を伝えられた人は、それによって、自分の魂の体験を問題の超感覚の現実へ向ける手段を得る。",
+     "chunks": [
+      [
+       "Und wer in die Bedeutung dieser Sinnbilder eingeweiht wird,",
+       "そしてこの象徴の意味を伝えられた人は、"
+      ],
+      [
+       "der hat dadurch ein Mittel,",
+       "それによって手段を得る、"
+      ],
+      [
+       "sein Seelen-Erleben zu den in Frage kommenden übersinnlichen Wirklichkeiten hinzulenken.",
+       "自分の魂の体験を問題の超感覚の現実へ向ける（手段を）。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "hinzulenken",
+       "lemma": "hinlenken",
+       "pos": "動 分離",
+       "ja": "向ける",
+       "aid": "w_fbcf9d8700"
+      }
+     ]
+    },
+    {
+     "de": "Aber ein für das übersinnliche Erleben Wesentliches ist vielmehr, daß im Laufe eines solchen übersinnlichen Erlebens, wie es durch die Verwirklichung des Inhaltes dieser Schrift von der Seele erreicht werden kann, diese Seele in der Anschauung des Übersinnlichen die Offenbarung einer solchen Schrift durch ihre eigene Erfahrung gewinnt.",
+     "ja": "けれども超感覚の体験にとってもっと本質的なのは、この本の内容を実現することで魂が達しうる超感覚の体験の歩みの中で、魂が超感覚のものを見ながら、自分自身の経験によって、そうした文字の現れを得ることである。",
+     "chunks": [
+      [
+       "Aber ein für das übersinnliche Erleben Wesentliches ist vielmehr,",
+       "けれども超感覚の体験にとってもっと本質的なのは、"
+      ],
+      [
+       "daß im Laufe eines solchen übersinnlichen Erlebens,",
+       "そうした超感覚の体験の歩みの中で、"
+      ],
+      [
+       "wie es durch die Verwirklichung des Inhaltes dieser Schrift von der Seele erreicht werden kann,",
+       "この本の内容の実現によって魂が達しうる（体験の）、"
+      ],
+      [
+       "diese Seele in der Anschauung des Übersinnlichen",
+       "魂が超感覚のものを見る中で"
+      ],
+      [
+       "die Offenbarung einer solchen Schrift durch ihre eigene Erfahrung gewinnt.",
+       "自分の経験によってそうした文字の現れを得ることだ。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Verwirklichung",
+       "lemma": "die Verwirklichung",
+       "pos": "名 女",
+       "ja": "実現",
+       "aid": "w_46a7c4a9cf"
+      }
+     ]
+    },
+    {
+     "de": "Das Übersinnliche sagt der Seele etwas, das sich diese in verbildlichende Zeichen übersetzen muß, damit sie es vollbewußt überschauen kann.",
+     "ja": "超感覚のものは魂に何かを語る。魂はそれを十分な意識で見渡せるように、たとえの記号に訳さなければならない。",
+     "chunks": [
+      [
+       "Das Übersinnliche sagt der Seele etwas,",
+       "超感覚のものは魂に何かを語る、"
+      ],
+      [
+       "das sich diese in verbildlichende Zeichen übersetzen muß,",
+       "魂がたとえの記号に訳さなければならない（何かを）、"
+      ],
+      [
+       "damit sie es vollbewußt überschauen kann.",
+       "それを十分な意識で見渡せるように。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "verbildlichende",
+       "lemma": "verbildlichend",
+       "pos": "形",
+       "ja": "像にする、たとえの",
+       "aid": "w_f5ed99f9c5"
+      },
+      {
+       "w": "vollbewußt",
+       "lemma": "vollbewusst",
+       "pos": "副",
+       "ja": "十分な意識で",
+       "aid": "w_66c5c09967"
+      },
+      {
+       "w": "überschauen",
+       "lemma": "überschauen",
+       "pos": "動 非分離",
+       "ja": "見渡す",
+       "aid": "w_1c27b561f5"
+      }
+     ]
+    },
+    {
+     "de": "Es kann gesagt werden: was in dieser Schrift mitgeteilt ist, das kann von jeder Seele verwirklicht werden.",
+     "ja": "こう言うことができる。この本で伝えたことは、どの魂も実現できる。",
+     "chunks": [
+      [
+       "Es kann gesagt werden:",
+       "こう言うことができる、"
+      ],
+      [
+       "was in dieser Schrift mitgeteilt ist, das kann von jeder Seele verwirklicht werden.",
+       "この本で伝えたことはどの魂も実現できる。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "Und im Laufe der Verwirklichung, den sich nach den gemachten Angaben die Seele selbst bestimmen kann, stellen sich die Ergebnisse ein, die beschrieben sind.",
+     "ja": "そして、示した手がかりに従って魂が自分で決められる実現の歩みの中で、描いた成果が現れてくる。",
+     "chunks": [
+      [
+       "Und im Laufe der Verwirklichung,",
+       "そして実現の歩みの中で、"
+      ],
+      [
+       "den sich nach den gemachten Angaben die Seele selbst bestimmen kann,",
+       "示した手がかりに従って魂が自分で決められる（歩みの）、"
+      ],
+      [
+       "stellen sich die Ergebnisse ein, die beschrieben sind.",
+       "描いた成果が現れてくる。"
+      ]
+     ],
+     "grammar": [
+      "den は Lauf を受ける関係代名詞（原文のまま）。"
+     ],
+     "words": [
+      {
+       "w": "Angaben",
+       "lemma": "die Angabe",
+       "pos": "名 女 -n",
+       "ja": "手がかり、記載",
+       "aid": "w_cf5fdcd77d"
+      },
+      {
+       "w": "stellen",
+       "lemma": "einstellen (sich)",
+       "pos": "動 再帰",
+       "ja": "現れる",
+       "aid": "w_bc6c2efc7f"
+      }
+     ]
+    },
+    {
+     "de": "Man nehme doch ein solches Buch, wie dieses ist, wie ein Gespräch, das der Verfasser mit dem Leser führt.",
+     "ja": "こうした本は、著者が読者と交わす対話のように受けとってほしい。",
+     "chunks": [
+      [
+       "Man nehme doch ein solches Buch, wie dieses ist,",
+       "こうした本はこれのように受けとってほしい、"
+      ],
+      [
+       "wie ein Gespräch, das der Verfasser mit dem Leser führt.",
+       "著者が読者と交わす対話のように。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "nehme",
+       "lemma": "nehmen",
+       "pos": "動 他",
+       "ja": "受けとる（接続法1式、要求）",
+       "aid": "w_5f7d97a9cf"
+      },
+      {
+       "w": "Verfasser",
+       "lemma": "der Verfasser",
+       "pos": "名 男",
+       "ja": "著者",
+       "aid": "w_ff49699346"
+      }
+     ]
+    },
+    {
+     "de": "Wenn gesagt ist: der Geheimschüler bedürfe der persönlichen Anweisung, so fasse man dies doch so auf, daß das Buch selbst eine solche persönliche Anweisung ist.",
+     "ja": "秘教の弟子には個人的な手引きが必要だと書いてあれば、この本そのものがそうした個人的な手引きなのだと理解してほしい。",
+     "chunks": [
+      [
+       "Wenn gesagt ist: der Geheimschüler bedürfe der persönlichen Anweisung,",
+       "秘教の弟子には個人的な手引きが必要だと書いてあれば、"
+      ],
+      [
+       "so fasse man dies doch so auf,",
+       "それをこう理解してほしい、"
+      ],
+      [
+       "daß das Buch selbst eine solche persönliche Anweisung ist.",
+       "本そのものがそうした個人的な手引きなのだと。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "bedürfe",
+       "lemma": "bedürfen",
+       "pos": "動",
+       "ja": "必要とする（2格、接続法1式）",
+       "aid": "w_13af285d2d"
+      },
+      {
+       "w": "fasse",
+       "lemma": "auffassen",
+       "pos": "動 分離",
+       "ja": "理解する",
+       "aid": "w_b42c7d6211"
+      }
+     ]
+    },
+    {
+     "de": "In früheren Zeiten gab es Gründe, solche persönlichen Anweisungen dem mündlichen Geheim-Unterrichte vorzubehalten; gegenwärtig sind wir auf einer Entwickelungsstufe der Menschheit angelangt, in der das geisteswissenschaftliche Erkennen eine viel größere Verbreitung erfahren muß als früher.",
+     "ja": "昔は、そうした個人的な手引きを口伝えの秘密の教えにとっておく理由があった。いまわたしたちは、霊学の認識が以前よりはるかに広まらなければならない人類の発達段階に来ている。",
+     "chunks": [
+      [
+       "In früheren Zeiten gab es Gründe,",
+       "昔は理由があった、"
+      ],
+      [
+       "solche persönlichen Anweisungen dem mündlichen Geheim-Unterrichte vorzubehalten;",
+       "そうした個人的な手引きを口伝えの秘密の教えにとっておく（理由が）。"
+      ],
+      [
+       "gegenwärtig sind wir auf einer Entwickelungsstufe der Menschheit angelangt,",
+       "いまわたしたちは人類の発達段階に来ている、"
+      ],
+      [
+       "in der das geisteswissenschaftliche Erkennen eine viel größere Verbreitung erfahren muß als früher.",
+       "霊学の認識が以前よりはるかに広まらなければならない（段階に）。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "mündlichen",
+       "lemma": "mündlich",
+       "pos": "形",
+       "ja": "口伝えの",
+       "aid": "w_b580d77826"
+      },
+      {
+       "w": "vorzubehalten",
+       "lemma": "vorbehalten",
+       "pos": "動 分離",
+       "ja": "とっておく",
+       "aid": "w_0ea20ce338"
+      },
+      {
+       "w": "angelangt",
+       "lemma": "anlangen",
+       "pos": "動 分離",
+       "ja": "着く（過去分詞）",
+       "aid": "w_f871b761fa"
+      },
+      {
+       "w": "Verbreitung",
+       "lemma": "die Verbreitung",
+       "pos": "名 女",
+       "ja": "広まり",
+       "aid": "w_129cf76404"
+      }
+     ]
+    },
+    {
+     "de": "Es muß in ganz anderem Maße jedem zugänglich sein als in alter Zeit.",
+     "ja": "それは昔とはまったく違う程度に、だれにでも近づけるものでなければならない。",
+     "chunks": [
+      [
+       "Es muß in ganz anderem Maße jedem zugänglich sein als in alter Zeit.",
+       "それは昔とはまったく違う程度にだれにでも近づけるものでなければならない。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "zugänglich",
+       "lemma": "zugänglich",
+       "pos": "形",
+       "ja": "近づける",
+       "aid": "w_39db8caa59"
+      }
+     ]
+    },
+    {
+     "de": "Da tritt eben das Buch an die Stelle der früheren mündlichen Unterweisung.",
+     "ja": "そこでまさに本が、以前の口伝えの教えの代わりになる。",
+     "chunks": [
+      [
+       "Da tritt eben das Buch an die Stelle der früheren mündlichen Unterweisung.",
+       "そこでまさに本が以前の口伝えの教えの代わりになる。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Unterweisung",
+       "lemma": "die Unterweisung",
+       "pos": "名 女",
+       "ja": "教え",
+       "aid": "w_c225a3e1a1"
+      }
+     ]
+    },
+    {
+     "de": "Der Glaube, daß man durchaus über das in dem Buche Gesagte hinaus noch eine persönliche Unterweisung brauche, hat nur eine bedingte Richtigkeit.",
+     "ja": "本に書かれたことを越えて、さらにどうしても個人的な教えが必要だという考えは、条件つきでしか正しくない。",
+     "chunks": [
+      [
+       "Der Glaube, daß man durchaus über das in dem Buche Gesagte hinaus",
+       "本に書かれたことを越えてどうしても"
+      ],
+      [
+       "noch eine persönliche Unterweisung brauche,",
+       "さらに個人的な教えが必要だという考えは、"
+      ],
+      [
+       "hat nur eine bedingte Richtigkeit.",
+       "条件つきの正しさしかない。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "Der eine oder der andere kann ja freilich ein persönliches Nachhelfen brauchen, und ein solches kann ihm bedeutungsvoll sein.",
+     "ja": "たしかに、だれかが個人的な手助けを必要とすることはあるだろうし、それはその人にとって意味のあるものでありうる。",
+     "chunks": [
+      [
+       "Der eine oder der andere kann ja freilich ein persönliches Nachhelfen brauchen,",
+       "たしかにだれかは個人的な手助けを必要とするだろう、"
+      ],
+      [
+       "und ein solches kann ihm bedeutungsvoll sein.",
+       "そしてそれはその人にとって意味のあるものでありうる。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Nachhelfen",
+       "lemma": "das Nachhelfen",
+       "pos": "名 中",
+       "ja": "手助け",
+       "aid": "w_ae008d4c7b"
+      }
+     ]
+    },
+    {
+     "de": "Aber es führte in die Irre, wenn man meinte, es gäbe Hauptsachen, die man im Buche nicht finde.",
+     "ja": "けれども、本には見つからない肝心のことがあると思うなら、それは迷いへ導くだろう。",
+     "chunks": [
+      [
+       "Aber es führte in die Irre,",
+       "けれども迷いへ導くだろう、"
+      ],
+      [
+       "wenn man meinte, es gäbe Hauptsachen, die man im Buche nicht finde.",
+       "本には見つからない肝心のことがあると思うなら。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Irre",
+       "lemma": "die Irre",
+       "pos": "名 女",
+       "ja": "in die Irre führen 迷わせる",
+       "aid": "w_4e3ccbc968"
+      },
+      {
+       "w": "Hauptsachen",
+       "lemma": "die Hauptsache",
+       "pos": "名 女 -n",
+       "ja": "肝心のこと",
+       "aid": "w_916afc04a7"
+      }
+     ]
+    },
+    {
+     "de": "Man findet sie, wenn man recht und namentlich wenn man vollständig liest.",
+     "ja": "正しく、そしてとくにすべてを読めば、それは見つかる。",
+     "chunks": [
+      [
+       "Man findet sie, wenn man recht und namentlich wenn man vollständig liest.",
+       "正しく、とくにすべてを読めばそれは見つかる。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "namentlich",
+       "lemma": "namentlich",
+       "pos": "副",
+       "ja": "とくに",
+       "aid": "w_c64a0437ab"
+      }
+     ]
+    }
+   ],
+   "n": 3,
+   "free": "魂がその体験とともに超感覚の領域に入ると、その体験は、感覚の世界の体験ほどたやすく言葉の表現が見つからない種類のものになります。超感覚の体験を描くときには、言葉の表現と、表される現実の事実との隔たりが、物質の体験の場合よりいわば大きいことを、しばしば意識していなければなりません。多くの表現が、たとえのように繊細なしかたで、それが関わるものをただ指し示しているにすぎないことを、理解しなければなりません。ですからこの本では「もともと霊学のすべての規則と教えは、象徴的な記号の言葉で与えられる」と言い、またある「文字の体系」についても語らなければなりませんでした。すると、ふつうの言語の文字を学ぶのと同じように、そうした文字を学ぼうと思いつく人がいるかもしれません。たしかに、超感覚の事実を表す象徴的な記号をもつ霊学の学派や結社はかつてあり、いまもあります。そしてその象徴の意味を伝えられた人は、それによって自分の魂の体験を問題の超感覚の現実へ向ける手段を得ます。けれども超感覚の体験にとってもっと本質的なのは、この本の内容を実現することで魂が達しうる超感覚の体験の歩みの中で、魂が超感覚のものを見ながら、自分の経験によってそうした文字の現れを得ることです。超感覚のものは魂に何かを語り、魂はそれを十分な意識で見渡せるように、たとえの記号に訳さなければなりません。この本で伝えたことは、どの魂も実現できます。そして示した手がかりに従って魂が自分で決められる実現の歩みの中で、描いた成果が現れてきます。こうした本は、著者が読者と交わす対話のように受けとってください。秘教の弟子には個人的な手引きが必要だと書いてあれば、この本そのものがそうした個人的な手引きなのだと理解してください。昔は、そうした個人的な手引きを口伝えの秘密の教えにとっておく理由がありました。いま人類は、霊学の認識が以前よりはるかに広まらなければならない発達段階に来ています。昔とはまったく違う程度に、だれにでも近づけるものでなければなりません。そこで本が、以前の口伝えの教えの代わりになるのです。本に書かれたことを越えてさらに個人的な教えがどうしても必要だという考えは、条件つきでしか正しくありません。たしかに個人的な手助けが必要な人もいるでしょうし、それはその人にとって意味のあるものでありえます。けれども、本には見つからない肝心のことがあると思うなら、それは迷いです。正しく、そしてとくにすべてを読めば、それは見つかるのです。"
+  },
+  {
+   "sentences": [
+    {
+     "de": "Die Schilderungen dieses Buches nehmen sich so aus, als ob sie Anweisungen wären zum völligen Anderswerden des ganzen Menschen.",
+     "ja": "この本の描写は、人間全体がすっかり別のものになるための手引きであるかのように見える。",
+     "chunks": [
+      [
+       "Die Schilderungen dieses Buches nehmen sich so aus,",
+       "この本の描写はそう見える、"
+      ],
+      [
+       "als ob sie Anweisungen wären zum völligen Anderswerden des ganzen Menschen.",
+       "人間全体がすっかり別のものになるための手引きであるかのように。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "nehmen",
+       "lemma": "ausnehmen (sich)",
+       "pos": "動 再帰",
+       "ja": "～のように見える",
+       "aid": "w_ec7d688db1"
+      },
+      {
+       "w": "Anderswerden",
+       "lemma": "das Anderswerden",
+       "pos": "名 中",
+       "ja": "別のものになること",
+       "aid": "w_feecf935b5"
+      }
+     ]
+    },
+    {
+     "de": "Wer sie richtig liest, wird aber finden, daß sie nichts anderes sagen wollen, als in welcher inneren Seelenverfassung ein Mensch sein muß in denjenigen Augenblicken seines Lebens, in denen er der übersinnlichen Welt gegenüberstehen will.",
+     "ja": "けれども正しく読む人は、それが、超感覚の世界に向き合おうとする人生の瞬間に、人がどんな内的な魂の状態でなければならないかを言おうとしているにすぎない、とわかるだろう。",
+     "chunks": [
+      [
+       "Wer sie richtig liest, wird aber finden,",
+       "けれども正しく読む人はわかるだろう、"
+      ],
+      [
+       "daß sie nichts anderes sagen wollen,",
+       "それがほかでもなくこう言おうとしていることが、"
+      ],
+      [
+       "als in welcher inneren Seelenverfassung ein Mensch sein muß",
+       "人がどんな内的な魂の状態でなければならないか、"
+      ],
+      [
+       "in denjenigen Augenblicken seines Lebens,",
+       "人生のその瞬間に、"
+      ],
+      [
+       "in denen er der übersinnlichen Welt gegenüberstehen will.",
+       "超感覚の世界に向き合おうとする（瞬間に）。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "gegenüberstehen",
+       "lemma": "gegenüberstehen",
+       "pos": "動 分離",
+       "ja": "向き合う（3格）",
+       "aid": "w_203c7ce205"
+      }
+     ]
+    },
+    {
+     "de": "Diese Seelenverfassung entwickelt er als eine zweite Wesenheit in sich; und die gesunde andere Wesenheit läuft in der alten Weise ihren Gang fort.",
+     "ja": "人はこの魂の状態を、自分の中に二つ目の本質として育てる。そして健やかなもう一方の本質は、これまでどおりの歩みを続ける。",
+     "chunks": [
+      [
+       "Diese Seelenverfassung entwickelt er als eine zweite Wesenheit in sich;",
+       "この魂の状態を彼は自分の中に二つ目の本質として育てる。"
+      ],
+      [
+       "und die gesunde andere Wesenheit läuft in der alten Weise ihren Gang fort.",
+       "そして健やかなもう一方の本質はこれまでどおりの歩みを続ける。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "läuft",
+       "lemma": "fortlaufen",
+       "pos": "動 分離",
+       "ja": "続く",
+       "aid": "w_437f79fab4"
+      }
+     ]
+    },
+    {
+     "de": "Er weiß beide Wesenheiten in Vollbewußtheit auseinanderzuhalten; er weiß sie in rechter Art miteinander in Wechselwirkung zu setzen.",
+     "ja": "人は二つの本質を、十分な意識で区別することができる。正しいしかたで、たがいに働き合わせることができる。",
+     "chunks": [
+      [
+       "Er weiß beide Wesenheiten in Vollbewußtheit auseinanderzuhalten;",
+       "彼は二つの本質を十分な意識で区別できる。"
+      ],
+      [
+       "er weiß sie in rechter Art miteinander in Wechselwirkung zu setzen.",
+       "正しいしかたでたがいに働き合わせることができる。"
+      ]
+     ],
+     "grammar": [
+      "wissen + zu 不定詞 =「～するすべを知っている、できる」。"
+     ],
+     "words": [
+      {
+       "w": "Vollbewußtheit",
+       "lemma": "die Vollbewusstheit",
+       "pos": "名 女",
+       "ja": "十分な意識",
+       "aid": "w_22b03540b1"
+      },
+      {
+       "w": "auseinanderzuhalten",
+       "lemma": "auseinanderhalten",
+       "pos": "動 分離",
+       "ja": "区別する",
+       "aid": "w_99560637d7"
+      },
+      {
+       "w": "Wechselwirkung",
+       "lemma": "die Wechselwirkung",
+       "pos": "名 女",
+       "ja": "相互作用",
+       "aid": "w_33ec3e200c"
+      }
+     ]
+    },
+    {
+     "de": "Er macht sich nicht dadurch für das Leben unbrauchbar und untüchtig, daß er Interesse und Geschicklichkeit für dieses verliert und «den ganzen Tag Geistesforscher ist».",
+     "ja": "人生への関心や器用さを失って「一日中霊の探究者である」ことによって、人生に役に立たず無能になるのではない。",
+     "chunks": [
+      [
+       "Er macht sich nicht dadurch für das Leben unbrauchbar und untüchtig,",
+       "彼はそれによって人生に役に立たず無能になるのではない、"
+      ],
+      [
+       "daß er Interesse und Geschicklichkeit für dieses verliert",
+       "人生への関心と器用さを失って"
+      ],
+      [
+       "und «den ganzen Tag Geistesforscher ist».",
+       "「一日中霊の探究者である」ことによって。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "untüchtig",
+       "lemma": "untüchtig",
+       "pos": "形",
+       "ja": "無能な",
+       "aid": "w_b954641dba"
+      },
+      {
+       "w": "Geschicklichkeit",
+       "lemma": "die Geschicklichkeit",
+       "pos": "名 女",
+       "ja": "器用さ",
+       "aid": "w_0cc39ddf6b"
+      },
+      {
+       "w": "Geistesforscher",
+       "lemma": "der Geistesforscher",
+       "pos": "名 男",
+       "ja": "霊の探究者",
+       "aid": "w_b853853f1a"
+      }
+     ]
+    },
+    {
+     "de": "Allerdings muß gesagt werden, daß die Erlebnisweise in der übersinnlichen Welt ihr Licht auf das ganze Wesen des Menschen ausstrahlen wird; aber dies kann nicht in einer von dem Leben ablenkenden Art sein, sondern in einer dieses Leben tüchtiger, fruchtbarer machenden Weise.",
+     "ja": "たしかに、超感覚の世界での体験のしかたは、人間の本質全体に光を放つだろう。けれどもそれは人生からそらすしかたではありえず、人生をより有能で実り豊かにするしかたである。",
+     "chunks": [
+      [
+       "Allerdings muß gesagt werden,",
+       "たしかに言わなければならない、"
+      ],
+      [
+       "daß die Erlebnisweise in der übersinnlichen Welt ihr Licht auf das ganze Wesen des Menschen ausstrahlen wird;",
+       "超感覚の世界での体験のしかたが人間の本質全体に光を放つだろうと。"
+      ],
+      [
+       "aber dies kann nicht in einer von dem Leben ablenkenden Art sein,",
+       "けれどもそれは人生からそらすしかたではありえず、"
+      ],
+      [
+       "sondern in einer dieses Leben tüchtiger, fruchtbarer machenden Weise.",
+       "人生をより有能で実り豊かにするしかただ。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Erlebnisweise",
+       "lemma": "die Erlebnisweise",
+       "pos": "名 女",
+       "ja": "体験のしかた",
+       "aid": "w_69d6b3437d"
+      },
+      {
+       "w": "ablenkenden",
+       "lemma": "ablenkend",
+       "pos": "形",
+       "ja": "そらす",
+       "aid": "w_80b07f32df"
+      },
+      {
+       "w": "fruchtbarer",
+       "lemma": "fruchtbar",
+       "pos": "形",
+       "ja": "実り豊かな",
+       "aid": "w_d8724ab916"
+      }
+     ]
+    },
+    {
+     "de": "– Daß trotzdem die Schilderung so gehalten werden mußte, wie es der Fall ist, das rührt davon her, daß allerdings jeder auf das Übersinnliche gerichtete Erkenntnisvorgang den ganzen Menschen in Anspruch nimmt, so daß in dem Augenblicke, in dem der Mensch an einen solchen Erkenntnisvorgang hingegeben ist, er dies mit seinem ganzen Wesen sein muß.",
+     "ja": "それでも描写がこのような形をとらざるをえなかったのは、超感覚へ向かう認識の過程はどれもたしかに人間全体を必要とするので、人がそうした認識の過程に身をゆだねている瞬間には、存在全体でそうしていなければならないからである。",
+     "chunks": [
+      [
+       "– Daß trotzdem die Schilderung so gehalten werden mußte, wie es der Fall ist,",
+       "それでも描写がこのような形をとらざるをえなかったのは、"
+      ],
+      [
+       "das rührt davon her,",
+       "そこから来ている、"
+      ],
+      [
+       "daß allerdings jeder auf das Übersinnliche gerichtete Erkenntnisvorgang den ganzen Menschen in Anspruch nimmt,",
+       "超感覚へ向かう認識の過程はどれもたしかに人間全体を必要とするので、"
+      ],
+      [
+       "so daß in dem Augenblicke, in dem der Mensch an einen solchen Erkenntnisvorgang hingegeben ist,",
+       "人がそうした認識の過程に身をゆだねている瞬間には、"
+      ],
+      [
+       "er dies mit seinem ganzen Wesen sein muß.",
+       "存在全体でそうしていなければならないことから。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Erkenntnisvorgang",
+       "lemma": "der Erkenntnisvorgang",
+       "pos": "名 男",
+       "ja": "認識の過程",
+       "aid": "w_096233908f"
+      },
+      {
+       "w": "Anspruch",
+       "lemma": "der Anspruch",
+       "pos": "名 男",
+       "ja": "in Anspruch nehmen 必要とする",
+       "aid": "w_2d61e322be"
+      },
+      {
+       "w": "hingegeben",
+       "lemma": "hingeben",
+       "pos": "動 分離",
+       "ja": "ゆだねる（過去分詞）",
+       "aid": "w_e3c7719874"
+      }
+     ]
+    },
+    {
+     "de": "Soviel der Farbenwahrnehmungsvorgang nur die Einzelheit des Auges mit seiner Nervenfortsetzung in Anspruch nimmt, soviel nimmt ein übersinnlicher Erkenntnisvorgang den ganzen Menschen in Anspruch.",
+     "ja": "色の知覚の過程が目とその神経の延長という一部分だけを必要とするのと同じくらい、超感覚の認識の過程は人間全体を必要とする。",
+     "chunks": [
+      [
+       "Soviel der Farbenwahrnehmungsvorgang nur die Einzelheit des Auges mit seiner Nervenfortsetzung in Anspruch nimmt,",
+       "色の知覚の過程が目とその神経の延長という一部分だけを必要とするのと同じくらい、"
+      ],
+      [
+       "soviel nimmt ein übersinnlicher Erkenntnisvorgang den ganzen Menschen in Anspruch.",
+       "超感覚の認識の過程は人間全体を必要とする。"
+      ]
+     ],
+     "grammar": [
+      "原文の OCR「Farbenwahmehmungsvorgang」を Farbenwahrnehmungsvorgang に直した。"
+     ],
+     "words": [
+      {
+       "w": "Nervenfortsetzung",
+       "lemma": "die Nervenfortsetzung",
+       "pos": "名 女",
+       "ja": "神経の延長",
+       "aid": "w_5a3f150f24"
+      }
+     ]
+    },
+    {
+     "de": "Dieser wird «ganz Auge» oder «ganz Ohr».",
+     "ja": "人は「全身が目」や「全身が耳」になる。",
+     "chunks": [
+      [
+       "Dieser wird «ganz Auge» oder «ganz Ohr».",
+       "人は「全身が目」や「全身が耳」になる。"
+      ]
+     ],
+     "grammar": [],
+     "words": []
+    },
+    {
+     "de": "Weil dies so ist, deshalb sieht es so aus, daß, wenn man von der Bildung von übersinnlichen Erkenntnisvorgängen Mitteilung macht, man von einer Umwandlung des Menschen spräche; man meine, der gewöhnliche Mensch sei nichts Rechtes; er müsse etwas ganz anderes werden.",
+     "ja": "そうであるために、超感覚の認識の過程の育て方を伝えると、人間の変容について語っているように見える。ふつうの人間はまともなものではなく、まったく別のものにならなければならない、と言っているかのように。",
+     "chunks": [
+      [
+       "Weil dies so ist, deshalb sieht es so aus,",
+       "そうであるためにこう見える、"
+      ],
+      [
+       "daß, wenn man von der Bildung von übersinnlichen Erkenntnisvorgängen Mitteilung macht,",
+       "超感覚の認識の過程の育て方を伝えると、"
+      ],
+      [
+       "man von einer Umwandlung des Menschen spräche;",
+       "人間の変容について語っているかのように。"
+      ],
+      [
+       "man meine, der gewöhnliche Mensch sei nichts Rechtes;",
+       "ふつうの人間はまともなものではなく、"
+      ],
+      [
+       "er müsse etwas ganz anderes werden.",
+       "まったく別のものにならなければならないと言っているかのように。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Mitteilung",
+       "lemma": "die Mitteilung",
+       "pos": "名 女",
+       "ja": "伝えること",
+       "aid": "w_c4b4137a78"
+      },
+      {
+       "w": "Umwandlung",
+       "lemma": "die Umwandlung",
+       "pos": "名 女",
+       "ja": "変容",
+       "aid": "w_91e81e4eb2"
+      }
+     ]
+    }
+   ],
+   "n": 4,
+   "free": "この本の描写は、人間全体がすっかり別のものになるための手引きであるかのように見えます。けれども正しく読む人は、それが、超感覚の世界に向き合おうとする人生の瞬間に人がどんな内的な魂の状態でなければならないかを言おうとしているにすぎない、とわかるでしょう。人はこの魂の状態を、自分の中に二つ目の本質として育てます。そして健やかなもう一方の本質は、これまでどおりの歩みを続けます。人は二つの本質を十分な意識で区別し、正しいしかたで相互に働かせることができます。人生への関心や器用さを失って「一日中霊の探究者である」ことで、人生に役に立たず無能になるのではありません。たしかに、超感覚の世界での体験のしかたは、人間の本質全体に光を放つでしょう。けれどもそれは人生からそらすしかたではありえず、人生をより有能で実り豊かにするしかたです。それでも描写がこのような形をとらざるをえなかったのは、超感覚へ向かう認識の過程はどれも人間全体を必要とするので、人がそうした過程に身をゆだねている瞬間には、存在全体でそうしていなければならないからです。色の知覚が目とその神経の延長という一部分だけを必要とするのと同じくらい、超感覚の認識の過程は人間全体を必要とします。人は「全身が目」「全身が耳」になるのです。そのため、超感覚の認識の過程の育て方を伝えると、人間の変容について語っているように、つまりふつうの人間はまともなものではなく、まったく別のものにならなければならないと言っているように見えるのです。"
+  },
+  {
+   "sentences": [
+    {
+     "de": "Zu dem auf Seite 115 ff. «Über einige Wirkungen der Einweihung» Gesagten möchte ich noch etwas hinzufügen, was – mit einiger Abänderung – auch für andere Ausführungen dieses Buches gelten kann.",
+     "ja": "115ページ以下の「秘儀参入のいくつかの作用について」で述べたことに、もう少しつけ加えたい。それは、いくらか変えれば、この本のほかの記述にもあてはまりうる。",
+     "chunks": [
+      [
+       "Zu dem auf Seite 115 ff. «Über einige Wirkungen der Einweihung» Gesagten",
+       "115ページ以下の「秘儀参入のいくつかの作用について」で述べたことに"
+      ],
+      [
+       "möchte ich noch etwas hinzufügen,",
+       "もう少しつけ加えたい、"
+      ],
+      [
+       "was – mit einiger Abänderung – auch für andere Ausführungen dieses Buches gelten kann.",
+       "いくらか変えればこの本のほかの記述にもあてはまりうる（ことを）。"
+      ]
+     ],
+     "grammar": [
+      "ページ数は原書のもの。このアプリでは第6章。"
+     ],
+     "words": [
+      {
+       "w": "Abänderung",
+       "lemma": "die Abänderung",
+       "pos": "名 女",
+       "ja": "変更",
+       "aid": "w_6bf9850c4d"
+      },
+      {
+       "w": "Ausführungen",
+       "lemma": "die Ausführung",
+       "pos": "名 女 -en",
+       "ja": "記述",
+       "aid": "w_eff1368a21"
+      }
+     ]
+    },
+    {
+     "de": "– Es könnte wohl jemand auf den Gedanken kommen: wozu solche Beschreibung von bildhaften Ausgestaltungen übersinnlichen Erlebens; könnte man nicht dieses Erleben in Ideen ohne solche Versinnlichung schildern?",
+     "ja": "こう思う人もいるかもしれない。超感覚の体験の像の形をなぜそのように描くのか。そうした感覚化なしに、その体験を考えで描くことはできないのか。",
+     "chunks": [
+      [
+       "– Es könnte wohl jemand auf den Gedanken kommen:",
+       "こう思う人もいるかもしれない、"
+      ],
+      [
+       "wozu solche Beschreibung von bildhaften Ausgestaltungen übersinnlichen Erlebens;",
+       "超感覚の体験の像の形をなぜそのように描くのか。"
+      ],
+      [
+       "könnte man nicht dieses Erleben in Ideen ohne solche Versinnlichung schildern?",
+       "そうした感覚化なしにその体験を考えで描けないのか。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "bildhaften",
+       "lemma": "bildhaft",
+       "pos": "形",
+       "ja": "像の",
+       "aid": "w_f3a8dae12e"
+      },
+      {
+       "w": "Ausgestaltungen",
+       "lemma": "die Ausgestaltung",
+       "pos": "名 女 -en",
+       "ja": "形、形づくり",
+       "aid": "w_b42ab0e2cc"
+      },
+      {
+       "w": "Versinnlichung",
+       "lemma": "die Versinnlichung",
+       "pos": "名 女",
+       "ja": "感覚化",
+       "aid": "w_f0e1021904"
+      }
+     ]
+    },
+    {
+     "de": "Darauf muß erwidert werden: Es kommt für das Erleben der übersinnlichen Wirklichkeit in Betracht, daß der Mensch sich im Übersinnlichen selbst als ein Übersinnliches weiß.",
+     "ja": "それにはこう答えなければならない。超感覚の現実を体験するには、人が超感覚の中で、自分自身を超感覚のものとして知ることが問題なのである。",
+     "chunks": [
+      [
+       "Darauf muß erwidert werden:",
+       "それにはこう答えなければならない、"
+      ],
+      [
+       "Es kommt für das Erleben der übersinnlichen Wirklichkeit in Betracht,",
+       "超感覚の現実の体験にとって問題なのは、"
+      ],
+      [
+       "daß der Mensch sich im Übersinnlichen selbst als ein Übersinnliches weiß.",
+       "人が超感覚の中で自分自身を超感覚のものとして知ることだ。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "erwidert",
+       "lemma": "erwidern",
+       "pos": "動 他",
+       "ja": "答える（過去分詞）",
+       "aid": "w_0d28a2ca85"
+      }
+     ]
+    },
+    {
+     "de": "Ohne das Hinblicken auf seine eigene übersinnliche Wesenheit, deren Wirklichkeit in der hier gegebenen Schilderung der «Lotusblumen» und des «ätherischen Leibes» vollkommen in ihrer Art zur Offenbarung kommt, erlebte sich der Mensch im Übersinnlichen so, wie wenn er im Sinnlichen nur so drinnen stände, daß ihm die Dinge und Vorgänge um ihn her sich offenbarten, er aber von seinem eigenen Leibe nichts wüßte.",
+     "ja": "自分自身の超感覚の本質を見ることなしには、人は超感覚の中で、感覚の世界の中に、周囲のものや出来事は現れても自分の体のことは何も知らないようなしかたで立っているのと同じように、自分を体験するだろう。その本質の現実は、ここで描いた「蓮華」と「エーテル体」の描写で、それなりに完全に現れている。",
+     "chunks": [
+      [
+       "Ohne das Hinblicken auf seine eigene übersinnliche Wesenheit,",
+       "自分自身の超感覚の本質を見ることなしには、"
+      ],
+      [
+       "deren Wirklichkeit in der hier gegebenen Schilderung der «Lotusblumen» und des «ätherischen Leibes»",
+       "その現実はここで描いた「蓮華」と「エーテル体」の描写で"
+      ],
+      [
+       "vollkommen in ihrer Art zur Offenbarung kommt,",
+       "それなりに完全に現れている（本質を）、"
+      ],
+      [
+       "erlebte sich der Mensch im Übersinnlichen so,",
+       "人は超感覚の中でこう自分を体験するだろう、"
+      ],
+      [
+       "wie wenn er im Sinnlichen nur so drinnen stände,",
+       "感覚の中にただこう立っているかのように、"
+      ],
+      [
+       "daß ihm die Dinge und Vorgänge um ihn her sich offenbarten,",
+       "周囲のものや出来事は現れても、"
+      ],
+      [
+       "er aber von seinem eigenen Leibe nichts wüßte.",
+       "自分の体のことは何も知らないように。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Hinblicken",
+       "lemma": "das Hinblicken",
+       "pos": "名 中",
+       "ja": "見ること",
+       "aid": "w_f876852710"
+      },
+      {
+       "w": "stände",
+       "lemma": "stehen",
+       "pos": "動 自",
+       "ja": "立つ（接続法2式）",
+       "aid": "w_a4a824d495"
+      }
+     ]
+    },
+    {
+     "de": "Was er in «Seelenleib» und «Ätherleib» als seine übersinnliche Gestaltung schaut, das macht, daß er seiner selbst bewußt im Übersinnlichen steht, wie er durch die Wahrnehmung seines Sinnesleibes seiner selbst bewußt in der Sinnenwelt steht.",
+     "ja": "「魂の体」と「エーテル体」に自分の超感覚の姿として見るものによって、人は、感覚の体を知覚することで感覚の世界に自分を意識して立っているように、超感覚の中に自分を意識して立つのである。",
+     "chunks": [
+      [
+       "Was er in «Seelenleib» und «Ätherleib» als seine übersinnliche Gestaltung schaut,",
+       "彼が「魂の体」と「エーテル体」に自分の超感覚の姿として見るものが、"
+      ],
+      [
+       "das macht, daß er seiner selbst bewußt im Übersinnlichen steht,",
+       "彼を超感覚の中に自分を意識して立たせる、"
+      ],
+      [
+       "wie er durch die Wahrnehmung seines Sinnesleibes seiner selbst bewußt in der Sinnenwelt steht.",
+       "感覚の体の知覚によって感覚の世界に自分を意識して立っているように。"
+      ]
+     ],
+     "grammar": [],
+     "words": [
+      {
+       "w": "Seelenleib",
+       "lemma": "der Seelenleib",
+       "pos": "名 男",
+       "ja": "魂の体",
+       "aid": "w_bdd879166f"
+      },
+      {
+       "w": "Gestaltung",
+       "lemma": "die Gestaltung",
+       "pos": "名 女",
+       "ja": "姿",
+       "aid": "w_1132f71af8"
+      },
+      {
+       "w": "Sinnesleibes",
+       "lemma": "der Sinnesleib",
+       "pos": "名 男",
+       "ja": "感覚の体",
+       "aid": "w_100f250023"
+      }
+     ]
+    }
+   ],
+   "n": 5,
+   "free": "115ページ以下の「秘儀参入のいくつかの作用について」で述べたことに、もう少しつけ加えたいと思います。それは、いくらか変えれば、この本のほかの記述にもあてはまります。超感覚の体験が像の形をとることをなぜそのように描くのか、そうした感覚化なしに考えだけでその体験を描けないのか、と思う人がいるかもしれません。それにはこう答えなければなりません。超感覚の現実を体験するには、人が超感覚の中で自分自身を超感覚のものとして知ることが問題なのです。ここで描いた「蓮華」と「エーテル体」の描写で、その現実がそれなりに完全に現れている自分自身の超感覚の本質を見なければ、人は超感覚の中で、感覚の世界で周囲のものや出来事は見えても自分の体のことは何も知らない、という状態にいるのと同じように自分を体験するでしょう。「魂の体」と「エーテル体」に自分の超感覚の姿を見ることで、人は、感覚の体を知覚することで感覚の世界に自分を意識して立っているように、超感覚の中に自分を意識して立つのです。"
+  }
+ ],
+ "total_paragraphs": 5
+}

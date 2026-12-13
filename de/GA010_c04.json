@@ -38,7 +38,10 @@
        "自然が肉体の中にもたらしたのと（似た）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Wenn …, so ～「〜なら、そのとき〜」。so durchmacht, wie …「〜のように修練を積む」。ist … beschrieben worden は受動の現在完了。",
+      "eine ähnliche Gliederung, wie sie …「…がもたらしたのと似た分節」。sie は Gliederung を受ける。"
+     ],
      "words": [
       {
        "w": "Ausbildung",
@@ -50,7 +53,7 @@
       {
        "w": "bewirkt",
        "lemma": "bewirken",
-       "pos": "動 他",
+       "pos": "動 他 非分離",
        "ja": "もたらす、引き起こす",
        "aid": "w_4d3abd6d9a"
       },
@@ -58,7 +61,7 @@
        "w": "Gliederung",
        "lemma": "die Gliederung",
        "pos": "名 女",
-       "ja": "分節、組織化",
+       "ja": "分節、組織立て",
        "aid": "w_9868d4c2fd"
       },
       {
@@ -130,7 +133,10 @@
        "そして規則正しい構造を示す。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "nimmt … wahr は wahrnehmen「知覚する」。als …「〜として」。die は Nebelwirbel を受ける関係代名詞、empfunden werden は受動。",
+      "beginnen … zu erglänzen「輝きはじめる」。sie は Seele und Geist。"
+     ],
      "words": [
       {
        "w": "ineinandergreifende",
@@ -208,7 +214,9 @@
        "彼が見、聞き、消化し、呼吸し、話すなどができるように。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "zu et.³ gelangen「〜に達する」。solche …, wie sie …「…のような〜」。so daß ～「その結果〜できるように」。"
+     ],
      "words": [
       {
        "w": "Regelmäßigkeit",
@@ -220,7 +228,7 @@
       {
        "w": "Verrichtungen",
        "lemma": "die Verrichtung",
-       "pos": "名 女 -en",
+       "pos": "名 女",
        "ja": "働き、機能",
        "aid": "w_a17a28a7fe"
       },
@@ -257,7 +265,9 @@
        "神秘学徒は少しずつ学ぶ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "目的語 Mit der Seele atmen … hören und sprechen（不定詞句）が文頭に出て、lernt … が後に来る。"
+     ],
      "words": []
     }
    ],
@@ -279,12 +289,14 @@
        "高次の魂と霊の教育に属する（観点を）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Es sollen … ausgeführt werden「詳しく述べられるべきである」（受動＋sollen）。es は形式上の主語。"
+     ],
      "words": [
       {
        "w": "Gesichtspunkte",
        "lemma": "der Gesichtspunkt",
-       "pos": "名 男 -e",
+       "pos": "名 男",
        "ja": "観点",
        "aid": "w_197c7af91c"
       },
@@ -321,7 +333,10 @@
        "それによって神秘学の中である道のりを進める（ものだ）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Es sind solche, die …「それは〜であるようなものだ」。ohne … zu ～「〜することなしに」。auf et.⁴ Rücksicht nehmen「〜を顧慮する」。",
+      "durch die er …：die は solche（観点）を受ける。eine Strecke weit「ある道のりだけ」。"
+     ],
      "words": [
       {
        "w": "Rücksicht",
@@ -334,7 +349,7 @@
        "w": "Strecke",
        "lemma": "die Strecke",
        "pos": "名 女",
-       "ja": "道のり（eine Strecke weit ある程度まで）",
+       "ja": "道のり、区間",
        "aid": "w_ddaa48e85d"
       }
      ]
@@ -354,8 +369,25 @@
        "忍耐において特別な修練を目指さねばならない。"
       ]
      ],
-     "grammar": [],
-     "words": []
+     "grammar": [
+      "目的語 Eine besondere Ausbildung が文頭。anstreben「目指す」。"
+     ],
+     "words": [
+      {
+       "w": "anstreben",
+       "lemma": "anstreben",
+       "pos": "動 他 分離",
+       "ja": "目指す",
+       "aid": "w_9cb4de1e93"
+      },
+      {
+       "w": "Geduld",
+       "lemma": "die Geduld",
+       "pos": "名 女",
+       "ja": "忍耐",
+       "aid": "w_4c4cc8c8b8"
+      }
+     ]
     },
     {
      "de": "Jede Regung der Ungeduld wirkt lähmend, ja ertötend auf die im Menschen schlummernden höheren Fähigkeiten.",
@@ -370,7 +402,9 @@
        "人間の中にまどろむ高次の能力に。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "lähmend, ertötend は現在分詞の副詞的用法。auf et.⁴ wirken「〜に作用する」。im Menschen schlummernden は冠飾句。"
+     ],
      "words": [
       {
        "w": "Regung",
@@ -383,7 +417,7 @@
        "w": "Ungeduld",
        "lemma": "die Ungeduld",
        "pos": "名 女",
-       "ja": "焦り、短気",
+       "ja": "焦り",
        "aid": "w_adf44536c7"
       },
       {
@@ -426,7 +460,9 @@
        "高次の世界への計り知れない見通しが開けることを。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich eröffnen「開ける」。von heute auf morgen「今日から明日へと、すぐに」。"
+     ],
      "words": [
       {
        "w": "unermeßliche",
@@ -461,7 +497,9 @@
        "落ち着きと平静がますます魂をとらえるべきだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich et.² bemächtigen「〜をとらえる、わがものにする」（2格支配）。der Seele は2格。"
+     ],
      "words": [
       {
        "w": "Zufriedenheit",
@@ -499,7 +537,9 @@
        "学ぶ人が焦って成果を待つのは。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Es ist begreiflich, daß …「〜は無理もない」。"
+     ],
      "words": [
       {
        "w": "Lernende",
@@ -530,13 +570,15 @@
        "この焦りを抑えないかぎり。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "solange「〜するかぎり、〜するあいだは」。"
+     ],
      "words": [
       {
        "w": "bemeistert",
        "lemma": "bemeistern",
        "pos": "動 他",
-       "ja": "制する、抑える",
+       "ja": "抑える、制する",
        "aid": "w_9314c687fd"
       }
      ]
@@ -554,7 +596,9 @@
        "この焦りを言葉のふつうの意味で抑えつけるだけでは。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Es nützt nichts, wenn …「〜しても何の役にも立たない」。"
+     ],
      "words": [
       {
        "w": "bekämpft",
@@ -574,7 +618,9 @@
        "そうするとそれはいっそう強くなるだけだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "um so stärker「それだけいっそう強く」。"
+     ],
      "words": []
     },
     {
@@ -590,7 +636,9 @@
        "そして魂の深みにはそれがいっそう強く居座る。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich über et.⁴ hinwegtäuschen「〜について自分をごまかす」が täuscht sich … hinweg と分かれる。"
+     ],
      "words": [
       {
        "w": "täuscht",
@@ -644,7 +692,9 @@
        "ある特定の開悟に。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "zwar …, aber ～「たしかに〜だが、しかし〜」。für würdig befunden werden「ふさわしいと認められる」（befinden の受動）。"
+     ],
      "words": [
       {
        "w": "würdig",
@@ -679,7 +729,9 @@
        "正しい道にいる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Wird …, dann ～：wenn を省いた条件文。sich zu et.³ gestalten「〜になる、〜の形をとる」。"
+     ],
      "words": [
       {
        "w": "mächtig",
@@ -713,7 +765,9 @@
        "そうなればこの性格の素質はすでに外見に表れる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich ausprägen「表れる、刻まれる」が prägt sich … aus と分かれる。"
+     ],
      "words": [
       {
        "w": "prägt",
@@ -745,7 +799,9 @@
        "少しずつその人から退いていく。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "die Bewegungen sicher, die Entschlüsse bestimmt の後に werden が省かれている。von jm. weichen「〜から退く」。"
+     ],
      "words": [
       {
        "w": "Nervosität",
@@ -772,7 +828,9 @@
        "一見とるにたらない小さな規則がそのさい問題になる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "in Betracht kommen「問題になる、考慮に入る」。"
+     ],
      "words": [
       {
        "w": "Scheinbar",
@@ -799,7 +857,9 @@
        "たとえばだれかが私たちに侮辱を加える。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "jm. et.⁴ zufügen「〜に（害を）加える」が fügt … zu と分かれる。"
+     ],
      "words": [
       {
        "w": "fügt",
@@ -811,7 +871,7 @@
       {
        "w": "Beleidigung",
        "lemma": "die Beleidigung",
-       "pos": "名 女 -en",
+       "pos": "名 女",
        "ja": "侮辱",
        "aid": "w_6cf996cd39"
       }
@@ -846,7 +906,9 @@
        "腹立ちが内側で沸き立つ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "aufwallen「沸き立つ」が wallt … auf と分かれる。"
+     ],
      "words": [
       {
        "w": "Ärger",
@@ -885,7 +947,9 @@
        "落ち着きと平静をもって、腹立ちからではなく。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "aufsteigen「浮かぶ」が steigt … auf と分かれる。an et.³ ändern「〜を変える」。was … zu unternehmen ist「なされるべきこと」。"
+     ],
      "words": [
       {
        "w": "steigt",
@@ -932,7 +996,9 @@
        "それをとがめる権利のある（他人に）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Es kommt nicht darauf an, …, sondern darauf, daß ～「〜が大切なのではなく、〜が大切だ」。so ruhig …, wie man wäre「〜である場合と同じように落ち着いて」。"
+     ],
      "words": [
       {
        "w": "hinzunehmen",
@@ -974,8 +1040,18 @@
        "感情と思考の生活の繊細で静かな変容の中で行われることが。"
       ]
      ],
-     "grammar": [],
-     "words": []
+     "grammar": [
+      "muß berücksichtigt werden は受動。nicht in …, sondern in ～「〜の中ではなく〜の中で」。sich vollziehen「行われる」。"
+     ],
+     "words": [
+      {
+       "w": "Umwandlungen",
+       "lemma": "die Umwandlung",
+       "pos": "名 女",
+       "ja": "変容",
+       "aid": "w_91e81e4eb2"
+      }
+     ]
     }
    ],
    "n": 3,
@@ -992,12 +1068,14 @@
        "忍耐は高次の知の宝に引き寄せるように働く。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "anziehend「引き寄せるように」は現在分詞の副詞的用法。auf et.⁴ wirken「〜に作用する」。"
+     ],
      "words": [
       {
        "w": "anziehend",
        "lemma": "anziehen",
-       "pos": "動 分離",
+       "pos": "動 他 分離",
        "ja": "引き寄せる（現在分詞）",
        "aid": "w_6f7e3417d5"
       },
@@ -1019,13 +1097,15 @@
        "焦りはそれに遠ざけるように働く。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sie は die Schätze を受ける（4格複数）。"
+     ],
      "words": [
       {
        "w": "abstoßend",
        "lemma": "abstoßen",
-       "pos": "動 分離",
-       "ja": "はね返す、遠ざける（現在分詞）",
+       "pos": "動 他 分離",
+       "ja": "はねつける（現在分詞）",
        "aid": "w_c1987ab892"
       }
      ]
@@ -1043,7 +1123,9 @@
        "存在の高次の領域で得られない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "kann … erlangt werden は受動「得られうる」。"
+     ],
      "words": [
       {
        "w": "Hast",
@@ -1078,6 +1160,13 @@
        "pos": "名 中",
        "ja": "渇望",
        "aid": "w_a78e73c228"
+      },
+      {
+       "w": "Begierde",
+       "lemma": "die Begierde",
+       "pos": "名 女",
+       "ja": "欲望",
+       "aid": "w_17a6390f5b"
       }
      ]
     },
@@ -1094,7 +1183,9 @@
        "その前ではあらゆる高次の知がおずおずと身を引く（性質）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "vor denen は Eigenschaften を受ける。sich zurückziehen「身を引く」。"
+     ],
      "words": [
       {
        "w": "scheu",
@@ -1129,7 +1220,9 @@
        "それが私たちのもとに来るべきなら。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "So wertvoll auch …「どれほど価値があろうとも」（譲歩）。"
+     ],
      "words": [
       {
        "w": "wertvoll",
@@ -1171,7 +1264,9 @@
        "魂のいちばん深いところで自分自身に対して誠実であることを。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sei は接続法1式（要求の内容）。wahr gegen sich selbst「自分自身に対して誠実な」。"
+     ],
      "words": [
       {
        "w": "erfordert",
@@ -1191,7 +1286,9 @@
        "何ごとにおいても自分自身について自分を欺いてはならない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich über sich selbst täuschen「自分自身について自分を欺く」。in nichts「何ごとにおいても〜ない」。"
+     ],
      "words": []
     },
     {
@@ -1207,7 +1304,9 @@
        "内的な誠実さをもって正面から見なければならない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "jm./et.³ ins Antlitz schauen「〜を正面から見る」（3格）。"
+     ],
      "words": [
       {
        "w": "Schwächen",
@@ -1219,8 +1318,8 @@
       {
        "w": "Untauglichkeiten",
        "lemma": "die Untauglichkeit",
-       "pos": "名 女 -en",
-       "ja": "不向き、無能",
+       "pos": "名 女",
+       "ja": "不向き",
        "aid": "w_7134432c58"
       },
       {
@@ -1234,7 +1333,7 @@
        "w": "Antlitz",
        "lemma": "das Antlitz",
        "pos": "名 中",
-       "ja": "顔（ins Antlitz schauen 正面から見る）",
+       "ja": "顔",
        "aid": "w_2c25992c27"
       }
      ]
@@ -1260,7 +1359,9 @@
        "あなたを上へ導くはずの（道に）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "In dem Augenblicke, wo …「〜する瞬間に」。hast … hingelegt は現在完了。"
+     ],
      "words": [
       {
        "w": "entschuldigst",
@@ -1325,12 +1426,14 @@
        "それはこうだ。それを正しく認識すること。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "einen Weg, … abzulegen「捨てる道」。der ist: …「それはこうだ」。der は Weg を受ける。"
+     ],
      "words": [
       {
        "w": "abzulegen",
        "lemma": "ablegen",
-       "pos": "動 分離",
+       "pos": "動 他 分離",
        "ja": "捨てる、脱ぐ",
        "aid": "w_bf583186c7"
       }
@@ -1345,7 +1448,9 @@
        "すべてが人間の魂の中にまどろみ、目覚めさせられうる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "kann erweckt werden は受動「目覚めさせられうる」。"
+     ],
      "words": []
     },
     {
@@ -1365,7 +1470,9 @@
        "なぜその点で弱いのかを。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich über et.⁴ aufklären「〜について自分に明らかにする」。darüber … warum ～ で中身を示す。"
+     ],
      "words": [
       {
        "w": "Vernunft",
@@ -1407,7 +1514,9 @@
        "計り知れないほど大きいからだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "eine unermeßlich große の後に Versuchung が省かれている。"
+     ],
      "words": [
       {
        "w": "Versuchung",
@@ -1431,7 +1540,9 @@
        "高次の洞察への門を自分に開く。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich an et.⁴ gewöhnen「〜に慣れる」。sich は3格「自分に」。"
+     ],
      "words": []
     }
    ],
@@ -1449,8 +1560,18 @@
        "神秘学徒においてはどんな好奇心も消えねばならない。"
       ]
      ],
-     "grammar": [],
-     "words": []
+     "grammar": [
+      "Schwinden（不定詞）が文頭に出て強調されている。ふつうは Eine jegliche Neugierde muß … schwinden。"
+     ],
+     "words": [
+      {
+       "w": "Neugierde",
+       "lemma": "die Neugierde",
+       "pos": "名 女",
+       "ja": "好奇心",
+       "aid": "w_49efe35e83"
+      }
+     ]
     },
     {
      "de": "Er muß sich so viel wie möglich das Fragen abgewöhnen über Dinge, die er nur zur Befriedigung seines persönlichen Wissensdranges wissen will.",
@@ -1469,13 +1590,15 @@
        "個人的な知識欲を。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich³ et.⁴ abgewöhnen「〜をやめる（習慣を断つ）」。das Fragen は動詞の名詞化。"
+     ],
      "words": [
       {
        "w": "abgewöhnen",
        "lemma": "abgewöhnen",
-       "pos": "動 分離",
-       "ja": "sich³ et.⁴ abgewöhnen 〜の癖をやめる",
+       "pos": "動 他 分離",
+       "ja": "（習慣を）やめる",
        "aid": "w_f9b78d441f"
       },
       {
@@ -1504,8 +1627,18 @@
        "発達に仕えるかたちで役立ちうることを。"
       ]
      ],
-     "grammar": [],
-     "words": []
+     "grammar": [
+      "Nur das …, was ～「〜することだけを」。zu et.³ dienen「〜に役立つ」。"
+     ],
+     "words": [
+      {
+       "w": "Vervollkommnung",
+       "lemma": "die Vervollkommnung",
+       "pos": "名 女",
+       "ja": "完成",
+       "aid": "w_d35c7d40f7"
+      }
+     ]
     },
     {
      "de": "Dabei soll in ihm aber die Freude, die Hingabe an das Wissen in keiner Weise gelähmt werden.",
@@ -1520,7 +1653,9 @@
        "知ることへの献身が決して麻痺させられてはならない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "soll … gelähmt werden「麻痺させられるべきでない」（受動＋sollen）。in keiner Weise「決して〜ない」。"
+     ],
      "words": [
       {
        "w": "Hingabe",
@@ -1555,7 +1690,9 @@
        "そしてそうした敬虔さの機会をすべて探し求める（べきだ）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "auf et.⁴ hinhorchen「〜に耳を傾ける」。"
+     ],
      "words": [
       {
        "w": "andächtig",
@@ -1626,7 +1763,9 @@
        "願いのない者になるべきなのではない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "etwa「（まさか）〜というのではない」と否定を和らげる。wunschlos「願いのない」。"
+     ],
      "words": [
       {
        "w": "wunschlos",
@@ -1650,7 +1789,9 @@
        "願いもするべきだからだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "alles, was …, sollen wir … wünschen：alles 以下が目的語として文頭に出ている。"
+     ],
      "words": []
     },
     {
@@ -1667,7 +1808,8 @@
       ]
      ],
      "grammar": [
-      "in Erfüllung gehen「かなう、実現する」。"
+      "in Erfüllung gehen「かなう、実現する」。",
+      "hinter ihm の ihm は Wunsch を受ける。"
      ],
      "words": []
     },
@@ -1700,7 +1842,9 @@
        "それが神秘学徒のための黄金律の一つだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "不定詞句 zu wünschen が規則の中身。das で受け直す。"
+     ],
      "words": []
     },
     {
@@ -1720,7 +1864,9 @@
        "実現する（力に）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "lernt … kennen は kennenlernen。zu et.³ werden「〜になる」。welche は Kräften を受ける。sich verwirklichen「実現する」。"
+     ],
      "words": [
       {
        "w": "Weise",
@@ -1751,7 +1897,9 @@
        "ここで一つ挙げよう。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "soll … angeführt werden「挙げられるべきだ」（受動）。"
+     ],
      "words": [
       {
        "w": "angeführt",
@@ -1775,7 +1923,9 @@
        "生まれる前の自分の生について何かを知ることを。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "aus eigener Anschauung「自分自身の直観から」。"
+     ],
      "words": []
     },
     {
@@ -1803,7 +1953,9 @@
        "永遠なるものの本質についての（法則の認識を）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "solange … nicht ～「〜しないかぎり」。sich³ et.⁴ aneignen「身につける」。und zwar「しかも」。"
+     ],
      "words": [
       {
        "w": "zwecklos",
@@ -1822,7 +1974,7 @@
       {
        "w": "Betreffende",
        "lemma": "der Betreffende",
-       "pos": "名 男",
+       "pos": "名 男 （形容詞変化）",
        "ja": "当人",
        "aid": "w_c20b7e9d50"
       },
@@ -1859,7 +2011,9 @@
        "気高く清められた願いによってそうなる（先へ進む）だろう。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Hat er …, und will er …, so ～：wenn を省いた条件文。es は weiterkommen を受ける。"
+     ],
      "words": [
       {
        "w": "veredelten",
@@ -1900,12 +2054,14 @@
        "そのためにこそ学ぶのだ、と。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Es nützt nichts, zu sagen「言っても役に立たない」。ja, gerade, eben はどれも「まさに」と強める語。zu dem Zwecke「その目的のために」。"
+     ],
      "words": [
       {
        "w": "übersehen",
        "lemma": "übersehen",
-       "pos": "動 非分離",
+       "pos": "動 他 非分離",
        "ja": "見渡す",
        "aid": "w_034e93fc87"
       }
@@ -1932,7 +2088,9 @@
        "そしてさしあたりこの意図をまったくもたずに学ぶことが。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "imstande sein, … zu ～「〜できる」。三つの不定詞（fallenzulassen, auszuschalten, lernen）が並ぶ。"
+     ],
      "words": [
       {
        "w": "imstande",
@@ -1944,21 +2102,21 @@
       {
        "w": "fallenzulassen",
        "lemma": "fallenlassen",
-       "pos": "動 分離",
+       "pos": "動 他 分離",
        "ja": "手放す",
        "aid": "w_8eca4aeedc"
       },
       {
        "w": "auszuschalten",
        "lemma": "ausschalten",
-       "pos": "動 分離",
+       "pos": "動 他 分離",
        "ja": "締め出す、スイッチを切る",
        "aid": "w_dc38280f89"
       },
       {
        "w": "Absicht",
        "lemma": "die Absicht",
-       "pos": "名 女 -en",
+       "pos": "名 女",
        "ja": "意図",
        "aid": "w_869ab19a70"
       }
@@ -1977,7 +2135,9 @@
        "述べた意図なしに。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "an dem Gelernten「学んだことへの」。Gelerntes は過去分詞の名詞化。"
+     ],
      "words": [
       {
        "w": "Hingebung",
@@ -2013,7 +2173,8 @@
       ]
      ],
      "grammar": [
-      "et.⁴ nach sich ziehen「〜を結果としてもたらす」。"
+      "et.⁴ nach sich ziehen「〜を結果としてもたらす」。",
+      "nur dadurch「それによってだけ」。so zu haben, daß …「〜であるようにもつ」。"
      ],
      "words": []
     }
@@ -2044,7 +2205,9 @@
        "私の魂の目を育てるはずの（力が）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Wenn …, so ～。aufrichten「築く」が richte … auf と分かれる。an jn. herantreten「〜に近づく」。welche は Kräfte を受ける。"
+     ],
      "words": [
       {
        "w": "zornig",
@@ -2055,10 +2218,10 @@
       },
       {
        "w": "ärgere",
-       "lemma": "ärgern",
-       "pos": "動 再帰",
-       "ja": "sich ärgern 腹を立てる",
-       "aid": "w_1c093bb5f4"
+       "lemma": "sich ärgern",
+       "pos": "動 再",
+       "ja": "腹を立てる",
+       "aid": "w_780ca16060"
       },
       {
        "w": "richte",
@@ -2070,8 +2233,8 @@
       {
        "w": "Wall",
        "lemma": "der Wall",
-       "pos": "名 男 Wälle",
-       "ja": "壁、堡塁",
+       "pos": "名 男",
+       "ja": "壁、土塁",
        "aid": "w_4bdc72aae0"
       },
       {
@@ -2096,7 +2259,9 @@
        "彼は魂の世界に魂の流れを送り出す。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Ärgert …, so ～：wenn を省いた条件文。"
+     ],
      "words": [
       {
        "w": "Strom",
@@ -2120,7 +2285,9 @@
        "私がまだ腹を立てられるうちは。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "so lange …, als ～「〜するあいだは」。fähig sein, … zu ～「〜できる」。"
+     ],
      "words": []
     },
     {
@@ -2132,12 +2299,14 @@
        "私の腹立ちがそれを私から覆い隠す。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "mir は3格「私から（見えないように）」。ihn は Strom。"
+     ],
      "words": [
       {
        "w": "verdeckt",
        "lemma": "verdecken",
-       "pos": "動 他",
+       "pos": "動 他 非分離",
        "ja": "覆い隠す",
        "aid": "w_9ca57702e6"
       }
@@ -2184,7 +2353,9 @@
        "まず私の中に魂の目が育つことが。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "entwickele は接続法1式（必要な内容）。sich entwickeln「育つ」。"
+     ],
      "words": []
     },
     {
@@ -2212,7 +2383,9 @@
        "人間が腹を立てられるうちは。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Es は die Anlage（素質）ではなく das Auge を受けると読める。unwirksam「働かない」。"
+     ],
      "words": [
       {
        "w": "unwirksam",
@@ -2236,7 +2409,9 @@
        "少しばかり腹立ちと戦ったからといって。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "das Ärgern は動詞の名詞化「腹を立てること」。"
+     ],
      "words": []
     },
     {
@@ -2260,7 +2435,9 @@
        "この魂の目が育ったことに。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "in et.³ fortfahren「〜を続ける」。eines Tages「ある日」（2格の副詞的用法）。"
+     ],
      "words": [
       {
        "w": "fortfahren",
@@ -2291,7 +2468,9 @@
        "そうした目標のために戦わなければならないものは。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "das einzige, was …「〜する唯一のもの」。hat zu bekämpfen「戦わなければならない」。"
+     ],
      "words": []
     },
     {
@@ -2311,7 +2490,9 @@
        "それでも霊視が起こらないために。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "eintreten「起こる」。doch「それでも」。"
+     ],
      "words": [
       {
        "w": "zweifelnd",
@@ -2349,12 +2530,14 @@
        "ほかの性質をかえっていっそうはびこらせた。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "überwuchern lassen「はびこらせる」。haben … lassen は現在完了（lassen は不定詞の形）。"
+     ],
      "words": [
       {
        "w": "überwuchern",
        "lemma": "überwuchern",
-       "pos": "動 非分離",
+       "pos": "動 自",
        "ja": "はびこる",
        "aid": "w_c626130ce5"
       }
@@ -2377,7 +2560,9 @@
        "まどろんでいる該当する能力を現れ出させない（性質が）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "erst dann …, wenn ～「〜したときに初めて」。herauskommen lassen「現れ出させる」。"
+     ],
      "words": [
       {
        "w": "unterdrückt",
@@ -2420,7 +2605,9 @@
        "注意深く世話をされ育てられ続けなければ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich einstellen「現れる」が stellen sich … ein と分かれる。werden … gehegt und gepflegt は受動。"
+     ],
      "words": [
       {
        "w": "stellen",
@@ -2447,8 +2634,15 @@
        "w": "gehegt",
        "lemma": "hegen",
        "pos": "動 他",
-       "ja": "世話をする（過去分詞）",
+       "ja": "世話をする、大事に育てる",
        "aid": "w_23396d3e7d"
+      },
+      {
+       "w": "absterben",
+       "lemma": "absterben",
+       "pos": "動 自 分離",
+       "ja": "枯れる",
+       "aid": "w_47d753e81b"
       }
      ]
     }
@@ -2487,7 +2681,9 @@
        "外的な身分、性別、民族のしるしなどによって。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "zu et.³ gehören「〜に含まれる」。主語は Furchtsamkeit 以下の長い列挙。die … bekämpft werden müssen は受動。"
+     ],
      "words": [
       {
        "w": "Zorn",
@@ -2530,6 +2726,13 @@
        "pos": "名 中",
        "ja": "民族のしるし",
        "aid": "w_fc0959f495"
+      },
+      {
+       "w": "Eitelkeit",
+       "lemma": "die Eitelkeit",
+       "pos": "名 女",
+       "ja": "虚栄心",
+       "aid": "w_a8a99bc46c"
       }
      ]
     },
@@ -2550,7 +2753,9 @@
        "認識の能力を高めることと何か関係があるとは。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "etwas zu tun haben mit et.³「〜と関係がある」。habe は接続法1式（間接話法）。"
+     ],
      "words": [
       {
        "w": "Erhöhung",
@@ -2589,7 +2794,9 @@
        "また人工的な練習をすることよりも。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "von et.³ abhängen「〜にかかっている」。viel mehr … als ～「〜よりはるかに多く」。"
+     ],
      "words": [
       {
        "w": "Geheimwissenschafter",
@@ -2639,7 +2846,9 @@
        "身分や人種などの先入観と戦うべきだから。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "daß … solle, weil …, daß … soll, weil …：思い込みの中身が二組並ぶ。sich verschließen vor et.³「〜に目を閉ざす」。"
+     ],
      "words": [
       {
        "w": "Mißverständnis",
@@ -2661,6 +2870,13 @@
        "pos": "動 再帰",
        "ja": "sich vor et.³ verschließen 〜に目を閉ざす",
        "aid": "w_220b6d9c1f"
+      },
+      {
+       "w": "furchtlos",
+       "lemma": "furchtlos",
+       "pos": "形",
+       "ja": "恐れを知らない",
+       "aid": "w_a4563552b6"
       }
      ]
     },
@@ -2677,8 +2893,18 @@
        "もはや先入観にとらわれていないときに。"
       ]
      ],
-     "grammar": [],
-     "words": []
+     "grammar": [
+      "in et.³ befangen sein「〜にとらわれている」。"
+     ],
+     "words": [
+      {
+       "w": "befangen",
+       "lemma": "befangen",
+       "pos": "形",
+       "ja": "とらわれた",
+       "aid": "w_ac23802d8e"
+      }
+     ]
     },
     {
      "de": "Schon in gewöhnlichem Sinne ist es richtig, daß mich die Furcht vor einer Erscheinung hindert, sie klar zu beurteilen, daß mich ein Rassenvorurteil hindert, in eines Menschen Seele zu blicken.",
@@ -2697,7 +2923,9 @@
        "人種の先入観が私にある人の魂をのぞき込むのを妨げることは。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "jn. hindern, … zu ～「〜が…するのを妨げる」。in eines Menschen Seele は in die Seele eines Menschen の古い語順。"
+     ],
      "words": [
       {
        "w": "hindert",
@@ -2728,7 +2956,9 @@
        "自分の中で大きな繊細さと鋭さにまで育てねばならない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "zur Entwickelung bringen「育てる、発達させる」。"
+     ],
      "words": [
       {
        "w": "Feinheit",
@@ -2754,7 +2984,7 @@
    "sentences": [
     {
      "de": "Einen Stein in den Weg der Geheimerziehung wirft dem Menschen auch alles, was er sagt, ohne daß er es gründlich in seinen Gedanken geläutert hat.",
-     "ja": "自分の考えの中で根本から清めないまま口にすることも、すべて、人間に、神秘学の教育の道に石を投げ込む。",
+     "ja": "自分の考えの中で根本から清めないまま口にすることも、すべて、その人の神秘学の教育の道に石を投げ込む。",
      "chunks": [
       [
        "Einen Stein in den Weg der Geheimerziehung",
@@ -2762,14 +2992,16 @@
       ],
       [
        "wirft dem Menschen auch alles, was er sagt,",
-       "人間が口にすることもすべて人間に投げ込む、"
+       "人間が口にすることもすべて（その人に）投げ込む、"
       ],
       [
        "ohne daß er es gründlich in seinen Gedanken geläutert hat.",
        "自分の考えの中で根本から清めていないまま（口にすることは）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "目的語 Einen Stein が文頭、主語は alles, was er sagt。dem Menschen は3格「その人に（の道に）」。ohne daß …「〜することなしに」。"
+     ],
      "words": [
       {
        "w": "wirft",
@@ -2800,13 +3032,15 @@
        "ここでは例によってしか説明できない（こと）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "in Betracht kommen「考慮に入る」。kann erläutert werden は受動。"
+     ],
      "words": [
       {
        "w": "erläutert",
        "lemma": "erläutern",
        "pos": "動 他",
-       "ja": "説明する（過去分詞）",
+       "ja": "説明する",
        "aid": "w_af128ef0e3"
       }
      ]
@@ -2836,12 +3070,15 @@
        "話題になっている事柄について言いたいことよりも。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "und ich habe darauf zu erwidern：wenn 節の中だが、und のあと動詞が2番目に来ている。bemüht sein, … zu ～「〜するよう努める」。des anderen は2格「相手の」。",
+      "in Rede stehend「話題になっている」。"
+     ],
      "words": [
       {
        "w": "erwidern",
        "lemma": "erwidern",
-       "pos": "動 他",
+       "pos": "動 自 非分離",
        "ja": "答える",
        "aid": "w_0d28a2ca85"
       },
@@ -2874,7 +3111,9 @@
        "神秘学徒が注意深く取り組むべき（修練が）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "ist … angedeutet は状態受動。sich et.³ widmen「〜に取り組む」。welcher は3格（Taktausbildung を受ける）。"
+     ],
      "words": [
       {
        "w": "Taktausbildung",
@@ -2909,7 +3148,9 @@
        "相手の（意見）に自分の意見を突きつけることが。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "der seinigen は「相手のそれ（意見）に」（3格）。entgegenhalten「突きつける」。"
+     ],
      "words": [
       {
        "w": "seinigen",
@@ -2936,7 +3177,9 @@
        "だからといって自分の意見を控えるべきではない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Nicht zurückhalten（不定詞）が文頭に出て強調されている。mit et.³ zurückhalten「〜を控える」。"
+     ],
      "words": [
       {
        "w": "zurückhalten",
@@ -2974,7 +3217,9 @@
        "聞いたことから自分の答えの形をつくるべきだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "so genau als nur irgend möglich「できるかぎり正確に」。aus dem, was …「〜したことから」。"
+     ],
      "words": [
       {
        "w": "Erwiderung",
@@ -3009,7 +3254,9 @@
        "この考えが性格の素質になるほど彼の中に生きているなら。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "aufsteigen「浮かぶ」が steigt … auf と分かれる。so lebt, daß …「〜するほどに生きている」。"
+     ],
      "words": []
     },
     {
@@ -3033,7 +3280,9 @@
        "私が何かを寄与すれば。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Nicht darauf …, sondern darauf, daß ～「〜ではなく〜が大切だ」。aus Eigenem「自分自身から」。"
+     ],
      "words": [
       {
        "w": "Eigenem",
@@ -3045,7 +3294,7 @@
       {
        "w": "beitrage",
        "lemma": "beitragen",
-       "pos": "動 分離",
+       "pos": "動 自 分離",
        "ja": "寄与する",
        "aid": "w_de096f612f"
       }
@@ -3072,7 +3321,9 @@
        "あらゆる神秘修行の主要な手段である（柔和さの）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "主語は das Gepräge der Milde、目的語が den Charakter und die Handlungsweise（文頭寄り）。die は Milde を受ける。"
+     ],
      "words": [
       {
        "w": "überströmt",
@@ -3125,7 +3376,9 @@
        "あなたの器官を開く。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "hinwegschaffen「取り除く」が schafft … hinweg と分かれる。dir は3格「あなたから」。"
+     ],
      "words": [
       {
        "w": "Härte",
@@ -3137,7 +3390,7 @@
       {
        "w": "verscheucht",
        "lemma": "verscheuchen",
-       "pos": "動 他",
+       "pos": "動 他 非分離",
        "ja": "追い払う",
        "aid": "w_8aaf78a61c"
       },
@@ -3187,7 +3440,9 @@
        "自分の魂の動きを完全に黙らせたままで。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wird sich … ausbilden は未来形「育つだろう」。コロンの後が「別の特徴」の中身。bei völliger …「完全に〜のままで」。"
+     ],
      "words": [
       {
        "w": "Zug",
@@ -3207,7 +3462,7 @@
        "w": "Schweigsamkeit",
        "lemma": "die Schweigsamkeit",
        "pos": "名 女",
-       "ja": "沈黙",
+       "ja": "沈黙、無口",
        "aid": "w_595842a168"
       },
       {
@@ -3240,7 +3495,9 @@
        "植物が日の光の中で育つように。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "hat es … zu diesem gebracht：es zu et.³ bringen「〜にまでこぎつける」、wenn を省いた条件文。auf jn. einwirken「〜に作用する」が wirken … ein と分かれる。"
+     ],
      "words": [
       {
        "w": "wirken",
@@ -3260,7 +3517,7 @@
        "w": "gedeiht",
        "lemma": "gedeihen",
        "pos": "動 自",
-       "ja": "育つ",
+       "ja": "育つ、栄える",
        "aid": "w_fa4ab8ac2f"
       }
      ]
@@ -3278,7 +3535,9 @@
        "魂を魂の世界に、霊を霊の国に開く。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "der Seelenwelt, dem Geisterlande は3格「〜に向けて（開く）」。"
+     ],
      "words": [
       {
        "w": "Geisterlande",
@@ -3330,7 +3589,9 @@
        "あなたの魂の目と霊の耳を育てることを。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "命令形（du に対して）が並ぶ：verharre, schließe, bringe, werde, warte。auf- und abwogen「寄せては返す」。zum Stillstand bringen「止める」。"
+     ],
      "words": [
       {
        "w": "Verharre",
@@ -3343,7 +3604,7 @@
        "w": "Abgeschlossenheit",
        "lemma": "die Abgeschlossenheit",
        "pos": "名 女",
-       "ja": "隠遁、閉ざされていること",
+       "ja": "隠遁、閉じこもること",
        "aid": "w_543ce9da38"
       },
       {
@@ -3413,7 +3674,9 @@
        "あなたの高次の感覚を育てることに。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "beitragen「寄与する」が trägt … bei と分かれる。was du tust が主語。"
+     ],
      "words": []
     },
     {
@@ -3429,7 +3692,9 @@
        "この感覚をもったときに。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "目的語ではなく述語の Seelisch sehen und geistig hören が文頭。wirst … sehen の未来形。"
+     ],
      "words": []
     },
     {
@@ -3457,7 +3722,9 @@
        "私がそれに熟したときに。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Hast du …, so gehe ～：wenn を省いた条件文と命令形。indem du … eingeprägt（hast が省かれている）「刻んでおいて」。es wird mir werden「私に与えられる」（werden は古く「授かる」）。"
+     ],
      "words": [
       {
        "w": "Tagesgeschäfte",
@@ -3488,7 +3755,9 @@
        "高次の力の何かを自分の勝手で自分に引き寄せることを。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "es unterlassen, … zu ～「〜することを慎む」。"
+     ],
      "words": [
       {
        "w": "unterlasse",
@@ -3531,7 +3800,9 @@
        "それを守るなら、彼は自分を完成させる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Beobachtet er …, dann ～：wenn を省いた条件文。beobachten は「守る」。"
+     ],
      "words": [
       {
        "w": "Beobachtet",
@@ -3574,8 +3845,18 @@
        "忍耐と不屈さをもたない（人にとってだけ）。"
       ]
      ],
-     "grammar": [],
-     "words": []
+     "grammar": [
+      "für den …, der ～「〜する人にとって」。"
+     ],
+     "words": [
+      {
+       "w": "Standhaftigkeit",
+       "lemma": "die Standhaftigkeit",
+       "pos": "名 女",
+       "ja": "不屈さ",
+       "aid": "w_d59ad5f071"
+      }
+     ]
     },
     {
      "de": "Es gibt keine anderen Hindernisse, als diejenigen sind, die sich ein jeder selbst in den Weg wirft und die auch jeder vermeiden kann, wenn er wirklich will.",
@@ -3594,7 +3875,9 @@
        "本当に望むならだれもが避けられる（障害）以外には。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "keine anderen …, als diejenigen sind, die ～「〜であるもの以外には〜ない」。"
+     ],
      "words": [
       {
        "w": "vermeiden",
@@ -3622,7 +3905,9 @@
        "神秘修行の道の難しさについて。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich³ eine Vorstellung bilden「考えを抱く」。"
+     ],
      "words": []
     },
     {
@@ -3642,7 +3927,9 @@
        "神秘修行なしに人生のごくごく日常的な困難を片づけるよりも。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "leichter, … zu ～, als … zu ～「〜するほうが〜するよりやさしい」。mit et.³ fertig werden「〜を片づける」。"
+     ],
      "words": [
       {
        "w": "überschreiten",
@@ -3684,7 +3971,9 @@
        "身体と魂の健康にとって。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "durften … mitgeteilt werden「伝えられてよかった」（受動＋dürfen 過去）。von et.³ begleitet sein「〜を伴う」。"
+     ],
      "words": [
       {
        "w": "begleitet",
@@ -3723,12 +4012,14 @@
        "経験を積んだ神秘学に通じた人が目指さない（作用を）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "mit diesen hat, was hier gemeint ist, nichts zu tun：was 節が主語。"
+     ],
      "words": [
       {
        "w": "Geheimkundiger",
        "lemma": "der Geheimkundige",
-       "pos": "名 男",
+       "pos": "名 男 （形容詞変化）",
        "ja": "神秘学に通じた人",
        "aid": "w_e714c48f61"
       }
@@ -3747,7 +4038,9 @@
        "そこに足を踏み入れないようはっきり警告されねばならない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Da …, so ～「〜なので」。muß … gewarnt werden は受動。vor et.³ warnen「〜しないよう警告する」。"
+     ],
      "words": [
       {
        "w": "Öffentlichkeit",
@@ -3778,7 +4071,9 @@
        "この道は決して本当の姿で公に知らされえない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "können … bekanntgegeben werden は受動「知らされうる」。"
+     ],
      "words": [
       {
        "w": "bekanntgegeben",
@@ -3806,7 +4101,9 @@
        "むしろ健康と幸福と魂の平和を掘り崩すことにつながりうる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "zu nichts …, wohl aber zu ～「〜には決してつながらず、むしろ〜につながる」。"
+     ],
      "words": [
       {
        "w": "Bruchstücke",
@@ -3855,14 +4152,16 @@
        "そうした事柄に関わることを避けよ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Wer …, der vermeide ～：vermeide は接続法1式の要求「避けよ」。sich auf et.⁴ einlassen「〜に関わる」。"
+     ],
      "words": [
       {
        "w": "anvertrauen",
-       "lemma": "anvertrauen",
-       "pos": "動 分離",
-       "ja": "sich jm. anvertrauen 〜に身を委ねる",
-       "aid": "w_8d036123a8"
+       "lemma": "sich anvertrauen",
+       "pos": "動 再 分離",
+       "ja": "身を委ねる",
+       "aid": "w_76e076aeea"
       },
       {
        "w": "Ursprung",
@@ -3906,7 +4205,9 @@
        "神秘修行の練習が行われるべき（環境について）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Es kann … gesagt werden は受動。in welcher は Umgebung を受ける。vornehmen「行う」。"
+     ],
      "words": [
       {
        "w": "vorgenommen",
@@ -3926,7 +4227,9 @@
        "なぜならそれにもいくらかかかっているからだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "es kommt auf et.⁴ an「〜にかかっている」。einiges「いくらか」が主語。"
+     ],
      "words": []
     },
     {
@@ -3938,7 +4241,9 @@
        "とはいえ事情はほとんど人ごとに異なる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "die Sache liegt anders「事情が異なる」。"
+     ],
      "words": []
     },
     {
@@ -3966,7 +4271,9 @@
        "自分の魂の器官の育成に。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Wer …, der muß ～。sich³ bewußt sein, daß …「〜を自覚している」。ohne Einfluß bleiben「影響しないではいない」の否定。"
+     ],
      "words": [
       {
        "w": "übt",
@@ -4004,7 +4311,9 @@
        "その影響があまりに有害になることはありえない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "zwar「もっとも」。so stark, daß …「とても強いので〜」。ein allzu schädlicher の後に Einfluß が省かれている。"
+     ],
      "words": [
       {
        "w": "schädlicher",
@@ -4041,7 +4350,8 @@
       ]
      ],
      "grammar": [
-      "so wenig A, so wenig B「Aでないのと同様にBでない」。"
+      "so wenig A, so wenig B「Aでないのと同様にBでない」。",
+      "noch so unangemessen「どれほどふさわしくなくても」。als wozu es bestimmt ist「定められているもの以外の」。"
      ],
      "words": [
       {
@@ -4061,9 +4371,16 @@
       {
        "w": "Distel",
        "lemma": "die Distel",
-       "pos": "名 女 -n",
+       "pos": "名 女",
        "ja": "アザミ",
        "aid": "w_f1e0d81765"
+      },
+      {
+       "w": "einwirken",
+       "lemma": "einwirken",
+       "pos": "動 自 分離",
+       "ja": "（auf et.⁴）作用する",
+       "aid": "w_051a816fc7"
       }
      ]
     },
@@ -4084,7 +4401,9 @@
        "自然の内的な気高さと優美さを自分の環境とするのは。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "gut ist es …, wenn ～「〜するのはよいことだ」。ab und zu「ときおり」。zu et.³ machen「〜にする」。"
+     ],
      "words": [
       {
        "w": "ab und zu",
@@ -4126,7 +4445,9 @@
        "あるいは日の当たる山々と素朴さの愛らしい営みのあいだで行える（人）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "die Sache liegt günstig bei jm.「〜には事情が恵まれている」。Weben「営み、織りなすこと」。"
+     ],
      "words": [
       {
        "w": "günstig",
@@ -4171,7 +4492,9 @@
        "現代の都市では決して生まれえない（調和の中で）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "heraustreiben「引き出す」が treibt … heraus と分かれる。"
+     ],
      "words": [
       {
        "w": "treibt",
@@ -4203,7 +4526,9 @@
        "観察することのできた（人）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "gestellt sein「境遇にある」。derjenige, welcher …「〜する人」。durfte「〜することができた（許された）」。"
+     ],
      "words": [
       {
        "w": "gestellt",
@@ -4252,7 +4577,9 @@
        "栄養として霊的探究の霊感に満ちた教えを与えることを怠ってはならない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "denen es aufgegeben ist, … zu ～「〜することを課せられた人たち」。in Bildung begriffen「形成されつつある」。"
+     ],
      "words": [
       {
        "w": "aufgegeben",
@@ -4292,7 +4619,7 @@
       {
        "w": "zuzuführen",
        "lemma": "zuführen",
-       "pos": "動 分離",
+       "pos": "動 他 分離",
        "ja": "与える、供給する",
        "aid": "w_ddd1febb67"
       }
@@ -4323,7 +4650,9 @@
        "霊学の成果の叙述を与えるべきだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Wessen Auge …, der sollte ～「〜の目が…できない人、その人は〜すべきだ」。Tag für Tag「来る日も来る日も」。"
+     ],
      "words": [
       {
        "w": "Wessen",
@@ -4421,7 +4750,9 @@
        "たとえばある人が神秘修行の道をとても遠くまで進んでいることがある。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Es kann … jemand … sein「ある人が〜であることもありうる」。"
+     ],
      "words": []
     },
     {
@@ -4453,7 +4784,9 @@
        "突然彼は見えるようになる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich lösen「ほどける」。sehend werden「見えるようになる」。"
+     ],
      "words": [
       {
        "w": "sozusagen",
@@ -4472,7 +4805,7 @@
       {
        "w": "Binde",
        "lemma": "die Binde",
-       "pos": "名 女 -n",
+       "pos": "名 女",
        "ja": "目隠し、包帯",
        "aid": "w_e2127bf62e"
       },

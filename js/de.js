@@ -61,7 +61,8 @@ async function loadDeIndex() {
   try { DE.index = await (await fetch('de/index.json')).json(); } catch { DE.index = { texts: [] }; }
   return DE.index;
 }
-function deTextsFor(gas) { return (DE.index ? DE.index.texts : []).filter(t => gas.includes(t.ga)); }
+const gaKey = g => String(g || '').toUpperCase().replace(/^GA0*/, 'GA');
+function deTextsFor(gas) { const ks = (gas || []).map(gaKey); return (DE.index ? DE.index.texts : []).filter(t => ks.includes(gaKey(t.ga))); }
 function deLinks(gas) {
   const ts = deTextsFor(gas);
   if (!ts.length) return '';

@@ -79,6 +79,9 @@
        "note": "sich⁴ mit et.³ beschäftigen 〜に取り組む",
        "aid": "w_445f00136c"
       }
+     ],
+     "struct": [
+      "主文 | 主 Es | 定 wird | 4 uns | 末 beschäftigen | : Es は穴埋め、本当の主語は ein … Thema。werden＋不定詞で未来。nunmehr。durch eine Reihe von Tagen。"
      ]
     },
     {
@@ -195,6 +198,11 @@
        "ja": "〜してよい、〜させてもらえる",
        "aid": "w_6e094e344f"
       }
+     ],
+     "struct": [
+      "副文（bevor） → lassen | 接 Bevor | 主 wir | 定 herangehen | : an et.⁴ herangehen「〜に取りかかる」。an unsere Betrachtungen。",
+      "主文（命令） | 定 lassen | 主 Sie | 4 mich | 4 die tiefste Befriedigung | 末 aussprechen | : lassen Sie mich＋不定詞「私に〜させてください」。darüber の中身が daß 文。",
+      "副文（daß） → darüber | 接 daß | 主 wir#2 | 4 Betrachtungen#2 | 末 anstellen | 定 dürfen | : vor Freunden aus so vielerlei Gegenden Deutschlands, ja Europas。über dieses tiefe und bedeutsame Thema。hier。"
      ]
     },
     {
@@ -319,6 +327,13 @@
        "ja": "育む、大切にする、世話する",
        "aid": "w_dfceb3ffdf"
       }
+     ],
+     "struct": [
+      "主文 | 前 Vor allen Dingen | 定 gilt | 主 es | : es gilt, … zu「〜することが大切だ」。",
+      "zu不定詞句 → gilt | 4 diese Befriedigung | 末 auszusprechen | 3 unseren lieben Nürnberger Freunden | : 3格を後置。",
+      "関係文 → Freunden | 接 die | 主 die | 述 gewiß nicht minder froh | 末 sein | 定 werden | : ihrerseits。als derjenige。",
+      "関係文 → derjenige | 接 der | 主 der | 定 spricht | : zu ihnen。",
+      "zu不定詞句 → froh | 4 anthroposophisches Leben | 末 zu pflegen | : hier in dieser Stadt。durch eine verhältnismäßig längere Zeit。gemeinsam mit den auswärtigen Freunden。"
      ]
     },
     {
@@ -536,6 +551,17 @@
        "ja": "周りの人々、同胞",
        "aid": "w_0084ad0c8f"
       }
+     ],
+     "struct": [
+      "主文 | 主 Es | 定 ist | 末 geltend gewesen | : Es は穴埋め、主語は was 文。ja gerade in dieser Stadt。neben dem eifrigsten Streben nach Erkenntnis der großen geisteswissenschaftlichen Wahrheiten。immer auch so sehr。",
+      "並列 → ist | 末 zur Darstellung gebracht worden | : 受動の完了。mit so tiefem Verständnis。ist を共有。",
+      "間接疑問文（主語になる） → Es | 接 was | 主 was | 述 anthroposophische Gesinnung | 定 ist#2 | : was wahrhaft anthroposophisches Leben ist と並ぶ。",
+      "関係文 → Leben | 接 das | 4 das | 主 wir | 定 verstehen | : dieses anthroposophische Leben（同格）。nur dann, wenn 〜。",
+      "副文（wenn） → dann | 接 wenn | 主 die geisteswissenschaftlichen Lehren | 3 uns | 述 nicht bloß etwas | 定 sind",
+      "関係文 → etwas | 接 was#3 | 主 was#3 | 4 uns#2 | 定 beschäftigt | : theoretisch。",
+      "副文（wenn、sondern） → dann | 接 wenn#2 | 主 sie | 3 uns#3 | 述 etwas#2 | 定 werden",
+      "関係文 → etwas#2 | 接 was#4 | 主 was#4 | 4 unser eigenes Leben | 定 durchgeistigt | : bis in die tiefsten Tiefen der Seele hinein。durchfeuert, hebt も同じ主語・目的語。",
+      "関係文（並列） → etwas#2 | 接 was#5 | 主 was#5 | 4 uns#4 | 定 zusammenschlingt | : aber auch。in engeren Banden。mit unseren Mitmenschen, mit der ganzen Welt。"
      ]
     },
     {
@@ -661,6 +687,13 @@
        "ja": "超感覚的な",
        "aid": "w_44db38bbf1"
       }
+     ],
+     "struct": [
+      "主文 | 主 Es | 定 bedeutet | 4 viel | : für den Menschen。Es の中身が zu 不定詞句。",
+      "zu不定詞句 → Es | 末 zu fühlen",
+      "副文（daß） → fühlen | 接 daß | 主 alles | 末 erscheinen | 定 kann | : so …, wie 〜。",
+      "関係文 → alles | 接 was | 主 was | 3 uns | 定 entgegentritt | : äußerlich。in der sinnlichen Welt, im sinnlich-sichtbaren Dasein。",
+      "比較（wie） → so | 接 wie | 主 die äußere Physiognomie eines zugrunde liegenden unsichtbaren, übersinnlichen Daseins | : 動詞は省略。"
      ]
     },
     {
@@ -806,6 +839,14 @@
        "note": "非分離の durchdringen は「浸透する、貫く」",
        "aid": "w_154a591757"
       }
+     ],
+     "struct": [
+      "主文 | 主 Die Welt | 定 wird | 3 dem | 述 ein physiognomischer Ausdruck des göttlich-geistig Wesenhaften | : mit allem。ja schließlich。immer mehr und mehr。",
+      "関係文 → allem | 接 was | 主 was | 定 ist | : darinnen。",
+      "関係文 → dem | 接 der | 主 der | 4 die Anthroposophie | 定 einführt | : ins Leben。",
+      "副文（wenn） → wird#2 | 接 wenn | 主 er | 4 die Welt des Sichtbaren | 定 betrachtet | : um sich herum。",
+      "主文（並列） | 定 wird#2 | 主 es | 3 ihm | 末 sein | : es wird jm. sein, wie wenn 〜「〜のような気がする」。",
+      "副文（wie wenn） → sein | 接 wie wenn | 主 er#2 | 定 durchdringt | : von den Zügen eines Menschenantlitzes。zu dem Herzen, zu der Seele des Menschen。"
      ]
     },
     {
@@ -939,6 +980,13 @@
        "ja": "〜である（接続法II）",
        "aid": "w_af1f8d9839"
       }
+     ],
+     "struct": [
+      "主文 | 前 Gegenüber alledem | 定 wird | 主 es | 3 ihm#3 | 末 sein | : es wird jm. sein, als ob 〜。",
+      "関係文 → alledem | 接 was | 主 was | 定 entgegentritt | : äußerlich。ihm。in Bergen und Felsen, in dem Pflanzenkleid der Erde, in Tieren und Menschen。",
+      "関係文（並列） → alledem | 接 was#2 | 主 was#2 | 定 entgegentritt#2 | : ihm。in aller uns umgebenden Welt, in allen Beschäftigungen der Menschen。",
+      "副文（als ob） → sein | 接 als ob | 主 es#2 | 述 ein physiognomischer Ausdruck | : wäre を後と共有。",
+      "副文（als ob、言い換え） → sein | 接 als ob#2 | 主 es#3 | 述 die Miene | 定 wäre | : 接続法II式。eines zugrunde liegenden göttlich-geistigen Daseins（後置）。"
      ]
     },
     {
@@ -1032,6 +1080,12 @@
        "ja": "企てる、行う",
        "aid": "w_52039ad6c8"
       }
+     ],
+     "struct": [
+      "主文 | 主 neues Leben | 定 ersprießt | 3 ihm | : aus all dieser Betrachtungsweise。",
+      "並列 → ersprießt | 定 durchdringt | 4 ihn",
+      "主文（並列） | 主 eine andere, edle Art von Begeisterung | 定 befeuert | 4 das",
+      "関係文 → das | 接 was | 4 was | 主 er | 末 unternehmen | 定 will"
      ]
     }
    ]
@@ -1062,6 +1116,9 @@
      "grammar": [
       "gedenken は2格をとる動詞（〜を思い起こす）。だから冒頭の eines kleinen symptomatischen Beispiels が2格になっている。",
       "目的語の2格が文頭に出て強調されている。主文は lassen Sie mich ＋不定詞（gedenken）「私に〜させてください」。"
+     ],
+     "struct": [
+      "主文（命令） | 2 Nur eines kleinen symptomatischen Beispiels | 定 lassen | 主 Sie | 4 mich | 末 gedenken | : gedenken は2格をとる。2格の目的語を文頭に出して強調。meiner letzten Erfahrungen auf einer meiner Vortragsreisen。"
      ],
      "words": [
       {
@@ -1135,6 +1192,13 @@
       "zeigt の目的語が wie 以下の間接疑問文。その中に wenn 文（もし〜なら）が挟まっている。",
       "erscheint と redet の2つの動詞が、主語 die Weltgeschichte を共有している。"
      ],
+     "struct": [
+      "主文 | 主 Das Beispiel | 定 zeigt",
+      "関係文 → Beispiel | 接 das#2 | 4 das#2 | 主 ich | 3 Ihnen | 末 anführen | 定 will",
+      "間接疑問文 → zeigt | 接 wie | 主 die Weltgeschichte | 述 überall bedeutsam | 定 erscheint",
+      "副文（wenn） → erscheint | 接 wenn | 主 man | 4 sie | 定 betrachtet | : als Ausdruck des Göttlich-Geistigen。",
+      "間接疑問文（並列） → zeigt | 4 eine neue Sprache | 定 redet | : wie … を共有。überall。zu uns。"
+     ],
      "words": [
       {
        "w": "anführen",
@@ -1204,6 +1268,12 @@
       "wahrnehmen の中身が wie 文。その中の主語は alles、動詞は verrät（verraten＝明かす、示す）、目的語 einen Nachklang。",
       "jenes alten Daseins は2格で Nachklang にかかる。wo は関係副詞で、その古い時代を受ける。",
       "durchsetzt war von ～ は状態受動「〜に満たされていた」。die … stehen は Wesenheiten を受ける関係文。"
+     ],
+     "struct": [
+      "主文 | 前 Da | 定 konnte | 主 ich | 末 wahrnehmen | : vor einigen Wochen。in Skandinavien。",
+      "間接疑問文 → wahrnehmen | 接 wie | 主 alles | 4 einen Nachklang jenes alten Daseins der nordischen Welt | 定 verrät | : in dem ganzen Leben unseres europäischen Nordens。noch。",
+      "関係文（wo） → Daseins | 接 wo | 主 alles Geistige | 末 durchsetzt | 定 war | : 状態受動。von dem Bewußtsein der Wesenheiten。",
+      "関係文 → Wesenheiten | 接 die | 主 die | 定 stehen | : hinter den nordischen Göttergestalten der Mythe。"
      ],
      "words": [
       {
@@ -1296,6 +1366,12 @@
       "dessen, was …「〜であるところのものの」：dessen は Nachklänge にかかる2格、was 以下がその中身。",
       "einem は man の3格（人に）。"
      ],
+     "struct": [
+      "主文 | 主 Man | 定 möchte | 末 sagen",
+      "副文（daß） → sagen | 接 daß | 主 Nachklänge | 末 zu vernehmen | 定 sind | : sein＋zu。in jenen Ländern。aus allem。dessen（後置の2格）。",
+      "関係文 → allem | 接 was | 主 was | 3 einem | 定 entgegentritt",
+      "関係文 → dessen | 接 was#2 | 4 was#2 | 主 die Eingeweihten der Druidenmysterien, der Drottenmysterien | 3 ihren Schülern | 定 mitteilten | : als das alte nordische Geistesleben。"
+     ],
      "words": [
       {
        "w": "entgegentritt",
@@ -1370,6 +1446,11 @@
       "gewahr werden「気づく」。中身が wie 文。",
       "schöner karmischer Zusammenhänge は無冠詞複数2格で Ausdruck にかかる。"
      ],
+     "struct": [
+      "主文 | 前 Da | 定 wird | 主 man | 末 gewahr",
+      "間接疑問文 → gewahr | 接 wie | 主 der Zauberhauch jenes Geisteslebens | 4 den Norden | 定 durchsetzt",
+      "主文（並列） | 主 man#2 | 定 sieht | 4 etwas | : wie den Ausdruck schöner karmischer Zusammenhänge。"
+     ],
      "words": [
       {
        "w": "gewahr",
@@ -1434,6 +1515,11 @@
       "sich ＋ 過去分詞 sehen「自分が〜されているのを見る＝〜されていると感じる」。hineingestellt は hineinstellen の過去分詞。",
       "wenn 文の目的語（die erste …, den Silbernen Kodex）が動詞 hat の後ろに出ている（講演調）。"
      ],
+     "struct": [
+      "主文 | 主 Man | 定 sieht | 4 sich | 末 hineingestellt | : sozusagen mitten。in alles das。",
+      "副文（wie） → sieht | 接 wie | 3 mir | 主 das | 末 gestattet | 定 war | : in Uppsala。",
+      "副文（wenn） → sieht | 接 wenn | 主 man#2 | 前 vor sich | 定 hat | 4 die erste der germanischen Bibelübersetzungen | : 目的語を後置。den Silbernen Kodex des Ulflas（同格）。"
+     ],
      "words": [
       {
        "w": "gestattet",
@@ -1489,6 +1575,9 @@
       "Er は der Kodex を受ける。ist hingekommen は hinkommen の現在完了（移動の動詞なので sein）。",
       "eigener Art は2格「独特な種類の」。"
      ],
+     "struct": [
+      "主文 | 主 Er | 定 ist | 末 hingekommen | : 完了（sein 支配）。nach Uppsala（後置）。wie durch karmische Verwickelungen eigener Art。"
+     ],
      "words": [
       {
        "w": "hingekommen",
@@ -1525,6 +1614,9 @@
      ],
      "grammar": [
       "ja は「ご存じのように」という気持ちを添える心態詞。"
+     ],
+     "struct": [
+      "主文 | 主 Er | 定 war | : ja vorher。in Prag。"
      ],
      "words": [
       {
@@ -1573,6 +1665,13 @@
       "wurde … erbeutet und … gebracht は過去の受動態（werden＋過去分詞）。",
       "ein Wahrzeichen は er の言い換え（同格）。das, was …「〜するもの」。",
       "den, der …「〜する人を」：den は durchdringt の目的語（4格）。vermögen＋zu 不定詞「〜できる」。"
+     ],
+     "struct": [
+      "主文 | 前 Im Schwedischen Krieg | 定 wurde | 主 er | 末 erbeutet | : 受動。",
+      "並列 → wurde | 末 gebracht | : nach Uppsala。",
+      "主文（並列） | 前 da | 定 liegt | 主 er#2 | : nun。ein Wahrzeichen（同格）。für das。",
+      "関係文 → das | 接 was | 主 was | 4 den | 定 durchdringt",
+      "関係文 → den | 接 der | 主 der | 末 hineinzublicken | 定 vermag | : ein bißchen tiefer。in das alte Mysterienwesen（後置）。"
      ],
      "words": [
       {
@@ -1656,6 +1755,11 @@
       "Es は形式上の主語で、本当の主語は dieses Mysterienwesen（と言い換えの dieses Eindringen）。ist … durchsetzt und durchzogen は状態受動。",
       "den は Zug を受ける関係代名詞4格。関係文の中で主語 diejenigen が動詞 spürten の後ろに置かれている（定動詞が末尾に来ていない講演調の語順）。",
       "welche … は diejenigen にかかる関係文。"
+     ],
+     "struct": [
+      "主文 | 主 Es | 定 ist | 主 dieses Mysterienwesen | 末 durchsetzt und durchzogen | : 状態受動。Es は穴埋め。dieses Eindringen in die geistige Welt（同格）。innerhalb der alten europäischen Kulturen。von einem gemeinsamen merkwürdigen Zug。",
+      "関係文 → Zug | 接 den | 4 den | 定 spürten | 主 diejenigen | : 主語を後に。tiefer。",
+      "関係文 → diejenigen | 接 welche | 主 welche | 4 die Weihe | 末 erhalten | 定 haben | : in jenen alten Zeiten。"
      ],
      "words": [
       {
@@ -1743,6 +1847,13 @@
       "klargemacht wurde は受動「明らかにされた」。ihnen は3格。",
       "könnten, werde は接続法（間接話法）：教えられた内容であることを示す。zwar … aber「確かに〜だが」。"
      ],
+     "struct": [
+      "主文 | 前 Wie ein tragischer Zug | 定 ging | 主 es | : durch ihre Herzen。",
+      "副文（wenn） → ging | 接 wenn | 3 ihnen | 末 klargemacht | 定 wurde | : 受動。中身は二つの daß 文。",
+      "副文（daß） → klargemacht | 接 daß | 主 sie | 末 hineinblicken | 定 könnten | : 接続法II式。zwar。in die Geheimnisse des Daseins。",
+      "副文（daß、並列） → klargemacht | 接 daß#2 | 主 etwas | 末 kommen | 定 werde | : 接続法I式。aber。in der Zukunft。",
+      "関係文 → etwas | 接 das | 主 das | 定 erscheint | : wie eine vollendete Rätsellösung。"
+     ],
      "words": [
       {
        "w": "tragischer",
@@ -1814,6 +1925,11 @@
       "daß 文の中で主語 ein höheres Licht が後ろに置かれ、solle（接続法、間接話法）が前に出ている。",
       "das … konnte は Wissen を受ける関係文。"
      ],
+     "struct": [
+      "主文 | 定 wurden | 主 sie | 末 hingewiesen | : 受動。Immer und immer wieder。darauf の中身が daß 文。",
+      "副文（daß） → darauf | 接 daß | 末 hereinstrahlen | 定 solle | 主 ein höheres Licht | : 接続法I式。主語を後に置く。in jenes Wissen。",
+      "関係文 → Wissen | 接 das | 4 das | 主 man | 末 erkunden | 定 konnte | : in den alten Mysterien。"
+     ],
      "words": [
       {
        "w": "hingewiesen",
@@ -1874,6 +1990,11 @@
       "hingewiesen wurde は主語のない受動（非人称受動）「指し示しがなされた」。",
       "auf das, was …「〜するものを」。2つ目の auf 句がその中身を言い換えている。"
      ],
+     "struct": [
+      "主文 | 主 Man | 定 darf | 末 sagen",
+      "副文（daß） → sagen | 接 daß | 末 hingewiesen | 定 wurde | : 非人称受動。prophetisch。in allen diesen alten Mysterien。auf das …, auf die Erscheinung des Christus Jesus。",
+      "関係文 → das | 接 was | 主 was | 末 kommen | 定 sollte | : da。in der Zukunft。"
+     ],
      "words": [
       {
        "w": "prophetisch",
@@ -1910,6 +2031,9 @@
      ],
      "grammar": [
       "主語が3つ並んでいるが、ひとまとまりと感じて動詞は単数 lag。"
+     ],
+     "struct": [
+      "主文 | 主 Der Ton, die Gesinnung der Erwartung, die Stimmung der Prophetie | 定 lag | : in diesem nordischen Mysterienwesen。"
      ],
      "words": [
       {
@@ -1978,6 +2102,11 @@
       "4つの不定詞（zwängen, drängen, pressen, denken）が並び、目的語はすべて solch einen Satz。",
       "wie ich ihn … werde「私が〜するような」：ihn は Satz を受ける。"
      ],
+     "struct": [
+      "主文 | 主 Wir | 定 müssen | 4 solch einen Satz | 末 zwängen | : nicht … müssen「〜する必要はない」。nicht drängen, nicht pressen も同じ。",
+      "副文（wie） → Satz | 接 wie | 主 ich | 4 ihn | 末 aussprechen | 定 werde | : jetzt。",
+      "並列 → zwängen | 末 denken | : nicht zu scharf in Konturen。"
+     ],
      "words": [
       {
        "w": "zwängen",
@@ -2025,6 +2154,10 @@
      "grammar": [
       "Er は der Satz を受ける。soll は「〜するためのものだ」という意図を表す。"
      ],
+     "struct": [
+      "主文 | 主 Er | 定 soll | 末 aussprechen | : nur symptomatisch。",
+      "関係文（目的語になる） → aussprechen | 接 was | 主 was | 定 liegt | : als tiefere Wahrheit。zugrunde liegen。"
+     ],
      "words": [
       {
        "w": "symptomatisch",
@@ -2064,6 +2197,11 @@
       "骨組みは es ist … etwas … vorhanden「〜が存在する」。es は形式上の主語で、本当の主語は etwas。",
       "in dem, was … と in der Siegfriedsage は同じものを言い換えている。",
       "Hineingeheimnissen は動詞 hineingeheimnissen（秘密を込める）の名詞化。jener Gesinnung は2格。"
+     ],
+     "struct": [
+      "主文 | 主 es | 定 ist | 主 etwas | 述 vorhanden | : Aber。es は穴埋め。in dem …, in der Siegfriedsage。wie ein Hineingeheimnissen jener Gesinnung。",
+      "関係文 → dem | 接 was | 主 was | 末 geblieben | 定 ist#2 | : wie ein letztes Blatt。aus den Traditionen der altgermanischen Mysterien。",
+      "主文（言い換え） | 主 es#2 | 定 ist#3 | : in der Siegfriedsage。前の es ist を言い直す。"
      ],
      "words": [
       {
@@ -2153,6 +2291,20 @@
       "「:」の後は感じた内容をそのまま述べる形。wo は Stelle を受ける関係副詞。",
       "die die Eingeweihten … は Verwundung を受ける関係文（最初の die が関係代名詞4格、次の die は冠詞）。離れた位置から Verwundung にかかっている。"
      ],
+     "struct": [
+      "副文（wenn） → dann fühlt | 接 Wenn | 主 wir | 末 hingewiesen | 定 werden | : 受動。darauf の中身が daß 文。",
+      "副文（daß） → darauf | 接 daß | 主 Siegfried | 述 der Repräsentant | 定 ist | : wirklich。der altnordischen Einweihung（後置）。",
+      "副文（wenn、並列） → dann fühlt | 接 wenn#2 | 主 wir#2 | 末 hingewiesen#2 | 定 werden#2 | : darauf の中身が二つの daß 文。",
+      "副文（daß） → darauf#2 | 接 daß#2 | 前 an der Stelle | 主 ein Blatt | 定 liegt",
+      "関係文（wo） → Stelle | 接 wo | 主 er | 述 verwundbar | 定 ist#2",
+      "副文（daß、並列） → darauf#2 | 接 daß#3 | 主 diese Stelle | 4 sich | 定 befindet | : am Rücken。",
+      "主文 | 定 fühlt | 主 der#4 | : dann。コロンの後が感じる内容。",
+      "関係文 → der#4 | 接 der#5 | 主 der#5 | 4 so etwas | 末 zu fühlen | 定 vermag | : symptomatisch。",
+      "主文（引用） | 主 Das | 定 ist#3 | 述 die Stelle",
+      "関係文（wo） → Stelle | 接 wo#2 | 主 etwas anderes | 末 liegen | 定 wird | : beim Menschen。",
+      "副文（wenn） → liegen | 接 wenn#3 | 主 jene Verwundung | 4 ihn | 末 treffen | 定 kann | : nicht mehr。",
+      "関係文 → Verwundung | 接 die#2 | 4 die#2 | 主 die Eingeweihten der altnordischen Mysterien | 末 erleiden | 定 konnten | : noch。"
+     ],
      "words": [
       {
        "w": "Repräsentant",
@@ -2231,6 +2383,9 @@
      "grammar": [
       "語順に注意：das Kreuz が主語（1格）、die Stelle が目的語（4格）。目的語が文頭に出ている。どちらも形が同じなので文脈で判断する。"
      ],
+     "struct": [
+      "主文 | 主 Die Stelle | 定 soll | 末 zuhüllen | 主 das Kreuz | : 「この場所を十字架が覆うべきだ」。主語の das Kreuz を最後に置く。"
+     ],
      "words": [
       {
        "w": "zuhüllen",
@@ -2272,6 +2427,10 @@
      "grammar": [
       "es を先に出して、後から das Kreuz … と中身を示す言い方。"
      ],
+     "struct": [
+      "主文 | 前 Da | 定 soll | 主 es | 末 liegen | : das Kreuz des Christus Jesus（es を説明する同格）。",
+      "主文（セミコロンの後） | 前 da#2 | 定 lag | 主 es#2 | : noch nicht。beim Eingeweihten der altnordischen Mysterien。"
+     ],
      "words": [
       {
        "w": "liegen",
@@ -2301,6 +2460,9 @@
      ],
      "grammar": [
       "auf et.⁴ hindeuten「〜を指し示す、暗示する」の非人称受動。"
+     ],
+     "struct": [
+      "主文 | 前 Darauf | 定 wird | 末 hingedeutet | : 非人称受動。in den alten Mysterien der germanischen Völker。in der Siegfriedsage。"
      ],
      "words": [
       {
@@ -2344,6 +2506,10 @@
       "angedeutet wird は受動。中身が wie 文。",
       "wie 文の主語 die alten Einweihungen が後ろに置かれている。gedacht werden sollen は受動＋sollen「考えられるべきだ」。"
      ],
+     "struct": [
+      "主文 | 定 wird | 末 angedeutet | : 非人称受動。so selbst da noch。symptomatisch。中身は wie 文。",
+      "間接疑問文 → angedeutet | 接 wie zusammenstimmend | 末 gedacht | 定 werden sollen | 主 die alten Einweihungen der Druiden, der Drotten | : 主語を後に置く。mit den Mysterien des Christentums。"
+     ],
      "words": [
       {
        "w": "angedeutet",
@@ -2382,6 +2548,9 @@
      "grammar": [
       "an et.⁴ erinnern「〜を思い出させる」。daran は前の文の内容を指す。主語 dieses Hingestelltsein が後ろにある。",
       "Hingestelltsein は「置かれていること」という名詞化（hingestellt sein）。"
+     ],
+     "struct": [
+      "主文 | 前 Daran | 定 erinnert | 主 dieses Hingestelltsein der ersten germanischen Bibelübersetzung | : wie ein physiognomischer Ausdruck。in die nordische Welt hinein。"
      ],
      "words": [
       {
@@ -2437,6 +2606,14 @@
       "daß 文を das で受け直して主文の目的語にしている。主語は der Umstand で、その中身が後ろの daß 文。",
       "gestohlen worden sind は受動の現在完了。derselben は「それらの」（＝der Blätter）の古風な言い方。",
       "solche …, daß ～「〜するほど…」。"
+     ],
+     "struct": [
+      "副文（daß） → das | 接 daß | 主 es | 定 ist | : wie eine karmische Verkettung。",
+      "主文 | 主 das | 定 mag | 3 Ihnen | 主 der Umstand | 末 symbolisieren | : das が daß 文を受け直す（目的語）。noch。wiederum。",
+      "副文（daß） → Umstand | 接 daß#2 | 主 elf Blätter | 末 gestohlen worden | 定 sind | : einstmals。aus diesem Silbernen Kodex。",
+      "副文（daß、並列） → Umstand | 接 daß#3 | 主 der spätere Besitzer derselben | 4 solche Gewissensbisse | 末 empfunden | 定 hat | : so …, daß 〜。",
+      "副文（daß） → solche | 接 daß#4 | 主 er | 4 diese elf Blätter | 末 behalten | 定 wollte | : nicht。",
+      "並列（sondern） → wollte | 4 sie | 定 zurückgab | : wiederum。"
      ],
      "words": [
       {
@@ -2535,6 +2712,11 @@
       "jener karmischen Verwickelungen は2格で Darstellungen にかかる（不定詞 auffassen の後ろに出ている）。",
       "sich zum Ausdruck bringen「表れる」。die は Verwickelungen を受ける関係代名詞。"
      ],
+     "struct": [
+      "主文 | 主 man | 定 soll | 4 solche Dinge | 末 pressen und drängen | : Wie gesagt。nicht。",
+      "並列（sondern） → soll | 4 sie | 末 auffassen | : als bildliche Darstellungen。jener karmischen Verwickelungen（後置）。",
+      "関係文 → Verwickelungen | 接 die | 主 die | 4 sich | 末 zum Ausdruck | 定 bringen | : physiognomisch。in dem Hineingestelltsein der ersten germanischen Bibelübersetzung in die nordische Welt（後置）。"
+     ],
      "words": [
       {
        "w": "bildliche",
@@ -2609,6 +2791,14 @@
       "sich darin bekunden, daß …「〜ということに表れる」。darin が daß 文を先取りする。",
       "physisch Wahrnehmbaren は形容詞の名詞化（das Wahrnehmbare）。"
      ],
+     "struct": [
+      "副文（wie） → so wird | 接 wie | 主 dieses Ereignis der Geschichte | : hier。動詞は省略。",
+      "主文 | 定 wird | 3 uns | 主 alles | 末 vertieft | : so。Großes und Kleines（同格）。",
+      "関係文 → alles | 接 was | 主 was | 3 uns#2 | 定 entgegentritt | : im Leben。",
+      "並列 → vertieft | 末 durchstrahlt | : mit einem neuen Licht。durch die anthroposophische Gesinnung。",
+      "関係文 → Gesinnung | 接 die#2 | 主 die#2 | 4 sich | 定 bekundet | : darin の中身が daß 文。",
+      "副文（daß） → darin | 接 daß | 主 man | 4 den physiognomischen Ausdruck eines Übersinnlich-Geistigen | 定 erblickt | : in allem physisch Wahrnehmbaren。"
+     ],
      "words": [
       {
        "w": "Ereignis",
@@ -2681,6 +2871,10 @@
       "daß 文を先に出して、diese Überzeugung で受け直している。",
       "es verhält sich so「事情はそうである」。möge は mögen の接続法I で願望「〜しますように」。"
      ],
+     "struct": [
+      "副文（daß） → diese Überzeugung | 接 Daß | 主 es | 4 sich | 定 verhält | : so。",
+      "主文 | 主 diese Überzeugung | 定 möge | 4 uns | 末 durchdringen | : 接続法I式（願い）。gerade während dieses Kursus。"
+     ],
      "words": [
       {
        "w": "verhält",
@@ -2729,6 +2923,11 @@
      "grammar": [
       "mag / mögen は願望（接続法と同じ働き）。主語が単数 der Geist と複数 die Gefühle なので、それぞれに合わせて mag と mögen を使い分けている。",
       "2つの die … は関係文で、Geist と Gefühle を受ける。"
+     ],
+     "struct": [
+      "主文 | 前 aus solch einer Überzeugung heraus | 定 mag | 主 der Geist | 末 strömen | : mögen die Gefühle strömen も同じ形。",
+      "関係文 → Gefühle | 接 die#2 | 主 die#2 | 定 fließen | : während der zwölf apokalyptischen Vorträge。in unsere Seele。",
+      "関係文（並列） → Gefühle | 接 die#3 | 主 die#3 | 4 unsere Herzen | 末 durchdringen | 定 sollen"
      ],
      "words": [
       {
@@ -2806,6 +3005,11 @@
       "der … nimmt は Kursus を受ける関係文。et.⁴ zum Anknüpfungspunkt nehmen「〜を出発点・手がかりにする」（zum Anknüpfungspunkte の -e は古い3格語尾）。",
       "angeschlossen werden können は受動＋können「結びつけられうる」。"
      ],
+     "struct": [
+      "主文 | 前 Innerhalb dieser Gesinnung | 定 wollen | 主 wir | 末 herantreten | : an diesen Kursus。",
+      "関係文 → Kursus | 接 der | 主 der | 4 das tiefste Dokument des Christentums | 定 nimmt | : die Apokalypse des Johannes（同格）。zum Anknüpfungspunkte。",
+      "副文（weil） → nimmt | 接 weil | 主 die tiefsten Wahrheiten des Christentums | 末 angeschlossen werden | 定 können | : an dieses Dokument。wirklich zwanglos。"
+     ],
      "words": [
       {
        "w": "herantreten",
@@ -2870,6 +3074,11 @@
       "es ist … enthalten「含まれている」。es は形式上の主語。",
       "haben ＋ zu 不定詞「〜しなければならない」：zu bezeichnen haben「呼ぶべきである」。"
      ],
+     "struct": [
+      "主文 | 接 Denn | 主 es | 定 ist | 主 nichts Geringeres | 末 enthalten | : 状態受動。in diesem Dokument。als ein großer Teil der Mysterien des Christentums。",
+      "主文（並列） | 主 es#2 | 定 ist#2 | 末 enthalten#2 | 主 das Tiefste | : darin。von dem。",
+      "関係文 → dem | 接 was | 4 was | 主 wir | 述 als das esoterische Christentum | 末 zu bezeichnen | 定 haben | : haben＋zu。"
+     ],
      "words": [
       {
        "w": "Geringeres",
@@ -2931,6 +3140,10 @@
       "Kein Wunder, daß …「〜なのも不思議ではない」（es ist が省略されている）。",
       "mißverstanden worden ist は受動の現在完了。旧正書法の mißverstehen は今は missverstehen。"
      ],
+     "struct": [
+      "名詞句（動詞の省略） | 述 Kein Wunder | : daher。es ist を省略。中身は daß 文。",
+      "副文（daß） → Kein Wunder | 接 daß | 主 gerade dieses Dokument | 末 mißverstanden worden | 定 ist | : von allen christlichen Dokumenten。auch。am allermeisten。"
+     ],
      "words": [
       {
        "w": "Wunder",
@@ -2976,6 +3189,10 @@
      "grammar": [
       "von … an「〜から（ずっと）」。受動の動作主は von ＋3格（von allen denen）。",
       "denen は指示代名詞の複数3格、die … はそれを受ける関係文。zu ～ gehören「〜に属する」。"
+     ],
+     "struct": [
+      "主文 | 主 Es | 定 ist | 末 mißverstanden worden | : fast vom Anbeginn der christlichen Geistesströmung an。von allen denen（後置）。",
+      "関係文 → denen | 接 die | 主 die | 定 gehörten | : nicht。zu den eigentlichen christlichen Eingeweihten。"
      ],
      "words": [
       {
@@ -3029,6 +3246,10 @@
      "grammar": [
       "in dem Sinne, wie …「〜のような意味で」。Sinne の -e は古い3格語尾。",
       "gesonnen は sinnen（思う、心を向ける）の過去分詞。"
+     ],
+     "struct": [
+      "主文 | 主 es | 定 ist | 末 mißverstanden worden | : in den verschiedensten Zeiten。immer in dem Sinne, in dem Stile（後置）。",
+      "副文（wie） → Sinne | 接 wie | 主 diese verschiedenen Zeiten | 末 gedacht und gesonnen | 定 haben"
      ],
      "words": [
       {
@@ -3106,6 +3327,14 @@
       "過去分詞 Mißverstanden を文頭に出して強調している。man darf sagen は挿入句。",
       "die … は関係文で Zeiten を受ける。welche … は denjenigen を受ける関係文。",
       "glauben ＋ zu 不定詞「〜できると信じる」。ここでは不定詞句が glaubten の後ろに出ている。"
+     ],
+     "struct": [
+      "主文 | 述 Mißverstanden | 定 ist | 主 es | 末 worden | : 過去分詞を文頭に出して強調。von den Zeiten …, von den Zeiten。",
+      "関係文 → Zeiten | 接 die | 主 die | 末 gedacht | 定 haben | : man darf sagen（挿入）。spirituell-materialistisch。",
+      "関係文 → Zeiten#2 | 接 die#2 | 主 die#2 | 4 große Religionsströmungen | 末 hineingezwängt | 定 haben#2 | : in einseitiges fanatisches Parteigetriebe。",
+      "主文（並列） | 主 es#2 | 定 ist#2 | 末 mißverstanden worden | : in der neueren Zeit。von denjenigen。",
+      "関係文 → denjenigen | 接 welche | 主 welche | 定 glaubten | : im groben, im sinnlichsten Materialismus。glauben＋zu。",
+      "zu不定詞句 → glaubten | 4 die Rätsel der Welt | 末 lösen zu können"
      ],
      "words": [
       {
@@ -3228,6 +3457,13 @@
       "zu deren Anschauung「その（真理の）観照へと」：deren は関係代名詞の2格。jn. zu et.³ bringen「人を〜へ導く」の受動。",
       "soweit「〜するかぎり」。"
      ],
+     "struct": [
+      "主文 | 主 Die hohen geistigen Wahrheiten | 定 liegen | 末 angedeutet | : 主語を sie で受け直す。in der Apokalypse des Johannes, in der sogenannten kanonischen Apokalypse。",
+      "関係文 → Wahrheiten | 接 die#2 | 主 die#2 | 末 verkündet worden | 定 sind | : im Ausgangspunkte des Christentums。",
+      "関係文（並列） → Wahrheiten | 接 zu deren Anschauung | 主 diejenigen | 末 gebracht | 定 wurden",
+      "関係文 → diejenigen | 接 die#3 | 主 die#3 | 4 sie | 末 verstehen | 定 konnten",
+      "副文（soweit） → angedeutet | 接 soweit | 主 das | 末 geschehen | 定 kann | : in einer Schrift。"
+     ],
      "words": [
       {
        "w": "Ausgangspunkte",
@@ -3309,6 +3545,11 @@
       "geeignet sein, … zu 不定詞「〜するのに適している」。das tief Spirituelle は形容詞の名詞化で、zu verstehen の目的語。",
       "Exoteriker は「公教者」：秘儀に参入せず、外的に（文字どおりに）宗教を受けとる人。"
      ],
+     "struct": [
+      "主文 | 前 schon in den ersten Zeiten des Christentums | 定 waren | 主 die Exoteriker | 述 wenig geeignet | : Aber。",
+      "zu不定詞句 → geeignet | 4 das tief Spirituelle | 末 zu verstehen",
+      "関係文 → Spirituelle | 接 das#2 | 主 das#2 | 末 gemeint | 定 ist | : im esoterischen Christentum。"
+     ],
      "words": [
       {
        "w": "Exoteriker",
@@ -3381,6 +3622,14 @@
       "auftreten（現れる）の分離前つづり auf が文末に来ている：trat … auf。",
       "daß sich Dinge, … と始めたあと、関係文が長いので daß sich solche … Vorgänge と言い直している（講演の話し言葉）。",
       "sich abspielen「起こる、展開する」。sollten は「〜するはずだ」。"
+     ],
+     "struct": [
+      "主文 | 定 trat | 主 die Anschauung | 末 auf | : so denn。in den allerersten Zeiten des Christentums。in der Exoterik。",
+      "副文（daß） → Anschauung | 接 daß | 4 sich | 主 Dinge | : 途中で文が中断し、後の daß 以下で言い直される。",
+      "関係文 → Dinge | 接 die#2 | 4 sich#2 | 主 die#2 | 定 abspielen | : zunächst。für die Weltentwickelung。im Geistig-Spirituellen。",
+      "関係文（並列） → Dinge | 接 die#4 | 主 die#4 | 述 erkennbar und erschaubar | 定 sind | : für den。",
+      "関係文 → den | 接 der#2 | 主 der#2 | 末 hineinschauen | 定 kann | : in die geistigen Welten。",
+      "副文（daß、言い直し） → Anschauung | 接 daß#2 | 4 sich#3 | 主 solche rein spirituellen Vorgänge | 末 abspielen#2 | 定 sollten | : äußerlich。in dem materiellen Kulturleben。"
      ],
      "words": [
       {
@@ -3499,6 +3748,16 @@
       "der Meinung sein「〜という意見である」（der Meinung は2格）。",
       "daß sich das, was … und wovon …, … abspielen müsse：das を受ける2つの関係文が長く挟まっている。müsse は接続法I（間接話法）。"
      ],
+     "struct": [
+      "主文 | 定 kam | 主 es | : so。es kam so, daß 〜「〜という事態になった」。",
+      "副文（während） → verstanden | 接 während | 主 der Schreiber der Apokalypse | 4 die Ergebnisse seiner Einweihung | 定 brachte | : seiner christlichen Initiation（同格）。darin。zum Ausdrucke bringen。",
+      "副文（daß） → kam | 接 daß | 主 die anderen | 4 sie | 定 verstanden | : nur exoterisch。",
+      "並列 → verstanden | 述 der Meinung | 定 waren",
+      "副文（daß） → Meinung | 接 daß#2 | 4 sich | 主 das | 末 abspielen | 定 müsse | : 接続法I式。in der allernächsten Zeit。im äußerlich sinnlich-sichtbaren Leben。",
+      "関係文 → das | 接 was | 4 was | 主 der große Seher | 定 geschaut | : hat を省略。",
+      "関係文（並列） → das | 接 wovon | 主 der Eingeweihte | 定 weiß",
+      "副文（daß） → weiß | 接 daß#3 | 主 es | 4 sich#2 | 定 abspielt | : in Jahrtausenden。spirituell erkennbar。"
+     ],
      "words": [
       {
        "w": "Schreiber",
@@ -3585,6 +3844,10 @@
       "als ob ＋接続法II（gemeint hätte）「あたかも〜であったかのように」。",
       "ein in den … Wolken stattfindendes Herabkommen は冠飾句：stattfindend（起こっている）が Herabkommen にかかり、その前に修飾語句が入っている。"
      ],
+     "struct": [
+      "主文 | 定 kam | 主 die Anschauung | 末 zustande | : So denn。",
+      "副文（als ob） → Anschauung | 接 als ob | 前 für die sinnlich nächste Zeit | 主 der Schreiber | 4 etwas | 末 gemeint | 定 hätte | : 接続法II式過去。wie ein … Herabkommen, Wiederkommen des Christus Jesus。"
+     ],
      "words": [
       {
        "w": "zustande",
@@ -3656,6 +3919,13 @@
       "als ＋過去「〜したとき」（1回の出来事）。eintreten「（出来事が）起こる」。",
       "es hat … eine neue Zeit begonnen：es は形式上の主語、本当の主語は eine neue Zeit。"
      ],
+     "struct": [
+      "副文（als） → da verlängerte | 接 Als | 主 das | 定 eintrat | : nicht。",
+      "主文 | 定 verlängerte | 主 man | 4 die Frist | : da。einfach。",
+      "並列 → verlängerte | 定 sagte | : コロンの後が言葉。",
+      "主文（引用） | 主 es | 定 hat | 末 begonnen | 主 eine neue Zeit | : es は穴埋め。Nun ja。für die Erde。mit der Erscheinung des Christus Jesus。gegenüber dem。",
+      "関係文 → dem | 接 was | 主 was | 定 war | : als alte Religiosität。da。"
+     ],
      "words": [
       {
        "w": "eintrat",
@@ -3723,6 +3993,12 @@
       "es wird … tausend Jahre dauern「千年かかるだろう」：ダッシュの部分は挿入。",
       "auffassen「受けとる、理解する」の分離。faßte は旧正書法（今は fasste）。sich vollziehen「行われる、起こる」。"
      ],
+     "struct": [
+      "主文 | 主 es | 定 wird | 末 dauern | : Aber。ダッシュの間は挿入。tausend Jahre。",
+      "挿入 → wird | 定 faßte | 主 man | 4 das | 末 auf | : jetzt。wiederum sinnlich。",
+      "主文（並列） | 前 da | 定 werden | 4 sich | 主 die nächsten Ereignisse | 末 vollziehen | : physisch-sinnlich。",
+      "関係文 → Ereignisse | 接 die#2 | 主 die#2 | 末 dargestellt | 定 sind | : in der Apokalypse。"
+     ],
      "words": [
       {
        "w": "faßte",
@@ -3787,6 +4063,12 @@
       "als 文の中で主語 das Jahr 1000 が動詞 hereinzog の後ろにある（講演調）。",
       "irgendeiner dem Christentum feindlichen Macht は冠飾句（2格）：dem Christentum feindlich「キリスト教に敵対的な」が Macht にかかる。",
       "auf et.⁴ warten「〜を待つ」。2つ目の auf 句が言い換え。"
+     ],
+     "struct": [
+      "主文 | 定 kam | 主 es | : So。es kam so, daß 〜。",
+      "副文（daß） → kam | 接 daß | 主 viele Leute | 定 warteten | : tatsächlich。auf das Herankommen irgendeiner dem Christentum feindlichen Macht。auf einen Antichrist。",
+      "副文（als） → warteten | 接 als | 末 hereinzog | 主 das Jahr 1000 | : 主語を後に置く。",
+      "関係文 → Antichrist | 接 der | 主 der | 末 auftreten | 定 sollte | : in der sinnlichen Welt。"
      ],
      "words": [
       {
@@ -3880,6 +4162,12 @@
       "wurde … angesetzt と（wurde）… hinaufgerückt の2つの受動が並ぶ。2つ目では wurde が省略されている。",
       "sich³ et.⁴ vorstellen「〜を思い描く」。vorgestellt hatte は過去完了。"
      ],
+     "struct": [
+      "副文（als） → da wurde | 接 als | 主 das | 定 eintrat | : wiederum nicht。",
+      "主文 | 前 da | 定 wurde | 主 eine neue Fristverlängerung | 末 angesetzt | : 受動。sozusagen。",
+      "並列（省略） → wurde | 主 die ganze Vorhersagung der Apokalypse | 末 hinaufgerückt | : zu gleicher Zeit aber。in eine gewisse Symbolik。wurde を共有。",
+      "副文（während） → hinaufgerückt | 接 während | 主 man | 3 sich | 4 diese Vorhersagung | 末 vorgestellt | 定 hatte | : bei den groben Exoterikern。ziemlich greifbar。"
+     ],
      "words": [
       {
        "w": "Fristverlängerung",
@@ -3948,6 +4236,9 @@
      "grammar": [
       "hineinkommen「中に入る」の分離。in ～ hinein で方向を強める。"
      ],
+     "struct": [
+      "主文 | 前 Mit dem Heraufrücken einer materialistischen Weltanschauung | 定 kam | 主 man | 末 hinein | : für diese Dinge。in eine gewisse Symbolik。"
+     ],
      "words": [
       {
        "w": "Heraufrücken",
@@ -3986,6 +4277,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Man | 定 sah | 4 symbolische Andeutungen | : in den äußeren Ereignissen。"
+     ],
      "words": [
       {
        "w": "symbolische",
@@ -4037,6 +4331,11 @@
      "grammar": [
       "heraufkommen「現れる、台頭する」の分離。主語 der Mann が動詞の後ろ。",
       "anfangs ＋2格「〜の初めに」。dieser … Urkunde は2格で Erklärung にかかる。"
+     ],
+     "struct": [
+      "主文 | 定 kam | 主 der Mann | 末 herauf | : heraufkommen「現れる」。So。im zwölften Jahrhundert。Joachim von Floris（同格）。",
+      "関係文 → Mann | 接 der#2 | 主 der#2 | 定 starb | : anfangs des dreizehnten Jahrhunderts。",
+      "関係文 → Joachim von Floris | 接 der#3 | 主 der#3 | 4 eine denkwürdige Erklärung | 定 gab | : dieser geheimnisvollen Urkunde des Christentums。"
      ],
      "words": [
       {
@@ -4119,6 +4418,12 @@
       "der Ansicht sein「〜という見解である」。ruhe, müsse, habe は接続法I（間接話法）。",
       "zur Ausbreitung kommen「広がる」。veräußerlicht habe は現在完了の接続法I。"
      ],
+     "struct": [
+      "主文 | 主 Er | 定 war | 述 der Ansicht | : nämlich。中身は三つの daß 文。",
+      "副文（daß） → Ansicht | 接 daß | 主 eine tiefe spirituelle Macht | 定 ruhe | : 接続法I式。im Christentum。",
+      "副文（daß、並列） → Ansicht | 接 daß#2 | 主 diese Macht | 末 zur Ausbreitung kommen | 定 müsse | : 接続法I式。immer mehr und mehr。",
+      "副文（daß、並列） → Ansicht | 接 daß#3 | 主 das äußere Christentum | 4 dieses esoterische Christentum | 末 veräußerlicht | 定 habe | : 接続法I式。aber。immer。"
+     ],
      "words": [
       {
        "w": "Ansicht",
@@ -4175,6 +4480,10 @@
      "grammar": [
       "zur Geltung kommen「認められる、効力を持つ」。bei manchem「多くの人のもとで、ある人々のもとで」。",
       "wonach「それによれば」。sein ＋ zu 不定詞（zu suchen sei）「探されるべきだ」、sei は接続法I。"
+     ],
+     "struct": [
+      "主文 | 定 kam | 主 die Anschauung dieses Mannes | 末 zur Geltung | : so。bei manchem。",
+      "関係文 → Anschauung | 接 wonach | 主 etwas Antichristliches, etwas Feindliches | 末 zu suchen | 定 sei | : 接続法I式。sein＋zu。in der Papstkirche, in dieser Veräußerlichung der Spiritualität des Christentums。"
      ],
      "words": [
       {
@@ -4248,6 +4557,10 @@
       "過去分詞 genährt を文頭に出した受動。dadurch, daß …「〜することによって」。",
       "auf et.⁴ Wert legen「〜を重視する」の受動（ein hoher Wert … gelegt worden ist）。"
      ],
+     "struct": [
+      "主文 | 述 besonders genährt | 定 wurde | 主 diese Anschauung | : 受動。過去分詞を前に出す。in den nächsten Jahrhunderten。dadurch の中身が daß 文。",
+      "副文（daß） → dadurch | 接 daß | 主 ein hoher Wert | 末 gelegt worden | 定 ist | : auf et.⁴ Wert legen「〜を重んじる」。auf den Spiritualismus des Christentums, auf das gemütlich-geistige Element。bei gewissen Orden。"
+     ],
      "words": [
       {
        "w": "genährt",
@@ -4307,6 +4620,10 @@
      "grammar": [
       "die … sahen は Franziskaner を受ける関係文。Papste の -e は古い3格語尾。"
      ],
+     "struct": [
+      "主文 | 定 fand | 主 Joachim von Floris | 4 Anhänger | : So。innerhalb der Kreise der Franziskaner。",
+      "関係文 → Franziskaner | 接 die | 主 die | 4 etwas | 定 sahen | : im Papste。wie die Symbolisierung des Antichrist。"
+     ],
      "words": [
       {
        "w": "Anhänger",
@@ -4363,6 +4680,11 @@
       "auf jn. übergehen「〜に移る、引き継がれる」の分離。",
       "2つの die … は diejenigen を受ける関係文。Abtrünnige は「背教者、離反者」（Kirche を受けて女性形）。"
      ],
+     "struct": [
+      "主文 | 定 ging | 主 diese Anschauung | 末 über | : auf jn. übergehen「〜に移る」。Dann。in der Zeit des Protestantismus。auf diejenigen。",
+      "関係文 → diejenigen | 接 die | 主 die | 4 eine Abtrünnige des Christentums | 定 sahen | : in der Römischen Kirche。",
+      "関係文（並列） → diejenigen | 接 die#2 | 主 die#2 | 4 die Rettung des Christentums | 定 erblickten | : innerhalb des Protestantismus。"
+     ],
      "words": [
       {
        "w": "Protestantismus",
@@ -4414,6 +4736,11 @@
      "grammar": [
       "erst recht「なおさら、いよいよ」。jm. et.⁴ heimzahlen「（人に）仕返しする」の分離。dadurch, daß …「〜によって」。"
      ],
+     "struct": [
+      "主文 | 主 Sie | 定 sahen | 4 das Symbolum des Antichrists | : erst recht。im Papst。",
+      "主文（並列） | 主 der Papst | 定 zahlte | 4 es | 末 heim | : jm. et.⁴ heimzahlen「仕返しする」。dadurch の中身が daß 文。",
+      "副文（daß） → dadurch | 接 daß | 主 er | 4 den Antichrist | 定 sah | : wiederum。in Luther。"
+     ],
      "words": [
       {
        "w": "erst recht",
@@ -4463,6 +4790,10 @@
      ],
      "grammar": [
       "in einer Weise, daß …「〜という仕方で」。et.⁴ in den Dienst von ～ stellen/rücken「〜を…のために役立てる」。"
+     ],
+     "struct": [
+      "主文 | 定 verstand | 主 man | 4 die Apokalypse | : So。in einer Weise, daß 〜。",
+      "副文（daß） → Weise | 接 daß | 主 jede Partei | 4 sie | 定 rückte | : in den Dienst ihrer eigenen Anschauung, ihrer eigenen Meinung。"
      ],
      "words": [
       {
@@ -4516,6 +4847,11 @@
      "grammar": [
       "diejenige（＝die Partei）は identifizierte の目的語（4格）で、文頭に出ている。der man … angehörte は関係文（der は関係代名詞3格、angehören は3格をとる）。"
      ],
+     "struct": [
+      "主文 | 主 Die andere Partei | 定 war | 述 immer der Antichrist",
+      "主文（並列） | 4 diejenige | 定 identifizierte | 主 man | : 目的語を文頭に。mit dem wahren Christentum。",
+      "関係文 → diejenige | 接 der#2 | 3 der#2 | 主 man#2 | 定 angehörte | : selbst。jm. angehören「〜に属する」。"
+     ],
      "words": [
       {
        "w": "angehörte",
@@ -4558,6 +4894,12 @@
       "sich ＋不定詞＋lassen「〜されうる」：sich nicht vergleichen läßt「比べられない」。läßt は旧正書法（今は lässt）。",
       "mit dem は moderne Materialismus を受ける関係文。an Grobheit「粗雑さの点で」。",
       "den … habe は jener Materialismus を受ける関係文。"
+     ],
+     "struct": [
+      "主文 | 主 Das | 定 ging | 末 herauf | : bis in die neuere Zeit。",
+      "関係文（wo） → Zeit | 接 wo | 主 der moderne Materialismus | 定 kam",
+      "関係文 → Materialismus | 接 mit dem | 4 sich | 主 jener Materialismus | 末 vergleichen | 定 läßt | : sich … lassen「〜されうる」。an Grobheit selbst。nicht。",
+      "関係文 → jener Materialismus | 接 den | 4 den | 主 ich | 3 Ihnen | 末 geschildert | 定 habe | : für die ersten Jahrhunderte des Christentums。"
      ],
      "words": [
       {
@@ -4605,6 +4947,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 接 Denn | 前 damals | 定 bestand | 主 noch ein spiritueller Glaube | : eine gewisse spirituelle Auffassung（同格）。"
+     ],
      "words": [
       {
        "w": "damals",
@@ -4652,6 +4997,10 @@
      "grammar": [
       "nur nicht「〜できなかっただけ」。unter sich「自分たちの間に」。"
      ],
+     "struct": [
+      "主文 | 主 Die Menschen | 定 konnten | 4 es | 末 verstehen | : nur nicht。",
+      "副文（weil） → konnten | 接 weil | 主 sie | 4 keine Eingeweihten | 定 hatten | : unter sich。"
+     ],
      "words": [
       {
        "w": "unter sich",
@@ -4686,6 +5035,12 @@
      "grammar": [
       "da sein「存在する」。wenn … auch …, so … doch「たとえ〜でも、それでもやはり」。",
       "zu et.³ gehören「〜に必要である、〜に属する」：dazu gehörte ein spiritueller Glaube「それには霊的な信仰が必要だった」。"
+     ],
+     "struct": [
+      "主文 | 主 Es | 定 war | 主 ein gewisser spiritueller Sinn | 末 da",
+      "主文（denn） | 接 denn | 定 gehörte | 主 doch ein spiritueller Glaube | : dazu。",
+      "副文（譲歩） → gehörte | 接 wenn | 主 man | 3 sich | 定 vorstellte | : auch。grobsinnlich。",
+      "副文（daß） → vorstellte | 接 daß | 4 sich#2 | 主 ein Wesen | 末 herabsenken | 定 würde | : in einer Wolke。"
      ],
      "words": [
       {
@@ -4729,6 +5084,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Ein solches spirituelles Leben | 定 war | 述 nicht mehr möglich | : bei dem groben Materialismus des neunzehnten Jahrhunderts。"
+     ],
      "words": [
       {
        "w": "möglich",
@@ -4772,6 +5130,12 @@
       "Die Gedanken は charakterisieren の目的語（4格）で、関係文つきで文頭に出ている。",
       "sich³ Gedanken von et.³ machen「〜について考えを抱く」。so ein「そういう」。",
       "In die Zukunft sehen（不定詞句）を文頭に置いて強調している。"
+     ],
+     "struct": [
+      "主文 | 4 Die Gedanken | 定 kann | 主 man | 末 charakterisieren | : 目的語を文頭に。etwa so。コロンの後が内容。",
+      "関係文 → Gedanken | 接 die#2 | 4 die#2 | 3 sich | 主 so ein rechter Materialist des neunzehnten Jahrhunderts | 定 macht | : von der Apokalypse。",
+      "主文（引用） | 末 In die Zukunft sehen | 定 kann#2 | 主 kein Mensch | : 不定詞句を文頭に。",
+      "主文（denn） | 接 denn | 主 ich | 定 kann#3 | 4 es | : selbst。nicht。"
      ],
      "words": [
       {
@@ -4820,6 +5184,10 @@
      "grammar": [
       "etwas anderes als ～「～以外のもの」。目的語が文頭に出ている。"
      ],
+     "struct": [
+      "主文 | 4 Etwas anderes | 定 kann | 主 ein anderer | 末 sehen | : auch nicht。als 〜。",
+      "関係文 → anderes | 接 als was | 4 was | 主 ich | 定 sehe"
+     ],
      "words": [
       {
        "w": "anderes",
@@ -4847,6 +5215,11 @@
      "grammar": [
       "zu 不定詞句を das で受け直している。davon は daß 文を先取りする。es gibt ＋4格「〜がある」。"
      ],
+     "struct": [
+      "zu不定詞句（前置） → das | 末 Davon zu reden",
+      "副文（daß） → Davon | 接 daß | 主 es | 4 Eingeweihte | 定 gibt",
+      "主文 | 主 das | 定 ist | 述 ein alter Aberglaube | : das が前の句を受け直す。"
+     ],
      "words": [
       {
        "w": "Aberglaube",
@@ -4867,6 +5240,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 4 So etwas | 定 gibt | 主 es | : nicht。"
+     ],
      "words": [
       {
        "w": "So etwas",
@@ -4888,6 +5264,10 @@
      ],
      "grammar": [
       "als ～ gelten「〜として通用する」。主語 das, was … が後ろにある。"
+     ],
+     "struct": [
+      "主文 | 接 Also | 定 gilt | 述 als Norm | 主 das",
+      "関係文 → das | 接 was | 4 was | 主 ich | 定 weiß"
      ],
      "words": [
       {
@@ -4922,6 +5302,12 @@
      ],
      "grammar": [
       "darüber は後ろの was 文を先取りする。geschehen「起こる」。"
+     ],
+     "struct": [
+      "主文 | 主 Ich | 定 sehe | 4 das | : kaum。",
+      "関係文 → das | 接 was | 主 was | 定 geschieht | : in den nächsten zehn Jahren。",
+      "主文（並列） | 接 also | 定 kann | 主 kein Mensch | 4 etwas | 末 aussagen | : darüber。",
+      "関係文 → darüber | 接 was#2 | 主 was#2 | 末 geschehen | 定 soll | : über Jahrtausende。"
      ],
      "words": [
       {
@@ -4980,6 +5366,15 @@
       "muß … gemeint haben「〜を考えていたにちがいない」（話法の助動詞＋完了不定詞で過去の推量）。",
       "als ～ genommen werden「〜として受けとられる」（受動）。etwas, was …「〜であるような何か」。"
      ],
+     "struct": [
+      "主文 | 接 Folglich | 定 muß | 主 der | 4 etwas | 末 gemeint haben",
+      "関係文 → der | 接 der#2 | 主 der#2 | 4 die Apokalypse | 末 geschrieben | 定 hat",
+      "副文（wenn） → muß | 接 wenn | 主 er | 末 genommen werden | 定 will | : überhaupt。als ehrlicher Mensch。",
+      "関係文 → etwas | 接 was | 4 was | 主 er#2 | 末 gesehen | 定 hat#2 | : schon。",
+      "主文（denn） | 接 denn | 主 ich | 定 weiß | : auch nur von dem。",
+      "関係文 → dem | 接 was#2 | 主 was#2 | 4 sich | 末 abgespielt | 定 hat#3 | : schon。",
+      "関係文（並列） → dem | 接 was#3 | 主 was#3 | 末 vermittelt | 定 ist | : 状態受動。durch Dokumente。"
+     ],
      "words": [
       {
        "w": "Folglich",
@@ -5025,6 +5420,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 接 Also | 定 konnte | 主 der Schreiber der Apokalypse | 4 nichts anderes | 末 sehen | : auch。"
+     ],
      "words": [
       {
        "w": "nichts anderes",
@@ -5045,6 +5443,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "疑問文 | 4 Was | 定 kann | 主 er | 末 erzählen | : demnach。"
+     ],
      "words": [
       {
        "w": "demnach",
@@ -5073,6 +5474,10 @@
      ],
      "grammar": [
       "動詞を省いた答えの文。geschehen war は過去完了。"
+     ],
+     "struct": [
+      "名詞句（答え） | 4 Nur das | : 前文の答え。動詞は省略。",
+      "関係文 → das | 接 was | 主 was | 末 geschehen | 定 war | : bis zu ihm。"
      ],
      "words": []
     },
@@ -5116,6 +5521,13 @@
      "grammar": [
       "daß man … と始めて、挟まった句が長いので daß man … と言い直している。",
       "haben ＋ zu 不定詞「〜しなければならない、〜すべきだ」。nichts anderes … als ～「～以外の何も…ない」。häßlich は旧正書法（今は hässlich）。"
+     ],
+     "struct": [
+      "主文 | 接 Folglich | 定 ist | 主 es | 述 selbstverständlich | : es の中身が daß 文。",
+      "副文（daß） → es | 接 daß | 主 man | : in den Ereignissen der Apokalypse, in den Konflikten zwischen der guten, der weisen, der schönen Welt und der häßlichen, der törichten, der bösen Welt。途中で daß man を言い直す。",
+      "副文（daß、言い直し） → es | 接 daß#2 | 主 man#2 | 4 nichts anderes | 末 zu sehen | 定 hat | : haben＋zu。in jenem dramatischen Gegenüberstellen。als etwas。",
+      "関係文 → etwas | 接 was | 4 was | 主 der Mann | 末 erlebt | 定 hat#2 | : selbst。",
+      "関係文（言い換え） → etwas | 接 was#2 | 主 was#2 | 末 geschehen | 定 war | : schon。"
      ],
      "words": [
       {
@@ -5186,6 +5598,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 定 spricht | 主 der moderne Materialist | : So。"
+     ],
      "words": []
     },
     {
@@ -5206,6 +5621,11 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Er | 定 meint | : コロンの後が考え。",
+      "主文（引用） | 主 Der Apokalyptiker | 定 schildert | : so, wie 〜。",
+      "副文（wie） → so | 接 wie | 主 ich | 定 schildere"
+     ],
      "words": [
       {
        "w": "Apokalyptiker",

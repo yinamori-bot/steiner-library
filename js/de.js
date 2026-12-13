@@ -3,7 +3,7 @@
 
 const DE = {
   index: null,
-  show: JSON.parse(localStorage.deShow || '{"chunks":true,"ja":true,"grammar":false,"words":true}'),
+  show: JSON.parse(localStorage.deShow || '{"chunks":true,"ja":true,"grammar":true,"words":true}'),
   words: JSON.parse(localStorage.deWords || '[]'),          // 送る前の単語（原形）
   shortcut: localStorage.deShortcut || 'ドイツ語単語に追加',
   anki: new Set(JSON.parse(localStorage.deAnki || '[]')),   // Ankiに登録済みの単語（正規化した原形）
@@ -22,6 +22,8 @@ function setAnkiList(lines) {
 }
 // 読み上げ（iPhone の音声合成。ドイツ語の声を選ぶ）
 DE.rate = +(localStorage.deRate || 0.8);
+// 係り受けの解説を充実させたので、一度だけ表示をオンにする
+if (!localStorage.deShowV2) { DE.show.grammar = true; localStorage.deShow = JSON.stringify(DE.show); localStorage.deShowV2 = '1'; }
 function deVoice() { const vs = speechSynthesis.getVoices().filter(v => /^de/i.test(v.lang)); return vs.find(v => /Anna|Helena|Markus|Petra|Yannick/.test(v.name) && v.localService) || vs.find(v => v.localService) || vs[0]; }
 if ('speechSynthesis' in window) speechSynthesis.onvoiceschanged = () => {};
 let deUtter = null, deAudio = null;   // Safari は発話オブジェクトが消えると途中で止まるので持っておく
@@ -152,6 +154,47 @@ function playDeAudio(btn) {
   a.play().then(() => { a.playbackRate = DE.rate; }).catch(done);
 }
 
+// ---------- 文の組み立て（係り受け） ----------
+// struct の1行: "主文 | 定 kann | 主 nur derjenige | 末 verstehen"、"関係文 → derjenige | 接 der#2 | …"、": 説明"
+const ST_ROLE = { '定': ['fin', '定動詞'], '末': ['end', '文末の動詞'], '接': ['cp', '接続詞・関係詞'], '主': ['sb', '主語'], '4': ['obj', '4格目的語'], '3': ['obj', '3格目的語'], '2': ['obj', '2格目的語'], '前': ['obj', '前置詞つき目的語'], '述': ['pd', '述語'], '動作主': ['sb', '動作主'] };
+const ST_ORDER = ['定', '末', '接', '主', '動作主', '4', '3', '2', '前', '述'];
+function parseStruct(line) {
+  const f = line.split(' | ').map(x => x.trim());
+  const [kind, to] = f[0].split(' → ');
+  const c = { kind, to: to || '', roles: [], note: '' };
+  for (const x of f.slice(1)) {
+    if (x.startsWith(':')) { c.note = x.slice(1).trim(); continue; }
+    const k = x.split(' ')[0];
+    if (ST_ROLE[k]) c.roles.push([k, x.slice(k.length).trim()]); else c.note = (c.note ? c.note + ' ' : '') + x;
+  }
+  return c;
+}
+const stShow = v => v.replace(/#\d+/g, '');
+// 原文の中で語句の位置を探す。"der#2" は2番目の der。見つからなければ語ごとに探す。
+const stRe = t => new RegExp('(?<![\\p{L}\\p{N}])' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![\\p{L}\\p{N}])', 'gu');
+function stFind(de, v) {
+  const m = v.match(/^(.*?)(?:#(\d+))?$/), txt = m[1], n = +(m[2] || 1), out = [];
+  const re = stRe(txt);
+  let k = 0, r;
+  while ((r = re.exec(de))) { if (++k === n) return [[r.index, r.index + txt.length]]; }
+  // つながっていない語句は、最初の語から順に後ろへ探す
+  let pos = 0;
+  for (const w of txt.split(' ')) { const q = stRe(w); q.lastIndex = pos; const x = q.exec(de); if (x) { out.push([x.index, x.index + w.length]); pos = x.index + w.length; } }
+  return out;
+}
+function structHtml(s) {
+  if (!s.struct || !s.struct.length) return '';
+  const cl = s.struct.map(parseStruct), de = s.de, mark = new Array(de.length).fill('');
+  for (const k of ST_ORDER) for (const c of cl) for (const [rk, v] of c.roles) if (rk === k)
+    for (const [a, b] of stFind(de, v)) for (let i = a; i < b; i++) if (!mark[i]) mark[i] = ST_ROLE[k][0];
+  let html = '', i = 0;
+  while (i < de.length) { let j = i; while (j < de.length && mark[j] === mark[i]) j++; const t = esc(de.slice(i, j)); html += mark[i] ? `<span class="st-${mark[i]}">${t}</span>` : t; i = j; }
+  const rows = cl.map(c => `<li><span class="stk${c.kind.startsWith('主文') ? ' main' : ''}">${esc(c.kind)}</span>${c.to ? `<span class="stto">→「${esc(stShow(c.to))}」にかかる</span>` : ''}
+    <div class="stroles">${c.roles.map(([k, v]) => `<span class="str st-${ST_ROLE[k][0]}"><small>${ST_ROLE[k][1]}</small> ${esc(stShow(v))}</span>`).join('')}</div>${c.note ? `<div class="stnote">${esc(c.note)}</div>` : ''}</li>`).join('');
+  return `<div class="struct"><div class="sthead">文の組み立て</div><p class="stde">${html}</p><ol class="stcl">${rows}</ol>
+    <div class="stleg"><span class="st-fin">定動詞</span><span class="st-end">文末の動詞</span><span class="st-sb">主語</span><span class="st-obj">目的語</span><span class="st-pd">述語</span><span class="st-cp">接続詞・関係詞</span></div></div>`;
+}
+
 function sentenceHtml(s, pi, si) {
   const id = `${pi}-${si}`;
   const lv = levelOf(DE.cur.id, id);
@@ -161,7 +204,7 @@ function sentenceHtml(s, pi, si) {
       <div class="lvbar">${DE_LEVELS.map(([k, l]) => `<button class="lvb lb-${k}${lv === k ? ' on' : ''}" data-lv="${k}">${l}</button>`).join('')}</div>
       <div class="part chunks"><table class="fw">${s.chunks.map((c, ci) => `<tr><td class="cspk"><button class="spk sm" data-aid="c${pi}-${si}-${ci}" data-say="${esc(c[0])}" aria-label="句を読み上げ">▶</button></td><td class="cde">${esc(c[0])}</td><td class="cja">${esc(c[1])}</td></tr>`).join('')}</table></div>
       <div class="part ja"><p class="sja">${esc(s.ja)}</p></div>
-      <div class="part grammar"><ul>${(s.grammar || []).map(g => `<li>${esc(g)}</li>`).join('')}</ul></div>
+      <div class="part grammar">${structHtml(s)}<ul>${(s.grammar || []).map(g => `<li>${esc(g)}</li>`).join('')}</ul></div>
       <div class="part words">${(s.words || []).map(wordRow).join('')}</div>
     </div></div>`;
 }
@@ -239,6 +282,8 @@ async function renderDe(id, startP) {
       DE_LEVELS.forEach(([k]) => sent.classList.toggle('lv-' + k, v === k));
       sent.querySelectorAll('.lvb').forEach(b => b.classList.toggle('on', b.dataset.lv === v));
       $('#lvcount').textContent = levelCount(d);
+      // 理解度を選んだら、その文の開いていた部分を閉じる
+      sent.classList.remove('open'); sent.querySelector('.ann').hidden = true;
       return;
     }
     const add = e.target.closest('.addw');

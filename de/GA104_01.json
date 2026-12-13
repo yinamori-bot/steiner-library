@@ -5658,6 +5658,9 @@
      "grammar": [
       "das Schrecklichste は形容詞 schrecklich の最上級の名詞化「いちばん恐ろしいもの」。denn は疑問文の調子をやわらげる心態詞。"
      ],
+     "struct": [
+      "疑問文 | 述 Was | 定 war | 主 das Schrecklichste | : denn ungefähr。für einen Christen der ersten Jahrhunderte。"
+     ],
      "words": [
       {
        "w": "ungefähr",
@@ -5703,6 +5706,10 @@
       "mußte … sein「〜であったにちがいない」。補語 das Tier が不定詞 sein の後ろに出ている。",
       "sich aufbäumen「（馬などが）後ろ足で立ち上がる、反抗する」。"
      ],
+     "struct": [
+      "主文 | 主 Dieses Schrecklichste | 定 mußte | 末 sein | 述 das Tier | : für ihn。述語を不定詞の後に置く。",
+      "関係文 → Tier | 接 das#2 | 主 das#2 | 4 sich | 定 aufbäumt | : gegen die geistige Macht des Christentums, gegen das wahre Christentum。"
+     ],
      "words": [
       {
        "w": "Tier",
@@ -5740,6 +5747,10 @@
      "grammar": [
       "「鐘の音は聞いたが、どこで鳴っているかは知らない」という慣用句（die Glocken läuten hören, aber nicht wissen, wo sie hängen）を踏まえた言い方。生半可な知識のこと。",
       "haben … läuten hören：知覚動詞 hören の完了形は過去分詞でなく不定詞 hören を使う（代替不定詞）。"
+     ],
+     "struct": [
+      "主文 | 主 einige Menschen | 定 haben | 4 die Glocken | 末 läuten hören | : Unglückseligerweise。nun。etwas。hören＋不定詞の完了は不定詞形 hören。",
+      "並列 → haben | 定 haben#2 | 末 verspürt | 4 das richtige Zusammenschlagen | : aber nicht。目的語を後置。"
      ],
      "words": [
       {
@@ -5799,6 +5810,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 前 Innerhalb gewisser esoterischer Schulen | 定 hatte | 主 man | 4 eine Art von Zahlenschrift"
+     ],
      "words": [
       {
        "w": "esoterischer",
@@ -5843,6 +5857,10 @@
      "grammar": [
       "目的語 Gewisse Worte（関係文つき）が文頭に出ている。et.⁴ zum Ausdruck bringen「〜を表現する」。"
      ],
+     "struct": [
+      "主文 | 4 Gewisse Worte | 定 brachte | 主 man | 末 zum Ausdrucke | : 目的語を文頭に。durch Zahlen。",
+      "関係文 → Worte | 接 die | 4 die | 主 man | 末 mitteilen | 定 wollte | : nicht。in gewöhnlicher Schrift。"
+     ],
      "words": [
       {
        "w": "Worte",
@@ -5884,6 +5902,9 @@
      "grammar": [
       "es war … hineingeheimnißt：es は形式上の主語、本当の主語は etwas von …。状態受動「込められていた」。",
       "wie …, so auch ～「〜のように、～もまた」。hineingeheimnißt は旧正書法（今は hineingeheimnisst）。"
+     ],
+     "struct": [
+      "主文 | 主 es | 定 war | 主 etwas von den tiefen Geheimnissen der Apokalypse | 末 hineingeheimnißt | : 状態受動。es は穴埋め。ja。wie vieles andere, so auch。in Zahlen。besonders jenes dramatische Ereignis in die Zahl 666（後置）。"
      ],
      "words": [
       {
@@ -5942,6 +5963,13 @@
      "grammar": [
       "haben ＋ zu 不定詞「〜しなければならない」。namentlich「とりわけ」。",
       "hingewiesen wird は非人称受動。so … wie ～「〜のように…」。"
+     ],
+     "struct": [
+      "主文 | 主 Man | 定 wußte",
+      "副文（daß） → wußte | 接 daß | 主 man#2 | 4 Zahlen | 末 zu behandeln | 定 hat | : haben＋zu。in besonderer Weise。",
+      "副文（wenn） → behandeln | 接 wenn | 末 hingewiesen | 定 wird | : 非人称受動。namentlich aber。so gründlich darauf。wie mit den Worten。",
+      "主文（引用） | 前 Hier | 定 ist | 主 Weisheit",
+      "主文（引用） | 主 Die Zahl des Tieres | 定 ist#2 | 述 666"
      ],
      "words": [
       {
@@ -6008,6 +6036,12 @@
      "grammar": [
       "um … zu 不定詞「〜するために」。für ～「〜の代わりに」。"
      ],
+     "struct": [
+      "主文 | 前 Bei solchen Hinweisen | 定 wußte | 主 man",
+      "副文（daß） → wußte | 接 daß | 主 man#2 | 4 gewisse Buchstaben | 末 einzusetzen | 定 hat | : haben＋zu。für Zahlen。",
+      "zu不定詞句（um … zu） → einzusetzen | 接 um | 末 zu wissen",
+      "間接疑問文 → wissen | 接 was | 主 was | 末 gemeint | 定 ist"
+     ],
      "words": [
       {
        "w": "Hinweisen",
@@ -6060,6 +6094,13 @@
      "grammar": [
       "herauskriegen「（くだけて）突きとめる、探り出す」。daß 文の中に wenn 文が挟まっている。",
       "statt ＋2格「〜の代わりに」。"
+     ],
+     "struct": [
+      "主文 | 主 Diejenigen | 定 haben | 末 herausgekriegt | : nun。in ihrer materialistischen Anschauung。",
+      "関係文 → Diejenigen | 接 die | 主 die | 4 etwas | 末 gehört | 定 hatten",
+      "並列 → hatten | 4 nichts | 定 wußten | : und doch。wirklich。",
+      "副文（daß） → herausgekriegt | 接 daß | 主 das Wort «Nero» oder «Caesar Nero» | 定 herauskommt",
+      "副文（wenn） → herauskommt | 接 wenn | 主 man | 4 Buchstaben | 定 einsetzt | : statt der Zahl 666。"
      ],
      "words": [
       {
@@ -6124,6 +6165,13 @@
      "grammar": [
       "sich mit et.³ befassen「〜を扱う、〜に取り組む」。befaßt は旧正書法。",
       "so …, daß ～「とても…なので～」。alles mögliche「ありとあらゆること」（今は alles Mögliche）。"
+     ],
+     "struct": [
+      "主文 | 前 heute | 定 können | 主 Sie | 末 lesen | : in einem großen Teil der Literatur。コロンの後が読める内容。",
+      "関係文 → Literatur | 接 die | 主 die | 4 sich | 定 befaßt | : mit der Enthüllung der Apokalypse。",
+      "主文（引用） | 前 Da | 定 waren | 主 die Leute | 述 so töricht | : früher。so …, daß 〜。",
+      "副文（daß） → so | 接 daß | 主 sie | 4 alles mögliche | 末 hineingeheimnißt | 定 haben | : in diese Stelle。",
+      "主文（引用、並列） | 定 ist | 主 das | 述 ein gelöstes Problem | : aber jetzt。"
      ],
      "words": [
       {
@@ -6215,6 +6263,17 @@
       "hat sagen wollen：話法の助動詞の完了形は過去分詞でなく不定詞 wollen を使い、副文でも hat が前に出る（代替不定詞）。",
       "aufgetreten sei は接続法I（間接話法）。vorhergehender Elemente は無冠詞複数2格。"
      ],
+     "struct": [
+      "主文 | 定 wissen | 主 wir | : Jetzt。",
+      "副文（daß） → wissen | 接 daß | 主 nichts anderes | 末 gemeint | 定 ist | : als Nero, «Caesar Nero»。",
+      "主文（並列） | 主 es | 定 ist#2 | 述 klar | : es の中身が二つの daß 文。",
+      "副文（daß） → es | 接 daß#2 | 主 die Apokalypse | 末 geschrieben worden | 定 ist#3 | : zu einer Zeit。",
+      "副文（als） → Zeit | 接 als#2 | 主 Nero#3 | 末 gelebt | 定 hatte | : schon。",
+      "副文（daß、並列） → es | 接 daß#3 | 主 der Schreiber | 定 hat | 末 sagen wollen | : 副文でも hat sagen wollen の語順（二重不定詞）。mit all dem。",
+      "副文（daß） → sagen | 接 daß#4 | 前 in Nero | 主 der Antichrist | 末 aufgetreten | 定 sei | : 接続法I式。",
+      "副文（daß、言い換え） → sagen | 接 daß#5 | 主 das | 述 eine Steigerung vorhergehender Elemente | 定 ist#4 | : also。",
+      "関係文 → das | 接 was | 主 was | 定 liegt | : in diesem dramatischen Element。"
+     ],
      "words": [
       {
        "w": "geschrieben",
@@ -6269,6 +6328,10 @@
      "grammar": [
       "nur ＋話法の助動詞「〜しさえすればよい」。"
      ],
+     "struct": [
+      "主文 | 定 darf | 主 man | 末 nachforschen | : Nun。nur。",
+      "間接疑問文 → nachforschen | 接 was | 主 was | 末 geschehen | 定 ist | : unmittelbar vorher。"
+     ],
      "words": [
       {
        "w": "nachforschen",
@@ -6302,6 +6365,10 @@
      "grammar": [
       "auf et.⁴ kommen「〜を思いつく」。darauf が was 文を先取りする。hat schildern wollen は代替不定詞。"
      ],
+     "struct": [
+      "主文 | 定 kommt | 主 man | 末 darauf | : Dann。auf et.⁴ kommen「〜に思い当たる」。",
+      "間接疑問文 → darauf | 接 was | 4 was | 主 der Apokalyptiker | 定 hat | 末 schildern wollen | : 二重不定詞なので hat が前に出る。"
+     ],
      "words": [
       {
        "w": "kommt",
@@ -6330,6 +6397,11 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Es | 定 wird | 末 berichtet | : Es の中身が daß 文。",
+      "副文（daß） → Es | 接 daß | 主 Erdbeben | 末 stattgefunden | 定 haben | : in Kleinasien。",
+      "副文（als） → stattgefunden | 接 als | 主 der Kampf zwischen Nero und dem Christentum | 定 wütete"
+     ],
      "words": [
       {
        "w": "berichtet",
@@ -6390,6 +6462,10 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 接 Also | 定 sind | 主 das | 述 die Erdbeben",
+      "関係文 → Erdbeben | 接 die#2 | 4 die#2 | 主 der Apokalyptiker | 定 erwähnt | : bei der Eröffnung der Siegel und beim Ertönen der Posaunen（後置）。"
+     ],
      "words": [
       {
        "w": "erwähnt",
@@ -6438,6 +6514,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Er | 定 spricht | : auch von Heuschreckenplagen。"
+     ],
      "words": [
       {
        "w": "Heuschreckenplagen",
@@ -6466,6 +6545,10 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 es | 定 wird | 末 mitgeteilt | : Richtig。ja。es の中身が daß 文。",
+      "副文（daß） → es | 接 daß | 主 Heuschreckenplagen | 定 auftraten | : zur Zeit der Christenverfolgung durch Nero。auch。"
+     ],
      "words": [
       {
        "w": "Christenverfolgung",
@@ -6493,6 +6576,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 接 Also | 定 erzählt | 主 er | : von diesen。"
+     ],
      "words": []
     },
     {
@@ -6519,6 +6605,12 @@
      "grammar": [
       "es dahin bringen, … zu 不定詞「〜するところまで至る」。",
       "nichts … als ～「～しか…ない」。dessen, was …「〜であるところのものの」。"
+     ],
+     "struct": [
+      "主文 | 定 hat | 主 es | 主 das neunzehnte Jahrhundert | 末 gebracht | : es weit bringen / es dahin bringen, … zu「〜するまでに至る」。So。",
+      "zu不定詞句 → dahin | 4 das tiefste Dokument des Christentums | 末 zu vermaterialisieren",
+      "zu不定詞句（言い換え） → dahin | 4 nichts | 末 zu sehen | : darin。als die Schilderung dessen。",
+      "関係文 → dessen | 接 was | 4 was | 主 man | 末 finden | 定 kann | : eben。durch die materialistische Betrachtung der Welt。"
      ],
      "words": [
       {
@@ -6568,6 +6660,11 @@
      ],
      "grammar": [
       "sollte … gesagt werden「言われるはずのもの、言うつもりのもの」（受動＋sollen）。um … zu 不定詞「〜するために」。"
+     ],
+     "struct": [
+      "主文 | 主 Das | 定 sollte | 末 gesagt werden | : nur。",
+      "zu不定詞句（um … zu） → gesagt | 接 um | 末 anzudeuten",
+      "間接疑問文 → anzudeuten | 接 wie gründlich | 主 gerade dieses tiefste, bedeutsamste Dokument des esoterischen Christentums | 末 mißverstanden worden | 定 ist"
      ],
      "words": [
       {
@@ -6620,6 +6717,13 @@
      "grammar": [
       "sich³ et.⁴ aufsparen「〜をとっておく」。sein ＋ zu 不定詞「〜されるべき」：zu sagen ist「言われるべき」。",
       "das heißt「つまり」（d. h.）。et.⁴ auf ～ verschieben「〜を…に延期する」。"
+     ],
+     "struct": [
+      "主文 | 定 wollen | 主 wir | 4 alles | 3 uns | 末 aufsparen | : Und nunmehr。sich³ et.⁴ aufsparen「とっておく」。für die Zeit。",
+      "関係文 → alles | 接 was | 主 was | 末 zu sagen | 定 ist | : sein＋zu。über das Historische der Apokalypse。",
+      "関係文（wo） → Zeit | 接 wo | 主 wir#2 | 4 das#2 | 末 begriffen | 定 haben",
+      "関係文 → das#2 | 接 was#2 | 主 was#2 | 定 liegt | : in der Apokalypse。",
+      "主文（言い換え） | 主 wir#3 | 定 wollen#2 | 4 es | 末 verschieben | : das heißt（挿入）。auf die letzten Vorträge。"
      ],
      "words": [
       {
@@ -6677,6 +6781,12 @@
       "sich in et.⁴ hineinfinden「〜になじむ、慣れる」。es gibt keinen Zweifel darüber, daß …「〜について疑いはない」。",
       "darauf hingewiesen wird（非人称受動）の中身が was 文。"
      ],
+     "struct": [
+      "主文 | 前 Für den | 定 kann | 主 es | 4 keinen Zweifel | 末 geben | : darüber の中身が daß 文。",
+      "関係文 → den | 接 der | 主 der | 4 sich | 末 hineingefunden | 定 hat | : schon ein wenig。in die Anthroposophie。",
+      "副文（daß） → darüber | 接 daß | 末 hingewiesen | 定 wird | : 非人称受動。schon mit den Einleitungsworten der Apokalypse。darauf の中身が was 文。",
+      "間接疑問文 → darauf | 接 was | 述 was | 主 sie | 末 sein | 定 soll"
+     ],
      "words": [
       {
        "w": "hineingefunden",
@@ -6730,6 +6840,13 @@
       "nur zu 不定詞 brauchen「〜しさえすればよい」。es heißt「〜と書かれている、〜と言われている」。",
       "von et.³ herrühren「〜に由来する」。ist hinversetzt worden は受動の現在完了。von jeher「昔から」。",
       "原文の「InselEinsamkeit」は読み取りの乱れなので Insel-Einsamkeit とした。"
+     ],
+     "struct": [
+      "主文 | 主 Wir | 定 brauchen | 4 uns | 末 zu erinnern | : nur。brauchen＋zu「〜しさえすればよい」。",
+      "副文（daß） → erinnern | 接 daß | 主 es | 定 heißt | : es heißt「〜と書かれている」。コロンの後が内容。",
+      "主文（引用） | 主 Der | 定 ist | 末 hinversetzt worden | : in eine Insel-Einsamkeit。an eine Stätte alter Mysterienkultur。",
+      "関係文 → Der | 接 von dem | 主 der Inhalt der Apokalypse | 定 herrührt",
+      "関係文 → Insel-Einsamkeit | 接 die | 主 die | 末 durchdrungen | 定 war | : 状態受動。von jeher。mit einer Art heiliger Atmosphäre。"
      ],
      "words": [
       {
@@ -6827,6 +6944,16 @@
       "wenn …, so ～「もし…なら、～」。uns gesagt wird は受動。derselbe, der …「〜するその人自身」。",
       "mag … sein は推量「〜であろう」。et.³ entstammen「〜に由来する」（3格をとる）。den は Bewußtseinszustand を受ける関係代名詞4格。"
      ],
+     "struct": [
+      "副文（wenn） → so mag | 接 wenn | 3 uns | 末 gesagt | 定 wird | : 受動。中身は二つの daß 文。",
+      "副文（daß） → gesagt | 接 daß | 主 derselbe | 定 war | : im Geiste。",
+      "関係文 → derselbe | 接 der | 主 der | 4 den Inhalt der Apokalypse | 定 gibt",
+      "副文（daß、並列） → gesagt | 接 daß#2 | 主 er | 4 das | 末 wahrgenommen | 定 hat | : im Geiste。",
+      "関係文 → das | 接 was | 4 was | 主 er#2 | 定 gibt#2",
+      "主文 | 定 mag | 3 uns#2 | 主 das#2 | 述 ein Hinweis | 末 sein | : so。zunächst。darauf の中身が daß 文。",
+      "副文（daß） → darauf | 接 daß#3 | 主 der Inhalt der Apokalypse | 3 einem höheren Bewußtseinszustand | 定 entstammt",
+      "関係文 → Bewußtseinszustand | 接 den#2 | 4 den#2 | 主 der Mensch | 定 erreicht | : durch die Entwickelung der inneren Seelenschöpfungsfähigkeit, durch die Einweihung。"
+     ],
      "words": [
       {
        "w": "Geiste",
@@ -6909,6 +7036,11 @@
       "was 文全体が主語で、動詞は ist … enthalten（含まれている）。der Welt は3格「世界に」。",
       "mitgeteilt werden konnte は受動＋können。geheime Offenbarung（秘密の啓示）は黙示録のドイツ語での別名。"
      ],
+     "struct": [
+      "関係文（主語になる） → ist | 接 Was | 4 Was | 主 man | 末 sehen und hören | 定 kann | : nicht。innerhalb der Sinneswelt。nicht mit äußeren Sinnen wahrnehmen kann も同じ。",
+      "主文 | 定 ist | 末 enthalten | : in der Weise。in der sogenannten geheimen Offenbarung des Johannes。",
+      "副文（wie） → Weise | 接 wie | 主 es | 3 der Welt | 末 mitgeteilt werden | 定 konnte | : durch das Christentum。"
+     ],
      "words": [
       {
        "w": "Sinneswelt",
@@ -6960,6 +7092,9 @@
      "grammar": [
       "目的語 die Schilderung … が文頭に出ている。et.⁴ vor sich³ haben「〜を目の前にしている」。"
      ],
+     "struct": [
+      "主文 | 4 die Schilderung einer Einweihung, einer christlichen Einweihung | 定 haben | 主 wir | : Also。目的語を文頭に。in der Apokalypse des Johannes。vor uns。"
+     ],
      "words": [
       {
        "w": "Schilderung",
@@ -6993,6 +7128,10 @@
      ],
      "grammar": [
       "sich³ et.⁴ vor die Seele rufen「〜を心に思い浮かべる」。man möchte sagen は挿入句。"
+     ],
+     "struct": [
+      "主文 | 主 Wir | 定 brauchen | 4 uns | 末 zu rufen | : nur einmal。man möchte sagen（挿入）。flüchtig。vor die Seele rufen「思い浮かべる」。",
+      "間接疑問文 → rufen | 接 was | 述 was | 主 Einweihung | 定 ist"
      ],
      "words": [
       {
@@ -7038,6 +7177,12 @@
      ],
      "grammar": [
       "vorgehen「起こる」の分離。sich zu et.³ verhalten「〜に対してある関係にある」。"
+     ],
+     "struct": [
+      "主文 | 主 Wir | 定 werden | 末 eindringen | : ja immer tiefer。in dieses Thema, in die Frage。",
+      "疑問文（引用） | 主 Was | 定 geht | 末 vor | : innerhalb der Einweihung。",
+      "主文（並列） | 定 werden#2 | 主 wir#2 | 4 die Frage | 末 behandeln | : immer tiefer。",
+      "疑問文（引用） | 定 verhält | 4 sich | 主 Einweihung#2 | : Wie。zu dem Inhalt der Apokalypse。"
      ],
      "words": [
       {
@@ -7089,6 +7234,10 @@
      ],
      "grammar": [
       "dann erst「それからはじめて」。an et.⁴ gehen「〜に取りかかる」。"
+     ],
+     "struct": [
+      "主文 | 主 wir | 定 werden | 4 etwas | 末 hinstellen | : Aber。zunächst。wie eine Kohlenzeichnung in groben Strichen。",
+      "主文（並列） | 定 werden#2 | 主 wir#2 | 末 gehen | : dann erst。an die Ausmalung der Einzelheiten。"
      ],
      "words": [
       {
@@ -7149,6 +7298,9 @@
      ],
      "grammar": [
       "der in jeder Seele schlummernden Kräfte は冠飾句（2格）：in jeder Seele schlummernd「どの魂の中にも眠っている」が Kräfte und Fähigkeiten にかかる。"
+     ],
+     "struct": [
+      "主文 | 主 Einweihung | 定 ist | 述 Entwickelung der in jeder Seele schlummernden Kräfte und Fähigkeiten"
      ],
      "words": [
       {
@@ -7219,6 +7371,14 @@
       "sich³ ein Bild von et.³ machen「〜を思い描く」。vor sich gehen「進行する」。sich³ et.⁴ vor Augen stellen「〜を目の前に思い浮かべる」。",
       "sich von et.³ unterscheiden「〜と異なる」。dem は das Bewußtsein の言い換え。"
      ],
+     "struct": [
+      "副文（条件、wenn の省略） → dann muß | 定 Will | 主 man | 3 sich | 4 ein Bild | 末 machen | : davon の中身が wie 文。",
+      "間接疑問文 → davon | 接 wie | 主 sie | 末 vor sich | 定 geht | : vor sich gehen「起こる」。im Realen。",
+      "主文 | 定 muß | 主 man#2 | 3 sich#3 | 末 vor Augen stellen | : dann。vor allen Dingen。klar。",
+      "間接疑問文 → stellen | 接 wie#2 | 主 das Bewußtsein des heutigen normalen Menschen | 定 ist",
+      "主文（セミコロンの後） | 定 wird | 主 man#3 | 末 erkennen | : dann。auch。",
+      "間接疑問文 → erkennen | 接 wie#3 | 主 das Bewußtsein des Eingeweihten | 4 sich#4 | 定 unterscheidet | : von dem des heutigen Menschen。"
+     ],
      "words": [
       {
        "w": "Bild",
@@ -7280,6 +7440,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "疑問文 | 接 Wie | 定 ist | 主 das Bewußtsein des normalen heutigen Menschen | : denn。"
+     ],
      "words": []
     },
     {
@@ -7293,6 +7456,9 @@
      ],
      "grammar": [
       "wechselndes は wechseln の現在分詞で、後ろに Bewußtsein が省略されている。"
+     ],
+     "struct": [
+      "主文 | 主 Es | 定 ist | 述 ein wechselndes"
      ],
      "words": [
       {
@@ -7319,6 +7485,9 @@
      ],
      "grammar": [
       "abwechseln「交代する」の分離。miteinander「互いに」。der im … は der Bewußtseinszustand の省略。"
+     ],
+     "struct": [
+      "主文 | 主 Zwei ganz verschiedene Bewußtseinszustände | 定 wechseln | 末 ab | : miteinander。der im Tagwachen und der im nächtlichen Schlaf（同格）。"
      ],
      "words": [
       {
@@ -7383,6 +7552,13 @@
      "grammar": [
       "in et.³ bestehen「〜にある、〜から成る」：besteht darin, daß …「〜ということにある」。",
       "die … gebildet werden können は Begriffe を受ける関係文（受動＋können）。"
+     ],
+     "struct": [
+      "主文 | 主 Das Bewußtsein | 定 besteht | : darin の中身が daß 文。",
+      "関係文 → Bewußtsein | 接 das#2 | 4 das#2 | 主 wir | 末 haben | : im Tagwachen。",
+      "副文（daß） → darin | 接 daß | 主 wir#2 | 4 die sinnlichen Gegenstände | 定 wahrnehmen | : um uns herum。",
+      "並列 → wahrnehmen | 4 sie | 定 verknüpfen | : durch Begriffe。",
+      "関係文 → Begriffe | 接 die#2 | 主 die#2 | 末 gebildet werden | 定 können | : auch nur。durch ein sinnliches Werkzeug, durch das menschliche Gehirn。"
      ],
      "words": [
       {
@@ -7482,6 +7658,12 @@
       "Glied「肢、部分」は人間の構成要素（肉体・エーテル体・アストラル体・自我）を指すシュタイナーの用語。",
       "ist … vorhanden「存在する」。主語は was … nennt（〜と呼ばれるもの）。"
      ],
+     "struct": [
+      "主文 | 定 tritt | 末 heraus | 主 der astralische Leib und das Ich | : Dann。jede Nacht。aus den niedrigsten Gliedern der menschlichen Wesenheit, aus dem physischen und Ätherleib。主語を最後に置く。",
+      "主文（並列） | 前 damit | 定 versinken | 主 die sinnlichen Gegenstände um ihn herum | : für das Bewußtsein des heutigen Menschen。in Dunkelheit。",
+      "主文（denn） | 接 denn | 定 ist | 述 vorhanden | : bis zum Wiederaufwachen。主語は was 文。nicht nur diese の後。",
+      "関係文（主語になる） → ist | 接 was | 4 was | 主 man | 述 völlige Bewußtlosigkeit | 定 nennt"
+     ],
      "words": [
       {
        "w": "heraus",
@@ -7574,6 +7756,9 @@
      "grammar": [
       "sich ausbreiten「広がる」の分離。"
      ],
+     "struct": [
+      "主文 | 主 Finsternis | 定 breitet | 4 sich | 末 aus | : um den Menschen。"
+     ],
      "words": [
       {
        "w": "Finsternis",
@@ -7611,6 +7796,11 @@
      "grammar": [
       "so …, daß ～「～するように…」。für sich selber「それ自身だけで」。vermögen ＋ zu 不定詞「〜できる」。"
      ],
+     "struct": [
+      "主文 | 接 Denn | 主 der astralische Leib des Menschen | 定 ist | 末 organisiert | : 状態受動。heute。im normalen Zustande。so …, daß 〜。",
+      "副文（daß） → so | 接 daß | 主 er | 末 wahrzunehmen | 定 vermag | : für sich selber nicht。",
+      "関係文（目的語になる） → wahrzunehmen | 接 was | 主 was | 定 ist#2 | : in seiner Umgebung。"
+     ],
      "words": [
       {
        "w": "Zustande",
@@ -7645,6 +7835,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Er | 定 muß | 4 Instrumente | 末 haben"
+     ],
      "words": [
       {
        "w": "Instrumente",
@@ -7665,6 +7858,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Diese Instrumente | 定 sind | 述 die physischen Sinne"
+     ],
      "words": [
       {
        "w": "physischen",
@@ -7690,6 +7886,10 @@
      ],
      "grammar": [
       "sich et.² bedienen「〜を使う」（2格をとる）。der sinnlichen Werkzeuge は2格。"
+     ],
+     "struct": [
+      "主文 | 接 Daher | 定 muß | 主 er | 末 untertauchen | : morgens。in den physischen Leib。",
+      "並列 → untertauchen | 4 sich | 2 der sinnlichen Werkzeuge | 末 bedienen | : sich et.² bedienen。"
      ],
      "words": [
       {
@@ -7729,6 +7929,10 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "疑問文 | 接 Warum | 定 sieht | 主 der astralische Leib | 4 nichts",
+      "副文（wenn） → sieht | 接 wenn | 主 er | 定 ist | : während des Nachtschlafes。in der Geistwelt。"
+     ],
      "words": [
       {
        "w": "Nachtschlafes",
@@ -7756,6 +7960,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "疑問文 | 接 Warum | 定 nimmt | 主 er | 末 wahr | : nicht。"
+     ],
      "words": []
     },
     {
@@ -7777,6 +7984,11 @@
      ],
      "grammar": [
       "wäre, könnte は接続法II：「もし目も耳もなかったら」という仮定の話。"
+     ],
+     "struct": [
+      "名詞句（答え） | 前 Aus demselben Grunde | : 前の問いへの答え。動詞は省略。",
+      "副文（warum） → Grunde | 接 warum | 主 ein physischer Leib | 4 physische Farben und physische Töne | 末 wahrnehmen | 定 könnte | : 接続法II式。nicht。",
+      "関係文 → Leib | 接 in dem | 主 kein Auge und kein Ohr | 定 wäre | : 接続法II式。"
      ],
      "words": [
       {
@@ -7823,6 +8035,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Der astralische Leib | 定 hat | 4 keine Organe | : zum Wahrnehmen in der astralischen Welt。"
+     ],
      "words": [
       {
        "w": "Organe",
@@ -7851,6 +8066,9 @@
      ],
      "grammar": [
       "in grauer Vorzeit「太古に」（grau＝はるか昔の）。"
+     ],
+     "struct": [
+      "主文 | 主 Der physische Leib | 定 war | : in grauer Vorzeit。in derselben Lage。"
      ],
      "words": [
       {
@@ -7889,6 +8107,10 @@
      ],
      "grammar": [
       "hineingearbeitet worden ist は受動の現在完了。plastisch「造形的に、彫刻のように」。"
+     ],
+     "struct": [
+      "主文 | 主 Er | 定 hatte | 4 das | : auch。noch nicht。",
+      "関係文 → das | 接 was | 主 was | 末 hineingearbeitet worden | 定 ist | : später。plastisch。in ihn。als Ohr und Auge（後置）。"
      ],
      "words": [
       {
@@ -7930,6 +8152,12 @@
      ],
      "grammar": [
       "ausmeißeln「彫り出す」の分離。ihm は3格「それに（肉体に）」。"
+     ],
+     "struct": [
+      "主文 | 主 Die äußeren Elemente und Kräfte | 定 meißelten | 4 ihn | 末 aus",
+      "並列 → meißelten | 定 bildeten | 3 ihm | 4 die Augen und die Ohren",
+      "主文（並列） | 前 damit | 定 wurde | 主 diese Welt | 述 offenbar | : für ihn。",
+      "関係文 → Welt | 接 die#4 | 主 die#4 | 述 geheim | 定 war | : vorher。für ihn。auch。"
      ],
      "words": [
       {
@@ -7999,6 +8227,14 @@
      "grammar": [
       "Denken wir uns「考えてみよう」（sich³ et.⁴ denken＝思い描く）。es könnte … behandelt werden は接続法IIの受動「扱われうるとしたら」。es は形式上の主語。",
       "eingliederte は接続法II。wie A die Augen, wie B die Ohren … hineingearbeitet hat：動詞 hineingearbeitet hat を2つの wie 句が共有している。"
+     ],
+     "struct": [
+      "主文（勧誘） | 定 Denken | 主 wir | 4 uns | : 接続法I式「考えてみましょう」。einmal。",
+      "主文（考える内容） | 主 es | 定 könnte | 主 der astralische Leib | 末 behandelt werden | : 接続法II式。es は穴埋め。so …, daß 〜。",
+      "関係文 → Leib | 接 der#2 | 主 der#2 | 定 ist | : heute。in derselben Lage wie der physische Leib früher。",
+      "副文（daß） → so | 接 daß | 主 man | 3 ihm | 4 Organe | 定 eingliederte | : 接続法II式。in der Weise。",
+      "副文（wie） → Weise | 接 wie#2 | 主 das Sonnenlicht | 4 die physischen Augen | : hat hineingearbeitet を後と共有。",
+      "副文（wie、並列） → Weise | 接 wie#3 | 主 die tonvolle Welt | 4 die physischen Ohren | 末 hineingearbeitet | 定 hat | : plastisch。in die weiche Masse des physischen Menschenleibes（後置）。"
      ],
      "words": [
       {
@@ -8073,6 +8309,11 @@
      "grammar": [
       "könnte, würde は接続法II（仮定）。"
      ],
+     "struct": [
+      "主文（勧誘） | 定 Denken | 主 wir | 4 uns | : 接続法I式。",
+      "主文（考える内容） | 前 in die plastische Masse des Astralleibes | 定 könnte | 主 man | 4 Organe | 末 hineinarbeiten | : 接続法II式。",
+      "主文 | 定 würde | 主 der astralische Leib | 末 kommen | : 接続法II式。dann。in dieselbe Lage wie der heutige physische Leib。"
+     ],
      "words": [
       {
        "w": "Astralleibes",
@@ -8107,6 +8348,11 @@
      "grammar": [
       "es handelt sich um et.⁴「〜が問題だ、肝心なのは〜だ」：darum が daß 文を先取りする。",
       "目的語 die Wahrnehmungsorgane が後ろに出ている。der Ton はここでは「粘土」（音の Ton とは別語）。"
+     ],
+     "struct": [
+      "主文 | 前 Darum | 定 handelt | 4 sich | 主 es | : es handelt sich darum, daß 〜「〜が肝心だ」。",
+      "副文（daß） → Darum | 接 daß | 主 man | 定 hineinarbeitet | 4 die Wahrnehmungsorgane für die übersinnliche Welt | : in diesen astralischen Leib。wie ein Plastiker。目的語を後置。",
+      "関係文 → Plastiker | 接 der | 主 der | 4 den Ton | 定 formt"
      ],
      "words": [
       {
@@ -8163,6 +8409,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Das | 定 muß | 述 das erste | 末 sein"
+     ],
      "words": []
     },
     {
@@ -8188,6 +8437,11 @@
      ],
      "grammar": [
       "sehend werden「見えるようになる、霊視する者になる」。muß … behandelt werden は受動＋müssen。"
+     ],
+     "struct": [
+      "副文（wenn） → muß | 接 Wenn | 主 der Mensch | 述 sehend | 末 werden | 定 will",
+      "主文 | 定 muß | 主 sein astralischer Leib | 末 behandelt werden | : so …, wie eine Tonmasse von dem Bildhauer。コロンの後が説明。",
+      "主文（説明） | 主 Man | 定 muß#2 | 4 Organe | 末 hineinarbeiten"
      ],
      "words": [
       {
@@ -8227,6 +8481,10 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Das | 定 war | 述 das#2 | : in der Tat。jederzeit。",
+      "関係文 → das#2 | 接 was | 主 was | 末 getan | 定 wurde | : in den Einweihungsschulen und in den Mysterien。"
+     ],
      "words": [
       {
        "w": "in der Tat",
@@ -8272,6 +8530,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 前 In den astralischen Leib | 定 wurden | 主 die Organe | 末 hineingearbeitet | : 受動。plastisch。"
+     ],
      "words": []
     }
    ],
@@ -8300,6 +8561,10 @@
      "grammar": [
       "worin「何の中に」（in was）。durch welche は関係代名詞「それによって」（先行詞 Tätigkeit）。",
       "関係文の中で主語 die Organe が動詞の後ろに出ている。"
+     ],
+     "struct": [
+      "疑問文 | 接 Worin | 定 besteht | 主 die Tätigkeit | : nun。",
+      "関係文 → Tätigkeit | 接 durch welche | 末 hineingearbeitet | 定 werden | 主 die Organe | : 受動。主語を最後に。in den astralischen Leib。plastisch。"
      ],
      "words": [
       {
@@ -8337,6 +8602,11 @@
      ],
      "grammar": [
       "auf den Gedanken kommen「〜という考えを思いつく」。müsse は接続法I（考えの内容）。"
+     ],
+     "struct": [
+      "主文 | 主 Es | 定 könnte | 主 jemand | 末 kommen | : 接続法II式。Es は穴埋め。auf den Gedanken。",
+      "間接話法（接続法I式） → Gedanken | 主 man | 定 müsse | 4 diesen Leib | 末 haben | : doch。erst。vor sich。",
+      "副文（bevor） → haben | 接 bevor | 主 man#2 | 4 die Organe | 末 hineinarbeiten | 定 kann | : in ihn。"
      ],
      "words": [
       {
@@ -8376,6 +8646,11 @@
      "grammar": [
       "könnte は接続法II（非現実の仮定）。"
      ],
+     "struct": [
+      "主文 | 主 Man | 定 könnte | 末 sagen | : 接続法II式。コロンの後が言葉。",
+      "副文（wenn） → dann könnte | 接 Wenn | 主 ich | 4 den astralischen Leib | 末 herausnehmen und vor mir haben | 定 könnte#2 | : 接続法II式。",
+      "主文（引用） | 定 könnte#3 | 主 ich#2 | 4 die Organe | 末 hineinarbeiten | : dann。"
+     ],
      "words": [
       {
        "w": "herausnehmen",
@@ -8400,6 +8675,10 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Das | 定 wäre | 述 nicht der richtige Weg | : 接続法II式。",
+      "主文（並列） | 主 das#2 | 定 ist | 述 nicht der Weg der modernen Einweihung | : vor allen Dingen。"
+     ],
      "words": [
       {
        "w": "Weg",
@@ -8440,6 +8719,12 @@
      ],
      "grammar": [
       "imstande sein, … zu 不定詞「〜することができる」。目的語 die Organe が不定詞の後ろに出ている。"
+     ],
+     "struct": [
+      "主文 | 主 ein Eingeweihter | 定 könnte | 末 hineinarbeiten | 4 die Organe | : 接続法II式。Gewiß。wie ein Bildhauer。目的語を後置。",
+      "関係文 → Eingeweihter | 接 der | 主 der | 述 imstande | 定 ist",
+      "zu不定詞句 → imstande | 末 zu leben | : in den geistigen Welten。",
+      "副文（wenn） → hineinarbeiten | 接 wenn | 主 der astralische Leib | 末 draußen | 定 ist#2 | : in der Nacht。"
      ],
      "words": [
       {
@@ -8482,6 +8767,11 @@
      "grammar": [
       "das hieße ＋不定詞「それは〜することを意味するだろう」（heißen の接続法II）。",
       "mit jm. etwas vornehmen「人に何かを施す」。wovon は etwas を受ける関係副詞。"
+     ],
+     "struct": [
+      "主文 | 主 das | 定 hieße | 末 vornehmen | : 接続法II式。Aber。es heißt＋不定詞「それは〜することになる」。mit dem Menschen etwas。",
+      "関係文 → etwas | 接 wovon | 主 er | 4 nichts | 定 weiß | : selbst。",
+      "主文（並列） | 主 das#2 | 定 hieße#2 | 末 eingreifen | : in seine Freiheitssphäre。mit Ausschließung seines Bewußtseins。"
      ],
      "words": [
       {
@@ -8545,6 +8835,10 @@
      "grammar": [
       "nicht dürfen「〜してはならない」。niemals「決して〜ない」。"
      ],
+     "struct": [
+      "主文 | 主 Wir | 定 werden | 末 sehen",
+      "間接疑問文 → sehen | 接 warum | 主 das | 末 geschehen | 定 darf | : schon seit längerer Zeit。insbesondere in der heutigen Zeit。niemals。"
+     ],
      "words": [
       {
        "w": "insbesondere",
@@ -8596,6 +8890,11 @@
       "gearbeitet hätten は接続法II「（もしそうしたら）手を加えたことになっただろう」。an et.³ arbeiten「〜に手を加える」。",
       "Einzuweihenden は「参入を受けるべき人」（zu＋現在分詞の名詞化、未来受動的な意味）。"
      ],
+     "struct": [
+      "主文 | 接 Deshalb | 定 mußte | 主 alles | 末 vermieden werden | : auch schon。in solchen esoterischen Schulen wie in der pythagoräischen oder altägyptischen Schule。",
+      "関係文 → alles | 接 wodurch | 主 die Eingeweihten | 末 gearbeitet | 定 hätten | : 接続法II式過去。etwa。von außen。an dem astralischen Leib。",
+      "関係文 → Leib | 接 der#2 | 主 der#2 | 末 herausgenommen | 定 war | : 状態受動。aus dem physischen und Ätherleibe des Einzuweihenden。"
+     ],
      "words": [
       {
        "w": "vermieden",
@@ -8646,6 +8945,9 @@
      "grammar": [
       "wegbleiben「来ない、省かれる」。Angreifen はここでは「（仕事に）手をつけること」。"
      ],
+     "struct": [
+      "主文 | 主 Das | 定 mußte | 末 wegbleiben | : schon。beim ersten Angreifen der Sache。"
+     ],
      "words": [
       {
        "w": "Angreifen",
@@ -8693,6 +8995,10 @@
      ],
      "grammar": [
       "Es は形式上の主語で、本当の主語は der erste Schritt。mußte … unternommen werden は受動＋müssen。"
+     ],
+     "struct": [
+      "主文 | 主 Es | 定 mußte | 主 der erste Schritt zur Einweihung | 末 unternommen werden | : Es は穴埋め。eben。am Menschen。in der ganz gewöhnlichen physischen Welt, in derselben Welt。",
+      "関係文（wo） → Welt | 接 wo | 主 der Mensch | 定 wahrnimmt | : mit seinen physischen Sinnen。"
      ],
      "words": [
       {
@@ -8748,6 +9054,13 @@
       "wie das machen? は不定詞だけの疑問文「どうやってそれをするのか」。最後の wie … wirken? も同じ形。",
       "da「〜なので」。hat wahrnehmen können は代替不定詞（副文でも hat が前に出る）。wenn auch「〜ではあっても」。",
       "von … aus「〜から」。auf et.⁴ wirken「〜に働きかける」。"
+     ],
+     "struct": [
+      "疑問文（不定詞） | 接 Aber wie | 4 das | 末 machen | : 不定詞だけの問い「どうやってそれをするのか」。",
+      "副文（da） → machen | 接 da | 主 gerade das physische Wahrnehmen | 4 einen Schleier | 末 gezogen | 定 hat | : ja doch。über die geistige Welt。",
+      "副文（als） → Wahrnehmen | 接 als | 主 es | 定 eintrat | : in der Erdenevolution。",
+      "関係文 → Welt | 接 die#2 | 4 die#2 | 主 der Mensch | 定 hat#2 | 末 wahrnehmen können | : 二重不定詞。früher。wenn auch bei dumpfem Bewußtsein（挿入）。",
+      "疑問文（不定詞、言い直し） | 接 wie also | 末 wirken | : von der physischen Welt aus。auf den astralischen Leib。"
      ],
      "words": [
       {
@@ -8810,6 +9123,10 @@
      "grammar": [
       "sich³ et.⁴ vor die Seele führen「〜を心に思い浮かべる」。wie es ist mit ～「～はどうなっているか」。"
      ],
+     "struct": [
+      "主文 | 前 Da | 定 müssen | 主 wir | 4 uns | 末 vor die Seele führen",
+      "間接疑問文 → führen | 接 wie | 主 es | 定 ist | : mit diesem gewöhnlichen sinnlichen Wahrnehmen des Tages。"
+     ],
      "words": [
       {
        "w": "führen",
@@ -8842,6 +9159,10 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "疑問文 | 主 Was | 定 geschieht | : denn。",
+      "副文（während） → geschieht | 接 während | 主 der Mensch | 定 wahrnimmt | : tagsüber。"
+     ],
      "words": [
       {
        "w": "tagsüber",
@@ -8866,6 +9187,10 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文（命令） | 定 Denken | 主 Sie | : einmal。an Ihr tägliches Leben。",
+      "主文（命令、並列） | 定 verfolgen | 主 Sie#2 | 4 es | : von Schritt zu Schritt。"
+     ],
      "words": [
       {
        "w": "täglich",
@@ -8894,6 +9219,9 @@
      ],
      "grammar": [
       "an jn. herandringen「（人に）迫ってくる」の分離。"
+     ],
+     "struct": [
+      "主文 | 前 Bei jedem Schritt | 定 dringen | 主 Eindrücke der Außenwelt | 末 heran | : an Sie。"
      ],
      "words": [
       {
@@ -8933,6 +9261,10 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Sie | 定 nehmen | 4 sie#2 | 末 wahr",
+      "主文（並列） | 主 Sie#2 | 定 sehen | : hören, riechen und so weiter も同じ主語。"
+     ],
      "words": [
       {
        "w": "riechen",
@@ -8961,6 +9293,10 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Die Eindrücke | 定 stürmen | 末 heran | : bei dieser oder jener Arbeit。den ganzen Tag。an Sie。",
+      "主文（並列） | 主 Sie#2 | 定 verarbeiten | 4 sie#3 | : mit Ihrem Intellekt。"
+     ],
      "words": [
       {
        "w": "stürmen",
@@ -8999,6 +9335,10 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Der Dichter | 定 durchdringt | 4 sie | : mit seiner Phantasie。",
+      "関係文 → Dichter | 接 der#2 | 主 der#2 | 述 nicht selbst ein Inspirierter | 定 ist"
+     ],
      "words": [
       {
        "w": "Dichter",
@@ -9033,6 +9373,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Das | 定 ist | 述 alles wahr"
+     ],
      "words": []
     },
     {
@@ -9059,6 +9402,11 @@
      "grammar": [
       "zu et.³ führen「〜につながる、〜に至る」：dazu が daß 文を先取りする。",
       "jm. zum Bewußtsein kommen「（人に）意識される」。"
+     ],
+     "struct": [
+      "主文 | 主 alles dies | 定 kann | 末 führen | : Aber。zunächst nicht。dazu の中身が daß 文。",
+      "副文（daß） → dazu | 接 daß | 主 das Übersinnlich-Geistige | 3 dem Menschen | 末 zum Bewußtsein | 定 kommt",
+      "関係文 → Übersinnlich-Geistige | 接 das#2 | 主 das#2 | 定 ist | : hinter dem Sinnlichen und Materiellen。"
      ],
      "words": [
       {
@@ -9087,6 +9435,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "疑問文 | 接 Warum | 定 kommt | 主 es | 3 ihm | 末 zum Bewußtsein | : nicht。"
+     ],
      "words": []
     },
     {
@@ -9117,6 +9468,11 @@
      "grammar": [
       "et.³ entsprechen「〜にふさわしい、対応する」（3格をとる）。",
       "seiner eigentlichen Wesenheit nach「その本来のあり方からすれば」：nach が後置されている。"
+     ],
+     "struct": [
+      "副文（weil） → 前文への答え | 接 Weil | 主 diese ganze Tätigkeit | 3 dem astralischen Leib des Menschen | 定 entspricht | : nicht。jm. entsprechen「〜に合う」。",
+      "関係文 → Tätigkeit | 接 die | 4 die | 主 der Mensch | 定 ausübt | : gegenüber der Umwelt。",
+      "副文（so wie） → Leib | 接 so wie | 主 er | 定 ist | : heute。seiner eigentlichen Wesenheit nach。"
      ],
      "words": [
       {
@@ -9182,6 +9538,13 @@
      "grammar": [
       "damals, als …, da ～「…だったころ、そのころ～」。jm. eigen sein「〜に固有である」。",
       "sehen ＋目的語＋不定詞（aufsteigen）「〜が立ちのぼるのを見る」。lassen ＋不定詞「〜させる」。"
+     ],
+     "struct": [
+      "副文（als） → da waren | 接 als | 主 der astralische Leib | 4 die Bilder der astralischen Wahrnehmungen | 末 aufsteigen | 定 sah | : Damals, als 〜。in urferner Vergangenheit。jene Bilder von Lust und Leid, von Sympathie und Antipathie（同格）。",
+      "関係文 → Leib | 接 der#2 | 主 der#2 | 3 dem Menschen | 述 eigen | 定 war",
+      "主文 | 前 da | 定 waren | 主 die inneren Impulse | 述 vorhanden | : die geistigen Impulse（同格）。",
+      "関係文 → Impulse | 接 die#4 | 主 die#4 | 末 aufsteigen#2 | 定 ließen | : im Menschen。目的語は was 文。",
+      "関係文（目的語になる） → ließen | 接 was | 主 was | 4 Organe | 定 formte"
      ],
      "words": [
       {
@@ -9269,6 +9632,11 @@
      "grammar": [
       "sind ertötet worden は受動の現在完了。fähig werden, … zu 不定詞「〜できるようになる」。"
      ],
+     "struct": [
+      "主文 | 主 Diese | 定 sind | 末 ertötet worden | : damals, als 〜。",
+      "副文（als） → damals | 接 als | 主 der Mensch | 述 fähig | 定 wurde",
+      "zu不定詞句 → fähig | 4 alle Einflüsse | 末 zuströmen zu lassen | : von außen。auf sich。"
+     ],
      "words": [
       {
        "w": "ertötet",
@@ -9326,6 +9694,12 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 前 Heute | 定 ist | 主 es | 述 nicht möglich | : es の中身が daß 文。",
+      "副文（daß） → es | 接 daß | 主 etwas | 定 bleibt | : aus all den Eindrücken。im astralischen Leib。",
+      "関係文 → Eindrücken | 接 die | 4 die | 主 der Mensch | 定 erhält | : während des Tages。",
+      "関係文 → etwas | 接 was | 主 was | 述 bildsam, plastisch | 定 ist#2 | : für ihn。"
+     ],
      "words": [
       {
        "w": "erhält",
@@ -9366,6 +9740,10 @@
      "grammar": [
       "den ganzen Tag über「一日中」。an jn. herankommen「〜に近づく」。"
      ],
+     "struct": [
+      "主文 | 主 Der Vorgang des Wahrnehmens | 定 ist | : so。コロンの後が説明。",
+      "主文（説明） | 前 Den ganzen Tag über | 定 kommen | 主 die Eindrücke der Außenwelt | 末 heran | : an uns。"
+     ],
      "words": [
       {
        "w": "herankommen",
@@ -9391,6 +9769,10 @@
      ],
      "grammar": [
       "jm. bewußt werden「〜に意識される」。"
+     ],
+     "struct": [
+      "主文 | 主 Diese | 定 wirken | : durch die physischen Sinne。auf den Ätherleib und astralischen Leib。",
+      "副文（bis） → wirken | 接 bis | 主 sie | 3 dem Ich | 述 bewußt | 定 werden"
      ],
      "words": [
       {
@@ -9418,6 +9800,10 @@
      "grammar": [
       "sich ausdrücken「表現される、表れる」の分離。dessen, was …「〜であるところのものの」。"
      ],
+     "struct": [
+      "主文 | 前 Im astralischen Leib | 定 drücken | 4 sich | 主 die Wirkungen dessen | 末 aus",
+      "関係文 → dessen | 接 was | 主 was | 末 ausgeübt | 定 wird | : auf den physischen Leib。"
+     ],
      "words": [
       {
        "w": "Wirkungen",
@@ -9442,6 +9828,10 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "副文（wenn） → so empfängt | 接 Wenn | 主 Lichteindrücke | 定 stattfinden",
+      "主文 | 定 empfängt | 主 das Auge | 4 Eindrücke | : so。"
+     ],
      "words": [
       {
        "w": "Lichteindrücke",
@@ -9475,6 +9865,10 @@
      "grammar": [
       "sich et.² bewußt werden「〜を意識する」（2格をとる）。"
      ],
+     "struct": [
+      "主文 | 主 Der Lichteindruck | 定 gibt | 4 einen Eindruck | : auf den Äther- und Astralleib。",
+      "主文（並列） | 主 das Ich | 定 wird | 4 sich | 2 dieses Eindruckes | 述 bewußt | : sich et.² bewußt werden「〜に気づく」。"
+     ],
      "words": []
     },
     {
@@ -9489,6 +9883,9 @@
      "grammar": [
       "so verhält es sich mit ～「～についても事情は同じだ」。"
      ],
+     "struct": [
+      "主文 | 定 verhält | 4 sich | 主 es | : So。auch。mit den Eindrücken auf das Ohr und die anderen Sinne。"
+     ],
      "words": []
     },
     {
@@ -9502,6 +9899,9 @@
      ],
      "grammar": [
       "auf et.⁴ einwirken「〜に作用する」の分離。"
+     ],
+     "struct": [
+      "主文 | 主 Dieses ganze Tagesleben | 定 wirkt | 末 ein | : daher。den ganzen Tag über。auf den Astralkörper。"
      ],
      "words": [
       {
@@ -9530,6 +9930,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Der Astralkörper | 定 ist | 述 immer tätig | : unter der Einwirkung der Außenwelt。"
+     ],
      "words": [
       {
        "w": "tätig",
@@ -9557,6 +9960,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 前 Jetzt | 定 tritt | 主 er | 末 heraus | : abends。"
+     ],
      "words": [
       {
        "w": "abends",
@@ -9587,6 +9993,11 @@
      "grammar": [
       "um … zu 不定詞「〜するための」。bewußt werden lassen「意識させる」。"
      ],
+     "struct": [
+      "主文 | 前 Da | 定 hat | 主 er | 4 keine Kräfte | : in sich。",
+      "zu不定詞句（um … zu） → Kräfte | 接 um | 4 die Eindrücke | 末 bewußt werden zu lassen",
+      "関係文 → Eindrücke | 接 die#2 | 主 die#2 | 定 sind | : jetzt。in seiner Umgebung。"
+     ],
      "words": []
     },
     {
@@ -9603,6 +10014,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Die alten Kräfte des Wahrnehmens | 定 sind | 末 ertötet worden | : in der urfernen Vergangenheit。beim ersten Wahrnehmen der gegenwärtigen Sinneswelt。"
+     ],
      "words": [
       {
        "w": "gegenwärtigen",
@@ -9635,6 +10049,12 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 前 In der Nacht | 定 hat | 主 er | 4 keine Kräfte",
+      "副文（weil） → hat | 接 weil | 主 das ganze Tagesleben | 述 ungeeignet | 定 ist",
+      "zu不定詞句 → ungeeignet | 4 etwas | 末 zurückzulassen | : im astralischen Leib。",
+      "関係文 → etwas | 接 was | 主 was | 末 wirken | 定 könnte | : 接続法II式。bildend。auf den Astralleib。"
+     ],
      "words": [
       {
        "w": "ungeeignet",
@@ -9674,6 +10094,10 @@
      ],
      "grammar": [
       "Wirkungen ausüben「作用を及ぼす」。bis auf ～「～にまで」。"
+     ],
+     "struct": [
+      "主文 | 主 Alle Dinge | 定 üben | 4 Wirkungen | 末 aus | : bis auf den Astralleib。",
+      "副文（wie） → Dinge | 接 wie | 主 Sie | 4 sie#2 | 定 anschauen | : ringsherum。"
      ],
      "words": [
       {
@@ -9715,6 +10139,12 @@
      ],
      "grammar": [
       "in der Lage sein, … zu 不定詞「〜することができる」。"
+     ],
+     "struct": [
+      "関係文（主語になる） → ist | 接 was | 主 was | 末 bewirkt | 定 wird | : Aber。da。",
+      "主文 | 定 ist | 述 nicht in der Lage",
+      "zu不定詞句 → Lage | 4 Gestaltungen | 末 zu schaffen",
+      "関係文 → Gestaltungen | 接 die | 主 die | 末 werden | 定 könnten | : 接続法II式。zu astralen Organen。"
      ],
      "words": [
       {
@@ -9771,6 +10201,13 @@
      ],
      "grammar": [
       "「:」の後は Das の中身を zu 不定詞句で説明している。jn. etwas tun lassen「人に何かをさせる」。"
+     ],
+     "struct": [
+      "主文 | 主 Das | 定 muß | 述 der erste Schritt der Einweihung | 末 sein | : コロンの後が中身。",
+      "zu不定詞句（説明） → Das | 4 den Menschen | 末 tun zu lassen | : während des Tageslebens。etwas。",
+      "zu不定詞句（言い換え） → Das | 末 abspielen zu lassen | : in seiner Seele。sich etwas。",
+      "関係文 → etwas | 接 was | 主 was | 定 fortwirkt",
+      "副文（wenn） → fortwirkt | 接 wenn | 主 der astralische Leib | 末 herausgezogen | 定 wird | : in der Nacht。aus dem physischen und Ätherleib（後置）。"
      ],
      "words": [
       {
@@ -9829,6 +10266,16 @@
      "grammar": [
       "bildlich gesprochen「たとえて言えば」。es würde … gegeben は接続法IIの受動（仮定）。es は形式上の主語、本当の主語は etwas。",
       "hätte, sollte, wäre, aufhörte も仮定の話なので接続法II。aufhören, zu 不定詞「〜するのをやめる」。"
+     ],
+     "struct": [
+      "主文（命令） | 接 Also | 定 denken | 主 Sie | 4 sich | : bildlich gesprochen（挿入）。",
+      "主文（考える内容） | 主 es | 定 würde | 3 ihm | 4 etwas | 末 gegeben | : 接続法II式の受動。es は穴埋め。",
+      "副文（während） → gegeben | 接 während | 主 der Mensch | 定 ist | : bei vollem Bewußtsein。",
+      "関係文 → etwas | 接 was | 4 was | 主 er | 末 zu tun | 定 hätte | : 接続法II式。haben＋zu。",
+      "関係文（並列） → etwas | 接 was#2 | 4 was#2 | 主 er#2 | 末 abspielen lassen | 定 sollte",
+      "関係文（並列） → etwas | 接 was#3 | 主 was#3 | 末 gewählt | 定 wäre | : 接続法II式の状態受動。so gegliedert, daß 〜。",
+      "副文（daß） → so | 接 daß | 主 es#2 | 定 aufhörte | 末 zu wirken | : 接続法II式。nicht。",
+      "副文（wenn） → wirken | 接 wenn | 主 der Tag | 述 vorüber | 定 ist#2"
      ],
      "words": [
       {
@@ -9904,6 +10351,15 @@
      "grammar": [
       "sich³ et.⁴ als … denken「〜を…として思い描く」。wären, wirkten は接続法II（たとえの話）。"
      ],
+     "struct": [
+      "主文（命令） | 定 Denken | 主 Sie | 4 sich | 4 diese Wirkung | : als einen Ton。",
+      "関係文 → Ton | 接 der | 主 der | 定 fortklingt",
+      "副文（wenn） → fortklingt | 接 wenn | 主 der Astralleib | 述 heraus | 定 ist",
+      "主文（セミコロンの後） | 主 dieses Fortklingen | 定 wären | 述 die Kräfte | : 接続法II式。dann。",
+      "関係文 → Kräfte | 接 die#2 | 主 die#2 | 定 wirkten | : 接続法II式。nun。an dem astralischen Leib。so …, wie 〜。",
+      "並列 → wirkten | 定 arbeiteten | : 接続法II式。so plastisch。",
+      "副文（wie） → so | 接 wie | 主 die äußeren Kräfte | 末 gearbeitet | 定 haben | : einstmals。am physischen Körper。"
+     ],
      "words": [
       {
        "w": "fortklingt",
@@ -9946,6 +10402,11 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Das | 定 war | 述 immer der erste Schritt der Einweihung | : コロンの後が中身。",
+      "zu不定詞句（説明） → Das | 4 den Menschen | 4 etwas | 末 tun zu lassen | : während des Tageslebens。",
+      "関係文 → etwas | 接 was | 主 was | 定 nachklingt | : im Nachtleben。"
+     ],
      "words": [
       {
        "w": "nachklingt",
@@ -10003,6 +10464,15 @@
      "grammar": [
       "長い主語を sie で受け直している。nichts anderes als ～「～にほかならない」。",
       "nicht A, sondern B。zu et.³ werden「〜になる」。"
+     ],
+     "struct": [
+      "主文 | 主 Alles das | 定 sind | 述 nichts anderes als Verrichtungen der Seele | : 主語を sie で受け直す。",
+      "関係文 → das | 接 was | 4 was | 主 man | 末 genannt | 定 hat | 述 Meditation, Konzentration | : 述語を後置。",
+      "関係文 → Übungen | 接 die#2 | 4 die#2 | 主 der Mensch | 末 vorgenommen | 定 hat#2 | : während seines Tageslebens（後置）。",
+      "関係文 → Verrichtungen | 接 die#3 | 主 die#3 | 定 ersterben | : nicht。in ihren Wirkungen。",
+      "副文（wenn） → ersterben | 接 wenn | 主 der Astralleib | 定 herausgeht",
+      "関係文（sondern） → Verrichtungen | 接 die#4 | 主 die#4 | 定 nachklingen",
+      "並列 → nachklingen | 定 werden | : in der Nacht。zu bildenden Kräften。im astralischen Leib。"
      ],
      "words": [
       {
@@ -10075,6 +10545,10 @@
      "grammar": [
       "et.⁴ … nennen「〜を…と呼ぶ」（4格が2つ）。jm. angemessen sein「〜にふさわしい」。"
      ],
+     "struct": [
+      "主文 | 4 Das | 定 nennt | 主 man | 述 die Reinigung des Astralleibes | : 目的語 Das を文頭に。die Reinigung von dem（言い換え）。",
+      "関係文 → dem | 接 was | 主 was | 3 dem Astralleib | 述 nicht angemessen | 定 ist | : jm. angemessen sein「〜にふさわしい」。"
+     ],
      "words": [
       {
        "w": "nennt",
@@ -10117,6 +10591,10 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Das | 定 war | 述 der erste Schritt",
+      "関係文 → Schritt | 接 der#2 | 主 der#2 | 末 genannt | 定 wurde | 述 die Katharsis | : 受動。auch。die Reinigung（言い換え）。"
+     ],
      "words": [
       {
        "w": "Katharsis",
@@ -10137,6 +10615,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Sie | 定 war | 述 noch keine Arbeit | : in übersinnlichen Welten。"
+     ],
      "words": [
       {
        "w": "Arbeit",
@@ -10165,6 +10646,10 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Sie | 定 bestand | : in Übungen der Seele。wie eine Trainierung der Seele。",
+      "関係文 → Übungen | 接 die | 4 die | 主 der Mensch | 定 machte | : tagsüber。"
+     ],
      "words": [
       {
        "w": "Trainierung",
@@ -10211,6 +10696,14 @@
      "grammar": [
       "Aneignung は sich³ et.⁴ aneignen（身につける）の名詞化。後ろの2格がその目的語にあたる。",
       "so daß「その結果〜」。sich umwandeln「変容する」、sich entwickeln「発達する」の過去完了。"
+     ],
+     "struct": [
+      "主文 | 主 Sie | 定 bestand | : in der Aneignung gewisser Lebensformen, gewisser Lebensgesinnungen, einer gewissen Art。",
+      "zu不定詞句 → Art | 4 das Leben | 末 zu behandeln",
+      "副文（so daß） → behandeln | 接 so daß | 主 es | 末 nachklingen | 定 konnte",
+      "主文（並列） | 主 das#2 | 定 arbeitete | : am astralischen Leib。",
+      "副文（bis） → arbeitete | 接 bis | 主 er | 4 sich | 末 umgewandelt | 定 hatte",
+      "副文（bis、並列） → arbeitete | 接 bis#2 | 4 sich#2 | 主 Organe | 末 entwickelt | 定 hatten | : in ihm。"
      ],
      "words": [
       {
@@ -10289,6 +10782,13 @@
       "so weit sein, daß …「〜するところまで来ている」。herausgegliedert waren は状態受動。",
       "hineingestaltet worden war は受動の過去完了。sich abdrucken「刻印される、跡がつく」。"
      ],
+     "struct": [
+      "副文（wenn） → dann war | 接 Wenn | 主 der Mensch | 定 war | : so weit, daß 〜。",
+      "副文（daß） → so weit | 接 daß | 主 diese Organe | 末 herausgegliedert | 定 waren | : 状態受動。aus dem astralischen Leib。",
+      "主文 | 定 war#2 | 主 das nächste | : dann。中身は daß 文。",
+      "副文（daß） → war#2 | 接 daß#2 | 主 alles das | 4 sich | 定 abdruckte | : im Ätherleib。",
+      "関係文 → das#2 | 接 was | 主 was | 末 hineingestaltet worden | 定 war#3 | : so。in den astralischen Leib。"
+     ],
      "words": [
       {
        "w": "herausgegliedert",
@@ -10337,6 +10837,11 @@
      "grammar": [
       "wie …, so ～「…のように、そのように～」。eines Petschaft は2格（ふつうは eines Petschafts）。"
      ],
+     "struct": [
+      "副文（wie） → so mußte | 接 Wie | 4 sich | 主 die Schrift eines Petschaft | 定 abdruckt | : im Siegellack。",
+      "主文 | 定 mußte | 4 sich#2 | 主 alles | 末 abdrucken | : so。im Ätherleib。",
+      "関係文 → alles | 接 was | 主 was | 末 hineingearbeitet | 定 war | : 状態受動。in den Astralleib。"
+     ],
      "words": [
       {
        "w": "Schrift",
@@ -10375,6 +10880,10 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Dieses Abdrucken | 定 ist | 述 der nächste Schritt der Einweihung | : コロンの後が言い換え。",
+      "主文（言い換え） | 述 Erleuchtung | 定 nannte | 主 man | 4 das"
+     ],
      "words": [
       {
        "w": "Abdrucken",
@@ -10406,6 +10915,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 接 Denn | 前 damit | 定 war | 主 ein bedeutungsvoller Moment | 末 gekommen | : 完了（sein 支配）。zu gleicher Zeit。in der Einweihung。"
+     ],
      "words": [
       {
        "w": "bedeutungsvoller",
@@ -10437,6 +10949,10 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 前 Da | 定 trat | 主 eine geistige Welt | 末 auf | : in der Umwelt des Menschen。",
+      "副文（so wie） → auf | 接 so wie | 主 die sinnliche Welt | 末 da#2 | 定 war | : vorher。"
+     ],
      "words": [
       {
        "w": "trat",
@@ -10470,6 +10986,11 @@
      ],
      "grammar": [
       "ist charakterisiert dadurch, daß …「〜ということによって特徴づけられる」。es tun は sich ausdrücken の言い換え。"
+     ],
+     "struct": [
+      "主文 | 主 Diese Stufe | 定 ist | 末 charakterisiert | : 状態受動。zu gleicher Zeit。dadurch の中身が daß 文。",
+      "副文（daß） → dadurch | 接 daß | 主 die Vorgänge der äußeren geistigen Welt | 4 sich | 定 ausdrücken | : nicht so …, sondern in Bildern。",
+      "副文（wie） → so | 接 wie | 主 die physisch-sinnlichen Dinge | 4 es | 定 tun | : es tun は ausdrücken の代わり。"
      ],
      "words": [
       {
@@ -10509,6 +11030,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Die geistige Welt | 定 drückt | 4 sich | 末 aus | : auf dieser Stufe der Erleuchtung。zuerst。in Bildern。"
+     ],
      "words": [
       {
        "w": "zuerst",
@@ -10529,6 +11053,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Der Mensch | 定 sieht | 4 Bilder"
+     ],
      "words": []
     },
     {
@@ -10550,6 +11077,11 @@
      ],
      "grammar": [
       "von dem … angedeutet habe, daß …「その人について〜だとほのめかした」。"
+     ],
+     "struct": [
+      "主文（命令） | 定 Denken | 主 Sie | : an den alten Eingeweihten。",
+      "関係文 → Eingeweihten | 接 von dem | 主 ich | 末 angedeutet | 定 habe | : gestern。",
+      "副文（daß） → angedeutet | 接 daß | 主 er | 4 die Volksgruppenseele | 末 gesehen | 定 hat"
      ],
      "words": [
       {
@@ -10582,6 +11114,10 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "副文（wenn） → dann sah | 接 Wenn | 主 er | 述 so weit | 定 war",
+      "主文 | 定 sah | 主 er#2 | 4 diese Gruppenseele | : dann。zunächst。in Bildern。"
+     ],
      "words": [
       {
        "w": "Gruppenseele",
@@ -10606,6 +11142,10 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文（勧誘） | 定 Denken | 主 wir | : 接続法I式「考えてみましょう」。zum Beispiel。an einen Eingeweihten。",
+      "副文（wie） → Eingeweihten | 接 wie | 主 Ezechiel | 述 einer | 定 war"
+     ],
      "words": [
       {
        "w": "zum Beispiel",
@@ -10632,6 +11172,10 @@
      "grammar": [
       "entgegentreten の分離。Volks- は Volksseelen の省略（後ろの -seelen を共有）。"
      ],
+     "struct": [
+      "副文（als） → traten | 接 Als | 主 die Erleuchtung | 定 begann | : für ihn。",
+      "主文 | 定 traten | 3 ihm | 主 geistige Wesenheiten | 末 entgegen | : jm. entgegentreten。als Volks-, als Gruppenseelen。"
+     ],
      "words": [
       {
        "w": "entgegen",
@@ -10652,6 +11196,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Er | 定 fühlte | 4 sich | : in ihrer Mitte。"
+     ],
      "words": [
       {
        "w": "Mitte",
@@ -10677,6 +11224,9 @@
      ],
      "grammar": [
       "in Form ＋2格「〜の形で」。vier symbolischer Tiere は2格。"
+     ],
+     "struct": [
+      "主文 | 主 Gruppenseelen | 定 traten | 3 ihm | 末 entgegen | : in Form vier symbolischer Tiere。"
      ],
      "words": [
       {
@@ -10705,6 +11255,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 定 kam | 主 die geistige Welt | 末 heran | : So。in bedeutungsvollen Bildern。zunächst。an den Menschen。"
+     ],
      "words": [
       {
        "w": "heran",
@@ -10725,6 +11278,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Das | 定 war | 述 die erste Stufe"
+     ],
      "words": []
     },
     {
@@ -10737,6 +11293,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 定 folgte | 主 das Weiterhineinleben in den Ätherleib | : Dann。"
+     ],
      "words": [
       {
        "w": "folgte",
@@ -10769,6 +11328,10 @@
      ],
      "grammar": [
       "folgen は3格をとる：Dem, was …「〜であったものに（続く）」。"
+     ],
+     "struct": [
+      "主文 | 3 Dem | 定 folgte | 主 ein weiteres Hineinleben in den Ätherleib | : jm. folgen は3格。",
+      "関係文 → Dem | 接 was | 主 was | 述 vorhanden | 定 war | : zunächst。wie ein Siegelabdruck。"
      ],
      "words": [
       {
@@ -10803,6 +11366,11 @@
      "grammar": [
       "beginnen, … zu 不定詞「〜し始める」。zu et.³ hinzutreten「〜に加わる」。主語 das, was … が後ろにある。"
      ],
+     "struct": [
+      "主文 | 前 Da | 定 beginnt | 主 das | : 主語を後置。",
+      "zu不定詞句 → beginnt | 末 hinzuzutreten | : zu den Bildern。",
+      "関係文 → das | 接 was | 4 was | 主 man | 述 die Sphärenmusik | 末 genannt | 定 hat"
+     ],
      "words": [
       {
        "w": "hinzuzutreten",
@@ -10830,6 +11398,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Die höhere geistige Welt | 定 wird | 末 wahrgenommen | : 受動。als Ton。"
+     ],
      "words": []
     },
     {
@@ -10855,6 +11426,12 @@
      ],
      "grammar": [
       "nachdem「〜したあとで」。auf et.⁴ hinlauschen「〜に耳を傾ける」。"
+     ],
+     "struct": [
+      "主文 | 主 Der höhere Eingeweihte | 定 beginnt",
+      "副文（nachdem） → beginnt | 接 nachdem | 主 er | 4 die geistige Welt | 末 wahrgenommen | 定 hat | : durch die Erleuchtung。in Bildern。",
+      "zu不定詞句 → beginnt | 末 hinzulauschen | : geistig。auf jene Töne。",
+      "関係文 → Töne | 接 die#3 | 主 die#3 | 述 wahrnehmbar | 定 sind | : für das geistige Ohr。"
      ],
      "words": [
       {
@@ -10898,6 +11475,10 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 定 kommt | 主 man | : Dann。an die spätere Umwandlung des Ätherleibes。",
+      "主文（並列） | 前 da | 定 tritt | 3 uns | 主 noch etwas anderes | 末 entgegen | : in einer noch höheren Sphäre。"
+     ],
      "words": [
       {
        "w": "Umwandlung",
@@ -10937,6 +11518,12 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 4 Töne | 定 können | 主 Sie | 末 hören | : noch。",
+      "副文（wenn） → hören | 接 wenn | 主 Sie#2 | 4 einen Wandschirm | 定 haben | : zum Beispiel。hier。",
+      "副文（wenn、並列） → hören | 主 ein Mensch | 定 spricht | : hinter ihm。wenn を共有。",
+      "関係文 → Mensch | 接 den | 4 den | 主 Sie#3 | 定 sehen | : nicht。"
+     ],
      "words": [
       {
        "w": "Wandschirm",
@@ -10957,6 +11544,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 定 ist | 主 es | : So etwa。mit der geistigen Welt。"
+     ],
      "words": []
     },
     {
@@ -10999,6 +11589,15 @@
      "grammar": [
       "herübertönen「こちらへ響いてくる」、wegfallen「なくなる」の分離。es は形式上の主語。",
       "wie wenn ＋接続法II（wegtäten）「〜するかのように」。wegtun「取り除く」。"
+     ],
+     "struct": [
+      "主文 | 定 tritt | 主 sie | 末 auf | : Zuerst。in Bildern。",
+      "主文（並列） | 定 tönt | 主 sie#2 | 末 herüber | : dann。",
+      "主文（並列） | 主 es | 定 fällt | 主 die letzte Hülle | 末 weg | : es は穴埋め。",
+      "副文（wie wenn、挿入） → fällt | 接 wie wenn | 主 wir | 4 einen Schirm | 定 wegtäten | : 接続法II式。sozusagen。",
+      "関係文 → Schirm | 接 hinter dem | 主 der Mensch | 定 steht | : und spricht。",
+      "主文（引用、挿入） | 主 Wir#2 | 定 sehen | 4 den Menschen selbst",
+      "主文（説明） | 主 Wir#3 | 定 sehen#2 | 4 die geistige Welt selbst | : die Wesen der geistigen Welt（同格）。"
      ],
      "words": [
       {
@@ -11056,6 +11655,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 定 nehmen | 主 wir | 末 wahr | 4 die Bilder | : Zuerst。目的語を後置。dann die Töne, dann die Wesen und endlich das Leben dieser Wesen（wahrnehmen を共有）。"
+     ],
      "words": [
       {
        "w": "endlich",
@@ -11089,6 +11691,11 @@
      ],
      "grammar": [
       "ohnedies「どのみち、そもそも」。indem「〜することによって」。"
+     ],
+     "struct": [
+      "主文 | 主 Man | 定 kann | 4 das | 末 andeuten | : ja ohnedies。nur。",
+      "関係文 → das | 接 was | 主 was | 定 ist | : als Bilder。in der sogenannten imaginativen Welt。",
+      "副文（indem） → andeuten | 接 indem | 主 man#2 | 4 Bilder aus der sinnlichen Welt | 定 gebraucht | : als Symbole。"
      ],
      "words": [
       {
@@ -11142,6 +11749,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Man | 定 kann | 4 eine Vorstellung | 末 geben | : nur。von der Sphärenharmonie。durch Vergleiche mit der sinnlichen Musik（後置）。"
+     ],
      "words": [
       {
        "w": "Vorstellung",
@@ -11182,6 +11792,9 @@
      "grammar": [
       "sich ＋不定詞＋lassen「〜されうる」。"
      ],
+     "struct": [
+      "疑問文 | 主 Was | 定 läßt | 4 sich | 末 vergleichen | : sich … lassen「〜されうる」。nun。mit dem wesenhaften Ausdruck auf der dritten Stufe。"
+     ],
      "words": [
       {
        "w": "wesenhaften",
@@ -11211,6 +11824,11 @@
      ],
      "grammar": [
       "ausmachen「〜をなす、構成する」。im Sinne ＋2格「〜に沿って、〜の意味で」。"
+     ],
+     "struct": [
+      "主文 | 前 Damit | 定 läßt | 4 sich | 末 vergleichen | 主 das | : nur。主語を最後に。",
+      "関係文 → das | 接 was | 主 was | 4 das Innerste des Menschen | 定 ausmacht | : heute。",
+      "名詞句（同格） → das | 主 sein Wirken | : im Sinne des göttlichen Weltenwollens。"
      ],
      "words": [
       {
@@ -11267,6 +11885,12 @@
      "grammar": [
       "定動詞を文頭に置いた Wirkt der Mensch … は wenn を省いた条件文。jm. ähnlich werden「〜に似てくる」（3格）。"
      ],
+     "struct": [
+      "副文（条件、wenn の省略） → dann wird | 定 Wirkt | 主 der Mensch | : im Sinne des Willens jener geistigen Wesenheiten。",
+      "関係文 → Wesenheiten | 接 die | 主 die | 4 unsere Welt | 定 vorwärtsbringen",
+      "主文 | 定 wird | 主 das Wesen in ihm | 3 diesen Wesen | 述 ähnlich | 末 werden | : dann。",
+      "主文（並列） | 定 wird#2 | 主 er | 末 wahrnehmen | : dann。in dieser Sphäre。"
+     ],
      "words": [
       {
        "w": "Willens",
@@ -11319,6 +11943,13 @@
      "grammar": [
       "et.³ widerstreben「〜に逆らう」（3格）。原文の「\\Weltenevolution」の記号は読み取りの乱れなので除いた。",
       "ausgeschaltet werden muß は受動＋müssen。"
+     ],
+     "struct": [
+      "関係文 → Das | 接 was | 主 was | 3 der Weltenevolution | 定 widerstrebt | : in ihm。jm. widerstreben「〜に逆らう」。",
+      "関係文（言い換え） → Das | 接 was#2 | 主 was#2 | 4 die Welt | 定 zurückhält | : in ihrem Fortschritt。",
+      "主文 | 4 das#2 | 定 nimmt | 主 er | 末 wahr | : das#2 が Das … を受け直す目的語。als etwas。",
+      "関係文 → etwas | 接 was#3 | 主 was#3 | 末 ausgeschaltet werden | 定 muß | : in dieser Welt。",
+      "関係文（言い換え） → etwas | 接 was#4 | 主 was#4 | 末 fallen | 定 muß#2 | : wie eine letzte Hülle。"
      ],
      "words": [
       {
@@ -11409,6 +12040,12 @@
       "wahrnehmen ＋4格 ＋ als ＋4格「〜を…として知覚する」（als の後も4格：den symbolischen Ausdruck）。",
       "von denen は Wesenheiten を受ける関係代名詞。sich³ eine Vorstellung von et.³ machen「〜についてイメージを持つ」。dadurch, daß …「〜することによって」。"
      ],
+     "struct": [
+      "主文 | 定 nimmt | 主 der Mensch | 4 eine Bilderwelt | 末 wahr | : So。erst。als den symbolischen Ausdruck der geistigen Welt。続けて dann eine Welt der Sphärenharmonie …, dann eine Welt von geistigen Wesenheiten（wahrnehmen を共有）。",
+      "関係文 → Wesenheiten | 接 von denen | 主 er | 3 sich | 4 eine Vorstellung | 末 machen | 定 kann | : heute nur。dadurch の中身が daß 文。",
+      "副文（daß） → dadurch | 接 daß | 主 er#2 | 4 sie | 定 vergleicht | : mit dem Innersten seines eigenen Wesens, mit dem。",
+      "関係文 → dem | 接 was | 主 was | 定 wirkt | : in ihm。im Sinne der guten Kräfte oder aber im Sinne der bösen geistigen Kräfte。"
+     ],
      "words": [
       {
        "w": "Bilderwelt",
@@ -11466,6 +12103,10 @@
      "grammar": [
       "durchmachen「経験する、通り抜ける」の分離。目的語 Diese Stufen が文頭にある。sind abgebildet は状態受動。"
      ],
+     "struct": [
+      "主文 | 4 Diese Stufen | 定 macht | 主 der Einzuweihende | 末 durch | : 目的語を文頭に。durchmachen「経験する」。",
+      "主文（並列） | 主 diese Stufen#2 | 定 sind | 末 abgebildet | : 状態受動。getreulich。in der Apokalypse des Johannes。"
+     ],
      "words": [
       {
        "w": "macht",
@@ -11502,6 +12143,9 @@
      "grammar": [
       "von et.³ ausgehen「〜から出発する」の非人称受動。過去分詞が文頭に出ている。"
      ],
+     "struct": [
+      "主文 | 述 Ausgegangen | 定 wird | : 非人称受動。過去分詞を文頭に。da。von der physischen Welt。"
+     ],
      "words": [
       {
        "w": "Ausgegangen",
@@ -11531,6 +12175,10 @@
      ],
      "grammar": [
       "過去分詞 Gesagt を文頭に出した受動。sein ＋ zu 不定詞「〜されるべき」。"
+     ],
+     "struct": [
+      "主文 | 述 Gesagt | 定 wird | 主 dasjenige | : 受動。過去分詞を文頭に。in den sieben Briefen。",
+      "関係文 → dasjenige | 接 was | 主 was | 末 zu sagen | 定 ist | : sein＋zu。zunächst。mit den Mitteln der physischen Welt。"
      ],
      "words": [
       {
@@ -11573,6 +12221,12 @@
      "grammar": [
       "2つの was 文を es で受け直している。denen は指示代名詞3格、die … はそれを受ける関係文。"
      ],
+     "struct": [
+      "関係文（目的語になる） → es | 接 Was | 4 Was | 主 man | 末 tun | 定 will | : innerhalb der physischen Kultur。",
+      "関係文（並列） → es | 接 was#2 | 4 was#2 | 主 man#2 | 3 denen | 末 sagen | 定 will#2",
+      "関係文 → denen | 接 die | 主 die | 定 wirken | : in der physischen Welt。",
+      "主文 | 主 man#3 | 定 sagt | 4 es | 3 ihnen | : es が前の Was 文を受け直す。in Briefen。"
+     ],
      "words": [
       {
        "w": "Kultur",
@@ -11598,6 +12252,11 @@
      ],
      "grammar": [
       "主語 das Wort … を das で受け直している。seine Wirkung tun「効果を発揮する」。"
+     ],
+     "struct": [
+      "主文 | 接 Denn | 主 das Wort | : 主語を das で受け直す。",
+      "関係文 → Wort | 接 das#2 | 主 das#2 | 末 ausgedrückt | 定 wird | : im Briefe。",
+      "主文（続き） | 主 das#3 | 定 kann | 4 seine Wirkung | 末 tun | : innerhalb der sinnlichen Welt。"
      ],
      "words": [
       {
@@ -11642,6 +12301,12 @@
       "et.⁴ auf et.⁴ beziehen「〜を…に関係づける」の受動＋müssen。",
       "der ersten Stufe は der Bilder と並ぶ2格（Welt にかかる）。"
      ],
+     "struct": [
+      "主文 | 主 Die erste Stufe | 定 gibt | 4 Symbole",
+      "関係文 → Symbole | 接 die#2 | 主 die#2 | 末 bezogen werden | 定 müssen | : auf das。",
+      "関係文 → das | 接 was | 4 was | 主 sie | 定 ausdrücken | : in der geistigen Welt。",
+      "主文（コロンの後） | 前 Nach den sieben Briefen | 定 kommt | 主 die Welt der sieben Siegel | : die Welt der Bilder, der ersten Stufe der Einweihung（同格）。"
+     ],
      "words": [
       {
        "w": "bezogen",
@@ -11672,6 +12337,11 @@
      "grammar": [
       "wie sie derjenige wahrnimmt：sie（世界）が目的語、derjenige が主語。"
      ],
+     "struct": [
+      "主文 | 定 kommt | 主 die Welt der Sphärenharmonie | : Dann。die Welt（同格）。",
+      "副文（wie） → Welt#2 | 接 wie | 4 sie | 主 derjenige | 定 wahrnimmt",
+      "関係文 → derjenige | 接 der#2 | 主 der#2 | 末 hören | 定 kann | : geistig。"
+     ],
      "words": []
     },
     {
@@ -11684,6 +12354,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Sie | 定 ist | 末 dargestellt | : 状態受動。in den sieben Posaunen。"
+     ],
      "words": []
     },
     {
@@ -11718,6 +12391,13 @@
      "grammar": [
       "abstreifen「脱ぎ捨てる、払い落とす」。Schale はここでは黙示録の「鉢（Zornesschalen＝怒りの鉢）」。",
       "den guten は den guten Kräften の省略（3格）。jm. gegenteilig sein「〜と反対である」。"
+     ],
+     "struct": [
+      "主文 | 主 Die nächste Welt | 定 ist | 末 dargestellt | : 状態受動。durch das。",
+      "関係文（wo） → Welt | 接 wo | 主 der Eingeweihte | 4 Wesenheiten | 定 wahrnimmt",
+      "関係文 → das | 接 was | 主 was | 定 auftritt | : als Wesenheiten。auf dieser Stufe。",
+      "関係文（並列） → das | 接 was#2 | 主 was#2 | 定 abstreift | 4 die Schalen der Kräfte | : 目的語を後置。",
+      "関係文 → Kräfte | 接 die#3 | 主 die#3 | 3 den guten | 述 gegenteilig | 定 sind"
      ],
      "words": [
       {
@@ -11757,6 +12437,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Das Gegenteil der göttlichen Liebe | 定 ist | 述 der göttliche Zorn"
+     ],
      "words": [
       {
        "w": "Gegenteil",
@@ -11805,6 +12488,11 @@
      "grammar": [
       "die die Welt …：最初の die は関係代名詞（先行詞 Liebe）、次の die は冠詞。"
      ],
+     "struct": [
+      "主文 | 主 Die wahre Gestalt der göttlichen Liebe | 定 wird | 末 wahrgenommen | : 受動。in dieser dritten Sphäre。von denen。",
+      "関係文 → Liebe | 接 die#2 | 主 die#2 | 4 die Welt | 定 vorwärtsbringt",
+      "関係文 → denen | 接 die#4 | 主 die#4 | 末 abgestreift | 定 haben | 4 die sieben Zornesschalen | : für die physische Welt。目的語を後置。"
+     ],
      "words": [
       {
        "w": "Gestalt",
@@ -11843,6 +12531,9 @@
      ],
      "grammar": [
       "hinaufführen「上へ導く」の受動。die Einweihungssphären は4格で「領域を（通って）上へ」という道筋を表す。"
+     ],
+     "struct": [
+      "主文 | 定 wird | 主 der Einzuweihende | 末 hinaufgeführt | 4 die Einweihungssphären | : 受動。So。stufenweise。4格は「〜を（登って）」。"
      ],
      "words": [
       {
@@ -11925,6 +12616,16 @@
       "動詞 haben wir を共有して、「in ～ (das,) was …」の組が4つ並んでいる。jm. gehören「〜に属する」（3格）。",
       "Devachan（デヴァハン）は神智学・シュタイナーの用語で、霊界（精神界）のこと。sich erheben「高まる」。sein ＋ zu 不定詞「〜されうる」。mit et.³ zusammenhängen「〜とつながっている」。"
      ],
+     "struct": [
+      "主文 | 前 In den sieben Briefen der Apokalypse des Johannes | 定 haben | 主 wir | 4 das | : 以下、in den sieben Siegeln …, in den sieben Posaunen das …, in den sieben Zornesschalen das … と haben wir を共有して並ぶ。",
+      "関係文 → das | 接 was | 主 was | 3 den sieben Kategorien der physischen Welt | 定 gehört",
+      "関係文 → Siegeln | 接 was#2 | 主 was#2 | 3 der astralisch-imaginativen Welt | 定 gehört#2 | : in den sieben Siegeln (das), was 〜。",
+      "関係文 → Posaunen | 接 was#3 | 主 was#3 | 3 der devachanischen höheren Welt | 定 gehört#3",
+      "関係文 → Zornesschalen | 接 was#4 | 主 was#4 | 末 abgeworfen werden | 定 muß",
+      "副文（wenn） → abgeworfen | 接 wenn | 主 der Mensch | 4 sich | 末 erheben | 定 will | : in das höchste Geistige。",
+      "関係文 → Geistige | 接 das#5 | 主 das#5 | 末 zu erreichen | 定 ist | : sein＋zu。zunächst。für unsere Welt。",
+      "副文（weil） → ist | 接 weil | 主 dieses höchste Geistige | 定 zusammenhängt | : noch。mit unserer Welt。"
+     ],
      "words": [
       {
        "w": "Kategorien",
@@ -12006,6 +12707,10 @@
      "grammar": [
       "目的語 Nur die äußere Struktur が文頭に出ている。von dem, was … は Struktur にかかる（不定詞の後ろに出ている）。"
      ],
+     "struct": [
+      "主文 | 4 Nur die äußere Struktur | 定 wollten | 主 wir | 末 hinstellen | : 目的語を文頭に。heute。von dem。",
+      "関係文 → dem | 接 was | 主 was | 述 die Apokalypse des Johannes | 定 ist | : 主語は die Apokalypse、was が述語。"
+     ],
      "words": [
       {
        "w": "Struktur",
@@ -12035,6 +12740,11 @@
      ],
      "grammar": [
       "A sind es, die …「…なのはAだ」という強調構文。jm. auf et.⁴ hindeuten「〜を示す」。darauf が daß 文を先取りする。"
+     ],
+     "struct": [
+      "主文 | 主 Flüchtige und wenige Striche | 定 sind | 主 es | : 強調構文「〜なのは〜だ」。",
+      "関係文 → Striche | 接 die | 主 die | 4 uns | 末 hindeuten | 定 konnten | : darauf の中身が daß 文。",
+      "副文（daß） → darauf | 接 daß | 主 die Apokalypse | 述 ein Einweihungsbuch | 定 ist"
      ],
      "words": [
       {
@@ -12075,6 +12785,10 @@
      ],
      "grammar": [
       "an et.⁴ gehen「〜に取りかかる」：daran が zu 不定詞句を先取りする。"
+     ],
+     "struct": [
+      "主文 | 前 Morgen | 定 werden | 主 wir | 末 gehen | : an et.⁴ gehen「〜に取りかかる」。daran の中身が zu 不定詞句。",
+      "zu不定詞句 → daran | 4 die ersten Schritte | 末 zu machen | : zur Ausführung dieser flüchtigen Zeichnung。"
      ],
      "words": [
       {

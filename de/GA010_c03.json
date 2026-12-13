@@ -136,7 +136,7 @@
    "sentences": [
     {
      "de": "Das Wissen und Können, das einem Menschen durch die Einweihung zuteil wird, könnte er ohne eine solche erst in einer sehr fernen Zukunft – nach vielen Verkörperungen – auf einem ganz anderen Wege und auch in einer ganz anderen Form erwerben.",
-     "ja": "霊界参入によって人間に与えられる知と能力を、それがなければ人間は、はるか遠い未来に、何度もの受肉ののちに、まったく別の道で、まったく別の形で、ようやく身につけることができるだろう。",
+     "ja": "霊界参入によって人に与えられる知と能力は、霊界参入がなければ、はるか遠い未来に、何度も受肉をくり返したのちに、まったく別の道で、まったく別の形で、ようやく身につけられるものである。",
      "chunks": [
       [
        "Das Wissen und Können,",
@@ -164,7 +164,10 @@
       ]
      ],
      "grammar": [
-      "目的語 Das Wissen und Können が文頭に出ている。könnte は接続法第2式。"
+      "目的語 Das Wissen und Können が文頭に出ている。könnte は接続法第2式。",
+      "jm. zuteil werden「〜に与えられる」。das … zuteil wird は Wissen und Können（ひとまとまりで中性単数扱い）を受ける関係文。",
+      "ohne eine solche の solche は Einweihung を受ける。",
+      "erst「ようやく、〜になって初めて」。"
      ],
      "words": [
       {
@@ -178,18 +181,32 @@
        "w": "Verkörperungen",
        "lemma": "die Verkörperung",
        "pos": "名 女 -en",
-       "ja": "受肉、地上の生（生まれ変わり）",
+       "ja": "受肉（地上に生まれること）",
        "aid": "w_a20ea5709c"
+      },
+      {
+       "w": "Wissen",
+       "lemma": "das Wissen",
+       "pos": "名 中",
+       "ja": "知",
+       "aid": "w_b3cf2fc788"
+      },
+      {
+       "w": "zuteil",
+       "lemma": "zuteil",
+       "pos": "副",
+       "ja": "jm. zuteil werden 〜に与えられる",
+       "aid": "w_72fd4c4bc5"
       }
      ]
     },
     {
      "de": "Wer heute eingeweiht wird, erfährt etwas, was er sonst viel später, unter ganz anderen Verhältnissen, erfahren würde.",
-     "ja": "今日秘儀に参入する人は、そうでなければずっとあとに、まったく別の状況のもとで経験するであろうことを経験する。",
+     "ja": "今日霊界に参入する人は、そうでなければずっとあとに、まったく別の状況のもとで経験するであろうことを経験する。",
      "chunks": [
       [
        "Wer heute eingeweiht wird,",
-       "今日秘儀に参入させられる人は、"
+       "今日霊界に参入させられる人は、"
       ],
       [
        "erfährt etwas, was er sonst viel später,",
@@ -200,7 +217,10 @@
        "まったく別の状況のもとで経験するであろうものを。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "eingeweiht werden は受動「参入させられる」。",
+      "würde は接続法2式「（そうでなければ）〜するだろう」。sonst が「そうでなければ」の条件を表す。"
+     ],
      "words": [
       {
        "w": "erfährt",
@@ -208,18 +228,25 @@
        "pos": "動 他",
        "ja": "経験する、知る",
        "aid": "w_02edcc0ee8"
+      },
+      {
+       "w": "Verhältnissen",
+       "lemma": "das Verhältnis",
+       "pos": "名 中 -se",
+       "ja": "状況",
+       "aid": "w_ec94c473ce"
       }
      ]
     }
    ],
    "n": 2,
-   "free": "霊界参入によって人間に与えられる知と能力は、それがなければ、はるか遠い未来に、何度も地上に生まれ変わったのちに、まったく別の道で、まったく別の形で、ようやく身につけることになるものです。今日秘儀に参入する人は、そうでなければずっとあとに、まったく別の状況のもとで経験するはずのことを経験するのです。"
+   "free": "霊界参入によって人に与えられる知と能力は、霊界参入がなければ、はるか遠い未来に、何度も受肉をくり返したのちに、まったく別の道で、まったく別の形で、ようやく身につけられるものです。今日霊界に参入する人は、そうでなければずっとあとに、まったく別の状況のもとで経験するはずのことを経験するのです。"
   },
   {
    "sentences": [
     {
      "de": "Ein Mensch kann von den Geheimnissen des Daseins nur so viel wirklich erfahren, als dem Grade seiner Reife entspricht.",
-     "ja": "人間が存在の秘密について本当に経験できるのは、自分の成熟の度合いに見合うだけである。",
+     "ja": "人が存在の秘密について本当に知りうるのは、その人の成熟の度合いに見合うだけである。",
      "chunks": [
       [
        "Ein Mensch kann von den Geheimnissen des Daseins",
@@ -234,7 +261,9 @@
        "自分の成熟の度合いに見合うだけを。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "so viel …, als ～「〜するだけのもの」。als dem Grade … entspricht「度合いに見合うだけ」。"
+     ],
      "words": [
       {
        "w": "Grade",
@@ -249,12 +278,33 @@
        "pos": "名 女",
        "ja": "成熟",
        "aid": "w_3612b23341"
+      },
+      {
+       "w": "Geheimnissen",
+       "lemma": "das Geheimnis",
+       "pos": "名 中 -se",
+       "ja": "秘密",
+       "aid": "w_c7b79aa344"
+      },
+      {
+       "w": "Daseins",
+       "lemma": "das Dasein",
+       "pos": "名 中",
+       "ja": "存在",
+       "aid": "w_0fb2f4ca4f"
+      },
+      {
+       "w": "entspricht",
+       "lemma": "entsprechen",
+       "pos": "動 自 非分離",
+       "ja": "（3格に）見合う",
+       "aid": "w_1f7c1eff79"
       }
      ]
     },
     {
      "de": "Nur deshalb gibt es Hindernisse zu den höheren Stufen des Wissens und Könnens.",
-     "ja": "高い段階の知と能力への障害があるのは、ただそのためである。",
+     "ja": "より高い段階の知と能力に障害があるのは、ただそのためである。",
      "chunks": [
       [
        "Nur deshalb gibt es Hindernisse",
@@ -265,7 +315,9 @@
        "知と能力の高い段階への。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Nur deshalb が文頭に出て強調。es gibt＋4格「〜がある」。"
+     ],
      "words": [
       {
        "w": "Hindernisse",
@@ -278,7 +330,7 @@
     },
     {
      "de": "Der Mensch soll ein Schießgewehr nicht früher gebrauchen, als bis er genügende Erfahrung hat, um durch den Gebrauch nicht Unheil anzurichten.",
-     "ja": "人間は、使うことで災いを引き起こさないだけの十分な経験を積むまでは、銃を使うべきではない。",
+     "ja": "人は、使っても災いを起こさないだけの十分な経験を積むまでは、銃を使うべきではない。",
      "chunks": [
       [
        "Der Mensch soll ein Schießgewehr nicht früher gebrauchen,",
@@ -293,7 +345,10 @@
        "使うことで災いを起こさないための。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "nicht früher …, als bis ～「〜するまでは…しない」。",
+      "um … nicht … anzurichten「〜しないために」。Unheil anrichten「災いを引き起こす」。"
+     ],
      "words": [
       {
        "w": "Schießgewehr",
@@ -315,16 +370,30 @@
        "pos": "動 分離",
        "ja": "（害を）引き起こす",
        "aid": "w_7b50cf8ef2"
+      },
+      {
+       "w": "gebrauchen",
+       "lemma": "gebrauchen",
+       "pos": "動 他",
+       "ja": "使う",
+       "aid": "w_bba8f711bf"
+      },
+      {
+       "w": "Gebrauch",
+       "lemma": "der Gebrauch",
+       "pos": "名 男",
+       "ja": "使用",
+       "aid": "w_1f8eaf9d75"
       }
      ]
     },
     {
      "de": "– Würde heute jemand ohne weiteres eingeweiht, so würde ihm die Erfahrung fehlen, die er durch die Verkörperungen in der Zukunft noch machen wird, bis ihm die entsprechenden Geheimnisse im regelmäßigen Verlauf seiner Entwickelung zuteil werden.",
-     "ja": "今日だれかがあっさり秘儀に参入させられたとしたら、その人には、成長の規則正しい歩みの中で該当する秘密が与えられるまでに、将来の受肉を通してこれから積むはずの経験が欠けているだろう。",
+     "ja": "今日だれかがあっさり霊界に参入させられたとしたら、その人には、成長の規則正しい歩みの中で該当する秘密が与えられるまでに、未来の受肉の中でこれから積むはずの経験が欠けていることになる。",
      "chunks": [
       [
        "– Würde heute jemand ohne weiteres eingeweiht,",
-       "今日だれかがあっさり参入させられたとしたら、"
+       "もし今日だれかがあっさり参入させられたとしたら、"
       ],
       [
        "so würde ihm die Erfahrung fehlen,",
@@ -343,7 +412,10 @@
        "成長の規則正しい歩みの中で与えられるまでに。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Würde … eingeweiht, so würde …：定動詞が文頭の条件文（wenn の省略）。接続法2式の非現実仮定。",
+      "Erfahrung machen「経験を積む」。"
+     ],
      "words": [
       {
        "w": "ohne weiteres",
@@ -358,12 +430,26 @@
        "pos": "名 男",
        "ja": "経過、歩み",
        "aid": "w_9cb8162783"
+      },
+      {
+       "w": "regelmäßigen",
+       "lemma": "regelmäßig",
+       "pos": "形",
+       "ja": "規則正しい",
+       "aid": "w_b22615cf99"
+      },
+      {
+       "w": "Entwickelung",
+       "lemma": "die Entwicklung",
+       "pos": "名 女",
+       "ja": "成長、発展（古い綴り）",
+       "aid": "w_40f4b6309b"
       }
      ]
     },
     {
      "de": "Deshalb müssen an der Pforte der Einweihung diese Erfahrungen durch etwas anderes ersetzt sein.",
-     "ja": "それゆえ霊界参入の門のところで、この経験が何か別のもので置き換えられていなければならない。",
+     "ja": "だから霊界参入の門のところで、この経験が何か別のものに置き換えられていなければならない。",
      "chunks": [
       [
        "Deshalb müssen an der Pforte der Einweihung",
@@ -374,7 +460,9 @@
        "この経験が何か別のもので置き換えられていなければならない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "ersetzt sein は状態受動「置き換えられている」。"
+     ],
      "words": [
       {
        "w": "Pforte",
@@ -394,7 +482,7 @@
     },
     {
      "de": "In einem Ersatz für künftige Erfahrungen bestehen daher die ersten Unterweisungen des Einweihungskandidaten.",
-     "ja": "そのため、霊界参入の志願者が最初に受ける指導は、未来の経験の代わりとなるものから成っている。",
+     "ja": "そのため、霊界参入の志願者が受ける最初の指導は、未来の経験の代わりとなるものから成り立っている。",
      "chunks": [
       [
        "In einem Ersatz für künftige Erfahrungen",
@@ -405,7 +493,9 @@
        "それゆえ参入志願者の最初の指導は成り立つ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "in et.³ bestehen「〜から成り立つ、〜にある」。In einem Ersatz … が文頭に出て、主語 die ersten Unterweisungen が後ろに来ている。"
+     ],
      "words": [
       {
        "w": "Ersatz",
@@ -427,12 +517,19 @@
        "pos": "名 男 -en",
        "ja": "霊界参入の志願者",
        "aid": "w_090b9c20ce"
+      },
+      {
+       "w": "künftige",
+       "lemma": "künftig",
+       "pos": "形",
+       "ja": "未来の",
+       "aid": "w_721da7484c"
       }
      ]
     },
     {
      "de": "Es sind das die sogenannten «Proben», die er durchzumachen hat und die sich als regelmäßige Folge des Seelenlebens ergeben, wenn Übungen, wie die in den vorhergehenden Kapiteln geschilderten, richtig fortgesetzt werden.",
-     "ja": "それがいわゆる「試練」であり、志願者はそれをくぐり抜けなければならない。それは、前の章で述べたような練習が正しく続けられると、魂の生活の規則正しい帰結として生じてくるものである。",
+     "ja": "それがいわゆる「試練」であり、志願者はそれをくぐり抜けなければならない。試練は、前の章で述べたような練習を正しく続けていくと、魂の生活から規則正しく生じてくるものである。",
      "chunks": [
       [
        "Es sind das die sogenannten «Proben»,",
@@ -455,7 +552,12 @@
        "正しく続けられるときに。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Es sind das …：das が実際の主語、es は仮の主語。",
+      "die er durchzumachen hat：haben＋zu 不定詞「〜しなければならない」。",
+      "sich ergeben「生じる、結果として出てくる」。als regelmäßige Folge「規則正しい帰結として」。",
+      "wie die … geschilderten の後に Übungen が省かれている。"
+     ],
      "words": [
       {
        "w": "Proben",
@@ -470,12 +572,33 @@
        "pos": "形",
        "ja": "先行する、前の",
        "aid": "w_4c975ab27c"
+      },
+      {
+       "w": "durchzumachen",
+       "lemma": "durchmachen",
+       "pos": "動 分離",
+       "ja": "くぐり抜ける",
+       "aid": "w_01b195d96f"
+      },
+      {
+       "w": "Folge",
+       "lemma": "die Folge",
+       "pos": "名 女 -n",
+       "ja": "帰結、結果",
+       "aid": "w_dc97b2da0b"
+      },
+      {
+       "w": "ergeben",
+       "lemma": "ergeben (sich)",
+       "pos": "動 再帰 非分離",
+       "ja": "生じる",
+       "aid": "w_6608460d09"
       }
      ]
     }
    ],
    "n": 3,
-   "free": "人間が存在の秘密について本当に知ることができるのは、自分の成熟の度合いに見合うだけです。高い段階の知と能力へ至る道に障害があるのは、ただそのためです。人間は、使うことで災いを起こさないだけの十分な経験を積むまでは、銃を使うべきではありません。今日だれかがあっさり秘儀に参入させられたとしたら、その人には、成長の規則正しい歩みの中で該当する秘密が与えられるまでに、将来の生まれ変わりを通してこれから積むはずの経験が欠けていることになります。ですから霊界参入の門のところで、この経験が何か別のもので置き換えられていなければなりません。そのため、霊界参入の志願者が最初に受ける指導は、未来の経験の代わりとなるものから成っています。それがいわゆる「試練」で、志願者はそれをくぐり抜けなければなりません。それは、前の章で述べたような練習を正しく続けていくと、魂の生活の規則正しい帰結として生じてくるものです。"
+   "free": "人が存在の秘密について本当に知りうるのは、その人の成熟の度合いに見合うだけです。より高い段階の知と能力に障害があるのは、ただそのためなのです。人は、使っても災いを起こさないだけの十分な経験を積むまでは、銃を使うべきではありません。今日だれかがあっさり霊界に参入させられたとしたら、その人には、成長の規則正しい歩みの中で該当する秘密が与えられるまでに、未来の受肉の中でこれから積むはずの経験が欠けていることになります。だから霊界参入の門のところで、この経験が何か別のものに置き換えられていなければなりません。そのため、霊界参入の志願者が受ける最初の指導は、未来の経験の代わりとなるものから成り立っています。それがいわゆる「試練」で、志願者はそれをくぐり抜けなければなりません。試練は、前の章で述べたような練習を正しく続けていくと、魂の生活から規則正しく生じてくるものです。"
   },
   {
    "sentences": [
@@ -488,12 +611,14 @@
        "この「試練」については書物でもよく語られる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wird … gesprochen は主語のない受動「語られる」。von et.³ sprechen「〜について語る」。"
+     ],
      "words": []
     },
     {
      "de": "Aber es ist nur natürlich, daß von ihrer Natur durch solche Besprechungen in der Regel ganz falsche Vorstellungen hervorgerufen werden müssen.",
-     "ja": "けれども、そうした話によって、ふつうはその本質についてまったく誤った考えが呼び起こされずにはいないのは、当然のことにすぎない。",
+     "ja": "けれども、そうした話によって、たいていはその本質についてまったく誤った考えが呼び起こされてしまうのは、無理もないことである。",
      "chunks": [
       [
        "Aber es ist nur natürlich,",
@@ -508,7 +633,10 @@
        "ふつうまったく誤った考えが呼び起こされずにはいないことは。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "in der Regel「たいてい、ふつうは」。",
+      "hervorgerufen werden müssen「呼び起こされざるをえない」。"
+     ],
      "words": [
       {
        "w": "Besprechungen",
@@ -523,6 +651,13 @@
        "pos": "動 分離",
        "ja": "呼び起こす（過去分詞）",
        "aid": "w_7a99bb25db"
+      },
+      {
+       "w": "Vorstellungen",
+       "lemma": "die Vorstellung",
+       "pos": "名 女 -en",
+       "ja": "考え、表象",
+       "aid": "w_842fb6946e"
       }
      ]
     },
@@ -539,7 +674,10 @@
        "この試練について何ひとつ経験したことがないからだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "hindurchgehen は sein 支配なので完了形は ist … hindurchgegangen。",
+      "jemals「かつて一度でも」。nichts … jemals で「一度も何も〜ない」。"
+     ],
      "words": [
       {
        "w": "hindurchgegangen",
@@ -567,29 +705,39 @@
        "pos": "副",
        "ja": "事柄に即して、適切に",
        "aid": "w_8b2be11e11"
+      },
+      {
+       "w": "beschreiben",
+       "lemma": "beschreiben",
+       "pos": "動 他 非分離",
+       "ja": "描く、記述する",
+       "aid": "w_321cdcc5ce"
       }
      ]
     }
    ],
    "n": 4,
-   "free": "この「試練」については、書物でもよく語られています。けれども、そうした話によって、ふつうはその本質についてまったく誤った考えが呼び起こされずにはいないのは、当然のことです。準備と開悟を通り抜けていない人は、この試練をまったく経験したことがないのですから。そういう人には、それを事柄に即して描くこともできません。"
+   "free": "この「試練」については、書物の中でもよく語られています。けれども、そうした話によって、たいていはその本質についてまったく誤った考えが呼び起こされてしまうのは、無理もないことです。準備と開悟を通り抜けていない人は、この試練を一度も経験したことがないのですから。そういう人には、それを事柄に即して描くこともできません。"
   },
   {
    "sentences": [
     {
      "de": "Dem Einzuweihenden müssen sich gewisse Dinge und Tatsachen ergeben, die den höheren Welten angehören.",
-     "ja": "秘儀に参入しようとする人には、高次の世界に属するある種の物事や事実が現れてこなければならない。",
+     "ja": "霊界参入を受ける人には、高次の世界に属するある種の事物や事実が開けてこなければならない。",
      "chunks": [
       [
        "Dem Einzuweihenden müssen sich gewisse Dinge und Tatsachen ergeben,",
-       "参入しようとする人にある種の物事や事実が現れなければならない、"
+       "霊界参入を受けるべき人に、ある種の事物や事実が開けてこなければならない、"
       ],
       [
        "die den höheren Welten angehören.",
        "高次の世界に属する（物事や事実が）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Dem Einzuweihenden は3格「参入を受けるべき人に」。sich jm. ergeben「〜に（結果として）現れる、開ける」。",
+      "den höheren Welten は3格。et.³ angehören「〜に属する」。"
+     ],
      "words": [
       {
        "w": "Tatsachen",
@@ -604,12 +752,19 @@
        "pos": "動 分離",
        "ja": "（3格に）属する",
        "aid": "w_b86346a9c8"
+      },
+      {
+       "w": "Einzuweihenden",
+       "lemma": "der Einzuweihende",
+       "pos": "名 男",
+       "ja": "霊界参入を受けるべき人",
+       "aid": "w_639c5bba02"
       }
      ]
     },
     {
      "de": "Er kann sie aber nur sehen und hören, wenn er die geistigen Wahrnehmungen wie Figuren, Farben, Töne und so weiter empfinden kann, von denen bei Besprechung der «Vorbereitung» und «Erleuchtung» berichtet worden ist.",
-     "ja": "けれども、その人がそれを見たり聞いたりできるのは、「準備」と「開悟」を論じたときに報告したような、形、色、音などの霊的な知覚を感じ取れるときだけである。",
+     "ja": "けれども、その人がそれを見たり聞いたりできるのは、「準備」と「開悟」を論じたところで述べた、形、色、音などの霊的な知覚を感じ取れるときだけである。",
      "chunks": [
       [
        "Er kann sie aber nur sehen und hören,",
@@ -628,7 +783,10 @@
        "「準備」と「開悟」を論じたときに報告された（知覚を）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "von denen … berichtet worden ist は Wahrnehmungen を受ける関係文（主語のない受動の現在完了）。",
+      "bei Besprechung der …「〜を論じたときに」。"
+     ],
      "words": [
       {
        "w": "Figuren",
@@ -650,18 +808,32 @@
        "pos": "動 他",
        "ja": "報告する（過去分詞）",
        "aid": "w_b98cfa3410"
+      },
+      {
+       "w": "Besprechung",
+       "lemma": "die Besprechung",
+       "pos": "名 女",
+       "ja": "論じること、論評",
+       "aid": "w_3719584d77"
+      },
+      {
+       "w": "empfinden",
+       "lemma": "empfinden",
+       "pos": "動 他 非分離",
+       "ja": "感じ取る",
+       "aid": "w_38e369ef54"
       }
      ]
     }
    ],
    "n": 5,
-   "free": "秘儀に参入しようとする人には、高次の世界に属するある種の物事や事実が現れてこなければなりません。けれども、その人がそれを見たり聞いたりできるのは、「準備」と「開悟」を論じたときに述べたような、形、色、音などの霊的な知覚を感じ取れるときだけです。"
+   "free": "霊界参入を受ける人には、高次の世界に属するある種の事物や事実が開けてこなければなりません。けれども、その人がそれを見たり聞いたりできるのは、「準備」と「開悟」を論じたところで述べた、形、色、音などの霊的な知覚を感じ取れるときだけです。"
   },
   {
    "sentences": [
     {
      "de": "Die erste «Probe» besteht darinnen, daß er eine wahrere Anschauung erlangt von den leiblichen Eigenschaften der leblosen Körper, dann der Pflanzen, der Tiere und des Menschen, als sie der Durchschnittsmensch besitzt.",
-     "ja": "最初の「試練」は、生命のない物体、それから植物、動物、人間の、身体的な性質について、ふつうの人がもっているよりも真実な直観を得ることにある。",
+     "ja": "最初の「試練」は、生命のない物体、それから植物、動物、人間の身体的な性質について、ふつうの人がもっているよりも真実な直観を得ることにある。",
      "chunks": [
       [
        "Die erste «Probe» besteht darinnen,",
@@ -681,10 +853,13 @@
       ],
       [
        "als sie der Durchschnittsmensch besitzt.",
-       "平均的な人がもっているよりも。"
+       "平均的な人がそれをもっているよりも。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "in et.³ bestehen「〜にある」。darinnen は darin の古い形で、後ろの daß 文を先取りする。",
+      "eine wahrere Anschauung … als sie der Durchschnittsmensch besitzt：比較級 wahrere（より真実な）と als が離れている。sie は Anschauung を受ける。"
+     ],
      "words": [
       {
        "w": "darinnen",
@@ -713,12 +888,33 @@
        "pos": "名 男 -en",
        "ja": "平均的な人、ふつうの人",
        "aid": "w_b668d31105"
+      },
+      {
+       "w": "Anschauung",
+       "lemma": "die Anschauung",
+       "pos": "名 女 -en",
+       "ja": "直観、見ること",
+       "aid": "w_2a8f699fd1"
+      },
+      {
+       "w": "erlangt",
+       "lemma": "erlangen",
+       "pos": "動 他 非分離",
+       "ja": "得る",
+       "aid": "w_ce0c1fb407"
+      },
+      {
+       "w": "Eigenschaften",
+       "lemma": "die Eigenschaft",
+       "pos": "名 女 -en",
+       "ja": "性質",
+       "aid": "w_5fdfb939dd"
       }
      ]
     },
     {
      "de": "Damit ist aber nicht das gemeint, was man heute wissenschaftliche Erkenntnis nennt.",
-     "ja": "ただし、それで言っているのは、今日科学的認識と呼ばれているものではない。",
+     "ja": "ただしこれは、今日科学的認識と呼ばれているもののことではない。",
      "chunks": [
       [
        "Damit ist aber nicht das gemeint,",
@@ -729,7 +925,10 @@
        "今日科学的認識と呼ばれているものでは。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Damit ist … gemeint「それで言われているのは」（状態受動）。",
+      "et.⁴ et. nennen「〜を…と呼ぶ」。"
+     ],
      "words": [
       {
        "w": "gemeint",
@@ -742,23 +941,33 @@
     },
     {
      "de": "Denn nicht um Wissenschaft, sondern um Anschauung handelt es sich.",
-     "ja": "なぜなら、問題は科学ではなく、直観だからである。",
+     "ja": "問題は学問ではなく、直観なのである。",
      "chunks": [
       [
        "Denn nicht um Wissenschaft,",
-       "なぜなら科学ではなく、"
+       "というのも学問ではなく、"
       ],
       [
        "sondern um Anschauung handelt es sich.",
        "直観が問題だからだ。"
       ]
      ],
-     "grammar": [],
-     "words": []
+     "grammar": [
+      "es handelt sich um et.⁴「〜が問題である」。nicht um …, sondern um … が文頭に出ている。"
+     ],
+     "words": [
+      {
+       "w": "Wissenschaft",
+       "lemma": "die Wissenschaft",
+       "pos": "名 女",
+       "ja": "学問、科学",
+       "aid": "w_bd9cc44247"
+      }
+     ]
     },
     {
      "de": "– In der Regel ist der Vorgang so, daß der Einzuweihende erkennen lernt, wie sich die Naturdinge und Lebewesen für das geistige Ohr und geistige Auge kundgeben.",
-     "ja": "ふつうその経過は、秘儀に参入しようとする人が、自然の物や生き物が霊的な耳と霊的な目に対してどのように自分を告げ知らせるかを、知るようになるというものである。",
+     "ja": "たいていその経過は、霊界参入を受ける人が、自然の事物や生き物が霊の耳と霊の目に対してどのように自分を表すかを、認識できるようになるというものである。",
      "chunks": [
       [
        "– In der Regel ist der Vorgang so,",
@@ -777,7 +986,10 @@
        "霊的な耳と霊的な目に対してどのように告げ知らせるかを。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "erkennen lernen「認識できるようになる」。",
+      "sich kundgeben「自分を表す、知らせる」。"
+     ],
      "words": [
       {
        "w": "Lebewesen",
@@ -792,6 +1004,20 @@
        "pos": "動 分離",
        "ja": "sich kundgeben 告げ知らせる、現れる",
        "aid": "w_b5c5f2cf1f"
+      },
+      {
+       "w": "Vorgang",
+       "lemma": "der Vorgang",
+       "pos": "名 男 -gänge",
+       "ja": "経過、出来事",
+       "aid": "w_4b80a40ddc"
+      },
+      {
+       "w": "Naturdinge",
+       "lemma": "das Naturding",
+       "pos": "名 中 -e",
+       "ja": "自然の事物",
+       "aid": "w_00644ff0e8"
       }
      ]
     },
@@ -808,7 +1034,9 @@
        "――裸で――見る者の前に立っている。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "unverhüllt「覆いのない」。– nackt – は言い換えの挿入。"
+     ],
      "words": [
       {
        "w": "nackt",
@@ -823,12 +1051,19 @@
        "pos": "名 男",
        "ja": "見る者",
        "aid": "w_735f382dd9"
+      },
+      {
+       "w": "unverhüllt",
+       "lemma": "unverhüllt",
+       "pos": "形",
+       "ja": "覆いのない",
+       "aid": "w_62fa76b422"
       }
      ]
     },
     {
      "de": "Dem sinnlichen Auge und dem sinnlichen Ohre verbergen sich die Eigenschaften, die man da hört und sieht.",
-     "ja": "そこで聞いたり見たりする性質は、感覚の目と感覚の耳には隠れている。",
+     "ja": "そこで聞いたり見たりする性質は、感覚の目と感覚の耳からは隠れている。",
      "chunks": [
       [
        "Dem sinnlichen Auge und dem sinnlichen Ohre",
@@ -839,12 +1074,14 @@
        "そこで聞き見る性質は隠れている。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Dem … Auge und dem … Ohre は3格「〜にとって」。sich verbergen「隠れている」。"
+     ],
      "words": []
     },
     {
      "de": "Sie sind für dieses sinnliche Anschauen wie mit einem Schleier verhüllt.",
-     "ja": "それは、この感覚的に見ることに対しては、ヴェールで覆われているようなものである。",
+     "ja": "感覚で見ることにとっては、それはいわばヴェールに覆われているのである。",
      "chunks": [
       [
        "Sie sind für dieses sinnliche Anschauen",
@@ -855,7 +1092,9 @@
        "ヴェールで覆われているようだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wie mit einem Schleier verhüllt「ヴェールで覆われているかのように」。"
+     ],
      "words": [
       {
        "w": "verhüllt",
@@ -868,7 +1107,7 @@
     },
     {
      "de": "Daß dieser Schleier für den Einzuweihenden wegfällt, beruht auf einem Vorgang, den man als «geistigen Verbrennungsprozeß» bezeichnet.",
-     "ja": "秘儀に参入しようとする人にとってこのヴェールがなくなるのは、「霊的な燃焼過程」と呼ばれる経過による。",
+     "ja": "霊界参入を受ける人にとってこのヴェールが落ちるのは、「霊的な燃焼過程」と呼ばれる経過による。",
      "chunks": [
       [
        "Daß dieser Schleier für den Einzuweihenden wegfällt,",
@@ -883,7 +1122,10 @@
        "「霊的な燃焼過程」と呼ばれる（経過に）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Daß … wegfällt が主語の副文。",
+      "et.⁴ als et. bezeichnen「〜を…と呼ぶ」。"
+     ],
      "words": [
       {
        "w": "beruht",
@@ -898,6 +1140,20 @@
        "pos": "名 男",
        "ja": "燃焼過程",
        "aid": "w_7d97307cb7"
+      },
+      {
+       "w": "wegfällt",
+       "lemma": "wegfallen",
+       "pos": "動 自 分離",
+       "ja": "なくなる、落ちる",
+       "aid": "w_0e59447eff"
+      },
+      {
+       "w": "bezeichnet",
+       "lemma": "bezeichnen",
+       "pos": "動 他 非分離",
+       "ja": "呼ぶ、名づける",
+       "aid": "w_f25c5c8ac9"
       }
      ]
     },
@@ -910,7 +1166,9 @@
        "それゆえこの最初の試練は「火の試練」と呼ばれる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wird … genannt は受動「呼ばれる」。nennen の4格が二つ（diese erste Probe と die «Feuerprobe»）だったものが受動で1格になっている。"
+     ],
      "words": [
       {
        "w": "Feuerprobe",
@@ -923,7 +1181,7 @@
     }
    ],
    "n": 6,
-   "free": "最初の「試練」は、生命のない物体、それから植物、動物、人間の、身体的な性質について、ふつうの人がもっているよりも真実な直観を得ることにあります。ただしここで言っているのは、今日科学的認識と呼ばれているものではありません。問題は科学ではなく、直観だからです。ふつうその経過は、秘儀に参入しようとする人が、自然の物や生き物が霊的な耳と霊的な目に対してどのように自分を告げ知らせるかを、知るようになるというものです。ある意味で、そのときこれらの物は覆いを取られて、裸のまま、見る者の前に立っています。そこで聞いたり見たりする性質は、感覚の目と感覚の耳には隠れています。感覚的に見ることに対しては、それはヴェールで覆われているようなものです。秘儀に参入しようとする人にとってこのヴェールがなくなるのは、「霊的な燃焼過程」と呼ばれる経過によります。そのため、この最初の試練は「火の試練」と呼ばれます。"
+   "free": "最初の「試練」は、生命のない物体、それから植物、動物、人間の身体的な性質について、ふつうの人よりも真実な直観を得ることにあります。ただしこれは、今日科学的認識と呼ばれているもののことではありません。問題は学問ではなく直観なのです。たいていその経過は、霊界参入を受ける人が、自然の事物や生き物が霊の耳と霊の目に対してどのように自分を表すかを、認識できるようになるというものです。ある意味で、そのときこれらの事物は覆いを取られて、裸のまま見る者の前に立っています。そこで聞いたり見たりする性質は、感覚の目と耳からは隠れています。感覚で見るものにとっては、それはいわばヴェールに覆われているのです。霊界参入を受ける人にとってこのヴェールが落ちるのは、「霊的な燃焼過程」と呼ばれる経過によります。そのため、この最初の試練は「火の試練」と呼ばれます。"
   },
   {
    "sentences": [
@@ -940,7 +1198,9 @@
        "火の試練による多かれ少なかれ無意識の参入過程である。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "mehr oder weniger「多かれ少なかれ」。durch die Feuerprobe「火の試練による」。"
+     ],
      "words": [
       {
        "w": "unbewußter",
@@ -960,7 +1220,7 @@
     },
     {
      "de": "Es sind das diejenigen, welche durch reiche Erfahrungen von solcher Art durchgehen, daß ihr Selbstvertrauen, ihr Mut und ihre Standhaftigkeit in gesunder Weise groß werden und daß sie Leid, Enttäuschung, Mißlingen von Unternehmungen mit Seelengröße und namentlich mit Ruhe und in ungebrochener Kraft ertragen lernen.",
-     "ja": "それは、豊かな経験をくぐり抜け、その経験によって自信と勇気と不屈さが健全な仕方で大きくなり、苦しみ、失望、企ての失敗を、魂の大きさをもって、とりわけ落ち着いて、くじけない力で耐えることを学ぶ人たちである。",
+     "ja": "それは、豊かな経験をくぐり抜けて、自信と勇気と不屈さが健やかに大きくなり、苦しみや失望や企ての失敗を、魂の大きさをもって、とりわけ平静に、くじけない力で耐えることを学ぶ人たちである。",
      "chunks": [
       [
        "Es sind das diejenigen,",
@@ -976,7 +1236,7 @@
       ],
       [
        "in gesunder Weise groß werden",
-       "健全な仕方で大きくなり、"
+       "健やかに大きくなり、"
       ],
       [
        "und daß sie Leid, Enttäuschung, Mißlingen von Unternehmungen",
@@ -984,14 +1244,18 @@
       ],
       [
        "mit Seelengröße und namentlich mit Ruhe",
-       "魂の大きさをもって、とりわけ落ち着いて、"
+       "魂の大きさをもって、とりわけ平静に、"
       ],
       [
        "und in ungebrochener Kraft ertragen lernen.",
        "くじけない力で耐えることを学ぶような（経験を）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Es sind das diejenigen, welche …「それは〜する人たちである」。",
+      "von solcher Art …, daß ～ und daß ～「〜であり〜であるような種類の」。",
+      "ertragen lernen「耐えることを学ぶ」。"
+     ],
      "words": [
       {
        "w": "diejenigen",
@@ -1041,12 +1305,33 @@
        "pos": "形",
        "ja": "くじけない",
        "aid": "w_6685984dd8"
+      },
+      {
+       "w": "Leid",
+       "lemma": "das Leid",
+       "pos": "名 中",
+       "ja": "苦しみ",
+       "aid": "w_ebce0027e4"
+      },
+      {
+       "w": "Seelengröße",
+       "lemma": "die Seelengröße",
+       "pos": "名 女",
+       "ja": "魂の大きさ",
+       "aid": "w_db91587ca3"
+      },
+      {
+       "w": "ertragen",
+       "lemma": "ertragen",
+       "pos": "動 他 非分離",
+       "ja": "耐える",
+       "aid": "w_bb77f1d7ab"
       }
      ]
     },
     {
      "de": "Wer Erfahrungen in dieser Art durchgemacht hat, der ist oft schon, ohne daß er es deutlich weiß, ein Eingeweihter; und es bedarf dann nur eines wenigen, um ihm geistige Ohren und Augen zu öffnen, so daß er ein Hellsehender wird.",
-     "ja": "この種の経験をくぐり抜けた人は、はっきり知らないうちに、すでに参入者であることが多い。そしてそうなれば、霊的な耳と目を開いて霊視者にするには、ほんのわずかなことしか要らない。",
+     "ja": "こうした経験をくぐり抜けた人は、自分ではっきり知らないうちに、すでに霊界参入者であることが少なくない。そしてそうなれば、霊の耳と目を開いて霊視者にするには、ほんのわずかなことしか要らない。",
      "chunks": [
       [
        "Wer Erfahrungen in dieser Art durchgemacht hat,",
@@ -1054,11 +1339,11 @@
       ],
       [
        "der ist oft schon, ohne daß er es deutlich weiß, ein Eingeweihter;",
-       "はっきり知らないうちにすでに参入者であることが多い。"
+       "はっきり知らないうちに、すでに霊界参入者であることが多い。"
       ],
       [
        "und es bedarf dann nur eines wenigen,",
-       "そしてそうなればわずかなことしか要らない、"
+       "そしてそうなれば、ほんのわずかなことしか要らない、"
       ],
       [
        "um ihm geistige Ohren und Augen zu öffnen,",
@@ -1069,20 +1354,38 @@
        "彼が霊視者になるように。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "ohne daß ～「〜することなしに」。",
+      "es bedarf et.²「〜が必要である」。nur eines wenigen「ほんのわずかなことだけ」（2格）。",
+      "so daß ～「その結果〜する」。"
+     ],
      "words": [
       {
        "w": "Hellsehender",
        "lemma": "der Hellsehende",
        "pos": "名 男",
-       "ja": "霊視者、透視者",
+       "ja": "霊視者",
        "aid": "w_3066bf8669"
+      },
+      {
+       "w": "Eingeweihter",
+       "lemma": "der Eingeweihte",
+       "pos": "名 男",
+       "ja": "霊界参入者",
+       "aid": "w_d9e40f9f96"
+      },
+      {
+       "w": "bedarf",
+       "lemma": "bedürfen",
+       "pos": "動",
+       "ja": "（es bedarf＋2格）〜が必要である",
+       "aid": "w_13af285d2d"
       }
      ]
     },
     {
      "de": "Denn das ist festzuhalten: es handelt sich bei einer wahren «Feuerprobe» nicht darum, daß die Neugierde des Kandidaten befriedigt werde.",
-     "ja": "なぜなら、しっかり心にとめておくべきことがあるからである。本当の「火の試練」で問題なのは、志願者の好奇心が満たされることではない。",
+     "ja": "というのも、しっかり心にとめておくべきことがある。本当の「火の試練」で問題なのは、志願者の好奇心が満たされることではない。",
      "chunks": [
       [
        "Denn das ist festzuhalten:",
@@ -1097,7 +1400,10 @@
        "志願者の好奇心が満たされることでは。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "das ist festzuhalten：sein＋zu 不定詞「〜されるべき」。",
+      "werde は接続法1式。"
+     ],
      "words": [
       {
        "w": "festzuhalten",
@@ -1119,6 +1425,13 @@
        "pos": "動 他",
        "ja": "満たす（過去分詞）",
        "aid": "w_2d2645631d"
+      },
+      {
+       "w": "Kandidaten",
+       "lemma": "der Kandidat",
+       "pos": "名 男 -en（弱変化）",
+       "ja": "志願者",
+       "aid": "w_be5d5c42f0"
       }
      ]
     },
@@ -1135,7 +1448,10 @@
        "ほかの人が思いもよらない（事実を）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Gewiß, …「たしかに〜だが」と後ろの Aber と対になる。",
+      "keine Ahnung von et.³ haben「〜を思いもよらない」。"
+     ],
      "words": [
       {
        "w": "außergewöhnliche",
@@ -1167,11 +1483,26 @@
       ]
      ],
      "grammar": [],
-     "words": []
+     "words": [
+      {
+       "w": "Mittel",
+       "lemma": "das Mittel",
+       "pos": "名 中 -",
+       "ja": "手段",
+       "aid": "w_45fb0fbbc4"
+      },
+      {
+       "w": "Ziel",
+       "lemma": "das Ziel",
+       "pos": "名 中 -e",
+       "ja": "目的",
+       "aid": "w_0ac1eb7b4b"
+      }
+     ]
     },
     {
      "de": "Das Ziel aber ist, daß sich der Kandidat durch die Erkenntnis der höheren Welten größeres und wahreres Selbstvertrauen, höheren Mut und eine ganz andere Seelengröße und Ausdauer erwerbe, als sie in der Regel innerhalb der niederen Welt erlangt werden können.",
-     "ja": "目的は、志願者が高次の世界の認識を通して、低い世界の中でふつう得られるよりも大きく真実な自信、より高い勇気、まったく別の魂の大きさと粘り強さを身につけることである。",
+     "ja": "目的は、志願者が高次の世界の認識を通して、低い世界の中でふつう得られるよりも大きく真実な自信、より高い勇気、まったく別の魂の大きさと根気を身につけることである。",
      "chunks": [
       [
        "Das Ziel aber ist,",
@@ -1187,14 +1518,17 @@
       ],
       [
        "und eine ganz andere Seelengröße und Ausdauer erwerbe,",
-       "まったく別の魂の大きさと粘り強さを身につけることだ、"
+       "まったく別の魂の大きさと根気を身につけることだ、"
       ],
       [
        "als sie in der Regel innerhalb der niederen Welt erlangt werden können.",
        "低い世界の中でふつう得られうるよりも。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "erwerbe は接続法1式（目的の内容）。sich³ et.⁴ erwerben「〜を身につける」。",
+      "比較級 größeres, wahreres, höheren と ganz andere が、後ろの als … と対応する。"
+     ],
      "words": [
       {
        "w": "Ausdauer",
@@ -1202,12 +1536,19 @@
        "pos": "名 女",
        "ja": "粘り強さ、持久力",
        "aid": "w_d2d47e597a"
+      },
+      {
+       "w": "wahreres",
+       "lemma": "wahr",
+       "pos": "形",
+       "ja": "真実の（wahrer 比較級）",
+       "aid": "w_c90c13507f"
       }
      ]
     }
    ],
    "n": 7,
-   "free": "ある人たちにとっては、ふだんの生活そのものが、すでに火の試練による、多かれ少なかれ無意識の霊界参入の過程になっています。それは、豊かな経験をくぐり抜けて、自信と勇気と不屈さが健全な仕方で大きくなり、苦しみ、失望、企ての失敗を、魂の大きさをもって、とりわけ落ち着いて、くじけない力で耐えることを学んだ人たちです。この種の経験をくぐり抜けた人は、はっきり自覚していなくても、すでに参入者であることが多いのです。そうなれば、霊的な耳と目を開いて霊視者にするのに、ほんのわずかなことしか要りません。というのも、しっかり心にとめておくべきことがあるからです。本当の「火の試練」で問題なのは、志願者の好奇心が満たされることではありません。たしかに志願者は、ほかの人が思いもよらない並外れた事実を知るようになります。けれども、それを知ることは目的ではなく、目的のための手段にすぎません。目的は、志願者が高次の世界の認識を通して、低い世界の中でふつう得られるよりも大きく真実な自信、より高い勇気、まったく別の魂の大きさと粘り強さを身につけることなのです。"
+   "free": "ある人たちにとっては、ふだんの生活そのものが、すでに火の試練による、多かれ少なかれ無意識の霊界参入の過程になっています。それは、豊かな経験をくぐり抜けて、自信と勇気と不屈さが健やかに大きくなり、苦しみや失望や企ての失敗を、魂の大きさをもって、とりわけ平静に、くじけない力で耐えることを学ぶ人たちです。こうした経験をくぐり抜けた人は、自分ではっきり知らないうちに、すでに霊界参入者であることが少なくありません。そうなれば、霊の耳と目を開いて霊視者にするには、ほんのわずかなことしか要らないのです。というのも、しっかり心にとめておくべきことがあります。本当の「火の試練」で問題なのは、志願者の好奇心が満たされることではありません。たしかに志願者は、ほかの人が思いもよらない並外れた事実を知るようになります。けれども、それを知ることは目的ではなく、目的のための手段にすぎません。目的は、高次の世界を認識することを通して、低い世界でふつう得られるよりも大きく真実な自信、より高い勇気、まったく別の魂の大きさと根気を身につけることなのです。"
   },
   {
    "sentences": [
@@ -1228,12 +1569,19 @@
        "pos": "動 分離",
        "ja": "引き返す",
        "aid": "w_92005d8954"
+      },
+      {
+       "w": "Kandidat",
+       "lemma": "der Kandidat",
+       "pos": "名 男 -en（弱変化）",
+       "ja": "志願者",
+       "aid": "w_be5d5c42f0"
       }
      ]
     },
     {
      "de": "Er wird gestärkt in physischer und seelischer Beziehung dann sein Leben fortsetzen und wohl erst in einer nächsten Verkörperung die Einweihung fortsetzen.",
-     "ja": "そのとき彼は、身体と魂の面で強められて生活を続け、おそらく次の受肉で初めて霊界参入を続けることになるだろう。",
+     "ja": "そのとき志願者は、体と魂の面で強められて生活を続け、霊界参入を続けるのはおそらく次の受肉になってからだろう。",
      "chunks": [
       [
        "Er wird gestärkt in physischer und seelischer Beziehung",
@@ -1248,7 +1596,10 @@
        "おそらく次の受肉で初めて参入を続けるだろう。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "gestärkt は過去分詞の副詞的用法「強められて」。in physischer und seelischer Beziehung「体と魂の面で」。",
+      "wohl「おそらく」。erst「〜になってようやく」。"
+     ],
      "words": [
       {
        "w": "gestärkt",
@@ -1263,6 +1614,13 @@
        "pos": "名 女 -en",
        "ja": "関係、点（in ... Beziehung 〜の面で）",
        "aid": "w_1ffdc9bef6"
+      },
+      {
+       "w": "fortsetzen",
+       "lemma": "fortsetzen",
+       "pos": "動 他 分離",
+       "ja": "続ける",
+       "aid": "w_58ceadfd18"
       }
      ]
     },
@@ -1283,7 +1641,10 @@
        "以前より。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "In seiner gegenwärtigen の後に Verkörperung が省かれている。",
+      "brauchbareres は brauchbar の比較級 brauchbarer に語尾 -es がついたもの。als … と対応。"
+     ],
      "words": [
       {
        "w": "brauchbareres",
@@ -1310,7 +1671,7 @@
     },
     {
      "de": "In welcher Lage er sich auch befinden mag: seine Festigkeit, seine Umsicht, sein günstiger Einfluß auf seine Mitmenschen, seine Entschlossenheit werden zugenommen haben.",
-     "ja": "どんな境遇にあろうとも、彼の確かさ、思慮深さ、仲間の人間へのよい影響、決断力は、増しているだろう。",
+     "ja": "どんな境遇にあろうとも、その人の揺るぎなさ、思慮深さ、周りの人へのよい影響、決断力は増しているだろう。",
      "chunks": [
       [
        "In welcher Lage er sich auch befinden mag:",
@@ -1318,7 +1679,7 @@
       ],
       [
        "seine Festigkeit, seine Umsicht,",
-       "彼の確かさ、思慮深さ、"
+       "彼の揺るぎなさ、思慮深さ、"
       ],
       [
        "sein günstiger Einfluß auf seine Mitmenschen,",
@@ -1329,7 +1690,10 @@
        "決断力は増しているだろう。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "In welcher Lage … auch … mag「どんな境遇にあろうとも」（譲歩）。sich befinden「（ある状態に）ある」。",
+      "werden zugenommen haben は未来完了「増しているだろう」。"
+     ],
      "words": [
       {
        "w": "Umsicht",
@@ -1358,18 +1722,39 @@
        "pos": "動 分離",
        "ja": "増す（過去分詞）",
        "aid": "w_25376c2cb5"
+      },
+      {
+       "w": "Lage",
+       "lemma": "die Lage",
+       "pos": "名 女",
+       "ja": "境遇、状況",
+       "aid": "w_8bb499a2d2"
+      },
+      {
+       "w": "Festigkeit",
+       "lemma": "die Festigkeit",
+       "pos": "名 女",
+       "ja": "揺るぎなさ、堅固さ",
+       "aid": "w_bcca88ae2e"
+      },
+      {
+       "w": "günstiger",
+       "lemma": "günstig",
+       "pos": "形",
+       "ja": "よい、好都合な",
+       "aid": "w_c98c6136b5"
       }
      ]
     }
    ],
    "n": 8,
-   "free": "「火の試練」のあと、志願者はだれでもまだ引き返すことができます。そうすれば、身体と魂の面で強められて生活を続け、おそらく次の生まれ変わりで初めて霊界参入を続けることになるでしょう。けれども今の生においても、以前より役に立つ人間社会の一員になっているでしょう。どんな境遇にあっても、その人の確かさ、思慮深さ、仲間の人間へのよい影響、決断力は増しているはずです。"
+   "free": "「火の試練」のあと、志願者はだれでもまだ引き返すことができます。そうすれば、体と魂の面で強められて生活を続け、霊界参入を続けるのはおそらく次の受肉になってからでしょう。けれども今の受肉においても、以前より役に立つ人間社会の一員になっているはずです。どんな境遇にあっても、その人の揺るぎなさ、思慮深さ、周りの人へのよい影響、決断力は増しているでしょう。"
   },
   {
    "sentences": [
     {
      "de": "Will der Kandidat nach vollbrachter Feuerprobe die Geheimschulung fortsetzen, so muß ihm nunmehr ein bestimmtes Schriftsystem enthüllt werden, wie solche in der Geheimschulung üblich sind.",
-     "ja": "火の試練をやり遂げたあと、志願者が神秘修行を続けようとするなら、今度は彼に、神秘修行で通例となっているような、ある特定の文字の体系が明かされなければならない。",
+     "ja": "火の試練をやり遂げたあと、志願者が神秘修行を続けようとするなら、今度は、神秘修行でならわしとなっているような、ある特定の文字の体系が明かされなければならない。",
      "chunks": [
       [
        "Will der Kandidat nach vollbrachter Feuerprobe",
@@ -1385,10 +1770,14 @@
       ],
       [
        "wie solche in der Geheimschulung üblich sind.",
-       "神秘修行で通例となっているような。"
+       "神秘修行でならわしとなっているような。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "nach vollbrachter Feuerprobe「火の試練をやり遂げたあとで」。過去分詞 vollbracht が形容詞として使われている。",
+      "Will …, so muß …：条件文（wenn の省略）。muß … enthüllt werden は受動。",
+      "wie solche … üblich sind の solche は Schriftsysteme を指す（複数）。"
+     ],
      "words": [
       {
        "w": "vollbrachter",
@@ -1417,6 +1806,13 @@
        "pos": "形",
        "ja": "通例の",
        "aid": "w_5866a691f2"
+      },
+      {
+       "w": "nunmehr",
+       "lemma": "nunmehr",
+       "pos": "副",
+       "ja": "今や、今度は",
+       "aid": "w_ab36a95807"
       }
      ]
     },
@@ -1442,7 +1838,7 @@
     },
     {
      "de": "Denn dasjenige, was in den Dingen wirklich «verborgen» (okkult) ist, kann weder mit den Worten der gewöhnlichen Sprache unmittelbar ausgesprochen, noch kann es mit den gewöhnlichen Schriftsystemen aufgezeichnet werden.",
-     "ja": "なぜなら、物事の中に本当に「隠されている」（オカルトな）ものは、ふつうの言葉の語でじかに言い表すことも、ふつうの文字の体系で書きとめることもできないからである。",
+     "ja": "事物の中に本当に「隠されている」（オカルトな）ものは、ふつうの言葉でじかに言い表すことも、ふつうの文字の体系で書きとめることもできないからである。",
      "chunks": [
       [
        "Denn dasjenige, was in den Dingen wirklich «verborgen» (okkult) ist,",
@@ -1474,16 +1870,30 @@
        "pos": "動 分離",
        "ja": "書きとめる（過去分詞）",
        "aid": "w_7d18ae75ed"
+      },
+      {
+       "w": "unmittelbar",
+       "lemma": "unmittelbar",
+       "pos": "副",
+       "ja": "じかに",
+       "aid": "w_26cf6b8403"
+      },
+      {
+       "w": "ausgesprochen",
+       "lemma": "aussprechen",
+       "pos": "動 他 分離",
+       "ja": "言い表す（過去分詞）",
+       "aid": "w_2328548acf"
       }
      ]
     },
     {
      "de": "Diejenigen, welche von den Eingeweihten gelernt haben, übersetzen die Lehren der Geheimwissenschaft in die gewöhnliche Sprache, so gut das geht.",
-     "ja": "参入者から学んだ人たちは、神秘学の教えを、できるかぎりふつうの言葉に翻訳する。",
+     "ja": "霊界参入者から学んだ人たちは、神秘学の教えを、できるかぎりふつうの言葉に翻訳する。",
      "chunks": [
       [
        "Diejenigen, welche von den Eingeweihten gelernt haben,",
-       "参入者から学んだ人たちは、"
+       "霊界参入者から学んだ人たちは、"
       ],
       [
        "übersetzen die Lehren der Geheimwissenschaft in die gewöhnliche Sprache,",
@@ -1494,7 +1904,9 @@
        "できるかぎり。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "so gut das geht「できるかぎり」。"
+     ],
      "words": [
       {
        "w": "übersetzen",
@@ -1518,24 +1930,28 @@
        "魂が霊的な知覚を得たとき。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "der Seele は3格。diese は die Seele を受ける。"
+     ],
      "words": []
     },
     {
      "de": "Denn diese Schrift steht in der geistigen Welt immer geschrieben.",
-     "ja": "なぜなら、この文字は霊的な世界の中にいつも書かれているからである。",
+     "ja": "この文字は、霊界の中にいつも書かれているからである。",
      "chunks": [
       [
        "Denn diese Schrift steht in der geistigen Welt immer geschrieben.",
        "なぜならこの文字は霊的世界にいつも書かれているからだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "steht … geschrieben「書かれている」（stehen＋過去分詞で状態を表す）。"
+     ],
      "words": []
     },
     {
      "de": "Man lernt sie nicht so, wie man eine künstliche Schrift lesen lernt.",
-     "ja": "人工的な文字を読むことを学ぶようには、これを学ぶのではない。",
+     "ja": "それは、人工の文字を読むことを学ぶようにして学ぶものではない。",
      "chunks": [
       [
        "Man lernt sie nicht so,",
@@ -1546,20 +1962,30 @@
        "人工的な文字を読むことを学ぶようには。"
       ]
      ],
-     "grammar": [],
-     "words": []
+     "grammar": [
+      "lesen lernen「読むことを学ぶ」。"
+     ],
+     "words": [
+      {
+       "w": "künstliche",
+       "lemma": "künstlich",
+       "pos": "形",
+       "ja": "人工の",
+       "aid": "w_abdf68f95b"
+      }
+     ]
     },
     {
      "de": "Man wächst vielmehr in sachgemäßer Weise der hellsichtigen Erkenntnis entgegen, und während dieses Wachsens entwickelt sich wie eine seelische Fähigkeit die Kraft, welche die vorhandenen Geschehnisse und Wesenheiten der geistigen Welt wie die Charaktere einer Schrift zu entziffern sich gedrängt fühlt.",
-     "ja": "むしろ、事柄にかなった仕方で霊視的な認識へと育っていき、その成長のあいだに、一種の魂の能力として、霊的な世界にある出来事や存在たちを文字の字形のように解読せずにはいられない力が育つのである。",
+     "ja": "むしろ、事柄にかなった仕方で霊視の認識へと成長していき、その成長のあいだに、魂の能力として一つの力が育つ。それは、霊界にある出来事や存在たちを、文字の字形のように解読せずにはいられない力である。",
      "chunks": [
       [
        "Man wächst vielmehr in sachgemäßer Weise",
-       "むしろ事柄にかなった仕方で育っていく、"
+       "むしろ事柄にかなった仕方で成長していく、"
       ],
       [
        "der hellsichtigen Erkenntnis entgegen,",
-       "霊視的な認識に向かって、"
+       "霊視の認識に向かって、"
       ],
       [
        "und während dieses Wachsens entwickelt sich",
@@ -1578,7 +2004,10 @@
        "文字の字形のように解読せずにはいられない（力が）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "et.³ entgegenwachsen「〜に向かって成長する」。wächst … entgegen と分かれている。",
+      "sich gedrängt fühlen, … zu ～「〜せずにはいられないと感じる」。ここでは zu entziffern が前に出ている。"
+     ],
      "words": [
       {
        "w": "entgegen",
@@ -1621,12 +2050,26 @@
        "pos": "動 他",
        "ja": "sich gedrängt fühlen 〜せずにはいられないと感じる",
        "aid": "w_27e634216e"
+      },
+      {
+       "w": "wächst",
+       "lemma": "entgegenwachsen",
+       "pos": "動 自 分離",
+       "ja": "（3格に）向かって成長する",
+       "aid": "w_fc6f250b55"
+      },
+      {
+       "w": "sachgemäßer",
+       "lemma": "sachgemäß",
+       "pos": "形",
+       "ja": "事柄にかなった",
+       "aid": "w_8b2be11e11"
       }
      ]
     },
     {
      "de": "Es könnte sein, daß diese Kraft und mit ihr das Erleben der entsprechenden «Probe» mit der fortschreitenden Seelenentwickelung wie von selbst erwachen.",
-     "ja": "この力と、それとともに該当する「試練」の体験とが、魂の発達が進むにつれて、おのずと目覚めるということもありうるだろう。",
+     "ja": "この力と、それとともに該当する「試練」の体験とが、魂の発達が進むにつれておのずと目覚めることもありうるだろう。",
      "chunks": [
       [
        "Es könnte sein, daß diese Kraft",
@@ -1641,7 +2084,10 @@
        "進む魂の発達とともにおのずと目覚めることもありうるだろう。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Es könnte sein, daß ～「〜ということもありうるだろう」（接続法2式）。",
+      "wie von selbst「おのずと」。"
+     ],
      "words": [
       {
        "w": "fortschreitenden",
@@ -1649,12 +2095,19 @@
        "pos": "形",
        "ja": "進んでいく",
        "aid": "w_542d68c536"
+      },
+      {
+       "w": "erwachen",
+       "lemma": "erwachen",
+       "pos": "動 自",
+       "ja": "目覚める",
+       "aid": "w_b323b0ec5a"
       }
      ]
     },
     {
      "de": "Doch sicherer gelangt man zum Ziele, wenn man die Anweisungen der erfahrenen Geheimforscher befolgt, die Gewandtheit haben im Entziffern der okkulten Schrift.",
-     "ja": "けれども、オカルトの文字の解読に熟達した、経験豊かな神秘学の研究者の指示に従うほうが、より確実に目標に達する。",
+     "ja": "けれども、オカルトの文字の解読に熟達した、経験ある神秘学の探究者の指示に従うほうが、より確実に目標に至る。",
      "chunks": [
       [
        "Doch sicherer gelangt man zum Ziele,",
@@ -1662,14 +2115,17 @@
       ],
       [
        "wenn man die Anweisungen der erfahrenen Geheimforscher befolgt,",
-       "経験豊かな神秘学の研究者の指示に従うなら、"
+       "経験ある神秘学の探究者の指示に従うなら、"
       ],
       [
        "die Gewandtheit haben im Entziffern der okkulten Schrift.",
-       "オカルトの文字の解読に熟達した（研究者の）。"
+       "オカルトの文字の解読に熟達した（探究者の）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sicherer は sicher の比較級「より確実に」。",
+      "Gewandtheit haben im Entziffern「解読に熟達している」。Entziffern は動詞の名詞化。"
+     ],
      "words": [
       {
        "w": "Anweisungen",
@@ -1682,7 +2138,7 @@
        "w": "Geheimforscher",
        "lemma": "der Geheimforscher",
        "pos": "名 男",
-       "ja": "神秘学の研究者",
+       "ja": "神秘学の探究者",
        "aid": "w_07e8d57195"
       },
       {
@@ -1691,22 +2147,29 @@
        "pos": "名 女",
        "ja": "熟達、器用さ",
        "aid": "w_dbe61f874d"
+      },
+      {
+       "w": "befolgt",
+       "lemma": "befolgen",
+       "pos": "動 他 非分離",
+       "ja": "従う",
+       "aid": "w_a311b8b979"
       }
      ]
     }
    ],
    "n": 9,
-   "free": "火の試練をやり遂げたあと、志願者が神秘修行を続けようとするなら、今度は、神秘修行で通例となっているような、ある特定の文字の体系が明かされなければなりません。この文字の体系の中に、本来の神秘学の教えが現れます。物事の中に本当に「隠されている」（オカルトな）ものは、ふつうの言葉の語でじかに言い表すことも、ふつうの文字の体系で書きとめることもできないからです。参入者から学んだ人たちは、神秘学の教えを、できるかぎりふつうの言葉に翻訳します。オカルトの文字は、魂が霊的な知覚を得たときに、魂に姿を現します。この文字は、霊的な世界の中にいつも書かれているからです。人工的な文字を読むことを学ぶようには、これを学ぶのではありません。むしろ、事柄にかなった仕方で霊視的な認識へと育っていき、その成長のあいだに、一種の魂の能力として、霊的な世界にある出来事や存在たちを文字の字形のように解読せずにはいられない力が育つのです。この力と、それとともに該当する「試練」の体験とが、魂の発達が進むにつれて、おのずと目覚めるということもありうるでしょう。けれども、オカルトの文字の解読に熟達した、経験豊かな神秘学の研究者の指示に従うほうが、より確実に目標に達します。"
+   "free": "火の試練をやり遂げたあと、志願者が神秘修行を続けようとするなら、今度は、神秘修行でならわしとなっている、ある特定の文字の体系が明かされなければなりません。この文字の体系の中に、本来の神秘学の教えが現れるのです。事物の中に本当に「隠されている」（オカルトな）ものは、ふつうの言葉でじかに言い表すことも、ふつうの文字の体系で書きとめることもできないからです。霊界参入者から学んだ人たちは、神秘学の教えを、できるかぎりふつうの言葉に翻訳します。オカルトの文字は、魂が霊的な知覚を得たときに、魂に現れます。この文字は霊界にいつも書かれているからです。それは、人工の文字を読むことを学ぶようにして学ぶものではありません。むしろ、事柄にかなった仕方で霊視の認識へと成長していき、その成長のあいだに、魂の能力として一つの力が育ちます。それは、霊界にある出来事や存在たちを、文字の字形のように解読せずにはいられない力です。この力と、それとともに該当する「試練」の体験とが、魂の発達が進むにつれておのずと目覚めることもあるでしょう。けれども、オカルトの文字の解読に熟達した経験ある神秘学の探究者の指示に従うほうが、より確実に目標に至ります。"
   },
   {
    "sentences": [
     {
      "de": "Die Zeichen der Geheimschrift sind nicht willkürlich ersonnen, sondern sie entsprechen den Kräften, welche in der Welt wirksam sind.",
-     "ja": "秘密の文字の記号は、勝手に考え出されたものではなく、世界の中で働いている力に対応している。",
+     "ja": "神秘学の文字の記号は、勝手に考え出されたものではなく、世界の中で働いている力に対応している。",
      "chunks": [
       [
        "Die Zeichen der Geheimschrift sind nicht willkürlich ersonnen,",
-       "秘密の文字の記号は勝手に考え出されたのではなく、"
+       "神秘学の文字の記号は勝手に考え出されたのではなく、"
       ],
       [
        "sondern sie entsprechen den Kräften,",
@@ -1717,7 +2180,10 @@
        "世界の中で働いている（力に）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "ersonnen は ersinnen（考え出す）の過去分詞。sind … ersonnen は状態受動。",
+      "den Kräften は3格。et.³ entsprechen「〜に対応する」。"
+     ],
      "words": [
       {
        "w": "Zeichen",
@@ -1746,12 +2212,19 @@
        "pos": "形",
        "ja": "働いている、有効な",
        "aid": "w_247631b48e"
+      },
+      {
+       "w": "entsprechen",
+       "lemma": "entsprechen",
+       "pos": "動 自 非分離",
+       "ja": "（3格に）対応する",
+       "aid": "w_1f7c1eff79"
       }
      ]
     },
     {
      "de": "Man lernt durch diese Zeichen die Sprache der Dinge.",
-     "ja": "この記号を通して、物事の言葉を学ぶ。",
+     "ja": "この記号を通して、事物の言葉を学ぶのである。",
      "chunks": [
       [
        "Man lernt durch diese Zeichen die Sprache der Dinge.",
@@ -1763,7 +2236,7 @@
     },
     {
      "de": "Dem Kandidaten zeigt sich alsbald, daß die Zeichen, die er kennenlernt, den Figuren, Farben, Tönen und so weiter entsprechen, die er während der Vorbereitung und Erleuchtung wahrzunehmen gelernt hat.",
-     "ja": "志願者にはまもなく、自分が知るようになる記号が、準備と開悟のあいだに知覚することを学んだ形、色、音などに対応していることがわかる。",
+     "ja": "志願者はまもなく、知るようになった記号が、準備と開悟のあいだに知覚できるようになった形、色、音などに対応していることに気づく。",
      "chunks": [
       [
        "Dem Kandidaten zeigt sich alsbald,",
@@ -1782,7 +2255,10 @@
        "準備と開悟のあいだに知覚することを学んだ（形、色、音に）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Dem Kandidaten zeigt sich「志願者に明らかになる」。sich jm. zeigen「〜に明らかになる」。",
+      "wahrzunehmen gelernt hat「知覚することを学んだ」。"
+     ],
      "words": [
       {
        "w": "alsbald",
@@ -1790,12 +2266,19 @@
        "pos": "副",
        "ja": "まもなく",
        "aid": "w_27e6b2058c"
+      },
+      {
+       "w": "kennenlernt",
+       "lemma": "kennenlernen",
+       "pos": "動 他 分離",
+       "ja": "知るようになる",
+       "aid": "w_24c68630da"
       }
      ]
     },
     {
      "de": "Es zeigt sich ihm, daß alles Vorhergehende nur wie ein Buchstabieren war.",
-     "ja": "それまでのことはすべて、文字をつづる練習のようなものにすぎなかったことがわかる。",
+     "ja": "それまでのことはすべて、文字を一字ずつたどる練習のようなものにすぎなかったとわかる。",
      "chunks": [
       [
        "Es zeigt sich ihm,",
@@ -1803,10 +2286,12 @@
       ],
       [
        "daß alles Vorhergehende nur wie ein Buchstabieren war.",
-       "それまでのことがすべてつづり読みのようなものにすぎなかったことが。"
+       "それまでのすべてが一字ずつたどることのようなものにすぎなかったことが。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "alles Vorhergehende「先行したことすべて」。現在分詞 vorhergehend の名詞化。"
+     ],
      "words": [
       {
        "w": "Buchstabieren",
@@ -1814,24 +2299,33 @@
        "pos": "動 他",
        "ja": "一字ずつつづる（名詞化）",
        "aid": "w_98d3b9c725"
+      },
+      {
+       "w": "Vorhergehende",
+       "lemma": "das Vorhergehende",
+       "pos": "名 中",
+       "ja": "それまでのこと",
+       "aid": "w_9ffe828007"
       }
      ]
     },
     {
      "de": "Jetzt erst fängt er an, in der höheren Welt zu lesen.",
-     "ja": "今やっと、高次の世界の中で読みはじめる。",
+     "ja": "いまようやく、高次の世界の中で読みはじめる。",
      "chunks": [
       [
        "Jetzt erst fängt er an, in der höheren Welt zu lesen.",
        "今やっと彼は高次の世界の中で読みはじめる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Jetzt erst「いまようやく」。anfangen, … zu ～「〜しはじめる」。"
+     ],
      "words": []
     },
     {
      "de": "In einem großen Zusammenhang erscheint ihm alles, was vorher nur vereinzelte Figur, Ton, Farbe war.",
-     "ja": "それまでばらばらの形、音、色にすぎなかったものが、すべて大きなつながりの中に現れる。",
+     "ja": "それまでばらばらの形や音や色にすぎなかったものが、すべて大きなつながりの中に現れてくる。",
      "chunks": [
       [
        "In einem großen Zusammenhang erscheint ihm alles,",
@@ -1850,12 +2344,19 @@
        "pos": "形",
        "ja": "ばらばらの、個々の",
        "aid": "w_5b98e7d59f"
+      },
+      {
+       "w": "Zusammenhang",
+       "lemma": "der Zusammenhang",
+       "pos": "名 男",
+       "ja": "つながり",
+       "aid": "w_287bc8783a"
       }
      ]
     },
     {
      "de": "Jetzt erst gewinnt er die rechte Sicherheit im Beobachten der höheren Welten.",
-     "ja": "今やっと、高次の世界を観察するときの本当の確かさを得る。",
+     "ja": "いまようやく、高次の世界を観察するときの本当の確かさが得られる。",
      "chunks": [
       [
        "Jetzt erst gewinnt er die rechte Sicherheit",
@@ -1871,7 +2372,7 @@
     },
     {
      "de": "Vorher konnte er nie mit Bestimmtheit wissen, ob die Dinge, die er gesehen hat, auch richtig gesehen waren.",
-     "ja": "以前は、自分が見たものが本当に正しく見えていたのかどうか、確信をもって知ることは決してできなかった。",
+     "ja": "以前は、自分の見たものが本当に正しく見えていたのかどうか、確信をもって知ることは決してできなかった。",
      "chunks": [
       [
        "Vorher konnte er nie mit Bestimmtheit wissen,",
@@ -1882,7 +2383,9 @@
        "見たものが本当に正しく見えていたのかを。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "ob ～「〜かどうか」。auch は「本当に」と強める。"
+     ],
      "words": [
       {
        "w": "Bestimmtheit",
@@ -1895,7 +2398,7 @@
     },
     {
      "de": "Und jetzt erst kann eine geregelte Verständigung zwischen dem Kandidaten und dem Eingeweihten auf den Gebieten des höheren Wissens stattfinden.",
-     "ja": "そして今やっと、高次の知の領域で、志願者と参入者のあいだの秩序ある意思疎通が成り立ちうる。",
+     "ja": "そしていまようやく、高次の知の領域で、志願者と霊界参入者とのあいだに秩序ある意思疎通が成り立ちうる。",
      "chunks": [
       [
        "Und jetzt erst kann eine geregelte Verständigung",
@@ -1903,7 +2406,7 @@
       ],
       [
        "zwischen dem Kandidaten und dem Eingeweihten",
-       "志願者と参入者のあいだで"
+       "志願者と霊界参入者のあいだで"
       ],
       [
        "auf den Gebieten des höheren Wissens stattfinden.",
@@ -1937,11 +2440,11 @@
     },
     {
      "de": "Denn wie auch das Zusammenleben eines Eingeweihten mit einem anderen Menschen im gewöhnlichen Leben gestaltet sein mag: von dem höheren Wissen in unmittelbarer Gestalt kann der Eingeweihte nur in der erwähnten Zeichensprache etwas mitteilen.",
-     "ja": "なぜなら、ふだんの生活の中で参入者がほかの人とどのように一緒に暮らしているにせよ、高次の知についてじかの形で何かを伝えられるのは、いま述べた記号の言葉によってだけだからである。",
+     "ja": "ふだんの生活で霊界参入者がほかの人とどのように暮らしていようと、高次の知についてじかの形で何かを伝えられるのは、述べてきた記号の言葉によってだけだからである。",
      "chunks": [
       [
        "Denn wie auch das Zusammenleben eines Eingeweihten mit einem anderen Menschen",
-       "なぜなら参入者とほかの人との共同生活が"
+       "というのも霊界参入者とほかの人との共同生活が"
       ],
       [
        "im gewöhnlichen Leben gestaltet sein mag:",
@@ -1953,10 +2456,12 @@
       ],
       [
        "kann der Eingeweihte nur in der erwähnten Zeichensprache etwas mitteilen.",
-       "参入者は述べた記号の言葉でしか何かを伝えられないからだ。"
+       "霊界参入者は述べた記号の言葉でしか何かを伝えられないからだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wie auch … gestaltet sein mag「どのような形であろうとも」（譲歩）。"
+     ],
      "words": [
       {
        "w": "Zusammenleben",
@@ -1978,12 +2483,19 @@
        "pos": "名 女",
        "ja": "記号の言葉",
        "aid": "w_6317689d35"
+      },
+      {
+       "w": "unmittelbarer",
+       "lemma": "unmittelbar",
+       "pos": "形",
+       "ja": "じかの",
+       "aid": "w_26cf6b8403"
       }
      ]
     }
    ],
    "n": 10,
-   "free": "秘密の文字の記号は、勝手に考え出されたものではなく、世界の中で働いている力に対応しています。この記号を通して、物事の言葉を学ぶのです。志願者にはまもなく、自分が知るようになる記号が、準備と開悟のあいだに知覚できるようになった形、色、音などに対応していることがわかります。それまでのことはすべて、文字をつづる練習のようなものにすぎなかったとわかるのです。今やっと、高次の世界の中で読みはじめます。それまでばらばらの形、音、色にすぎなかったものが、すべて大きなつながりの中に現れます。今やっと、高次の世界を観察するときの本当の確かさを得ます。以前は、自分が見たものが正しく見えていたのかどうか、はっきり知ることは決してできませんでした。そして今やっと、高次の知の領域で、志願者と参入者のあいだの秩序ある意思疎通が成り立ちます。ふだんの生活の中で参入者がほかの人とどんなふうに一緒に暮らしているにせよ、高次の知をじかの形で伝えられるのは、いま述べた記号の言葉によってだけだからです。"
+   "free": "神秘学の文字の記号は、勝手に考え出されたものではなく、世界で働いている力に対応しています。この記号を通して、事物の言葉を学ぶのです。志願者はまもなく、知るようになった記号が、準備と開悟のあいだに知覚できるようになった形、色、音などに対応していることに気づきます。それまでのことはすべて、文字を一字ずつたどる練習のようなものにすぎなかったとわかるのです。いまようやく、高次の世界の中で読みはじめます。それまでばらばらの形や音や色にすぎなかったものが、すべて大きなつながりの中に現れてきます。いまようやく、高次の世界を観察するときの本当の確かさが得られます。以前は、自分の見たものが本当に正しく見えていたのかどうか、確信をもって知ることは決してできませんでした。そしていまようやく、高次の知の領域で、志願者と霊界参入者とのあいだに秩序ある意思疎通が成り立ちうるのです。ふだんの生活で霊界参入者がほかの人とどのように暮らしていようと、高次の知についてじかの形で何かを伝えられるのは、この記号の言葉によってだけだからです。"
   },
   {
    "sentences": [
@@ -2000,12 +2512,14 @@
        "生活のためのある種のふるまいの規則を。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wird … bekannt mit et.³「〜を知るようになる」。bekannt werden mit の形。"
+     ],
      "words": [
       {
        "w": "Verhaltungsmaßregeln",
        "lemma": "die Verhaltungsmaßregel",
-       "pos": "名 女 -n",
+       "pos": "名 女 （複数）",
        "ja": "ふるまいの規則",
        "aid": "w_edd0c4f383"
       }
@@ -2024,7 +2538,9 @@
        "以前はまったく知らなかった（義務を）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "kennenlernen「知るようになる」が lernt … kennen と分かれている。von denen は Pflichten を受ける関係代名詞（3格複数）。"
+     ],
      "words": [
       {
        "w": "Pflichten",
@@ -2037,7 +2553,7 @@
     },
     {
      "de": "Und wenn er diese Verhaltungsmaßregeln kennengelernt hat, so kann er Dinge vollbringen, die eine Bedeutung haben, wie sie niemals die Taten eines Uneingeweihten haben können.",
-     "ja": "そしてこのふるまいの規則を知ったなら、参入していない人の行為が決してもちえないような意味をもつ物事を、成し遂げることができる。",
+     "ja": "そしてこのふるまいの規則を知ったなら、霊界に参入していない人の行為が決してもちえないような意味をもつ物事を、成し遂げることができる。",
      "chunks": [
       [
        "Und wenn er diese Verhaltungsmaßregeln kennengelernt hat,",
@@ -2049,10 +2565,12 @@
       ],
       [
        "wie sie niemals die Taten eines Uneingeweihten haben können.",
-       "参入していない人の行為が決してもちえないような（意味を）。"
+       "霊界に参入していない人の行為が決してもちえないような（意味を）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Und wenn …, so ～「そして〜なら、そのとき〜」。wie sie … の sie は Bedeutung を受ける。"
+     ],
      "words": [
       {
        "w": "Taten",
@@ -2060,6 +2578,20 @@
        "pos": "名 女 -en",
        "ja": "行為",
        "aid": "w_bda8a5f60d"
+      },
+      {
+       "w": "vollbringen",
+       "lemma": "vollbringen",
+       "pos": "動 他 非分離",
+       "ja": "成し遂げる",
+       "aid": "w_f7e2bcb85b"
+      },
+      {
+       "w": "Uneingeweihten",
+       "lemma": "der Uneingeweihte",
+       "pos": "名 男 （形容詞変化）",
+       "ja": "霊界に参入していない人",
+       "aid": "w_57d5d17352"
       }
      ]
     },
@@ -2090,7 +2622,9 @@
        "ほのめかした文字の中でしか理解されえない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "können … verstanden werden は受動「理解されうる」。angedeutet は andeuten（ほのめかす）の過去分詞。"
+     ],
      "words": [
       {
        "w": "Handlungen",
@@ -2098,12 +2632,19 @@
        "pos": "名 女 -en",
        "ja": "行為",
        "aid": "w_6f138e499d"
+      },
+      {
+       "w": "Anweisungen",
+       "lemma": "die Anweisung",
+       "pos": "名 女",
+       "ja": "指示",
+       "aid": "w_b721a270b9"
       }
      ]
     }
    ],
    "n": 11,
-   "free": "この言葉を通して、神秘学徒は、生活のためのある種のふるまいの規則も知るようになります。以前はまったく知らなかった、ある種の義務を知るのです。そしてこのふるまいの規則を知ったなら、参入していない人の行為が決してもちえないような意味をもつことを、成し遂げられるようになります。その人は高次の世界から行動するのです。そうした行為への指示は、いまほのめかした文字の中でしか理解できません。"
+   "free": "この言葉を通して、神秘学徒は、生活のためのある種のふるまいの規則も知るようになります。以前はまったく知らなかった、ある種の義務を知るのです。そしてこのふるまいの規則を知ったなら、霊界に参入していない人の行為が決してもちえないような意味をもつことを、成し遂げられるようになります。その人は高次の世界から行動するのです。そうした行為への指示は、いまほのめかした文字の中でしか理解できません。"
   },
   {
    "sentences": [
@@ -2128,7 +2669,9 @@
        "神秘修行をくぐり抜けていないのに。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Es muß … betont werden は受動「強調されねばならない」。es gibt＋4格「〜がいる」。"
+     ],
      "words": [
       {
        "w": "auszuführen",
@@ -2166,7 +2709,9 @@
        "祝福し恵みをもたらしながら人生を歩む。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "segnend, wohltuend は現在分詞の副詞的用法「〜しながら」。durchs = durch das。"
+     ],
      "words": [
       {
        "w": "Helfer",
@@ -2204,7 +2749,9 @@
        "超自然的に見える才能が授けられている。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sind … verliehen worden は受動の現在完了。die hier nicht zu erörtern sind「ここで論じられるべきでない」（sein＋zu 不定詞）。"
+     ],
      "words": [
       {
        "w": "erörtern",
@@ -2253,7 +2800,9 @@
        "全体のつながりを完全に見通して行動するという。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Was …, ist lediglich das, daß ～「〜するものは、ただ〜ということだけだ」。dieser は「後者」＝神秘学徒。"
+     ],
      "words": [
       {
        "w": "lediglich",
@@ -2284,7 +2833,9 @@
        "あの人たちが世界の救いのために高次の力から贈られたものを。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "jenen は3格複数「あの人たちに」。was … beschert worden ist「贈られたもの」。"
+     ],
      "words": [
       {
        "w": "erringt",
@@ -2326,7 +2877,9 @@
        "余計なものと考えてはならない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "halten für ～「〜とみなす」。darf … nicht「〜してはならない」。"
+     ],
      "words": [
       {
        "w": "Gottbegnadeten",
@@ -2370,7 +2923,9 @@
        "彼にとって次の「試練」が始まる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Hat …, dann ～：wenn を省いた条件文（動詞が先頭）。"
+     ],
      "words": [
       {
        "w": "Zeichenschrift",
@@ -2425,7 +2980,9 @@
        "外からの刺激によって行為へと動かされる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wird … bewogen は受動「動かされる」。bewegen（促す）は強変化 bewog, bewogen。"
+     ],
      "words": [
       {
        "w": "Antriebe",
@@ -2456,7 +3013,9 @@
        "境遇が彼にこれこれの義務を課すから。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Er arbeitet dieses oder jenes「これやあれの仕事をする」。ihm は3格「彼に」。"
+     ],
      "words": [
       {
        "w": "auferlegen",
@@ -2510,7 +3069,9 @@
        "ふだんの（世界の）義務を一つでも無視することを。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "außer acht lassen「無視する」。in der gewöhnlichen の後に Welt が省かれている。"
+     ],
      "words": [
       {
        "w": "zwingen",
@@ -2553,7 +3114,9 @@
        "彼らが神秘学徒になっても。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wird von nichts abgehalten は受動「何によっても妨げられない」。ebensowenig「同様に〜ない」。"
+     ],
      "words": [
       {
        "w": "Familienvater",
@@ -2568,12 +3131,19 @@
        "pos": "名 男 -n",
        "ja": "役人",
        "aid": "w_d95baca876"
+      },
+      {
+       "w": "abgehalten",
+       "lemma": "abhalten",
+       "pos": "動 他 分離",
+       "ja": "妨げる",
+       "aid": "w_45b1fc03b5"
       }
      ]
     },
     {
      "de": "Im Gegenteil: alle die Eigenschaften, die den Menschen im Leben tüchtig machen, steigern sich bei dem Geheimschüler in einem Maße, von dem sich der Uneingeweihte keinen Begriff machen kann.",
-     "ja": "むしろ反対に、人間を人生で有能にするあらゆる性質が、神秘学徒においては、参入していない人には思いもよらないほどに高まる。",
+     "ja": "むしろ反対に、人間を人生で有能にするあらゆる性質が、神秘学徒においては、霊界に参入していない人には思いもよらないほどに高まる。",
      "chunks": [
       [
        "Im Gegenteil: alle die Eigenschaften,",
@@ -2589,7 +3159,7 @@
       ],
       [
        "von dem sich der Uneingeweihte keinen Begriff machen kann.",
-       "参入していない人が思いもよらない（程度にまで）。"
+       "霊界に参入していない人が思いもよらない（程度にまで）。"
       ]
      ],
      "grammar": [
@@ -2621,11 +3191,11 @@
     },
     {
      "de": "Und wenn das dem Uneingeweihten auch oft – nicht immer, sogar selten – nicht so erscheint, dann rührt das nur davon her, daß er den Eingeweihten nicht immer richtig zu beurteilen vermag.",
-     "ja": "そして、参入していない人にはそう見えないことがよくあるとしても、いつもではなく、むしろまれにであるが、それはただ、その人が参入者を必ずしも正しく判断できないことから来ている。",
+     "ja": "そして、霊界に参入していない人にはそう見えないことがよくあるとしても、いつもではなく、むしろまれにであるが、それはただ、その人が霊界参入者を必ずしも正しく判断できないことから来ている。",
      "chunks": [
       [
        "Und wenn das dem Uneingeweihten auch oft",
-       "そしてそれが参入していない人にしばしば"
+       "そしてそれが霊界に参入していない人にしばしば"
       ],
       [
        "– nicht immer, sogar selten – nicht so erscheint,",
@@ -2637,10 +3207,12 @@
       ],
       [
        "daß er den Eingeweihten nicht immer richtig zu beurteilen vermag.",
-       "彼が参入者を必ずしも正しく判断できないことから。"
+       "彼が霊界参入者を必ずしも正しく判断できないことから。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wenn … auch「〜としても」（譲歩）。rührt … her と分離動詞が分かれている。"
+     ],
      "words": [
       {
        "w": "rührt",
@@ -2671,7 +3243,9 @@
        "ときにほかの人にはすぐには見通せない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "letzterer「後者」＝霊界参入者。"
+     ],
      "words": [
       {
        "w": "letzterer",
@@ -2702,12 +3276,14 @@
        "特別な場合にだけ見られる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "ist … zu bemerken「見られる、気づかれうる」（sein＋zu 不定詞）。wie gesagt「すでに言ったように」。"
+     ],
      "words": []
     }
    ],
    "n": 13,
-   "free": "神秘学徒が先に述べた記号の文字を学んだら、次の「試練」が始まります。それによって、高次の世界の中で自由に確かに動けるかどうかが明らかにならなければなりません。ふだんの生活では、人間は外からの刺激によって行為へと動かされます。境遇がこれこれの義務を課すから、これやあれの仕事をするのです。言うまでもないことでしょうが、神秘学徒は、高次の世界で生きているからといって、ふだんの生活での義務を一つでもおろそかにしてはなりません。高次の世界のどんな義務も、ふだんの世界の義務を一つでも無視するよう人に強いることはできません。家庭の父は同じようによい父親であり続け、母も同じようによい母親であり続けます。役人も兵士もほかのだれも、神秘学徒になったからといって何かを妨げられることはありません。むしろ反対に、人間を人生で有能にするあらゆる性質が、神秘学徒においては、参入していない人には思いもよらないほど高まります。参入していない人にはそう見えないことがよくあるとしても、いつもではなく、むしろまれにですが、それはただ、その人が参入者を必ずしも正しく判断できないことから来ています。参入者のすることは、ほかの人にはすぐには見通せないことがあります。けれども、すでに言ったように、それも特別な場合にだけ見られることです。"
+   "free": "神秘学徒が先に述べた記号の文字を学んだら、次の「試練」が始まります。それによって、高次の世界の中で自由に確かに動けるかどうかが明らかにならなければなりません。ふだんの生活では、人間は外からの刺激によって行為へと動かされます。境遇がこれこれの義務を課すから、これやあれの仕事をするのです。言うまでもないことでしょうが、神秘学徒は、高次の世界で生きているからといって、ふだんの生活での義務を一つでもおろそかにしてはなりません。高次の世界のどんな義務も、ふだんの世界の義務を一つでも無視するよう人に強いることはできません。家庭の父は同じようによい父親であり続け、母も同じようによい母親であり続けます。役人も兵士もほかのだれも、神秘学徒になったからといって何かを妨げられることはありません。むしろ反対に、人間を人生で有能にするあらゆる性質が、神秘学徒においては、霊界に参入していない人には思いもよらないほど高まります。霊界に参入していない人にはそう見えないことがよくあるとしても、いつもではなく、むしろまれにですが、それはただ、その人が霊界参入者を必ずしも正しく判断できないことから来ています。霊界参入者のすることは、ほかの人にはすぐには見通せないことがあります。けれども、すでに言ったように、それも特別な場合にだけ見られることです。"
   },
   {
    "sentences": [
@@ -2758,7 +3334,9 @@
        "「隠された」言葉の中で彼に明らかになる（規則に）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wird … veranlaßt は受動「促される」。nicht A, sondern nur B「AではなくBだけ」。welche は関係代名詞（Maßregeln を受ける）。"
+     ],
      "words": [
       {
        "w": "veranlaßt",
@@ -2797,7 +3375,9 @@
        "たとえば役人が自分に課された義務を果たすように。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "geführt von …「〜に導かれて」（過去分詞構文）。ebenso … wie ～「〜と同じように」。"
+     ],
      "words": [
       {
        "w": "obliegenden",
@@ -2809,8 +3389,8 @@
       {
        "w": "vollführt",
        "lemma": "vollführen",
-       "pos": "動 他",
-       "ja": "果たす",
+       "pos": "動 他 非分離",
+       "ja": "果たす、行う",
        "aid": "w_fd77308595"
       }
      ]
@@ -2828,7 +3408,9 @@
        "志願者はある特定の課題の前に立たされていると感じるだろう。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wird … sich … gestellt fühlen「立たされていると感じるだろう」。sich gestellt fühlen は「置かれていると感じる」。"
+     ],
      "words": [
       {
        "w": "Zwecke",
@@ -2863,7 +3445,9 @@
        "準備と開悟の段階で学んだことにもとづいて（得る知覚の）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Dieser は直前の der Kandidat を受ける。auf Grund dessen, was …「〜ことにもとづいて」。"
+     ],
      "words": [
       {
        "w": "infolge",
@@ -2898,7 +3482,9 @@
        "彼が身につけた（文字によって）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Und was …, das muß er erkennen：was 節を das で受け直す形。hat … auszuführen「行わねばならない」（haben＋zu 不定詞）。"
+     ],
      "words": [
       {
        "w": "gekennzeichnete",
@@ -2929,13 +3515,15 @@
        "試練に合格したことになる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Erkennt er …, dann ～：wenn を省いた条件文。"
+     ],
      "words": [
       {
        "w": "bestanden",
        "lemma": "bestehen",
        "pos": "動 他",
-       "ja": "（試験に）合格する（過去分詞）",
+       "ja": "（試験に）合格する",
        "aid": "w_2c48072f07"
       }
      ]
@@ -2957,7 +3545,9 @@
        "霊の耳と目の（知覚に）行為によって起こる（変化で）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "an et.³ erkennen「〜で見分ける」。als … empfundenen は冠飾句「〜として感じられた」。der Geistesohren und -augen は2格。"
+     ],
      "words": [
       {
        "w": "Veränderung",
@@ -2992,7 +3582,9 @@
        "これらの形などが行為のあとどう見え、感じられるかが。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wird … angegeben は受動「示される」。empfunden werden も受動。"
+     ],
      "words": [
       {
        "w": "Fortschritten",
@@ -3016,7 +3608,9 @@
        "どうすればそうした変化を引き起こせるかを。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "vermag … hervorzubringen「引き起こすことができる」。"
+     ],
      "words": [
       {
        "w": "hervorzubringen",
@@ -3052,7 +3646,9 @@
        "支えが欠けているように。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "weil … so fehlt, wie … die Stütze fehlt「〜のときに支えが欠けているように、そのように欠けている」。dessen Grund「その底を」（dessen は Wasser を受ける）。"
+     ],
      "words": [
       {
        "w": "Wasserprobe",
@@ -3090,7 +3686,9 @@
        "志願者が完全な確かさを得るまで。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "so oft …, bis ～「〜するまで何度でも」。"
+     ],
      "words": []
     }
    ],
@@ -3132,7 +3730,9 @@
        "そこ（その度合い）に達するために。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "es handelt sich um et.⁴「〜が問題である」。bildet … aus は分離動詞 ausbilden「育てる」。solch … daß ～「非常に〜なので」。müßte は接続法2式「〜しなければならないだろう」。ihn は Grad を受ける。"
+     ],
      "words": [
       {
        "w": "bildet",
@@ -3152,7 +3752,9 @@
        "すなわち大切なのは次のことだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "es kommt auf et.⁴ an「〜が大切である」。worauf … は「〜であること（大切なこと）は」。"
+     ],
      "words": []
     },
     {
@@ -3180,8 +3782,18 @@
        "また隠された文字を読んだ結果として（現れるものに）。"
       ]
      ],
-     "grammar": [],
-     "words": []
+     "grammar": [
+      "dem folgen, was …「〜であるものに従う」。folgen は3格をとる。sich ergeben「現れる、生じる」。"
+     ],
+     "words": [
+      {
+       "w": "ergibt",
+       "lemma": "sich ergeben",
+       "pos": "動 再",
+       "ja": "現れる、生じる",
+       "aid": "w_502b62c5dc"
+      }
+     ]
     },
     {
      "de": "Würde er während seiner Handlung irgend etwas von seinen Wünschen, Meinungen und so weiter einmischen, folgte er nur einen Augenblick nicht den Gesetzen, die er als richtig erkannt hat, sondern seiner Willkür: dann würde etwas ganz anderes geschehen, als geschehen soll.",
@@ -3208,7 +3820,9 @@
        "起こるべきこととはまったく別のことが起こるだろう。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Würde er …, folgte er …：wenn を省いた接続法2式の条件文が二つ並ぶ。als geschehen soll「起こるべきこととは（違う）」。"
+     ],
      "words": [
       {
        "w": "einmischen",
@@ -3223,6 +3837,13 @@
        "pos": "名 中 -e",
        "ja": "法則",
        "aid": "w_5174a53244"
+      },
+      {
+       "w": "Willkür",
+       "lemma": "die Willkür",
+       "pos": "名 女",
+       "ja": "勝手、恣意",
+       "aid": "w_cba8c755d1"
       }
      ]
     },
@@ -3243,7 +3864,9 @@
        "そして混乱が生じるだろう。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "verlöre（verlieren）、träte（eintreten）は接続法2式「〜するだろう」。"
+     ],
      "words": [
       {
        "w": "Verwirrung",
@@ -3278,7 +3901,9 @@
        "自己制御を育てる（機会を）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Gelegenheit haben, … zu ～「〜する機会がある」。in reichlichstem Maße「このうえなく豊かに」（最上級）。"
+     ],
      "words": [
       {
        "w": "reichlichstem",
@@ -3325,7 +3950,9 @@
        "彼らに自己制御の獲得をもたらした（人生を）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "kann … bestanden werden「合格されうる」（受動）。von denen …, die「〜する人たちによって」。"
+     ],
      "words": [
       {
        "w": "Erwerbung",
@@ -3338,7 +3965,7 @@
     },
     {
      "de": "Wer sich die Fähigkeit erworben hat, hohen Grundsätzen und Idealen mit Hintansetzung der persönlichen Laune und Willkür zu folgen, wer versteht, die Pflicht auch immer da zu erfüllen, wo die Neigungen und Sympathien gar zu gerne von dieser Pflicht ablenken wollen, der ist unbewußt schon mitten im gewöhnlichen Leben ein Eingeweihter.",
-     "ja": "個人的な気分や勝手を後回しにして、高い原則や理想に従う能力を身につけた人、好みや共感がその義務からついそらそうとするところでもいつも義務を果たすすべを心得ている人は、ふだんの生活のただ中で、無意識のうちにすでに参入者である。",
+     "ja": "個人的な気分や勝手を後回しにして、高い原則や理想に従う能力を身につけた人、好みや共感がその義務からついそらそうとするところでもいつも義務を果たすすべを心得ている人は、ふだんの生活のただ中で、無意識のうちにすでに霊界参入者である。",
      "chunks": [
       [
        "Wer sich die Fähigkeit erworben hat,",
@@ -3366,10 +3993,12 @@
       ],
       [
        "der ist unbewußt schon mitten im gewöhnlichen Leben ein Eingeweihter.",
-       "その人はふだんの生活のただ中で無意識にすでに参入者である。"
+       "その人はふだんの生活のただ中で無意識にすでに霊界参入者である。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Wer …, der ist ～「〜する人、その人は〜」。mit Hintansetzung「〜を後回しにして」。gar zu gerne「ついつい」。"
+     ],
      "words": [
       {
        "w": "Grundsätzen",
@@ -3421,7 +4050,9 @@
        "彼が述べた試練に合格するために。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "damit … bestehe「合格するために」（接続法1式は古い書き方）。"
+     ],
      "words": [
       {
        "w": "Geringes",
@@ -3453,7 +4084,9 @@
        "第二の試練に合格するために。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "es muß gesagt werden「言われねばならない」（受動）。in der Regel「ふつう、通例」。"
+     ],
      "words": []
     },
     {
@@ -3493,7 +4126,9 @@
        "日常生活で身につけていなければ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wie es …, so wird es …「〜であるように、そのように〜」。es wird jm. schwer, … zu ～「〜するのが〜にとって難しくなる」。"
+     ],
      "words": [
       {
        "w": "nachzuholen",
@@ -3528,7 +4163,9 @@
        "どんな好みをもっていようと。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich ändern「変わる」。"
+     ],
      "words": [
       {
        "w": "begehren",
@@ -3598,7 +4235,7 @@
     }
    ],
    "n": 15,
-   "free": "この試練でも、問題は一つの性質を身につけることです。高次の世界での経験を通して、人間はこの性質を短いあいだに非常に高い度合いまで育てます。ふつうの発達の歩みでは、そこまで達するのにおそらく何度も生まれ変わらなければならないほどです。大切なのは次のことです。志願者は、高次の存在領域で先に述べた変化を引き起こすために、自分の高次の知覚にもとづいて、また隠された文字を読んだ結果として、自分に現れてくるものにだけ従ってよいのです。もし行為のあいだに自分の願いや意見などを何かしら混ぜ込んだら、一瞬でも、正しいと認めた法則ではなく自分の勝手に従ったら、起こるべきこととはまったく別のことが起こるでしょう。その場合、志願者はすぐに行為の目標への方向を失い、混乱が生じるでしょう。ですから人間はこの試練によって、自己を制御する力を育てる機会をこのうえなく豊かに得るのです。そして、それこそが大切なのです。そのため、この試練も、霊界参入の前に、自己制御を身につけさせてくれた人生を歩んできた人のほうが、たやすく合格できます。個人的な気分や勝手を後回しにして、高い原則や理想に従う能力を身につけた人、好みや共感がその義務からつい逸らそうとするところでも、いつも義務を果たすすべを心得ている人は、ふだんの生活のただ中で、無意識のうちにすでに参入者です。そういう人が述べた試練に合格するのに必要なのは、ほんのわずかなことでしょう。いや、それどころか、第二の試練に合格するには、ふつう、人生の中で無意識に得たある程度の霊界参入が、ぜひとも必要になると言わなければなりません。若いころに正しく書くことを学ばなかった多くの人が、すっかり成人してからそれを取り戻すのに苦労するように、日常生活の中で前もってある程度の自己制御を身につけていなければ、高次の世界をのぞき見るときに必要な度合いの自己制御を育てるのも難しいのです。物質の世界の物事は、私たちが何を願い、何を欲し、どんな好みをもっていようと、変わりません。けれども高次の世界では、私たちの願い、欲望、好みが、物事に作用をおよぼします。そこで物事にふさわしく働きかけようとするなら、自分をすっかり制御していなければならず、正しい規則にだけ従い、どんな勝手にも左右されてはならないのです。"
+   "free": "この試練でも、問題は一つの性質を身につけることです。高次の世界での経験を通して、人間はこの性質を短いあいだに非常に高い度合いまで育てます。ふつうの発達の歩みでは、そこまで達するのにおそらく何度も受肉を重ねなければならないほどです。大切なのは次のことです。志願者は、高次の存在領域で先に述べた変化を引き起こすために、自分の高次の知覚にもとづいて、また隠された文字を読んだ結果として、自分に現れてくるものにだけ従ってよいのです。もし行為のあいだに自分の願いや意見などを何かしら混ぜ込んだら、一瞬でも、正しいと認めた法則ではなく自分の勝手に従ったら、起こるべきこととはまったく別のことが起こるでしょう。その場合、志願者はすぐに行為の目標への方向を失い、混乱が生じるでしょう。ですから人間はこの試練によって、自己を制御する力を育てる機会をこのうえなく豊かに得るのです。そして、それこそが大切なのです。そのため、この試練も、霊界参入の前に、自己制御を身につけさせてくれた人生を歩んできた人のほうが、たやすく合格できます。個人的な気分や勝手を後回しにして、高い原則や理想に従う能力を身につけた人、好みや共感がその義務からつい逸らそうとするところでも、いつも義務を果たすすべを心得ている人は、ふだんの生活のただ中で、無意識のうちにすでに霊界参入者です。そういう人が述べた試練に合格するのに必要なのは、ほんのわずかなことでしょう。いや、それどころか、第二の試練に合格するには、ふつう、人生の中で無意識に得たある程度の霊界参入が、ぜひとも必要になると言わなければなりません。若いころに正しく書くことを学ばなかった多くの人が、すっかり成人してからそれを取り戻すのに苦労するように、日常生活の中で前もってある程度の自己制御を身につけていなければ、高次の世界をのぞき見るときに必要な度合いの自己制御を育てるのも難しいのです。物質の世界の物事は、私たちが何を願い、何を欲し、どんな好みをもっていようと、変わりません。けれども高次の世界では、私たちの願い、欲望、好みが、物事に作用をおよぼします。そこで物事にふさわしく働きかけようとするなら、自分をすっかり制御していなければならず、正しい規則にだけ従い、どんな勝手にも左右されてはならないのです。"
   },
   {
    "sentences": [
@@ -3619,7 +4256,9 @@
        "無条件に健全で確かな判断力である。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "in Betracht kommen「考慮に入る、問題になる」。die は Eigenschaft を受ける関係代名詞。"
+     ],
      "words": [
       {
        "w": "Betracht",
@@ -3669,7 +4308,10 @@
        "本当の認識の道にふさわしいように。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "auf et.⁴ sehen「〜に目を配る」が受動 muß … gesehen werden になっている。einer solchen の後に Urteilskraft が省かれている。auf dieser の後に Stufe が省かれている。",
+      "so …, daß ～「〜であるように」。"
+     ],
      "words": [
       {
        "w": "Heranbildung",
@@ -3715,7 +4357,9 @@
        "本当の現実から見分けられるときに。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "nur dann …, wenn ～「〜のときにだけ」。A von B unterscheiden「AをBから見分ける」。"
+     ],
      "words": [
       {
        "w": "wesenlose",
@@ -3737,6 +4381,13 @@
        "pos": "名 男 -ns",
        "ja": "迷信",
        "aid": "w_0aede88575"
+      },
+      {
+       "w": "Blendwerk",
+       "lemma": "das Blendwerk",
+       "pos": "名 中",
+       "ja": "まやかし",
+       "aid": "w_96fffb981e"
       }
      ]
     },
@@ -3753,7 +4404,9 @@
        "それはさしあたり低い段階より難しい。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "auf den niederen の後に Stufen が省かれている。"
+     ],
      "words": []
     },
     {
@@ -3773,7 +4426,9 @@
        "そして真理だけがひたすら導きの糸でなければならない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "liebgewordene「愛着のある、好きになった」（lieb werden の過去分詞から）。es kommt auf et.⁴ an「〜が問題である」。"
+     ],
      "words": [
       {
        "w": "Vorurteil",
@@ -3822,7 +4477,9 @@
        "論理的思考がそれを求めるなら。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Bereitschaft …, … zu ～「〜する用意」。solches は「そうしたこと」。"
+     ],
      "words": [
       {
        "w": "Bereitschaft",
@@ -3867,13 +4524,15 @@
        "自分の意見を決してかばわないときにだけ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "ist nur zu erlangen「得られるだけだ」（sein＋zu 不定詞）。schonen「いたわる、かばう」。"
+     ],
      "words": [
       {
        "w": "schont",
        "lemma": "schonen",
        "pos": "動 他",
-       "ja": "いたわる、かばう",
+       "ja": "かばう、いたわる",
        "aid": "w_b06d487e47"
       }
      ]
@@ -3901,7 +4560,9 @@
        "神秘修行の道で前進できない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Denkungsart「考え方」。die は Denkungsart を受ける。zu et.³ neigen「〜に傾く」。"
+     ],
      "words": [
       {
        "w": "Denkungsart",
@@ -3935,7 +4596,9 @@
        "尊い宝を神秘学徒は勝ち取るべきなのだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Geheimjünger は Geheimschüler と同じ「神秘学徒」。ja は「〜なのだから」と念を押す。"
+     ],
      "words": [
       {
        "w": "kostbares",
@@ -3969,7 +4632,9 @@
        "高次の世界についてのあらゆる疑いが彼から取り去られる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Zweifel an et.³「〜についての疑い」。werden … genommen は受動。"
+     ],
      "words": [
       {
        "w": "Zweifel",
@@ -3989,7 +4654,9 @@
        "それはその法則のままに彼のまなざしの前に姿を現す。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Diese は die höheren Welten を受ける。sich enthüllen「姿を現す」。"
+     ],
      "words": []
     },
     {
@@ -4005,7 +4672,9 @@
        "まやかしや錯覚に欺かれているあいだは。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich täuschen lassen「欺かれる」（lassen＋不定詞）。solange「〜するあいだは」。"
+     ],
      "words": [
       {
        "w": "täuschen",
@@ -4030,7 +4699,8 @@
       ]
      ],
      "grammar": [
-      "mit jm. durchgehen「（馬などが）〜を乗せたまま暴走する、〜の制御を離れる」。"
+      "mit jm. durchgehen「（馬などが）〜を乗せたまま暴走する、〜の制御を離れる」。",
+      "wäre, durchgingen は接続法2式「もし〜なら、〜だろう」。"
      ],
      "words": [
       {
@@ -4082,7 +4752,9 @@
        "これはすべて十分に強調されることはありえない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "kann nicht genug betont werden「十分に強調されることはありえない」＝どれほど強調してもしすぎることはない。"
+     ],
      "words": []
     },
     {
@@ -4102,7 +4774,9 @@
        "高次の世界の認識への道の。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "lauern「待ち伏せる」。主語は die schlimmsten Feinde。"
+     ],
      "words": [
       {
        "w": "lauern",
@@ -4153,7 +4827,10 @@
        "「健全な人間悟性なしには汝の歩みはすべてむなしい」と。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Es braucht … niemand zu glauben「だれも信じる必要はない」。verlorengehe は接続法1式（間接話法）。",
+      "weil … und weil …：二つの理由を並べ、「〜だからといって」と否定される。"
+     ],
      "words": [
       {
        "w": "Begeisterungsfähigkeit",
@@ -4218,7 +4895,9 @@
        "第三の「試練」が彼を待っている。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Ist …, so ～：wenn を省いた条件文。auf jn. warten「〜を待つ」。"
+     ],
      "words": [
       {
        "w": "vorgeschritten",
@@ -4238,7 +4917,9 @@
        "この試練では彼に目標が何も感じられない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wird … fühlbar「感じられるようになる」。dieser の後に Probe が省かれている。"
+     ],
      "words": [
       {
        "w": "fühlbar",
@@ -4274,7 +4955,9 @@
        "何ものも彼を行動へ促さない（状況に）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wo は Lage を受ける関係副詞。zum Handeln「行動へと」（動詞の名詞化）。"
+     ],
      "words": []
     },
     {
@@ -4318,7 +5001,9 @@
        "彼が必要とする（力を）、ただ彼自身以外は。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Nichts und niemand …, als nur er selbst「ただ彼自身以外、何ものもだれも〜ない」。"
+     ],
      "words": []
     },
     {
@@ -4338,7 +5023,9 @@
        "以前に立っていたところに。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Fände …, so stände ～：wenn を省いた接続法2式の条件文。"
+     ],
      "words": [
       {
        "w": "Fände",
@@ -4370,10 +5057,12 @@
       ],
       [
        "hier diese Kraft nicht finden werden.",
-       "ここでこの力を見つけられないことはないだろうと。"
+       "ここでこの力を見つけられないだろうと。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "nur wenige …, … nicht finden werden「見つけられない人はわずかだろう」＝ほとんどの人は見つける。"
+     ],
      "words": [
       {
        "w": "vorigen",
@@ -4397,7 +5086,9 @@
        "それともここでも合格するかだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "entweder … oder ～「〜か〜かのどちらか」。zurückbleiben「取り残される」。"
+     ],
      "words": [
       {
        "w": "bleibt",
@@ -4421,7 +5112,9 @@
        "すばやく自分自身と折り合いをつけることにある。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Alles, was …, das besteht darin(nen), … zu ～「〜することにある」。mit sich zurechtkommen「自分と折り合いをつける」。"
+     ],
      "words": [
       {
        "w": "zurecht",
@@ -4469,7 +5162,9 @@
        "あらゆる事柄で霊の促しに耳を傾けることを。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "auf et.⁴ hören「〜に耳を傾ける」。"
+     ],
      "words": [
       {
        "w": "entschließen",
@@ -4524,13 +5219,15 @@
        "まだ熟していないことを。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "würde … beweisen は接続法2式「証明するだけだろう」。"
+     ],
      "words": [
       {
        "w": "Zögerung",
        "lemma": "die Zögerung",
        "pos": "名 女",
-       "ja": "ためらい、遅れ",
+       "ja": "ためらい",
        "aid": "w_67e11a451d"
       },
       {
@@ -4555,7 +5252,9 @@
        "大胆に乗り越えられねばならない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Was abhält, … zu ～「〜するのを妨げるもの」。muß … überwunden werden は受動。"
+     ],
      "words": [
       {
        "w": "kühn",
@@ -4585,7 +5284,7 @@
        "w": "Geistesgegenwart",
        "lemma": "die Geistesgegenwart",
        "pos": "名 女",
-       "ja": "沈着さ、とっさの機転",
+       "ja": "沈着な機転",
        "aid": "w_3f8e5bf985"
       }
      ]
@@ -4633,13 +5332,15 @@
        "人がそれまで慣れていた（誘いは）なくなる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "an die は Verlockungen を受ける（an et.⁴ gewöhnt sein「〜に慣れている」）。aufhören「やむ」が hören … auf と分かれる。"
+     ],
      "words": [
       {
        "w": "Verlockungen",
        "lemma": "die Verlockung",
-       "pos": "名 女 -en",
-       "ja": "誘惑、誘い",
+       "pos": "名 女",
+       "ja": "誘い",
        "aid": "w_ebae083c45"
       },
       {
@@ -4688,7 +5389,9 @@
        "しがみつくことのできる（点を）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich an et.⁴ halten「〜にしがみつく」。an den は Punkt を受ける。"
+     ],
      "words": []
     },
     {
@@ -4712,7 +5415,9 @@
        "この自分自身へと突き返されていることに。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "ohne … zu ～「〜することなしに」。Zurückgewiesensein「突き返されていること」（過去分詞＋sein の名詞化）。"
+     ],
      "words": [
       {
        "w": "vertraut",
@@ -4750,7 +5455,9 @@
        "述べた試練に合格することは。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "es bedeutet …, wenn ～「〜することは〜を意味する」。es は wenn 節を先に受ける。"
+     ],
      "words": [
       {
        "w": "Glückseligkeit",
@@ -4784,8 +5491,18 @@
        "多くの人にとってすでに神秘学校である。"
       ]
      ],
-     "grammar": [],
-     "words": []
+     "grammar": [
+      "nicht weniger als …「〜に劣らず」。"
+     ],
+     "words": [
+      {
+       "w": "Geheimschule",
+       "lemma": "die Geheimschule",
+       "pos": "名 女",
+       "ja": "神秘学校、神秘学院",
+       "aid": "w_44175b4f67"
+      }
+     ]
     },
     {
      "de": "Personen, die es dahin gebracht haben, daß sie, vor plötzlich an sie herantretende Lebensaufgaben gestellt, ohne Zögern, ohne viel Bedenken eines raschen Entschlusses fähig sind, ihnen ist das Leben eine solche Schulung.",
@@ -4813,14 +5530,15 @@
       ]
      ],
      "grammar": [
-      "et.² fähig sein「〜ができる」（2格支配）。"
+      "et.² fähig sein「〜ができる」（2格支配）。",
+      "Personen, die …, ihnen ist ～：前に出した Personen を ihnen で受け直す。es dahin bringen, daß …「〜するところまでこぎつける」。vor … gestellt「〜の前に立たされて」。"
      ],
      "words": [
       {
        "w": "herantretende",
        "lemma": "herantreten",
-       "pos": "動 分離",
-       "ja": "an jn. herantreten 〜に迫る（現在分詞）",
+       "pos": "動 自 分離",
+       "ja": "（an jn.）迫ってくる（現在分詞）",
        "aid": "w_11939a4d8d"
       },
       {
@@ -4856,12 +5574,14 @@
        "人がすばやく介入しなければ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "diejenigen, wo …「〜であるような状況」。diejenigen は Lagen を受ける。"
+     ],
      "words": [
       {
        "w": "eingreift",
        "lemma": "eingreifen",
-       "pos": "動 分離",
+       "pos": "動 自 分離",
        "ja": "介入する、手を出す",
        "aid": "w_58932de11a"
       }
@@ -4900,7 +5620,10 @@
        "その人は無意識に第三の「試練」への成熟を得ている。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "bei der Hand sein「すぐに用意ができている」。in Sicht sein「迫っている、見えている」。wäre は接続法2式「起こってしまっているだろう」。",
+      "Wer …, und wer …, der hat ～：wer 節を二つ並べ、der で受ける。"
+     ],
      "words": [
       {
        "w": "zuzugreifen",
@@ -4938,7 +5661,9 @@
        "この試練では大切だからだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "es kommt auf et.⁴ an「〜が大切である」。ihr は die Probe を受ける。"
+     ],
      "words": []
     },
     {
@@ -4970,7 +5695,9 @@
        "ひたすら自分自身にだけ（頼る）からだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich weder auf A stützen noch auf B, sondern auf C「AにもBにも頼れず、Cに頼る」。dasjenige, was …「〜であるもの」。"
+     ],
      "words": [
       {
        "w": "Luftprobe",
@@ -4988,10 +5715,10 @@
       },
       {
        "w": "stützen",
-       "lemma": "stützen",
-       "pos": "動 再帰",
-       "ja": "sich auf et.⁴ stützen 〜に頼る",
-       "aid": "w_a1593d00ee"
+       "lemma": "sich stützen",
+       "pos": "動 再",
+       "ja": "（auf et.⁴）頼る",
+       "aid": "w_a3f7b60719"
       },
       {
        "w": "ausschließlich",
@@ -5021,7 +5748,9 @@
        "「高次の認識の神殿」に足を踏み入れてよい。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Hat …, dann ～：wenn を省いた条件文。"
+     ],
      "words": [
       {
        "w": "Tempel",
@@ -5029,6 +5758,13 @@
        "pos": "名 男",
        "ja": "神殿",
        "aid": "w_18eb76287c"
+      },
+      {
+       "w": "betreten",
+       "lemma": "betreten",
+       "pos": "動 他 非分離",
+       "ja": "足を踏み入れる",
+       "aid": "w_b314d4e4f8"
       }
      ]
     },
@@ -5045,7 +5781,9 @@
        "ごくごくわずかなほのめかしでしかありえない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "was … zu sagen ist「言われうること」（sein＋zu 不定詞）。allerspärlichst は spärlich（乏しい）の最上級を aller- で強めたもの。"
+     ],
      "words": [
       {
        "w": "allerspärlichste",
@@ -5077,7 +5815,9 @@
        "神秘学の教えを何も「漏らさない」という。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wird … ausgedrückt は受動「表される」。habe … zu leisten は接続法1式の間接話法「立てなければならない（と）」。"
+     ],
      "words": [
       {
        "w": "leisten",
@@ -5122,7 +5862,9 @@
        "決して事柄にかなっておらず、さしあたり誤解を招きさえする。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Doch sind …：Doch のあとで動詞が前に出ている。"
+     ],
      "words": [
       {
        "w": "keineswegs",
@@ -5199,7 +5941,9 @@
        "初めて本当に世界を理解しはじめる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "erst recht「初めて本当に」。anfangen, … zu ～「〜しはじめる」。"
+     ],
      "words": [
       {
        "w": "erst recht",
@@ -5227,7 +5971,9 @@
        "それに見合った心配りである、それを代弁する。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Nicht auf A …, sondern vielmehr auf B「AではなくむしろBが（大切だ）」。es kommt auf et.⁴ an。sie は die höheren Wahrheiten を受ける。"
+     ],
      "words": [
       {
        "w": "Verschweigen",
@@ -5240,13 +5986,13 @@
        "w": "Takt",
        "lemma": "der Takt",
        "pos": "名 男",
-       "ja": "心配り、如才なさ",
+       "ja": "心配り、機転",
        "aid": "w_f395c0951d"
       },
       {
        "w": "vertreten",
        "lemma": "vertreten",
-       "pos": "動 他",
+       "pos": "動 他 非分離",
        "ja": "代弁する、擁護する",
        "aid": "w_68c223c5f0"
       }
@@ -5265,7 +6011,9 @@
        "まったく別のことだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Worüber …, das ist ～：worüber 節を das で受け直す。"
+     ],
      "words": []
     },
     {
@@ -5285,7 +6033,9 @@
        "とりわけ話していたその仕方に関して。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich³ et.⁴ aneignen「身につける」が eignet sich … an と分かれる。worüber は vieles を受ける。"
+     ],
      "words": [
       {
        "w": "herrliche",
@@ -5298,11 +6048,11 @@
     },
     {
      "de": "Ein schlechter Eingeweihter wäre der, welcher nicht die erfahrenen Geheimnisse in den Dienst der Welt stellte, so gut und soweit dies nur möglich ist.",
-     "ja": "経験した秘密を、できるかぎりよく、できるかぎりの範囲で、世界への奉仕に役立てない者は、悪い参入者であろう。",
+     "ja": "経験した秘密を、できるかぎりよく、できるかぎりの範囲で、世界への奉仕に役立てない者は、悪い霊界参入者であろう。",
      "chunks": [
       [
        "Ein schlechter Eingeweihter wäre der,",
-       "悪い参入者であろう、"
+       "悪い霊界参入者であろう、"
       ],
       [
        "welcher nicht die erfahrenen Geheimnisse in den Dienst der Welt stellte,",
@@ -5313,7 +6063,9 @@
        "できるかぎりよく、できるかぎりの範囲で。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wäre, stellte は接続法2式。der, welcher …「〜する者」。so gut und soweit「できるかぎりよく、できるかぎりの範囲で」。"
+     ],
      "words": []
     },
     {
@@ -5329,7 +6081,9 @@
        "受け取るべき人の側の無理解だけを除いて。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "kein anderes … als allein ～「〜以外にほかの〜はない」。von seiten dessen, der …「〜する人の側からの」。"
+     ],
      "words": [
       {
        "w": "Nichtverstehen",
@@ -5360,7 +6114,9 @@
        "もっとも高次の秘密は向いていない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich zu et.³ eignen「〜に向いている」。"
+     ],
      "words": [
       {
        "w": "eignen",
@@ -5384,7 +6140,9 @@
        "述べた発達段階に達した（だれにも）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "niemandem は3格、der … はそれを受ける関係代名詞。"
+     ],
      "words": [
       {
        "w": "verboten",
@@ -5408,7 +6166,9 @@
        "彼にそうした趣旨の「誓い」を課さない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "auferlegen「課す」が legt … auf と分かれる。dahingehend「その趣旨の」。"
+     ],
      "words": [
       {
        "w": "dahingehenden",
@@ -5452,7 +6212,9 @@
        "なすべきことを。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Was er lernt, ist, … zu finden「彼が学ぶのは〜を見つけることである」。hat zu tun「なすべきである」。"
+     ],
      "words": []
     },
     {
@@ -5472,7 +6234,9 @@
        "そうした責任を担えるまでに。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "nichts, als daß …「〜ということ以外の何ものでもない」。reif …, … tragen zu können「担えるまでに熟した」。"
+     ],
      "words": [
       {
        "w": "Verantwortung",
@@ -5485,7 +6249,7 @@
     }
    ],
    "n": 20,
-   "free": "神秘学徒がこの試練に合格したら、「高次の認識の神殿」に足を踏み入れてよいのです。それについてさらに言えることは、ごくごくわずかなほのめかしにすぎません。いま果たすべきことは、よく、神秘学徒は神秘学の教えを何も「漏らさない」という「誓い」を立てなければならない、という言い方で表されます。けれども「誓い」や「漏らす」という表現は、決して事柄にかなっておらず、さしあたりは誤解を招きさえします。ふつうの意味での「誓い」が問題なのではありません。むしろ、発達のこの段階で、一つの経験をするのです。神秘学の教えをどのように用いるか、どのようにそれを人類への奉仕に役立てるかを学びます。そこで初めて、本当に世界を理解しはじめます。そこで大切なのは、高次の真理を「黙っておく」ことではなく、むしろ、それにふさわしい仕方、ふさわしい心配りで、それを代弁することです。「沈黙する」ことを学ぶのは、まったく別のことについてです。すなわち、以前に話していた多くのことについて、とりわけ話していたその話し方について、このすばらしい性質を身につけるのです。経験した秘密を、できるかぎりよく、できるかぎりの範囲で、世界への奉仕に役立てない人は、悪い参入者でしょう。この領域で伝えることへの障害は、受け取るべき人の側の無理解のほかにはありません。もっとも、高次の秘密は気ままに語るのには向いていません。けれども、述べた発達段階に達した人には、何ひとつ言うことが「禁じられて」はいません。ほかのどんな人も存在も、その人にそうした「誓い」を課しはしません。すべてはその人自身の責任に委ねられています。その人が学ぶのは、どんな状況でも、なすべきことをまったく自分自身で見つけることです。そして「誓い」とは、人間がそうした責任を担えるまでに熟した、ということ以外の何ものでもありません。"
+   "free": "神秘学徒がこの試練に合格したら、「高次の認識の神殿」に足を踏み入れてよいのです。それについてさらに言えることは、ごくごくわずかなほのめかしにすぎません。いま果たすべきことは、よく、神秘学徒は神秘学の教えを何も「漏らさない」という「誓い」を立てなければならない、という言い方で表されます。けれども「誓い」や「漏らす」という表現は、決して事柄にかなっておらず、さしあたりは誤解を招きさえします。ふつうの意味での「誓い」が問題なのではありません。むしろ、発達のこの段階で、一つの経験をするのです。神秘学の教えをどのように用いるか、どのようにそれを人類への奉仕に役立てるかを学びます。そこで初めて、本当に世界を理解しはじめます。そこで大切なのは、高次の真理を「黙っておく」ことではなく、むしろ、それにふさわしい仕方、ふさわしい心配りで、それを代弁することです。「沈黙する」ことを学ぶのは、まったく別のことについてです。すなわち、以前に話していた多くのことについて、とりわけ話していたその話し方について、このすばらしい性質を身につけるのです。経験した秘密を、できるかぎりよく、できるかぎりの範囲で、世界への奉仕に役立てない人は、悪い霊界参入者でしょう。この領域で伝えることへの障害は、受け取るべき人の側の無理解のほかにはありません。もっとも、高次の秘密は気ままに語るのには向いていません。けれども、述べた発達段階に達した人には、何ひとつ言うことが「禁じられて」はいません。ほかのどんな人も存在も、その人にそうした「誓い」を課しはしません。すべてはその人自身の責任に委ねられています。その人が学ぶのは、どんな状況でも、なすべきことをまったく自分自身で見つけることです。そして「誓い」とは、人間がそうした責任を担えるまでに熟した、ということ以外の何ものでもありません。"
   },
   {
    "sentences": [
@@ -5506,7 +6270,9 @@
        "象徴的に「忘却の飲み物」と呼ばれるものを。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Ist …, dann ～：wenn を省いた条件文。zu et.³ reif werden「〜へと熟する」。dasjenige, was …「〜であるもの」。"
+     ],
      "words": [
       {
        "w": "sinnbildlich",
@@ -5541,24 +6307,26 @@
        "たえず邪魔されることなく、どう働けるかという（秘密に）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wird … eingeweiht は受動「参入させられる」。sich stören lassen「邪魔される」。ohne … zu ～「〜することなく」。"
+     ],
      "words": [
       {
        "w": "Gedächtnis",
        "lemma": "das Gedächtnis",
        "pos": "名 中",
-       "ja": "記憶",
+       "ja": "記憶（力）",
        "aid": "w_ced438948e"
       }
      ]
     },
     {
      "de": "Das ist für den Eingeweihten notwendig.",
-     "ja": "それは参入者にとって必要である。",
+     "ja": "それは霊界参入者にとって必要である。",
      "chunks": [
       [
        "Das ist für den Eingeweihten notwendig.",
-       "それは参入者にとって必要だ。"
+       "それは霊界参入者にとって必要だ。"
       ]
      ],
      "grammar": [],
@@ -5566,7 +6334,7 @@
     },
     {
      "de": "Denn er muß stets das volle Vertrauen in die unmittelbare Gegenwart haben.",
-     "ja": "なぜなら参入者は、いつも、じかの現在に完全な信頼を寄せていなければならないからである。",
+     "ja": "なぜなら霊界参入者は、いつも、じかの現在に完全な信頼を寄せていなければならないからである。",
      "chunks": [
       [
        "Denn er muß stets das volle Vertrauen",
@@ -5577,7 +6345,9 @@
        "じかの現在に寄せていなければならないからだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Vertrauen in et.⁴「〜への信頼」。"
+     ],
      "words": [
       {
        "w": "Gegenwart",
@@ -5601,7 +6371,9 @@
        "人生のあらゆる瞬間に人間のまわりに広がる（ヴェールを）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "zerstören können「壊すことができる」（話法の助動詞＋不定詞は文末）。die は Schleier（複数）を受ける。"
+     ],
      "words": [
       {
        "w": "zerstören",
@@ -5616,6 +6388,13 @@
        "pos": "動 再帰",
        "ja": "sich ausbreiten 広がる",
        "aid": "w_e42933e91a"
+      },
+      {
+       "w": "Schleier",
+       "lemma": "der Schleier",
+       "pos": "名 男",
+       "ja": "ヴェール",
+       "aid": "w_95f57f48c6"
       }
      ]
     },
@@ -5636,7 +6415,9 @@
        "私はさまざまな誤りにさらされる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "nach dem beurteilen, was …「〜ことにもとづいて判断する」。et.³ unterworfen sein「〜にさらされている」。"
+     ],
      "words": [
       {
        "w": "begegnet",
@@ -5667,12 +6448,14 @@
        "人生で得た経験を否定せよとは。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "ist … gemeint「意味されている」。verleugne は接続法1式（間接話法）。"
+     ],
      "words": [
       {
        "w": "verleugne",
        "lemma": "verleugnen",
-       "pos": "動 他",
+       "pos": "動 他 非分離",
        "ja": "否定する",
        "aid": "w_ae01b4450d"
       }
@@ -5691,7 +6474,9 @@
        "できるかぎり。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich³ et.⁴ gegenwärtig halten「〜を心にとどめておく」。so gut man kann「できるかぎり」。"
+     ],
      "words": [
       {
        "w": "gegenwärtig",
@@ -5704,11 +6489,11 @@
     },
     {
      "de": "Aber man muß als Eingeweihter die Fähigkeit haben, jedes neue Erlebnis aus sich selbst zu beurteilen, es ungetrübt durch alle Vergangenheit auf sich wirken zu lassen.",
-     "ja": "けれども参入者としては、新しい体験の一つひとつをそれ自体から判断し、過去のすべてに濁らされずにそれを自分に作用させる能力をもたなければならない。",
+     "ja": "けれども霊界参入者としては、新しい体験の一つひとつをそれ自体から判断し、過去のすべてに濁らされずにそれを自分に作用させる能力をもたなければならない。",
      "chunks": [
       [
        "Aber man muß als Eingeweihter die Fähigkeit haben,",
-       "しかし参入者としては能力をもたねばならない、"
+       "しかし霊界参入者としては能力をもたねばならない、"
       ],
       [
        "jedes neue Erlebnis aus sich selbst zu beurteilen,",
@@ -5719,7 +6504,9 @@
        "過去のすべてに濁らされずにそれを自分に作用させる（能力を）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "auf sich wirken lassen「自分に作用させる」。ungetrübt は「濁らされずに」（trüben の過去分詞＋un-）。"
+     ],
      "words": [
       {
        "w": "Erlebnis",
@@ -5732,7 +6519,7 @@
        "w": "ungetrübt",
        "lemma": "ungetrübt",
        "pos": "形",
-       "ja": "濁っていない",
+       "ja": "濁らされない",
        "aid": "w_9d8b6624b3"
       },
       {
@@ -5761,7 +6548,9 @@
        "まったく新しい啓示をもたらしうることを。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "auf et.⁴ gefaßt sein「〜を覚悟している」。darauf … daß で中身を示す。ein jegliches「どの〜も」。"
+     ],
      "words": [
       {
        "w": "jegliches",
@@ -5776,6 +6565,13 @@
        "pos": "名 女 -en",
        "ja": "啓示",
        "aid": "w_0dbaba69f9"
+      },
+      {
+       "w": "gefaßt",
+       "lemma": "gefaßt",
+       "pos": "形",
+       "ja": "（auf et.⁴）覚悟している",
+       "aid": "w_568bbf11e1"
       }
      ]
     },
@@ -5792,7 +6588,9 @@
        "私は誤りにさらされる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Beurteile ich …, so ～：wenn を省いた条件文。"
+     ],
      "words": []
     },
     {
@@ -5808,7 +6606,9 @@
        "それが私に新しいものを見る力を与えることによって。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Gerade dadurch …, daß ～「まさに〜することによって」。jn. befähigen, … zu ～「〜に…する能力を与える」。"
+     ],
      "words": [
       {
        "w": "nützlichsten",
@@ -5843,7 +6643,9 @@
        "私に向かって現れる（物や存在の）、おそらくまったく見ないだろう。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Hätte …, so würde ～：接続法2式の非現実の条件文。"
+     ],
      "words": [
       {
        "w": "entgegentreten",
@@ -5871,7 +6673,9 @@
        "経験は役立つべきだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "zum Sehen des Neuen「新しいものを見るために」（動詞の名詞化）。"
+     ],
      "words": [
       {
        "w": "Beurteilung",
@@ -5891,11 +6695,11 @@
     },
     {
      "de": "In dieser Beziehung erlangt der Eingeweihte ganz bestimmte Fähigkeiten.",
-     "ja": "この点で、参入者はまったく特定の能力を得る。",
+     "ja": "この点で、霊界参入者はまったく特定の能力を得る。",
      "chunks": [
       [
        "In dieser Beziehung erlangt der Eingeweihte ganz bestimmte Fähigkeiten.",
-       "この点で参入者はまったく特定の能力を得る。"
+       "この点で霊界参入者はまったく特定の能力を得る。"
       ]
      ],
      "grammar": [],
@@ -5903,7 +6707,7 @@
     },
     {
      "de": "Dadurch enthüllen sich ihm viele Dinge, die dem Uneingeweihten verborgen bleiben.",
-     "ja": "それによって、参入していない人には隠されたままの多くの物事が、参入者に姿を現す。",
+     "ja": "それによって、霊界に参入していない人には隠されたままの多くの物事が、霊界参入者に姿を現す。",
      "chunks": [
       [
        "Dadurch enthüllen sich ihm viele Dinge,",
@@ -5911,32 +6715,36 @@
       ],
       [
        "die dem Uneingeweihten verborgen bleiben.",
-       "参入していない人には隠されたままの（物事が）。"
+       "霊界に参入していない人には隠されたままの（物事が）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich enthüllen「姿を現す」。ihm は霊界参入者。"
+     ],
      "words": []
     }
    ],
    "n": 21,
-   "free": "志願者が述べたことへと熟したら、象徴的に「忘却の飲み物」と呼ばれるものを受け取ります。すなわち、低い記憶にたえず邪魔されることなく働くにはどうすればよいか、という秘密に参入させられるのです。それは参入者にとって必要です。参入者は、いつも、じかの現在に完全な信頼を寄せていなければならないからです。人生のあらゆる瞬間に人間のまわりに広がる記憶のヴェールを、壊すことができなければなりません。今日出会ったことを、昨日経験したことにもとづいて判断するなら、私はさまざまな誤りにさらされます。もちろん、人生で得た経験を否定せよ、という意味ではありません。できるかぎりそれをいつも心にとどめておくべきです。けれども参入者としては、新しい体験の一つひとつをそれ自体から判断し、過去のすべてに濁らされずにそれを自分に作用させる能力をもたなければなりません。どんな物や存在も、私にまったく新しい啓示をもたらしうることを、あらゆる瞬間に覚悟していなければなりません。新しいものを古いものにもとづいて判断すれば、私は誤りにさらされます。古い経験の記憶がいちばん役に立つのは、まさに、それが新しいものを見る力を与えてくれることによってです。ある特定の経験がなかったら、私に向かって現れる物や存在の性質を、私はおそらくまったく見ないでしょう。けれども経験は、新しいものを見るためにこそ役立つべきであって、新しいものを古いものにもとづいて判断するためではありません。この点で、参入者はまったく特定の能力を得ます。それによって、参入していない人には隠されたままの多くの物事が、参入者に姿を現すのです。"
+   "free": "志願者が述べたことへと熟したら、象徴的に「忘却の飲み物」と呼ばれるものを受け取ります。すなわち、低い記憶にたえず邪魔されることなく働くにはどうすればよいか、という秘密に参入させられるのです。それは霊界参入者にとって必要です。霊界参入者は、いつも、じかの現在に完全な信頼を寄せていなければならないからです。人生のあらゆる瞬間に人間のまわりに広がる記憶のヴェールを、壊すことができなければなりません。今日出会ったことを、昨日経験したことにもとづいて判断するなら、私はさまざまな誤りにさらされます。もちろん、人生で得た経験を否定せよ、という意味ではありません。できるかぎりそれをいつも心にとどめておくべきです。けれども霊界参入者としては、新しい体験の一つひとつをそれ自体から判断し、過去のすべてに濁らされずにそれを自分に作用させる能力をもたなければなりません。どんな物や存在も、私にまったく新しい啓示をもたらしうることを、あらゆる瞬間に覚悟していなければなりません。新しいものを古いものにもとづいて判断すれば、私は誤りにさらされます。古い経験の記憶がいちばん役に立つのは、まさに、それが新しいものを見る力を与えてくれることによってです。ある特定の経験がなかったら、私に向かって現れる物や存在の性質を、私はおそらくまったく見ないでしょう。けれども経験は、新しいものを見るためにこそ役立つべきであって、新しいものを古いものにもとづいて判断するためではありません。この点で、霊界参入者はまったく特定の能力を得ます。それによって、霊界に参入していない人には隠されたままの多くの物事が、霊界参入者に姿を現すのです。"
   },
   {
    "sentences": [
     {
      "de": "Der zweite «Trank», der dem Eingeweihten verabreicht wird, ist der «Gedächtnistrank».",
-     "ja": "参入者に与えられる第二の「飲み物」は、「記憶の飲み物」である。",
+     "ja": "霊界参入者に与えられる第二の「飲み物」は、「記憶の飲み物」である。",
      "chunks": [
       [
        "Der zweite «Trank», der dem Eingeweihten verabreicht wird,",
-       "参入者に与えられる第二の「飲み物」は、"
+       "霊界参入者に与えられる第二の「飲み物」は、"
       ],
       [
        "ist der «Gedächtnistrank».",
        "「記憶の飲み物」である。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "verabreichen「（薬などを）与える」。wird … verabreicht は受動。"
+     ],
      "words": [
       {
        "w": "Trank",
@@ -5963,7 +6771,7 @@
     },
     {
      "de": "Durch ihn erlangt er die Fähigkeit, höhere Geheimnisse stets im Geiste gegenwärtig zu haben.",
-     "ja": "それによって参入者は、高次の秘密をいつも霊の中に現前させておく能力を得る。",
+     "ja": "それによって霊界参入者は、高次の秘密をいつも霊の中に現前させておく能力を得る。",
      "chunks": [
       [
        "Durch ihn erlangt er die Fähigkeit,",
@@ -5974,7 +6782,9 @@
        "高次の秘密をいつも霊の中に現前させておく（能力を）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "ihn は Trank を受ける。gegenwärtig haben「現前させておく」。"
+     ],
      "words": []
     },
     {
@@ -5986,7 +6796,9 @@
        "そのためにはふつうの記憶では足りないだろう。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "würde … ausreichen は接続法2式「足りるだろう」。"
+     ],
      "words": [
       {
        "w": "ausreichen",
@@ -6006,7 +6818,9 @@
        "高次の真理とまったく一つにならねばならない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "eins werden mit et.³「〜と一つになる」。"
+     ],
      "words": []
     },
     {
@@ -6026,7 +6840,9 @@
        "ふつうの人間として食べたり飲んだりするように。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "nicht nur …, sondern ～「〜だけでなく〜」。sie は die höheren Wahrheiten。"
+     ],
      "words": [
       {
        "w": "selbstverständlich",
@@ -6053,7 +6869,9 @@
        "それは練習、習慣、好みにならねばならない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Übung, Gewöhnung, Neigung が述語で、主語 sie（真理）が後ろにある。"
+     ],
      "words": [
       {
        "w": "Gewöhnung",
@@ -6081,7 +6899,9 @@
        "肉体の生命機能のように彼を通って流れなければならない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "nicht … zu ～ brauchen「〜する必要はない」。sich darstellen「表れる」。"
+     ],
      "words": [
       {
        "w": "darstellen",
@@ -6093,7 +6913,7 @@
       {
        "w": "Lebensfunktionen",
        "lemma": "die Lebensfunktion",
-       "pos": "名 女 -en",
+       "pos": "名 女",
        "ja": "生命機能",
        "aid": "w_5d70c480a6"
       },
@@ -6108,23 +6928,25 @@
     },
     {
      "de": "So macht er sich in geistigem Sinne immer mehr zu dem, wozu ihn im physischen die Natur gemacht hat.",
-     "ja": "こうして人間は、物質的な面で自然が人間をそうしたものにしたものへと、霊的な意味で自分をますますしていくのである。",
+     "ja": "こうして人間は、自然が物質の面で人間をつくり上げたように、霊の面で自分自身をますますつくり上げていく。",
      "chunks": [
       [
        "So macht er sich in geistigem Sinne immer mehr zu dem,",
-       "こうして彼は霊的な意味で自分をますますそのものにしていく、"
+       "こうして彼は霊の意味で自分をますますそのものにしていく、"
       ],
       [
        "wozu ihn im physischen die Natur gemacht hat.",
-       "物質的な（意味で）自然が彼をしたものへと。"
+       "自然が物質の（意味で）彼をそれにしたものへと。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich zu dem machen, wozu …「〜であるものへと自分をする」。im physischen の後に Sinne が省かれている。"
+     ],
      "words": []
     }
    ],
    "n": 22,
-   "free": "参入者に与えられる第二の「飲み物」は、「記憶の飲み物」です。それによって参入者は、高次の秘密をいつも霊の中に現前させておく能力を得ます。そのためには、ふつうの記憶では足りないでしょう。高次の真理とまったく一つにならなければなりません。それをただ知っているだけでなく、ふつうの人間として食べたり飲んだりするように、生きた行いの中でまったく当たり前に扱わなければなりません。それが練習となり、習慣となり、好みとならなければなりません。ふつうの意味でそれについて考えこむ必要がまったくないようでなければなりません。それは人間自身を通して表れ、肉体の生命機能のように人間を通って流れなければなりません。こうして人間は、物質的な面で自然が人間をそうしたものへと、霊的な意味で自分をますますつくり上げていくのです。"
+   "free": "霊界参入者に与えられる第二の「飲み物」は、「記憶の飲み物」です。それによって霊界参入者は、高次の秘密をいつも霊の中に現前させておく能力を得ます。そのためには、ふつうの記憶では足りないでしょう。高次の真理とまったく一つにならなければなりません。それをただ知っているだけでなく、ふつうの人間として食べたり飲んだりするように、生きた行いの中でまったく当たり前に扱わなければなりません。それが練習となり、習慣となり、好みとならなければなりません。ふつうの意味でそれについて考えこむ必要がまったくないようでなければなりません。それは人間自身を通して表れ、肉体の生命機能のように人間を通って流れなければなりません。こうして人間は、自然が物質の面で人間をつくり上げたように、霊の面で自分自身をますますつくり上げていくのです。"
   }
  ],
  "total_paragraphs": 22

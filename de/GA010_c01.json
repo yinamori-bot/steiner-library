@@ -756,7 +756,7 @@
    "sentences": [
     {
      "de": "Diejenigen, welche in die Natur des Geheimwissens eingeweiht sind, wundern sich nicht im geringsten darüber, daß die Uneingeweihten so denken.",
-     "ja": "秘密の知の本性に参入した人々は、参入していない人がそう考えることに少しも驚かない。",
+     "ja": "神秘学の知の本性に参入した人々は、霊界に参入していない人がそう考えることに少しも驚かない。",
      "chunks": [
       [
        "Diejenigen,",
@@ -764,7 +764,7 @@
       ],
       [
        "welche in die Natur des Geheimwissens eingeweiht sind,",
-       "秘密の知の本性へと参入している（人々は）、"
+       "神秘学の知の本性へと参入している（人々は）、"
       ],
       [
        "wundern sich nicht im geringsten darüber,",
@@ -772,7 +772,7 @@
       ],
       [
        "daß die Uneingeweihten so denken.",
-       "参入していない人々がそう考えることに。"
+       "霊界に参入していない人々がそう考えることに。"
       ]
      ],
      "grammar": [
@@ -785,7 +785,7 @@
        "w": "eingeweiht",
        "lemma": "einweihen",
        "pos": "動 分離",
-       "ja": "秘儀に参入させる、手ほどきする",
+       "ja": "霊界に参入させる、手ほどきする",
        "note": "eingeweiht sein 参入している",
        "aid": "w_0ee1523251"
       },
@@ -793,7 +793,7 @@
        "w": "Geheimwissens",
        "lemma": "das Geheimwissen",
        "pos": "名 中",
-       "ja": "秘密の知、神秘学の知識",
+       "ja": "神秘学の知、神秘学の知識",
        "aid": "w_da1bf20a41"
       },
       {
@@ -815,7 +815,7 @@
        "w": "Uneingeweihten",
        "lemma": "der/die Uneingeweihte",
        "pos": "名 形容詞変化",
-       "ja": "参入していない人",
+       "ja": "霊界に参入していない人",
        "aid": "w_432f84f120"
       }
      ]
@@ -897,7 +897,7 @@
     },
     {
      "de": "Nun kann man fragen: wie soll denn der Uneingeweihte überhaupt irgendein menschliches Interesse an dem sogenannten Geheimwissen unter solchen Umständen erlangen?",
-     "ja": "そこで、こう問うことができる。それなら参入していない人は、こういう事情のもとで、いわゆる秘密の知にそもそもどうやって人間らしい関心を持てばよいのか、と。",
+     "ja": "そこで、こう問うことができる。それなら霊界に参入していない人は、こういう事情のもとで、いわゆる神秘学の知にそもそもどうやって人間らしい関心を持てばよいのか、と。",
      "chunks": [
       [
        "Nun kann man fragen:",
@@ -905,7 +905,7 @@
       ],
       [
        "wie soll denn der Uneingeweihte",
-       "いったい、参入していない人は、どのようにして"
+       "いったい、霊界に参入していない人は、どのようにして"
       ],
       [
        "überhaupt irgendein menschliches Interesse",
@@ -913,7 +913,7 @@
       ],
       [
        "an dem sogenannten Geheimwissen",
-       "いわゆる秘密の知への（関心を）"
+       "いわゆる神秘学の知への（関心を）"
       ],
       [
        "unter solchen Umständen erlangen?",
@@ -1000,7 +1000,7 @@
     },
     {
      "de": "Aber schon einer solchen Frage liegt eine ganz irrtümliche Vorstellung von dem Wesen des Geheimwissens zugrunde.",
-     "ja": "しかし、すでにそのような問いの根底に、秘密の知の本質についてのまったく誤った考えがある。",
+     "ja": "しかし、すでにそのような問いの根底に、神秘学の知の本質についてのまったく誤った考えがある。",
      "chunks": [
       [
        "Aber schon einer solchen Frage",
@@ -1012,7 +1012,7 @@
       ],
       [
        "von dem Wesen des Geheimwissens zugrunde.",
-       "秘密の知の本質についての（考えが）。"
+       "神秘学の知の本質についての（考えが）。"
       ]
      ],
      "grammar": [
@@ -1044,11 +1044,11 @@
     },
     {
      "de": "In Wahrheit verhält es sich mit dem Geheimwissen nämlich doch nicht anders als mit allem übrigen Wissen und Können des Menschen.",
-     "ja": "実際には、秘密の知も、人間のそのほかのあらゆる知識や技能と事情は少しも違わないのである。",
+     "ja": "実際には、神秘学の知も、人間のそのほかのあらゆる知識や技能と事情は少しも違わないのである。",
      "chunks": [
       [
        "In Wahrheit verhält es sich mit dem Geheimwissen",
-       "実は、秘密の知に関しても事情は"
+       "実は、神秘学の知に関しても事情は"
       ],
       [
        "nämlich doch nicht anders",
@@ -1096,11 +1096,11 @@
     },
     {
      "de": "Dieses Geheimwissen ist für den Durchschnittsmenschen in keiner anderen Beziehung ein Geheimnis, als warum das Schreiben für den ein Geheimnis ist, der es nicht gelernt hat.",
-     "ja": "この秘密の知が普通の人にとって秘密であるのは、書くことを習っていない人にとって書くことが秘密であるのと、同じ意味においてでしかない。",
+     "ja": "この神秘学の知が普通の人にとって秘密であるのは、書くことを習っていない人にとって書くことが秘密であるのと、同じ意味においてでしかない。",
      "chunks": [
       [
        "Dieses Geheimwissen ist für den Durchschnittsmenschen",
-       "この秘密の知は普通の人にとって"
+       "この神秘学の知は普通の人にとって"
       ],
       [
        "in keiner anderen Beziehung ein Geheimnis,",
@@ -1357,7 +1357,7 @@
     }
    ],
    "n": 2,
-   "free": "秘密の知に参入した人たちは、参入していない人がこのように考えることに少しも驚きません。霊界参入の秘密が何であるかは、存在の高い秘密への参入をある程度まで自分で体験した人にしか分からないからです。では、参入していない人は、そもそもどうやってこの「秘密の知」に人間らしい関心を持てばよいのか、と問う人もいるでしょう。性質をまったく思い描けないものを、どうして、何のために求めるのか、と。けれども、こうした問いの根には、秘密の知の本質についての完全な思い違いがあります。実は秘密の知も、人間のほかのあらゆる知識や技能と少しも変わりません。普通の人にとってそれが秘密であるのは、書くことを習っていない人にとって書くことが秘密であるのと同じ意味でしかないのです。正しい道を選べば誰でも書けるようになるように、それにふさわしい道を求めれば、誰でも神秘学徒に、さらには神秘学の師にさえなれます。ただ一点だけ、外の知識や技能と事情が違います。貧しさや、生まれ落ちた文化の事情のために、書く技術を身につける機会がない人もいます。しかし高次の世界での知と能力を得ることについては、真剣に求める人を妨げるものは何もありません。"
+   "free": "神秘学の知に参入した人たちは、霊界に参入していない人がこのように考えることに少しも驚きません。霊界参入の秘密が何であるかは、存在の高い秘密への参入をある程度まで自分で体験した人にしか分からないからです。では、霊界に参入していない人は、そもそもどうやってこの「神秘学の知」に人間らしい関心を持てばよいのか、と問う人もいるでしょう。性質をまったく思い描けないものを、どうして、何のために求めるのか、と。けれども、こうした問いの根には、神秘学の知の本質についての完全な思い違いがあります。実は神秘学の知も、人間のほかのあらゆる知識や技能と少しも変わりません。普通の人にとってそれが秘密であるのは、書くことを習っていない人にとって書くことが秘密であるのと同じ意味でしかないのです。正しい道を選べば誰でも書けるようになるように、それにふさわしい道を求めれば、誰でも神秘学徒に、さらには神秘学の師にさえなれます。ただ一点だけ、外の知識や技能と事情が違います。貧しさや、生まれ落ちた文化の事情のために、書く技術を身につける機会がない人もいます。しかし高次の世界での知と能力を得ることについては、真剣に求める人を妨げるものは何もありません。"
   },
   {
    "sentences": [
@@ -1435,7 +1435,7 @@
     },
     {
      "de": "Erstens wird derjenige, der ernstlich nach höherem Wissen trachtet, keine Mühe, kein Hindernis scheuen, um einen Eingeweihten aufzusuchen, der ihn in die höheren Geheimnisse der Welt einführen kann.",
-     "ja": "第一に、真剣に高い知を求める人は、世界の高い秘密へと導いてくれる参入者を探し出すためなら、どんな苦労も、どんな障害も恐れないだろう。",
+     "ja": "第一に、真剣に高い知を求める人は、世界の高い秘密へと導いてくれる霊界参入者を探し出すためなら、どんな苦労も、どんな障害も恐れないだろう。",
      "chunks": [
       [
        "Erstens wird derjenige,",
@@ -1451,11 +1451,11 @@
       ],
       [
        "um einen Eingeweihten aufzusuchen,",
-       "ひとりの参入者を探し出すために、"
+       "ひとりの霊界参入者を探し出すために、"
       ],
       [
        "der ihn in die höheren Geheimnisse der Welt einführen kann.",
-       "彼を世界の高い秘密へと導き入れることのできる（参入者を）。"
+       "彼を世界の高い秘密へと導き入れることのできる（霊界参入者を）。"
       ]
      ],
      "grammar": [
@@ -1496,7 +1496,7 @@
        "w": "Eingeweihten",
        "lemma": "der/die Eingeweihte",
        "pos": "名 形容詞変化",
-       "ja": "参入者、秘儀に通じた人",
+       "ja": "霊界参入者、秘儀に通じた人",
        "aid": "w_1fc22b4ded"
       },
       {
@@ -1570,11 +1570,11 @@
     },
     {
      "de": "Denn es gibt ein natürliches Gesetz für alle Eingeweihten, das sie dazu veranlaßt, keinem suchenden Menschen ein ihm gebührendes Wissen vorzuenthalten.",
-     "ja": "というのは、すべての参入者には自然の法則があって、それによって彼らは、求める人に、その人にふさわしい知を出し惜しむことは決してしないからである。",
+     "ja": "というのは、すべての霊界参入者には自然の法則があって、それによって彼らは、求める人に、その人にふさわしい知を出し惜しむことは決してしないからである。",
      "chunks": [
       [
        "Denn es gibt ein natürliches Gesetz für alle Eingeweihten,",
-       "なぜなら、すべての参入者にとって自然の法則がある、"
+       "なぜなら、すべての霊界参入者にとって自然の法則がある、"
       ],
       [
        "das sie dazu veranlaßt,",
@@ -1630,7 +1630,7 @@
     },
     {
      "de": "Aber es gibt ein ebenso natürliches Gesetz, welches besagt, daß niemandem irgend etwas von dem Geheimwissen ausgeliefert werden kann, zu dem er nicht berufen ist.",
-     "ja": "しかし同じように自然な法則があって、それは、誰に対しても、その人が受けるべく召されていない秘密の知は、何ひとつ渡してはならない、と告げている。",
+     "ja": "しかし同じように自然な法則があって、それは、誰に対しても、その人が受けるべく召されていない神秘学の知は、何ひとつ渡してはならない、と告げている。",
      "chunks": [
       [
        "Aber es gibt ein ebenso natürliches Gesetz,",
@@ -1642,7 +1642,7 @@
       ],
       [
        "daß niemandem irgend etwas von dem Geheimwissen ausgeliefert werden kann,",
-       "誰にも秘密の知のうちの何ものも渡されえない、"
+       "誰にも神秘学の知のうちの何ものも渡されえない、"
       ],
       [
        "zu dem er nicht berufen ist.",
@@ -1687,11 +1687,11 @@
     },
     {
      "de": "Und ein Eingeweihter ist um so vollkommener, je strenger er diese beiden Gesetze beobachtet.",
-     "ja": "そして参入者は、この二つの法則を厳しく守るほど、それだけ完全なのである。",
+     "ja": "そして霊界参入者は、この二つの法則を厳しく守るほど、それだけ完全なのである。",
      "chunks": [
       [
        "Und ein Eingeweihter ist um so vollkommener,",
-       "そして参入者はそれだけいっそう完全である、"
+       "そして霊界参入者はそれだけいっそう完全である、"
       ],
       [
        "je strenger er diese beiden Gesetze beobachtet.",
@@ -1728,7 +1728,7 @@
     },
     {
      "de": "Das geistige Band, das alle Eingeweihten umfaßt, ist kein äußeres, aber die beiden genannten Gesetze bilden feste Klammern, durch welche die Bestandteile dieses Bandes zusammengehalten werden.",
-     "ja": "すべての参入者を包む霊的な絆は外的なものではないが、上に挙げた二つの法則が、この絆の構成要素をつなぎとめる固い留め金となっている。",
+     "ja": "すべての霊界参入者を包む霊的な絆は外的なものではないが、上に挙げた二つの法則が、この絆の構成要素をつなぎとめる固い留め金となっている。",
      "chunks": [
       [
        "Das geistige Band,",
@@ -1736,7 +1736,7 @@
       ],
       [
        "das alle Eingeweihten umfaßt,",
-       "すべての参入者を包む（絆は）、"
+       "すべての霊界参入者を包む（絆は）、"
       ],
       [
        "ist kein äußeres,",
@@ -1810,11 +1810,11 @@
     },
     {
      "de": "Du magst in intimer Freundschaft mit einem Eingeweihten leben: du bist doch so lange von seinem Wesen getrennt, bis du selbst ein Eingeweihter geworden bist.",
-     "ja": "あなたが参入者と親密な友情のうちに暮らしているとしても、自分自身が参入者になるまでは、あなたはやはりその人の本質から隔てられている。",
+     "ja": "あなたが霊界参入者と親密な友情のうちに暮らしているとしても、自分自身が霊界参入者になるまでは、あなたはやはりその人の本質から隔てられている。",
      "chunks": [
       [
        "Du magst in intimer Freundschaft mit einem Eingeweihten leben:",
-       "あなたが参入者と親密な友情のうちに暮らしているとしても、"
+       "あなたが霊界参入者と親密な友情のうちに暮らしているとしても、"
       ],
       [
        "du bist doch so lange von seinem Wesen getrennt,",
@@ -1822,7 +1822,7 @@
       ],
       [
        "bis du selbst ein Eingeweihter geworden bist.",
-       "あなた自身が参入者になるまでは。"
+       "あなた自身が霊界参入者になるまでは。"
       ]
      ],
      "grammar": [
@@ -1863,11 +1863,11 @@
     },
     {
      "de": "Du magst das Herz, die Liebe eines Eingeweihten im vollsten Sinne genießen: sein Geheimnis wird er dir erst anvertrauen, wenn du reif dazu bist.",
-     "ja": "あなたが参入者の心と愛を存分に味わっているとしても、彼が秘密を打ち明けるのは、あなたがそれに熟したときになって初めてである。",
+     "ja": "あなたが霊界参入者の心と愛を存分に味わっているとしても、彼が秘密を打ち明けるのは、あなたがそれに熟したときになって初めてである。",
      "chunks": [
       [
        "Du magst das Herz, die Liebe eines Eingeweihten",
-       "あなたが参入者の心を、愛を"
+       "あなたが霊界参入者の心を、愛を"
       ],
       [
        "im vollsten Sinne genießen:",
@@ -2026,7 +2026,7 @@
     }
    ],
    "n": 3,
-   "free": "高い知の師たちをあちこち訪ね歩いて教えを受けなければならない、と思っている人は多いでしょう。けれども二つのことが正しいのです。一つは、真剣に高い知を求める人は、世界の高い秘密へと導いてくれる参入者を探すためなら、どんな苦労も障害もいとわないということ。もう一つは、真剣で誠実な認識への努力があるなら、どんな事情があっても霊界参入のほうがその人を見つけ出す、ということです。というのは、すべての参入者には、求める人にふさわしい知を決して出し惜しまないという自然の法則があるからです。しかし同じように自然な法則として、その人が受けるに値しない秘密の知は、誰にも一切渡してはならない、というものもあります。参入者はこの二つの法則を厳しく守るほど完全です。すべての参入者を結ぶ霊的な絆は外的なものではありませんが、この二つの法則が、絆をつなぎとめる固い留め金になっています。あなたが参入者と親しい友として暮らしていても、自分が参入者になるまでは、その人の本質からは隔てられています。参入者の心と愛を存分に受けていても、その人が秘密を打ち明けるのは、あなたが熟したときだけです。おだてても、責め苦を与えても、あなたに明かしてはならないと分かっていることを、その人に明かさせることはできません。あなたの発達の段階では、まだ魂の中に秘密を正しく迎え入れる用意ができていないからです。"
+   "free": "高い知の師たちをあちこち訪ね歩いて教えを受けなければならない、と思っている人は多いでしょう。けれども二つのことが正しいのです。一つは、真剣に高い知を求める人は、世界の高い秘密へと導いてくれる霊界参入者を探すためなら、どんな苦労も障害もいとわないということ。もう一つは、真剣で誠実な認識への努力があるなら、どんな事情があっても霊界参入のほうがその人を見つけ出す、ということです。というのは、すべての霊界参入者には、求める人にふさわしい知を決して出し惜しまないという自然の法則があるからです。しかし同じように自然な法則として、その人が受けるに値しない神秘学の知は、誰にも一切渡してはならない、というものもあります。霊界参入者はこの二つの法則を厳しく守るほど完全です。すべての霊界参入者を結ぶ霊的な絆は外的なものではありませんが、この二つの法則が、絆をつなぎとめる固い留め金になっています。あなたが霊界参入者と親しい友として暮らしていても、自分が霊界参入者になるまでは、その人の本質からは隔てられています。霊界参入者の心と愛を存分に受けていても、その人が秘密を打ち明けるのは、あなたが熟したときだけです。おだてても、責め苦を与えても、あなたに明かしてはならないと分かっていることを、その人に明かさせることはできません。あなたの発達の段階では、まだ魂の中に秘密を正しく迎え入れる用意ができていないからです。"
   },
   {
    "sentences": [
@@ -2077,7 +2077,7 @@
     },
     {
      "de": "Ihre Richtung ist mit unauslöschbaren, ewigen Buchstaben vorgezeichnet in den Geisteswelten, in denen die Eingeweihten die höheren Geheimnisse behüten.",
-     "ja": "その方向は、参入者たちが高い秘密を守っている霊界の中に、消すことのできない永遠の文字で前もって描かれている。",
+     "ja": "その方向は、霊界参入者たちが高い秘密を守っている霊界の中に、消すことのできない永遠の文字で前もって描かれている。",
      "chunks": [
       [
        "Ihre Richtung ist mit unauslöschbaren, ewigen Buchstaben vorgezeichnet",
@@ -2089,7 +2089,7 @@
       ],
       [
        "in denen die Eingeweihten die höheren Geheimnisse behüten.",
-       "その中で参入者たちが高い秘密を守っている（世界に）。"
+       "その中で霊界参入者たちが高い秘密を守っている（世界に）。"
       ]
      ],
      "grammar": [
@@ -2231,13 +2231,13 @@
     }
    ],
    "n": 4,
-   "free": "人を秘密を受け取るのにふさわしく熟させる道は、厳密に定められています。その方向は、参入者たちが高い秘密を守っている霊界に、消えることのない永遠の文字で前もって記されています。私たちの「歴史」以前の古い時代には、霊の神殿は外からも目に見えるものでした。私たちの生活がこれほど霊を失った今日では、神殿は外の目に見える世界にはありません。けれども霊的にはいたるところにあり、求める人は誰でも見つけることができます。"
+   "free": "人を秘密を受け取るのにふさわしく熟させる道は、厳密に定められています。その方向は、霊界参入者たちが高い秘密を守っている霊界に、消えることのない永遠の文字で前もって記されています。私たちの「歴史」以前の古い時代には、霊の神殿は外からも目に見えるものでした。私たちの生活がこれほど霊を失った今日では、神殿は外の目に見える世界にはありません。けれども霊的にはいたるところにあり、求める人は誰でも見つけることができます。"
   },
   {
    "sentences": [
     {
      "de": "Nur in seiner eigenen Seele kann der Mensch die Mittel finden, die ihm den Mund der Eingeweihten öffnen.",
-     "ja": "人間は自分自身の魂の中にしか、参入者たちの口を開かせる手段を見出すことができない。",
+     "ja": "人間は自分自身の魂の中にしか、霊界参入者たちの口を開かせる手段を見出すことができない。",
      "chunks": [
       [
        "Nur in seiner eigenen Seele",
@@ -2249,7 +2249,7 @@
       ],
       [
        "die ihm den Mund der Eingeweihten öffnen.",
-       "彼に参入者たちの口を開いてくれる（手段を）。"
+       "彼に霊界参入者たちの口を開いてくれる（手段を）。"
       ]
      ],
      "grammar": [
@@ -2333,7 +2333,7 @@
     }
    ],
    "n": 5,
-   "free": "参入者たちの口を開かせる手段を、人は自分自身の魂の中にしか見出せません。ある種の性質を自分の中で一定の高い程度まで育てたとき、最高の霊の宝が与えられるのです。"
+   "free": "霊界参入者たちの口を開かせる手段を、人は自分自身の魂の中にしか見出せません。ある種の性質を自分の中で一定の高い程度まで育てたとき、最高の霊の宝が与えられるのです。"
   },
   {
    "sentences": [
@@ -2377,11 +2377,11 @@
     },
     {
      "de": "Der Geheimforscher nennt diese Grundstimmung den Pfad der Verehrung, der Devotion gegenüber der Wahrheit und Erkenntnis.",
-     "ja": "秘密の探究者は、この基本気分を、真理と認識に対する畏敬、デヴォーション（帰依）の道と呼ぶ。",
+     "ja": "神秘学の探究者は、この基本気分を、真理と認識に対する畏敬、デヴォーション（帰依）の道と呼ぶ。",
      "chunks": [
       [
        "Der Geheimforscher nennt diese Grundstimmung",
-       "秘密の探究者はこの基本的な気分を呼ぶ、"
+       "神秘学の探究者はこの基本的な気分を呼ぶ、"
       ],
       [
        "den Pfad der Verehrung,",
@@ -2401,7 +2401,7 @@
        "w": "Geheimforscher",
        "lemma": "der Geheimforscher",
        "pos": "名 男 -",
-       "ja": "秘密の探究者",
+       "ja": "神秘学の探究者",
        "aid": "w_07e8d57195"
       },
       {
@@ -3025,7 +3025,7 @@
     }
    ],
    "n": 6,
-   "free": "始まりとなるのは、魂のある基本的な気分です。秘密の探究者はこの気分を、真理と認識に対する畏敬、帰依（デヴォーション）の道と呼びます。この気分を持つ人だけが神秘学徒になれます。この分野に経験のある人は、のちに学徒になる人たちには子どものころからどんな素質が見られるかを知っています。自分が敬う人を聖なるおののきをもって見上げる子どもがいます。その畏敬の念は心の奥深くで、批判や反抗の思いが浮かぶことさえ許しません。こうした子どもは、何か敬うべきものを見上げることができると心が満たされる若者に育ちます。こういう人たちの中から、多くの神秘学徒が出てきます。あなたが尊敬する人の扉の前に立ち、初めて訪ねたとき、あなたにとって「聖域」であるその部屋に入るためにドアの取っ手を押すのに聖なるためらいを感じたことがあるなら、そこに表れた感情は、のちに神秘学徒となる芽になりうるものです。成長する人にとって、こうした感情を素質として持っているのは幸せなことです。こうした素質が卑屈さや奴隷根性の芽になるなどとは、決して思わないでください。子どもらしい人への畏敬は、のちに真理と認識への畏敬になります。敬うべきところで敬うことを学んだ人こそ、頭を自由に高く上げることも一番よく心得ている、と経験は教えています。そして、心の深みから湧き出るところなら、どこででも敬うことはふさわしいのです。"
+   "free": "始まりとなるのは、魂のある基本的な気分です。神秘学の探究者はこの気分を、真理と認識に対する畏敬、帰依（デヴォーション）の道と呼びます。この気分を持つ人だけが神秘学徒になれます。この分野に経験のある人は、のちに学徒になる人たちには子どものころからどんな素質が見られるかを知っています。自分が敬う人を聖なるおののきをもって見上げる子どもがいます。その畏敬の念は心の奥深くで、批判や反抗の思いが浮かぶことさえ許しません。こうした子どもは、何か敬うべきものを見上げることができると心が満たされる若者に育ちます。こういう人たちの中から、多くの神秘学徒が出てきます。あなたが尊敬する人の扉の前に立ち、初めて訪ねたとき、あなたにとって「聖域」であるその部屋に入るためにドアの取っ手を押すのに聖なるためらいを感じたことがあるなら、そこに表れた感情は、のちに神秘学徒となる芽になりうるものです。成長する人にとって、こうした感情を素質として持っているのは幸せなことです。こうした素質が卑屈さや奴隷根性の芽になるなどとは、決して思わないでください。子どもらしい人への畏敬は、のちに真理と認識への畏敬になります。敬うべきところで敬うことを学んだ人こそ、頭を自由に高く上げることも一番よく心得ている、と経験は教えています。そして、心の深みから湧き出るところなら、どこででも敬うことはふさわしいのです。"
   },
   {
    "sentences": [
@@ -3081,11 +3081,11 @@
     },
     {
      "de": "Der Eingeweihte hat sich nur dadurch die Kraft errungen, sein Haupt zu den Höhen der Erkenntnis zu erheben, daß er sein Herz in die Tiefen der Ehrfurcht, der Devotion geführt hat.",
-     "ja": "参入者が、認識の高みへと頭を上げる力を勝ち得たのは、ただ、心を畏敬の、デヴォーションの深みへと導いたことによってである。",
+     "ja": "霊界参入者が、認識の高みへと頭を上げる力を勝ち得たのは、ただ、心を畏敬の、デヴォーションの深みへと導いたことによってである。",
      "chunks": [
       [
        "Der Eingeweihte hat sich nur dadurch die Kraft errungen,",
-       "参入者はただ〜によってのみ力を勝ち得た、"
+       "霊界参入者はただ〜によってのみ力を勝ち得た、"
       ],
       [
        "sein Haupt zu den Höhen der Erkenntnis zu erheben,",
@@ -3460,7 +3460,7 @@
     }
    ],
    "n": 7,
-   "free": "私たちより高いものがあるという深い感情を自分の中に育てなければ、自分をより高いものへと発達させる力も見出せないでしょう。参入者が認識の高みへと頭を上げる力を勝ち得たのは、ひとえに心を畏敬と帰依の深みへと導いたからです。霊の高みに登れるのは、謙虚さの門をくぐったときだけです。正しい知を得られるのは、その知を尊ぶことを学んだときだけです。人には確かに、自分の目を光に向ける権利があります。けれどもその権利は獲得しなければなりません。霊の生活にも、物質の世界と同じように法則があります。ガラス棒をそれに合った布でこすれば、ガラス棒は電気を帯び、小さな物を引きつける力を得ます。これは自然の法則で、少し物理を学べば誰でも知っています。同じように、神秘学の初歩を知っている人は、魂の中に育った真の帰依の感情の一つひとつが、遅かれ早かれ認識をさらに進める力を生み出すことを知っています。"
+   "free": "私たちより高いものがあるという深い感情を自分の中に育てなければ、自分をより高いものへと発達させる力も見出せないでしょう。霊界参入者が認識の高みへと頭を上げる力を勝ち得たのは、ひとえに心を畏敬と帰依の深みへと導いたからです。霊の高みに登れるのは、謙虚さの門をくぐったときだけです。正しい知を得られるのは、その知を尊ぶことを学んだときだけです。人には確かに、自分の目を光に向ける権利があります。けれどもその権利は獲得しなければなりません。霊の生活にも、物質の世界と同じように法則があります。ガラス棒をそれに合った布でこすれば、ガラス棒は電気を帯び、小さな物を引きつける力を得ます。これは自然の法則で、少し物理を学べば誰でも知っています。同じように、神秘学の初歩を知っている人は、魂の中に育った真の帰依の感情の一つひとつが、遅かれ早かれ認識をさらに進める力を生み出すことを知っています。"
   },
   {
    "sentences": [
@@ -4661,11 +4661,11 @@
     },
     {
      "de": "Erfahrene Geheimforscher wissen, was sie für eine Kraft dem Umstande verdanken, daß sie immer wieder allen Dingen gegenüber auf das Gute sehen und mit dem richtenden Urteile zurückhalten.",
-     "ja": "経験を積んだ秘密の探究者たちは、すべての物事に対していつも良いところを見て、裁く判断を差し控えてきたことに、自分がどれほどの力を負っているかを知っている。",
+     "ja": "経験を積んだ神秘学の探究者たちは、すべての物事に対していつも良いところを見て、裁く判断を差し控えてきたことに、自分がどれほどの力を負っているかを知っている。",
      "chunks": [
       [
        "Erfahrene Geheimforscher wissen,",
-       "経験を積んだ秘密の探究者は知っている、"
+       "経験を積んだ神秘学の探究者は知っている、"
       ],
       [
        "was sie für eine Kraft dem Umstande verdanken,",
@@ -8192,7 +8192,7 @@
     },
     {
      "de": "Denn es gibt keine besseren Schätzer und Hüter der menschlichen Selbständigkeit als die Geheimforscher.",
-     "ja": "というのも、人間の自立をより良く尊び守る者は、秘密の探究者のほかにはいないからである。",
+     "ja": "というのも、人間の自立をより良く尊び守る者は、神秘学の探究者のほかにはいないからである。",
      "chunks": [
       [
        "Denn es gibt keine besseren Schätzer und Hüter der menschlichen Selbständigkeit",
@@ -8200,7 +8200,7 @@
       ],
       [
        "als die Geheimforscher.",
-       "秘密の探究者以外には。"
+       "神秘学の探究者以外には。"
       ]
      ],
      "grammar": [],
@@ -8223,7 +8223,7 @@
     },
     {
      "de": "Es ist (im vorigen Kapitel) gesagt worden, das Band, das alle Eingeweihten umfaßt, sei ein geistiges, und zwei naturgemäße Gesetze bilden die Klammern, welche die Bestandteile dieses Bandes zusammenhalten.",
-     "ja": "すべての参入者を包む絆は霊的なものであり、二つの自然な法則が、この絆の構成要素をつなぎとめる留め金をなしている、と（前の章で）述べた。",
+     "ja": "すべての霊界参入者を包む絆は霊的なものであり、二つの自然な法則が、この絆の構成要素をつなぎとめる留め金をなしている、と（前の章で）述べた。",
      "chunks": [
       [
        "Es ist (im vorigen Kapitel) gesagt worden,",
@@ -8231,7 +8231,7 @@
       ],
       [
        "das Band, das alle Eingeweihten umfaßt, sei ein geistiges,",
-       "すべての参入者を包む絆は霊的なものであり、"
+       "すべての霊界参入者を包む絆は霊的なものであり、"
       ],
       [
        "und zwei naturgemäße Gesetze bilden die Klammern,",
@@ -8272,11 +8272,11 @@
     },
     {
      "de": "Tritt nun der Eingeweihte aus seinem umschlossenen Geistgebiet heraus, vor die Öffentlichkeit: dann kommt für ihn sogleich ein drittes Gesetz in Betracht.",
-     "ja": "さて参入者が、自分の閉ざされた霊の領域から出て公の場に出てくると、すぐに第三の法則が問題になる。",
+     "ja": "さて霊界参入者が、自分の閉ざされた霊の領域から出て公の場に出てくると、すぐに第三の法則が問題になる。",
      "chunks": [
       [
        "Tritt nun der Eingeweihte aus seinem umschlossenen Geistgebiet heraus,",
-       "さて参入者が自分の囲まれた霊の領域から出て、"
+       "さて霊界参入者が自分の囲まれた霊の領域から出て、"
       ],
       [
        "vor die Öffentlichkeit:",
@@ -8389,7 +8389,7 @@
     }
    ],
    "n": 16,
-   "free": "霊の生活の教師は誰ひとり、こうした規則によってほかの人を支配しようとはしません。誰の自立も損なおうとはしません。人間の自立を、秘密の探究者ほどよく重んじ、守る者はいないのです。すべての参入者を結ぶ絆は霊的なもので、二つの自然な法則がその絆をつなぎとめる留め金になっている、とすでに（前の章で）述べました。参入者が自分の閉ざされた霊の領域から出て、公の場に出てくると、すぐに第三の法則が問題になります。それはこうです。「あなたの行いの一つひとつ、言葉の一つひとつを、あなたによって誰の自由な意志の決断にも干渉することのないように整えよ。」"
+   "free": "霊の生活の教師は誰ひとり、こうした規則によってほかの人を支配しようとはしません。誰の自立も損なおうとはしません。人間の自立を、神秘学の探究者ほどよく重んじ、守る者はいないのです。すべての霊界参入者を結ぶ絆は霊的なもので、二つの自然な法則がその絆をつなぎとめる留め金になっている、とすでに（前の章で）述べました。霊界参入者が自分の閉ざされた霊の領域から出て、公の場に出てくると、すぐに第三の法則が問題になります。それはこうです。「あなたの行いの一つひとつ、言葉の一つひとつを、あなたによって誰の自由な意志の決断にも干渉することのないように整えよ。」"
   },
   {
    "sentences": [

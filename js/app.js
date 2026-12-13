@@ -18,7 +18,11 @@ async function boot() {
   route();
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 }
+// GA番号は3桁にそろえる（GA10 → GA010、GA104a はそのまま）
+const ga3 = g => String(g || '').replace(/^GA0*(\d+)/i, (_, n) => 'GA' + n.padStart(3, '0'));
 function setCatalog(cat) {
+  for (const b of cat.books) b.ga = (b.ga || []).map(ga3);
+  for (const g of cat.ga) g.ga = ga3(g.ga);
   state.cat = cat;
   state.books = cat.books;
   state.byId = Object.fromEntries(cat.books.map(b => [b.id, b]));
@@ -247,7 +251,7 @@ function renderBook(id) {
 }
 
 // ---------- GA一覧 ----------
-const GA_GROUPS = [[1, 50, '著作（GA1〜50）'], [51, 87, '公開講演（GA51〜87）'], [88, 270, '会員向け講演（GA88〜270）'], [271, 354, '専門分野の講演と講座（GA271〜354）']];
+const GA_GROUPS = [[1, 50, '著作（GA001〜050）'], [51, 87, '公開講演（GA051〜087）'], [88, 270, '会員向け講演（GA088〜270）'], [271, 354, '専門分野の講演と講座（GA271〜354）']];
 function renderGAList() {
   setTitle('GA一覧');
   const only = state.gaFilter;
@@ -267,7 +271,7 @@ function renderGAList() {
   $('.seg').onclick = e => { if (e.target.dataset.v) { state.gaFilter = e.target.dataset.v; renderGAList(); } };
 }
 function renderGA(id) {
-  const g = state.gaById[id];
+  const g = state.gaById[ga3(id)];
   if (!g) return go('#/ga');
   setTitle(g.ga);
   const books = g.books.map(i => state.byId[i]).filter(Boolean).sort((a, b) => b.files.length - a.files.length);
@@ -302,7 +306,7 @@ async function doSearch(q) {
   const gaq = /^ga\s*0*(\d+[a-z]?)$/i.exec(nq.replace(/\s/g, ''));
   // 1) 目録
   const hits = state.books.filter(b => {
-    if (gaq) return b.ga.includes('GA' + gaq[1]);
+    if (gaq) return b.ga.includes(ga3('GA' + gaq[1]));
     const hay = nf([b.title, b.authors.join(' '), b.translators.join(' '), b.summary, b.toc, b.ga.join(' '),
       b.ga.map(g => state.gaById[g] ? state.gaById[g].ja + ' ' + state.gaById[g].de : '').join(' '),
       b.editions.map(e => e.title + ' ' + (e.publisher || '') + ' ' + (e.series || '')).join(' ')].join(' '));

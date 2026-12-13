@@ -171,7 +171,7 @@ function parseStruct(line) {
 }
 const stShow = v => v.replace(/#\d+/g, '');
 // 原文の中で語句の位置を探す。"der#2" は2番目の der。見つからなければ語ごとに探す。
-const stRe = t => new RegExp('(?<![\\p{L}\\p{N}])' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![\\p{L}\\p{N}])', 'gu');
+const stRe = t => new RegExp('(?<![\\p{L}\\p{N}])' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![\\p{L}\\p{N}])', 'giu');
 function stFind(de, v) {
   const m = v.match(/^(.*?)(?:#(\d+))?$/), txt = m[1], n = +(m[2] || 1), out = [];
   const re = stRe(txt);

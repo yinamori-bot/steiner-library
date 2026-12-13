@@ -15,7 +15,7 @@
    "sentences": [
     {
      "de": "Es ist geschildert worden, wie bedeutsam für den Menschen die Begegnung mit dem sogenannten kleineren Hüter der «Schwelle» dadurch ist, daß er in diesem ein übersinnliches Wesen gewahr wird, das er gewissermaßen selbst hervorgebracht hat.",
-     "ja": "いわゆる小さな「境閾」の守護者との出会いが人にとってどれほど意味深いかを述べてきた。人はこの守護者の中に、いわば自分自身で生み出した超感覚的な存在に気づくからである。",
+     "ja": "いわゆる小さな「境閾の守護霊」との出会いが人間にとってどれほど重要かは、すでに述べた。人はこの守護霊の中に、いわば自分自身が生み出した超感覚的な存在を見いだすからである。",
      "chunks": [
       [
        "Es ist geschildert worden,",
@@ -34,7 +34,9 @@
        "いわば自分自身で生み出した（存在に）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Es ist geschildert worden, wie ...「…がどれほど…かは述べられた」。dadurch, daß ...「…ということによって」。in diesem「この者の中に」。gewissermaßen「いわば」。"
+     ],
      "words": [
       {
        "w": "geschildert",
@@ -60,15 +62,15 @@
       {
        "w": "hervorgebracht",
        "lemma": "hervorbringen",
-       "pos": "動 分離",
-       "ja": "生み出す（過去分詞）",
+       "pos": "動詞",
+       "ja": "生み出す",
        "aid": "w_84fb94cbf7"
       }
      ]
     },
     {
      "de": "Der Leib dieses Wesens ist zusammengesetzt aus den ihm vorher unsichtbaren Folgen seiner eigenen Handlungen, Gefühle und Gedanken.",
-     "ja": "この存在の体は、それまで自分に見えなかった、自分自身の行い、感情、思考の結果からできている。",
+     "ja": "この存在の体は、それまで本人には見えなかった、自分自身の行いや感情や考えが生んだ結果から組み立てられている。",
      "chunks": [
       [
        "Der Leib dieses Wesens ist zusammengesetzt",
@@ -79,13 +81,15 @@
        "それまで彼に見えなかった自分の行い、感情、思考の結果から。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "ist zusammengesetzt aus「〜から組み立てられている」（状態受動）。冠飾句 den ihm vorher unsichtbaren Folgen。"
+     ],
      "words": [
       {
        "w": "zusammengesetzt",
        "lemma": "zusammensetzen",
-       "pos": "動 分離",
-       "ja": "組み立てる（過去分詞）",
+       "pos": "動詞",
+       "ja": "組み立てる",
        "aid": "w_1688f051ef"
       },
       {
@@ -99,14 +103,16 @@
     },
     {
      "de": "Aber diese unsichtbaren Kräfte sind die Ursachen geworden seines Schicksals und seines Charakters.",
-     "ja": "けれども、この見えない力が、彼の運命と性格の原因になってきたのである。",
+     "ja": "けれども、この目に見えない力こそが、その人の運命と性格の原因となってきたのである。",
      "chunks": [
       [
        "Aber diese unsichtbaren Kräfte sind die Ursachen geworden seines Schicksals und seines Charakters.",
        "けれどもこの見えない力が彼の運命と性格の原因になってきた。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sind ... geworden「…になった」。2格 seines Schicksals und seines Charakters が文末に後置されている。"
+     ],
      "words": [
       {
        "w": "Ursachen",
@@ -119,7 +125,7 @@
     },
     {
      "de": "Es wird nunmehr dem Menschen klar, wie er in der Vergangenheit selbst die Grundlagen für seine Gegenwart gelegt hat.",
-     "ja": "いまや人には、過去に自分自身で現在の土台を置いてきたことがはっきりする。",
+     "ja": "いまや人には、自分が過去において、みずから現在の土台を据えてきたことがはっきりする。",
      "chunks": [
       [
        "Es wird nunmehr dem Menschen klar,",
@@ -130,7 +136,9 @@
        "過去に自分自身で現在の土台を置いてきたことが。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Es wird ... klar, wie ...「…がはっきりする」。die Grundlagen legen「土台を置く」。"
+     ],
      "words": [
       {
        "w": "Grundlagen",
@@ -143,33 +151,37 @@
     },
     {
      "de": "Sein Wesen steht dadurch bis zu einem gewissen Grade offenbar vor ihm.",
-     "ja": "それによって、彼の本質はある程度まで明らかに目の前に立つ。",
+     "ja": "それによって、自分の本質がある程度まで、はっきりと目の前に立ちあらわれる。",
      "chunks": [
       [
        "Sein Wesen steht dadurch bis zu einem gewissen Grade offenbar vor ihm.",
        "それによって彼の本質はある程度まで明らかに目の前に立つ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "bis zu einem gewissen Grade「ある程度まで」。dadurch「それによって」。"
+     ],
      "words": []
     },
     {
      "de": "Es sind zum Beispiel bestimmte Neigungen und Gewohnheiten in ihm.",
-     "ja": "たとえば、彼の中にはある傾向や習慣がある。",
+     "ja": "たとえば、その人の中にはある決まった傾向や習慣がある。",
      "chunks": [
       [
        "Es sind zum Beispiel bestimmte Neigungen und Gewohnheiten in ihm.",
        "たとえば彼の中にはある傾向や習慣がある。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Es sind ... in ihm：es は仮主語、主語は bestimmte Neigungen und Gewohnheiten。"
+     ],
      "words": [
       {
        "w": "Neigungen",
-       "lemma": "die Neigung",
-       "pos": "名 女 -en",
-       "ja": "傾向",
-       "aid": "w_fe50034305"
+       "lemma": "Neigung, die",
+       "pos": "名詞(女)",
+       "ja": "傾向、好み",
+       "aid": "w_f0d7a46368"
       },
       {
        "w": "Gewohnheiten",
@@ -182,14 +194,16 @@
     },
     {
      "de": "Jetzt kann er sich klarmachen, warum er diese hat.",
-     "ja": "いまや彼は、なぜそれをもっているのかを自分にはっきりさせることができる。",
+     "ja": "いまや、なぜ自分がそれをもっているのかを、はっきり理解できるのである。",
      "chunks": [
       [
        "Jetzt kann er sich klarmachen, warum er diese hat.",
        "いま彼はなぜそれをもっているかを自分にはっきりさせられる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich³ klarmachen「はっきり理解する」（分離動詞）。"
+     ],
      "words": [
       {
        "w": "klarmachen",
@@ -202,7 +216,7 @@
     },
     {
      "de": "Gewisse Schicksalsschläge haben ihn getroffen; nun erkennt er, woher diese kommen.",
-     "ja": "ある運命の打撃が彼を襲った。いまや彼は、それがどこから来るのかを知る。",
+     "ja": "ある運命の打撃がその人を襲った。いまや、それがどこから来たのかがわかる。",
      "chunks": [
       [
        "Gewisse Schicksalsschläge haben ihn getroffen;",
@@ -213,7 +227,9 @@
        "いま彼はそれがどこから来るかを知る。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "treffen「襲う」の現在完了。woher「どこから」。"
+     ],
      "words": [
       {
        "w": "Schicksalsschläge",
@@ -226,7 +242,7 @@
     },
     {
      "de": "Er wird gewahr, weshalb er das eine liebt, das andere haßt, warum er durch dies oder jenes glücklich oder unglücklich ist.",
-     "ja": "なぜあるものを愛し、別のものを憎むのか、なぜあれこれによって幸福だったり不幸だったりするのかに気づく。",
+     "ja": "なぜ自分はあるものを愛し、別のものを憎むのか、なぜあれやこれやで幸せになったり不幸になったりするのかを、悟るのである。",
      "chunks": [
       [
        "Er wird gewahr, weshalb er das eine liebt, das andere haßt,",
@@ -237,7 +253,9 @@
        "なぜあれこれによって幸福だったり不幸だったりするのかに。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "weshalb, warum は間接疑問。das eine ..., das andere ...「一方は…他方は…」。"
+     ],
      "words": [
       {
        "w": "haßt",
@@ -250,19 +268,21 @@
     },
     {
      "de": "Das sichtbare Leben wird ihm durch die unsichtbaren Ursachen verständlich.",
-     "ja": "見える人生が、見えない原因によって理解できるようになる。",
+     "ja": "目に見える人生が、目に見えない原因によって理解できるものになる。",
      "chunks": [
       [
        "Das sichtbare Leben wird ihm durch die unsichtbaren Ursachen verständlich.",
        "見える人生が見えない原因によって彼に理解できるようになる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "verständlich werden +3格「〜にとって理解できるようになる」。"
+     ],
      "words": []
     },
     {
      "de": "Auch die wesentlichen Lebenstatsachen, Krankheit und Gesundheit, Tod und Geburt, entschleiern sich vor seinen Blicken.",
-     "ja": "人生の本質的な事実、つまり病気と健康、死と誕生も、彼の目の前でベールを脱ぐ。",
+     "ja": "人生の本質的な事実である病気と健康、死と誕生も、その人の目の前でヴェールを脱いでいく。",
      "chunks": [
       [
        "Auch die wesentlichen Lebenstatsachen, Krankheit und Gesundheit, Tod und Geburt,",
@@ -273,20 +293,22 @@
        "彼の目の前でベールを脱ぐ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich entschleiern「ヴェールを脱ぐ」。Krankheit ... Geburt は Lebenstatsachen の同格。"
+     ],
      "words": [
       {
        "w": "entschleiern",
        "lemma": "entschleiern (sich)",
-       "pos": "動 再帰",
-       "ja": "ベールを脱ぐ",
+       "pos": "動詞",
+       "ja": "ヴェールを脱ぐ、明らかになる",
        "aid": "w_900223c9b6"
       }
      ]
     },
     {
      "de": "Er merkt, daß er vor seiner Geburt die Ursachen gewoben hat, die ihn notwendig wieder ins Leben hereinführen mußten.",
-     "ja": "誕生の前に、自分をふたたび人生へ導き入れずにはいなかった原因を織ってきたことに気づく。",
+     "ja": "自分が生まれる前に、ふたたび自分を人生へと導き入れずにはおかない原因を、自分で織り上げてきたことに気づくのである。",
      "chunks": [
       [
        "Er merkt, daß er vor seiner Geburt die Ursachen gewoben hat,",
@@ -297,7 +319,9 @@
        "彼を必然的にふたたび人生へ導き入れずにはいなかった（原因を）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "notwendig ... mußten「必然的に…せざるをえなかった」。hereinführen「導き入れる」。"
+     ],
      "words": [
       {
        "w": "gewoben",
@@ -317,7 +341,7 @@
     },
     {
      "de": "Er kennt nunmehr die Wesenheit in sich, welche in dieser sichtbaren Welt aufgebaut ist auf eine unvollkommene Art und die auch nur in derselben sichtbaren Welt ihrer Vollkommenheit zugeführt werden kann.",
-     "ja": "いまや彼は、自分の中のものを知る。それはこの見える世界で不完全な形で築かれ、そしてまたこの同じ見える世界でしか完成へと導かれえないものである。",
+     "ja": "いまやその人は、自分の中にある存在を知る。それはこの目に見える世界で不完全なしかたで築かれ、そしてまた、この同じ目に見える世界の中でしか完成へと導かれえない存在である。",
      "chunks": [
       [
        "Er kennt nunmehr die Wesenheit in sich,",
@@ -332,7 +356,9 @@
        "同じ見える世界でしか完成へと導かれえない（存在を）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "welche ... und die ...：二つの関係文が Wesenheit にかかる。zuführen +3格「〜へ導く」。ihrer Vollkommenheit は3格。"
+     ],
      "words": [
       {
        "w": "unvollkommene",
@@ -352,7 +378,7 @@
     },
     {
      "de": "Denn in keiner anderen Welt gibt es eine Gelegenheit, an dem Ausbau dieser Wesenheit zu arbeiten.",
-     "ja": "というのも、ほかのどの世界にも、この存在を仕上げることに取り組む機会はないからである。",
+     "ja": "というのも、この存在を築き上げていく仕事に取り組む機会は、ほかのどの世界にもないからである。",
      "chunks": [
       [
        "Denn in keiner anderen Welt gibt es eine Gelegenheit,",
@@ -363,14 +389,16 @@
        "この存在の仕上げに取り組む（機会は）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "es gibt eine Gelegenheit, ... zu 不定詞「…する機会がある」。Ausbau「拡充、仕上げ」。"
+     ],
      "words": [
       {
        "w": "Ausbau",
-       "lemma": "der Ausbau",
-       "pos": "名 男",
-       "ja": "仕上げ、拡充",
-       "aid": "w_8e210a48a1"
+       "lemma": "Ausbau, der",
+       "pos": "名詞(男)",
+       "ja": "拡充、築き上げること",
+       "aid": "w_90051f71f6"
       }
      ]
     },
@@ -402,7 +430,7 @@
     },
     {
      "de": "Denn er muß sich sagen: «Ich bin dereinst zum ersten Male in diese Welt gekommen, weil ich damals ein solches Wesen war, welches das Leben in dieser Welt brauchte, um sich Eigenschaften zu erwerben, die es sich in keiner anderen Welt hätte erwerben können.",
-     "ja": "彼はこう自分に言わなければならないからである。「わたしはかつて初めてこの世界に来た。そのころわたしは、ほかのどの世界でも得られなかったであろう性質を得るために、この世界の人生を必要とする存在だったからだ。",
+     "ja": "というのも、こう自分に言わなければならないからである。「私はかつて初めてこの世界にやって来た。そのころの私は、ほかのどの世界でも得られなかったはずの性質を身につけるために、この世界での生を必要とする存在だったからだ。",
      "chunks": [
       [
        "Denn er muß sich sagen:",
@@ -429,20 +457,22 @@
        "ほかのどの世界でも得られなかったであろう（性質を）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "dereinst「かつて」。hätte ... erwerben können は接続法II 過去「得られたであろう」。um sich ... zu erwerben「身につけるために」。"
+     ],
      "words": [
       {
        "w": "dereinst",
        "lemma": "dereinst",
-       "pos": "副",
-       "ja": "かつて、いつか",
+       "pos": "副詞",
+       "ja": "かつて；いつか",
        "aid": "w_6bf4d096a8"
       }
      ]
     },
     {
      "de": "Und ich muß so lange mit dieser Welt verbunden sein, bis ich alles in mir entwickelt habe, was in ihr gewonnen werden kann.",
-     "ja": "そしてわたしは、この世界で得られるものをすべて自分の中で育て上げるまで、この世界と結びついていなければならない。",
+     "ja": "そして、この世界で得られるものをすべて自分の中で育て上げるまで、私はこの世界と結びついていなければならない。",
      "chunks": [
       [
        "Und ich muß so lange mit dieser Welt verbunden sein,",
@@ -457,12 +487,14 @@
        "そこで得られる（すべてを）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "so lange ..., bis ...「…するまでずっと」。gewonnen werden kann は受動。"
+     ],
      "words": []
     },
     {
      "de": "Ich werde dereinst nur dadurch ein tauglicher Mitarbeiter in einer anderen Welt werden, daß ich mir in der sinnlich sichtbaren alle die Fähigkeiten dazu erwerbe.»",
-     "ja": "わたしがいつかほかの世界でよい協力者になるのは、感覚に見える世界でそのための能力をすべて得ることによってだけである」。",
+     "ja": "いつかほかの世界でふさわしい協力者になれるとすれば、それは、感覚に見えるこの世界で、そのための能力をすべて身につけることによってだけなのだ」。",
      "chunks": [
       [
        "Ich werde dereinst nur dadurch ein tauglicher Mitarbeiter in einer anderen Welt werden,",
@@ -473,13 +505,15 @@
        "感覚に見える（世界）でそのための能力をすべて得ることによって」。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "nur dadurch ..., daß ...「…することによってのみ」。tauglich「役に立つ、ふさわしい」。in der sinnlich sichtbaren (Welt)。"
+     ],
      "words": [
       {
        "w": "tauglicher",
        "lemma": "tauglich",
-       "pos": "形",
-       "ja": "役に立つ、適した",
+       "pos": "形容詞",
+       "ja": "役に立つ、ふさわしい",
        "aid": "w_b4cb1953d0"
       },
       {
@@ -493,7 +527,7 @@
     },
     {
      "de": "– Es gehört nämlich zu den wichtigsten Erlebnissen des Eingeweihten, daß er die sinnlich sichtbare Natur in ihrem wahren Werte besser kennen und schätzen lernt, als er dies vor seiner Geistesschulung konnte.",
-     "ja": "というのも、霊界参入者のもっとも大切な体験の一つは、感覚に見える自然を、霊の修行の前にできたよりもよく、その本当の価値において知り、尊ぶようになることだからである。",
+     "ja": "つまり霊界参入者のもっとも大切な体験の一つは、感覚に見える自然を、霊の修行を始める前よりもよく、その本当の価値において知り、尊ぶようになることなのである。",
      "chunks": [
       [
        "– Es gehört nämlich zu den wichtigsten Erlebnissen des Eingeweihten,",
@@ -508,7 +542,9 @@
        "霊の修行の前にできたよりも。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Es gehört zu ..., daß ...「…ということは…の一つである」。besser ..., als ...「…よりもよく」。schätzen「尊ぶ」。"
+     ],
      "words": [
       {
        "w": "Eingeweihten",
@@ -528,27 +564,29 @@
     },
     {
      "de": "Diese Erkenntnis wird ihm gerade durch seinen Einblick in die übersinnliche Welt.",
-     "ja": "この認識は、まさに超感覚世界をのぞき見ることで与えられる。",
+     "ja": "この認識は、まさに超感覚的な世界をのぞき見ることによって、得られるのである。",
      "chunks": [
       [
        "Diese Erkenntnis wird ihm gerade durch seinen Einblick in die übersinnliche Welt.",
        "この認識はまさに超感覚世界をのぞき見ることで彼に与えられる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wird ihm「彼に与えられる」（werden +3格）。Einblick in「〜をのぞき見ること」。"
+     ],
      "words": [
       {
        "w": "Einblick",
-       "lemma": "der Einblick",
-       "pos": "名 男",
+       "lemma": "Einblick, der",
+       "pos": "名詞(男)",
        "ja": "のぞき見ること、洞察",
-       "aid": "w_b73e49379e"
+       "aid": "w_7460b729dc"
       }
      ]
     },
     {
      "de": "Wer einen solchen Einblick nicht getan hat und sich deshalb vielleicht nur der Ahnung hingibt, daß die übersinnlichen Gebiete die unendlich wertvolleren sind, der kann die sinnliche Welt unterschätzen.",
-     "ja": "そうしてのぞき見たことがなく、そのため、超感覚の領域のほうが無限に価値があるとただ予感するだけかもしれない人は、感覚世界を軽んじることがありうる。",
+     "ja": "そうした洞察をしたことがなく、そのために、超感覚的な領域のほうが比べものにならないほど価値が高いとただ漠然と感じているだけの人は、感覚世界を軽んじてしまうかもしれない。",
      "chunks": [
       [
        "Wer einen solchen Einblick nicht getan hat",
@@ -567,7 +605,9 @@
        "感覚世界を軽んじうる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Wer ..., der ...。sich hingeben +3格「〜に身をゆだねる」。der Ahnung は3格。unterschätzen「過小評価する」。"
+     ],
      "words": [
       {
        "w": "Ahnung",
@@ -586,15 +626,15 @@
       {
        "w": "unterschätzen",
        "lemma": "unterschätzen",
-       "pos": "動 非分離",
-       "ja": "軽んじる",
+       "pos": "動詞",
+       "ja": "軽んじる、過小評価する",
        "aid": "w_82ddb17653"
       }
      ]
     },
     {
      "de": "Wer aber diesen Einblick getan hat, der weiß, daß er ohne die Erlebnisse in der sichtbaren Wirklichkeit ganz ohnmächtig in der unsichtbaren wäre.",
-     "ja": "けれども、のぞき見た人は、見える現実での体験がなければ、見えない現実ではまったく無力だろうと知っている。",
+     "ja": "けれどもその洞察をした人は、目に見える現実での体験がなければ、目に見えない現実の中ではまったく無力になってしまうことを知っている。",
      "chunks": [
       [
        "Wer aber diesen Einblick getan hat, der weiß,",
@@ -609,12 +649,14 @@
        "見えない（現実）ではまったく無力だろうと。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wäre は接続法II。ohnmächtig「無力な」。in der unsichtbaren (Wirklichkeit)。"
+     ],
      "words": [
       {
        "w": "ohnmächtig",
        "lemma": "ohnmächtig",
-       "pos": "形",
+       "pos": "形容詞",
        "ja": "無力な",
        "aid": "w_580e25a7e3"
       }
@@ -622,7 +664,7 @@
     },
     {
      "de": "Soll er in der letzteren leben, so muß er Fähigkeiten und Werkzeuge zu diesem Leben haben.",
-     "ja": "後者で生きるべきなら、そのための能力と道具をもっていなければならない。",
+     "ja": "目に見えない現実の中で生きようとするなら、そこで生きるための能力と道具をもっていなければならない。",
      "chunks": [
       [
        "Soll er in der letzteren leben,",
@@ -633,7 +675,9 @@
        "その生活のための能力と道具をもっていなければならない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Soll er ..., so ...「…するべきなら」。in der letzteren「後者の中で」= 見えない現実。"
+     ],
      "words": [
       {
        "w": "Werkzeuge",
@@ -646,19 +690,21 @@
     },
     {
      "de": "Die kann er sich aber nur in der sichtbaren erwerben.",
-     "ja": "けれどもそれは、見える世界でしか得られない。",
+     "ja": "けれどもそれは、目に見える世界でしか身につけられないのである。",
      "chunks": [
       [
        "Die kann er sich aber nur in der sichtbaren erwerben.",
        "けれどもそれは見える（世界）でしか得られない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Die = die Fähigkeiten und Werkzeuge。sich³ erwerben「獲得する」。"
+     ],
      "words": []
     },
     {
      "de": "Er wird geistig sehen müssen, wenn die unsichtbare Welt für ihn bewußt werden soll.",
-     "ja": "見えない世界が彼に意識されるべきなら、彼は霊的に見なければならないだろう。",
+     "ja": "目に見えない世界を意識できるようになるには、霊的に見ることができなければならないだろう。",
      "chunks": [
       [
        "Er wird geistig sehen müssen,",
@@ -669,12 +715,14 @@
        "見えない世界が彼に意識されるべきなら。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wird ... sehen müssen「見なければならないだろう」（未来＋話法）。für ihn bewußt werden「彼に意識される」。"
+     ],
      "words": []
     },
     {
      "de": "Aber diese Sehkraft für eine «höhere» Welt wird durch die Erlebnisse in der «niederen» allmählich ausgebildet.",
-     "ja": "けれども「高い」世界のためのこの視力は、「低い」世界での体験によって少しずつ育てられる。",
+     "ja": "けれども「高い」世界のためのこの視力は、「低い」世界での体験によって、少しずつ育てられていくのである。",
      "chunks": [
       [
        "Aber diese Sehkraft für eine «höhere» Welt",
@@ -685,20 +733,22 @@
        "「低い」（世界）での体験によって少しずつ育てられる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wird ... ausgebildet は受動。allmählich「しだいに」。"
+     ],
      "words": [
       {
        "w": "Sehkraft",
-       "lemma": "die Sehkraft",
-       "pos": "名 女",
+       "lemma": "Sehkraft, die",
+       "pos": "名詞(女)",
        "ja": "視力",
-       "aid": "w_988c2c2ffa"
+       "aid": "w_c091e70121"
       }
      ]
     },
     {
      "de": "Man kann ebensowenig in einer geistigen Welt mit geistigen Augen geboren werden, wenn man diese nicht in der sinnlichen sich gebildet hat, wie das Kind nicht mit physischen Augen geboren werden könnte, wenn diese sich nicht im Mutterleibe gebildet hätten.",
-     "ja": "感覚世界で霊の目をつくっていなければ、霊界に霊の目をもって生まれることはできない。それは、母の胎内で目ができていなければ、子どもが肉体の目をもって生まれてこられないのと同じである。",
+     "ja": "子どもが、母の胎内で目ができていなかったなら肉体の目をもって生まれてこられないのと同じように、感覚世界で霊の目をつくっていなかったなら、霊界に霊の目をもって生まれることはできない。",
      "chunks": [
       [
        "Man kann ebensowenig in einer geistigen Welt mit geistigen Augen geboren werden,",
@@ -717,7 +767,9 @@
        "それが母の胎内でできていなかったら。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "ebensowenig ..., wie ... nicht「…でないのと同じく…でない」。könnte, hätten は接続法II。sich bilden「形成される」。"
+     ],
      "words": [
       {
        "w": "ebensowenig",
@@ -728,10 +780,10 @@
       },
       {
        "w": "Mutterleibe",
-       "lemma": "der Mutterleib",
-       "pos": "名 男",
-       "ja": "母の胎内",
-       "aid": "w_c89c9981aa"
+       "lemma": "Mutterleib, der",
+       "pos": "名詞(男)",
+       "ja": "母胎",
+       "aid": "w_f99759fff2"
       }
      ]
     }
@@ -743,7 +795,7 @@
    "sentences": [
     {
      "de": "Von diesem Gesichtspunkte aus wird man auch einsehen, warum die «Schwelle» zur übersinnlichen Welt von einem «Hüter» bewacht wird.",
-     "ja": "この観点から、超感覚世界への「境閾」がなぜ「守護者」に守られているのかもわかるだろう。",
+     "ja": "この観点から見れば、超感覚的な世界への「境閾」が、なぜ「守護霊」によって見張られているのかもわかるだろう。",
      "chunks": [
       [
        "Von diesem Gesichtspunkte aus wird man auch einsehen,",
@@ -754,7 +806,9 @@
        "超感覚世界への「境閾」がなぜ「守護者」に守られているのかが。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Von diesem Gesichtspunkte aus「この観点から」。wird ... bewacht は受動「見張られている」。"
+     ],
      "words": [
       {
        "w": "Gesichtspunkte",
@@ -766,15 +820,15 @@
       {
        "w": "bewacht",
        "lemma": "bewachen",
-       "pos": "動 非分離",
-       "ja": "見張る、守る（過去分詞）",
+       "pos": "動詞",
+       "ja": "見張る、守る",
        "aid": "w_219bb97eaa"
       }
      ]
     },
     {
      "de": "Es darf nämlich auf keinen Fall dem Menschen ein wirklicher Einblick in jene Gebiete gestattet werden, bevor er dazu die notwendigen Fähigkeiten erworben hat.",
-     "ja": "というのも、人が必要な能力を身につける前に、あの領域を本当にのぞき見ることが許されることは、決してあってはならないからである。",
+     "ja": "というのも、必要な能力を身につけないうちに、あの領域を本当にのぞき見ることが人間に許されるようなことは、どんな場合にもあってはならないからである。",
      "chunks": [
       [
        "Es darf nämlich auf keinen Fall dem Menschen ein wirklicher Einblick in jene Gebiete gestattet werden,",
@@ -785,20 +839,22 @@
        "そのための必要な能力を身につける前には。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "darf ... gestattet werden「許されてよい」（受動）。auf keinen Fall「決して…ない」。"
+     ],
      "words": [
       {
        "w": "gestattet",
        "lemma": "gestatten",
-       "pos": "動 他",
-       "ja": "許す（過去分詞）",
+       "pos": "動詞",
+       "ja": "許す",
        "aid": "w_50045fb209"
       }
      ]
     },
     {
      "de": "Deshalb wird jedesmal beim Tode, wenn der Mensch, noch unfähig zur Arbeit in einer anderen Welt, diese betritt, der Schleier vorgezogen vor ihren Erlebnissen.",
-     "ja": "だから死のたびに、まだほかの世界で働く力のない人がその世界に入るとき、その体験の前にはベールが引かれる。",
+     "ja": "だからこそ、死を迎えるたびに、まだほかの世界で働く力をもたない人がその世界に入っていくときには、その世界の体験の前にヴェールが引かれるのである。",
      "chunks": [
       [
        "Deshalb wird jedesmal beim Tode,",
@@ -813,7 +869,9 @@
        "その体験の前にベールが引かれる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wird ... der Schleier vorgezogen「ヴェールが引かれる」（受動、主語は文末）。noch unfähig zur Arbeit ... は挿入句。"
+     ],
      "words": [
       {
        "w": "unfähig",
@@ -831,10 +889,10 @@
       },
       {
        "w": "Schleier",
-       "lemma": "der Schleier",
-       "pos": "名 男",
-       "ja": "ベール",
-       "aid": "w_95f57f48c6"
+       "lemma": "Schleier, der",
+       "pos": "名詞(男)",
+       "ja": "ヴェール",
+       "aid": "w_11fba7e595"
       },
       {
        "w": "vorgezogen",
@@ -847,14 +905,16 @@
     },
     {
      "de": "Er soll sie erst erblicken, wenn er ganz dazu reif geworden ist.",
-     "ja": "人は、それにすっかり熟したときに初めて、それを見るべきなのである。",
+     "ja": "その人は、すっかり熟したときに初めて、それを目にすべきなのである。",
      "chunks": [
       [
        "Er soll sie erst erblicken, wenn er ganz dazu reif geworden ist.",
        "彼はそれにすっかり熟したときに初めてそれを見るべきだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "erst wenn ...「…して初めて」。reif werden zu「〜に熟す」。"
+     ],
      "words": [
       {
        "w": "reif",
@@ -873,7 +933,7 @@
    "sentences": [
     {
      "de": "Betritt der Geheimschüler die übersinnliche Welt, dann erhält das Leben für ihn einen ganz neuen Sinn, er sieht in der sinnlichen Welt den Keimboden für eine höhere.",
-     "ja": "神秘学徒が超感覚世界に入ると、人生は彼にとってまったく新しい意味をもつ。彼は感覚世界に、高い世界のための苗床を見る。",
+     "ja": "神秘学徒が超感覚的な世界に入ると、人生はその人にとってまったく新しい意味をもつようになる。感覚世界の中に、より高い世界を育てる苗床を見るのである。",
      "chunks": [
       [
        "Betritt der Geheimschüler die übersinnliche Welt,",
@@ -888,20 +948,22 @@
        "彼は感覚世界に高い（世界）のための苗床を見る。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Betritt ..., dann ... は定動詞先頭の条件文。Keimboden「苗床」。für eine höhere (Welt)。"
+     ],
      "words": [
       {
        "w": "Keimboden",
-       "lemma": "der Keimboden",
-       "pos": "名 男",
+       "lemma": "Keimboden, der",
+       "pos": "名詞(男)",
        "ja": "苗床",
-       "aid": "w_1c13ccf9e0"
+       "aid": "w_8a99d275eb"
       }
      ]
     },
     {
      "de": "Und in einem gewissen Sinne wird ihm diese «höhere» ohne die «niedere» als eine mangelhafte erscheinen.",
-     "ja": "そしてある意味では、この「高い」世界は、「低い」世界がなければ欠けたものとして彼に見えるだろう。",
+     "ja": "そしてある意味では、この「高い」世界は、「低い」世界がなければ、何かが欠けたものに見えるだろう。",
      "chunks": [
       [
        "Und in einem gewissen Sinne wird ihm diese «höhere» ohne die «niedere»",
@@ -912,34 +974,38 @@
        "欠けたものとして彼に見えるだろう。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "erscheinen als「〜として見える」。mangelhaft「欠陥のある」。"
+     ],
      "words": [
       {
        "w": "mangelhafte",
        "lemma": "mangelhaft",
-       "pos": "形",
-       "ja": "欠けた、不十分な",
+       "pos": "形容詞",
+       "ja": "欠けたところのある",
        "aid": "w_363556d1cc"
       }
      ]
     },
     {
      "de": "Zwei Ausblicke eröffnen sich ihm.",
-     "ja": "二つの見通しが彼に開ける。",
+     "ja": "学徒の前に、二つの眺望が開けてくる。",
      "chunks": [
       [
        "Zwei Ausblicke eröffnen sich ihm.",
        "二つの見通しが彼に開ける。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich eröffnen +3格「〜に開ける」。Ausblick「眺望、見通し」。"
+     ],
      "words": [
       {
        "w": "Ausblicke",
-       "lemma": "der Ausblick",
-       "pos": "名 男 -e",
-       "ja": "見通し、眺め",
-       "aid": "w_47a730b33d"
+       "lemma": "Ausblick, der",
+       "pos": "名詞(男)",
+       "ja": "眺望、見通し",
+       "aid": "w_133e739956"
       },
       {
        "w": "eröffnen",
@@ -952,19 +1018,21 @@
     },
     {
      "de": "Der eine in die Vergangenheit, der andere in die Zukunft.",
-     "ja": "一つは過去へ、もう一つは未来への見通しである。",
+     "ja": "一つは過去への眺望、もう一つは未来への眺望である。",
      "chunks": [
       [
        "Der eine in die Vergangenheit, der andere in die Zukunft.",
        "一つは過去へ、もう一つは未来へ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Der eine ..., der andere ...「一方は…他方は…」。動詞は前文から補う。"
+     ],
      "words": []
     },
     {
      "de": "In eine Vergangenheit schaut er, in welcher diese sinnliche Welt noch nicht war.",
-     "ja": "彼は、この感覚世界がまだなかった過去を見る。",
+     "ja": "学徒は、この感覚世界がまだ存在しなかった過去を見る。",
      "chunks": [
       [
        "In eine Vergangenheit schaut er,",
@@ -975,12 +1043,14 @@
        "この感覚世界がまだなかった（過去を）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "In eine Vergangenheit を文頭に出して強調。in welcher の先行詞は Vergangenheit。"
+     ],
      "words": []
     },
     {
      "de": "Denn über das Vorurteil, daß die übersinnliche Welt sich aus der sinnlichen entwickelt habe, ist er längst hinweg.",
-     "ja": "というのも、超感覚世界が感覚世界から発展したという偏見を、彼はとうに越えているからである。",
+     "ja": "というのも、超感覚的な世界は感覚世界から発展してきたのだ、という偏見を、学徒はとうに越えているからである。",
      "chunks": [
       [
        "Denn über das Vorurteil,",
@@ -995,7 +1065,9 @@
        "彼はとうに越えている。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "hinweg sein über「〜を越えている」。habe は接続法I（間接話法）。längst「とっくに」。"
+     ],
      "words": [
       {
        "w": "hinweg",
@@ -1008,7 +1080,7 @@
     },
     {
      "de": "Er weiß, daß das Übersinnliche zuerst war und daß sich alles Sinnliche aus diesem entwickelt habe.",
-     "ja": "彼は、超感覚のものが先にあり、感覚のものはすべてそこから発展したと知っている。",
+     "ja": "超感覚的なものがまず先にあって、感覚的なものはすべてそこから発展してきたのだということを、学徒は知っている。",
      "chunks": [
       [
        "Er weiß, daß das Übersinnliche zuerst war",
@@ -1019,12 +1091,14 @@
        "感覚のものはすべてそこから発展したと。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "das Übersinnliche「超感覚的なもの」（名詞化）。aus diesem「それから」。"
+     ],
      "words": []
     },
     {
      "de": "Er sieht, daß er selbst, bevor er zum ersten Male in diese sinnliche Welt gekommen ist, einer übersinnlichen angehört hat.",
-     "ja": "彼は、自分自身が、初めてこの感覚世界に来る前には、超感覚世界に属していたことを見る。",
+     "ja": "自分自身も、初めてこの感覚世界にやって来る前には、超感覚的な世界に属していたことを、学徒は見てとる。",
      "chunks": [
       [
        "Er sieht, daß er selbst,",
@@ -1039,19 +1113,23 @@
        "超感覚の（世界）に属していたことを。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "angehören +3格「〜に属する」。einer übersinnlichen (Welt) は3格。"
+     ],
      "words": []
     },
     {
      "de": "Aber diese einstige übersinnliche Welt brauchte den Durchgang durch die sinnliche.",
-     "ja": "けれども、このかつての超感覚世界は、感覚世界を通り抜けることを必要としていた。",
+     "ja": "けれども、このかつての超感覚的な世界は、感覚世界を通り抜けることを必要としていたのである。",
      "chunks": [
       [
        "Aber diese einstige übersinnliche Welt brauchte den Durchgang durch die sinnliche.",
        "けれどもこのかつての超感覚世界は感覚の（世界）を通り抜けることを必要とした。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Durchgang durch「〜を通り抜けること」。einstig「かつての」。"
+     ],
      "words": [
       {
        "w": "einstige",
@@ -1062,23 +1140,25 @@
       },
       {
        "w": "Durchgang",
-       "lemma": "der Durchgang",
-       "pos": "名 男",
-       "ja": "通り抜けること",
-       "aid": "w_18b9f1930e"
+       "lemma": "Durchgang, der",
+       "pos": "名詞(男)",
+       "ja": "通過、通り抜け",
+       "aid": "w_e28851187a"
       }
      ]
     },
     {
      "de": "Ihre Weiterentwickelung wäre ohne diesen Durchgang nicht möglich gewesen.",
-     "ja": "それがさらに発展することは、この通り抜けなしには不可能だっただろう。",
+     "ja": "この通り抜けがなければ、その世界がさらに発展していくことはできなかっただろう。",
      "chunks": [
       [
        "Ihre Weiterentwickelung wäre ohne diesen Durchgang nicht möglich gewesen.",
        "そのさらなる発展はこの通り抜けなしには不可能だっただろう。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wäre ... nicht möglich gewesen は接続法II 過去「不可能だっただろう」。"
+     ],
      "words": [
       {
        "w": "Weiterentwickelung",
@@ -1091,7 +1171,7 @@
     },
     {
      "de": "Erst wenn sich innerhalb des sinnlichen Reiches Wesen entwickelt haben werden mit entsprechenden Fähigkeiten, kann die übersinnliche wieder ihren Fortgang nehmen.",
-     "ja": "感覚の領域の中で、ふさわしい能力をもつ存在が育ったときに初めて、超感覚世界はふたたび先へ進むことができる。",
+     "ja": "感覚の領域の中で、それにふさわしい能力をもった存在が育ってはじめて、超感覚的な世界は、ふたたび先へと歩みを進めることができるのである。",
      "chunks": [
       [
        "Erst wenn sich innerhalb des sinnlichen Reiches Wesen entwickelt haben werden",
@@ -1106,32 +1186,36 @@
        "超感覚の（世界）はふたたび先へ進むことができる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Erst wenn ... entwickelt haben werden「…が育ってしまったときに初めて」（未来完了）。seinen Fortgang nehmen「進行する」。"
+     ],
      "words": [
       {
        "w": "Fortgang",
-       "lemma": "der Fortgang",
-       "pos": "名 男",
-       "ja": "進行",
-       "aid": "w_c224ee7f84"
+       "lemma": "Fortgang, der",
+       "pos": "名詞(男)",
+       "ja": "進行、前進",
+       "aid": "w_8823a35aea"
       }
      ]
     },
     {
      "de": "Und diese Wesenheiten sind die Menschen.",
-     "ja": "そして、その存在とは人間である。",
+     "ja": "そして、その存在こそが人間なのである。",
      "chunks": [
       [
        "Und diese Wesenheiten sind die Menschen.",
        "そしてその存在とは人間である。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Wesenheiten「存在たち」。"
+     ],
      "words": []
     },
     {
      "de": "Diese sind somit, so wie sie jetzt leben, einer unvollkommenen Stufe des geistigen Daseins entsprungen und werden selbst innerhalb derselben zu derjenigen Vollkommenheit geführt, durch die sie dann tauglich sein werden zur Weiterarbeit an der höheren Welt.",
-     "ja": "したがって人間は、いま生きている姿のまま、霊的なあり方の不完全な段階から生じたのであり、その段階の中で、そのものとして完全さへと導かれていく。その完全さによって、人間はやがて高い世界でさらに働くのにふさわしくなるだろう。",
+     "ja": "したがって人間は、いま生きているような姿で、霊的な存在の不完全な段階から生まれ出てきたのであり、その段階の中で、自ら完全さへと導かれていく。その完全さによって、人間はやがて、より高い世界でさらに仕事を続けるのにふさわしくなるのである。",
      "chunks": [
       [
        "Diese sind somit, so wie sie jetzt leben,",
@@ -1150,13 +1234,15 @@
        "それによって高い世界でさらに働くのにふさわしくなる（完全さへ）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "entspringen +3格「〜から生じる」。derjenigen Vollkommenheit, durch die ...「…によって…となる完全さ」。tauglich zu「〜にふさわしい」。"
+     ],
      "words": [
       {
        "w": "entsprungen",
        "lemma": "entspringen",
-       "pos": "動 自",
-       "ja": "生じる（過去分詞）",
+       "pos": "動詞",
+       "ja": "(+3格)生じる、湧き出る",
        "aid": "w_30e7f1ca14"
       },
       {
@@ -1170,14 +1256,16 @@
     },
     {
      "de": "–Und hier knüpft der Ausblick in die Zukunft an.",
-     "ja": "そしてここに、未来への見通しがつながる。",
+     "ja": "そしてここに、未来への眺望がつながってくる。",
      "chunks": [
       [
        "–Und hier knüpft der Ausblick in die Zukunft an.",
        "そしてここに未来への見通しがつながる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "anknüpfen「つながる」（分離動詞で an が文末）。"
+     ],
      "words": [
       {
        "w": "knüpft",
@@ -1190,14 +1278,16 @@
     },
     {
      "de": "Er weist auf eine höhere Stufe der übersinnlichen Welt.",
-     "ja": "それは超感覚世界のより高い段階を指し示している。",
+     "ja": "それは、超感覚的な世界のより高い段階を指し示している。",
      "chunks": [
       [
        "Er weist auf eine höhere Stufe der übersinnlichen Welt.",
        "それは超感覚世界のより高い段階を指し示す。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "weisen auf「〜を指し示す」。"
+     ],
      "words": [
       {
        "w": "weist",
@@ -1210,7 +1300,7 @@
     },
     {
      "de": "In dieser werden die Früchte sein, die in der sinnlichen ausgebildet werden.",
-     "ja": "そこには、感覚世界で育てられる実りがあるだろう。",
+     "ja": "そこには、感覚世界で育てられる実りが存在するだろう。",
      "chunks": [
       [
        "In dieser werden die Früchte sein,",
@@ -1221,12 +1311,14 @@
        "感覚の（世界）で育てられる（実りが）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "werden ... sein「あるだろう」。die in der sinnlichen ausgebildet werden の先行詞は Früchte。"
+     ],
      "words": []
     },
     {
      "de": "Die letztere als solche wird überwunden; ihre Ergebnisse aber einer höheren einverleibt sein.",
-     "ja": "感覚世界そのものは乗り越えられるが、その成果は高い世界に取り入れられるだろう。",
+     "ja": "感覚世界そのものは乗り越えられていく。けれどもその成果は、より高い世界の中に取りこまれるだろう。",
      "chunks": [
       [
        "Die letztere als solche wird überwunden;",
@@ -1237,7 +1329,9 @@
        "けれどもその成果は高い（世界）に取り入れられるだろう。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "als solche「それ自体としては」。ihre Ergebnisse aber (werden) ... einverleibt sein と werden が省略されている。einverleiben +3格「〜に取りこむ」。"
+     ],
      "words": [
       {
        "w": "überwunden",
@@ -1249,8 +1343,8 @@
       {
        "w": "einverleibt",
        "lemma": "einverleiben",
-       "pos": "動 分離",
-       "ja": "取り入れる（過去分詞）",
+       "pos": "動詞",
+       "ja": "取りこむ、合体させる",
        "aid": "w_e10999e0bf"
       }
      ]
@@ -1263,19 +1357,21 @@
    "sentences": [
     {
      "de": "Damit ist das Verständnis gegeben für Krankheit und Tod in der sinnlichen Welt.",
-     "ja": "これで、感覚世界での病気と死を理解する手がかりが与えられる。",
+     "ja": "これによって、感覚世界における病と死を理解する道が開かれる。",
      "chunks": [
       [
        "Damit ist das Verständnis gegeben für Krankheit und Tod in der sinnlichen Welt.",
        "これで感覚世界での病気と死の理解が与えられる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Damit ist ... gegeben「それによって…が与えられている」。Verständnis für「〜の理解」。"
+     ],
      "words": []
     },
     {
      "de": "Der Tod ist nämlich nichts anderes als der Ausdruck dafür, daß die einstige übersinnliche Welt an einem Punkte angekommen war, von dem aus sie durch sich selbst nicht weitergehen konnte.",
-     "ja": "というのも死とは、かつての超感覚世界が、自分の力だけではもう先へ進めない地点に来ていたことの表れにほかならないからである。",
+     "ja": "つまり死とは、かつての超感覚的な世界が、もはや自分の力だけでは先へ進めない地点にまで来ていたことの表れにほかならないのである。",
      "chunks": [
       [
        "Der Tod ist nämlich nichts anderes als der Ausdruck dafür,",
@@ -1290,12 +1386,14 @@
        "そこから自分の力だけではもう先へ進めなかった（地点に）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "nichts anderes als「…にほかならない」。der Ausdruck dafür, daß ...「…ということの表れ」。von dem aus「そこから」。"
+     ],
      "words": []
     },
     {
      "de": "Ein allgemeiner Tod wäre notwendig für sie gewesen, wenn sie nicht einen neuen Lebenseinschlag erhalten hätte.",
-     "ja": "新しい生命の力の注入を受け取らなかったなら、その世界には全体の死が必要だっただろう。",
+     "ja": "新しい生命の流れが織りこまれなかったなら、その世界には、全体の死が避けられなかっただろう。",
      "chunks": [
       [
        "Ein allgemeiner Tod wäre notwendig für sie gewesen,",
@@ -1306,32 +1404,36 @@
        "新しい生命の注入を受け取らなかったなら。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wäre ... gewesen, wenn ... nicht erhalten hätte：接続法II 過去の非現実。Lebenseinschlag「生命の織りこみ（横糸）」。"
+     ],
      "words": [
       {
        "w": "Lebenseinschlag",
-       "lemma": "der Lebenseinschlag",
-       "pos": "名 男",
-       "ja": "生命の注入（織物の横糸から）",
-       "aid": "w_67db19321c"
+       "lemma": "Lebenseinschlag, der",
+       "pos": "名詞(男)",
+       "ja": "生命の織りこみ、生命の注入",
+       "aid": "w_c831ac6907"
       }
      ]
     },
     {
      "de": "Und so ist dieses neue Leben zu einem Kampf gegen den allgemeinen Tod geworden.",
-     "ja": "こうしてこの新しい生命は、全体の死に対する戦いになった。",
+     "ja": "こうしてこの新しい生命は、全体の死に抗う戦いとなったのである。",
      "chunks": [
       [
        "Und so ist dieses neue Leben zu einem Kampf gegen den allgemeinen Tod geworden.",
        "こうしてこの新しい生命は全体の死に対する戦いになった。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "zu ... werden「…になる」。Kampf gegen「〜に対する戦い」。"
+     ],
      "words": []
     },
     {
      "de": "Aus den Resten einer absterbenden, in sich erstarrenden Welt erblühten die Keime einer neuen.",
-     "ja": "死にかけ、自分の中でかたまっていく世界の名残から、新しい世界の芽が花開いた。",
+     "ja": "死に絶えつつあり、自らの内で硬直していく世界の名残から、新しい世界の芽が花開いた。",
      "chunks": [
       [
        "Aus den Resten einer absterbenden, in sich erstarrenden Welt",
@@ -1342,7 +1444,9 @@
        "新しい（世界）の芽が花開いた。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "冠飾句 einer absterbenden, in sich erstarrenden Welt。erblühen「花開く」。einer neuen (Welt)。"
+     ],
      "words": [
       {
        "w": "Resten",
@@ -1360,10 +1464,10 @@
       },
       {
        "w": "erstarrenden",
-       "lemma": "erstarrend",
-       "pos": "形",
-       "ja": "かたまっていく",
-       "aid": "w_9ee8395c06"
+       "lemma": "erstarren",
+       "pos": "動詞",
+       "ja": "硬直する、こわばる",
+       "aid": "w_f5ff7562f2"
       },
       {
        "w": "erblühten",
@@ -1376,26 +1480,30 @@
     },
     {
      "de": "Deshalb haben wir Sterben und Leben in der Welt.",
-     "ja": "だから世界には死と生がある。",
+     "ja": "だからこそ、世界には死と生があるのである。",
      "chunks": [
       [
        "Deshalb haben wir Sterben und Leben in der Welt.",
        "だから世界には死と生がある。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Deshalb のあとは倒置。"
+     ],
      "words": []
     },
     {
      "de": "Und langsam gehen die Dinge ineinander über.",
-     "ja": "そしてものごとはゆっくりと互いに移り変わる。",
+     "ja": "そして、ものごとはゆっくりと移り変わり、互いに入りまじっていく。",
      "chunks": [
       [
        "Und langsam gehen die Dinge ineinander über.",
        "そしてものごとはゆっくりと互いに移り変わる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "ineinander übergehen「互いに移行する」。"
+     ],
      "words": [
       {
        "w": "gehen",
@@ -1408,7 +1516,7 @@
     },
     {
      "de": "Die absterbenden Teile der alten Welt haften noch den neuen Lebenskeimen an, die ja aus ihnen hervorgegangen sind.",
-     "ja": "古い世界の死にゆく部分は、そこから生まれた新しい生命の芽に、まだくっついている。",
+     "ja": "古い世界の死にゆく部分は、そこから生まれ出た新しい生命の芽に、まだまとわりついている。",
      "chunks": [
       [
        "Die absterbenden Teile der alten Welt haften noch den neuen Lebenskeimen an,",
@@ -1419,13 +1527,15 @@
        "たしかにそこから生まれた（芽に）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "anhaften +3格「〜にくっついている」（分離動詞で an が文末）。hervorgehen aus「〜から生まれる」。"
+     ],
      "words": [
       {
        "w": "haften",
        "lemma": "anhaften",
-       "pos": "動 分離",
-       "ja": "くっついている（3格）",
+       "pos": "動詞",
+       "ja": "(+3格)付着する、まとわりつく",
        "aid": "w_37e8fd5609"
       },
       {
@@ -1439,19 +1549,21 @@
     },
     {
      "de": "Den deutlichsten Ausdruck findet das eben im Menschen.",
-     "ja": "それがもっともはっきり表れているのが、まさに人間である。",
+     "ja": "それがもっともはっきりと表れているのが、まさに人間なのである。",
      "chunks": [
       [
        "Den deutlichsten Ausdruck findet das eben im Menschen.",
        "それはまさに人間にもっともはっきり表れている。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Ausdruck finden「表現される」。目的語 Den deutlichsten Ausdruck が文頭。"
+     ],
      "words": []
     },
     {
      "de": "Er trägt als seine Hülle an sich, was sich aus jener alten Welt erhalten hat; und innerhalb dieser Hülle bildet sich der Keim jenes Wesens aus, das zukünftig leben wird.",
-     "ja": "人間は、あの古い世界から残ったものを覆いとして身にまとい、この覆いの中で、未来に生きる存在の芽が育っている。",
+     "ja": "人間は、あの古い世界から残ってきたものを覆いとして身にまとっている。そしてこの覆いの内側で、未来に生きることになる存在の芽が育っているのである。",
      "chunks": [
       [
        "Er trägt als seine Hülle an sich,",
@@ -1470,26 +1582,30 @@
        "未来に生きる（存在の）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "an sich tragen「身につけている」。was sich ... erhalten hat「保たれてきたもの」。sich ausbilden「形成される」。"
+     ],
      "words": []
     },
     {
      "de": "Er ist so ein Doppelwesen, ein sterbliches und ein unsterbliches.",
-     "ja": "人間はこうして二重の存在、死すべきものであり不死のものである。",
+     "ja": "こうして人間は、死すべきものと不死なるものとの、二重の存在なのである。",
      "chunks": [
       [
        "Er ist so ein Doppelwesen, ein sterbliches und ein unsterbliches.",
        "彼はこうして二重の存在、死すべきものであり不死のものだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Doppelwesen「二重の存在」。ein sterbliches und ein unsterbliches (Wesen)。"
+     ],
      "words": [
       {
        "w": "Doppelwesen",
-       "lemma": "das Doppelwesen",
-       "pos": "名 中",
+       "lemma": "Doppelwesen, das",
+       "pos": "名詞(中)",
        "ja": "二重の存在",
-       "aid": "w_aa8ac6d461"
+       "aid": "w_4a61d26b2e"
       },
       {
        "w": "sterbliches",
@@ -1502,19 +1618,21 @@
     },
     {
      "de": "Das Sterbliche ist in seinem End-, das Unsterbliche in seinem Anfangszustand.",
-     "ja": "死すべきものは終わりの状態に、不死のものは始まりの状態にある。",
+     "ja": "死すべきものは終わりの状態にあり、不死なるものは始まりの状態にある。",
      "chunks": [
       [
        "Das Sterbliche ist in seinem End-, das Unsterbliche in seinem Anfangszustand.",
        "死すべきものは終わりの、不死のものは始まりの状態にある。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "End-, Anfangszustand：ハイフンで Zustand を共有。"
+     ],
      "words": []
     },
     {
      "de": "Aber erst innerhalb dieser Doppelwelt, die ihren Ausdruck in dem Sinnlich-Physischen findet, eignet er sich die Fähigkeiten dazu an, die Welt der Unsterblichkeit zuzuführen.",
-     "ja": "けれども、感覚と肉体に表れるこの二重の世界の中で初めて、人間は世界を不死へと導く能力を身につける。",
+     "ja": "けれども人間は、感覚的・物質的なものの中に表れているこの二重の世界の中でこそ、世界を不死へと導く能力を身につけていくのである。",
      "chunks": [
       [
        "Aber erst innerhalb dieser Doppelwelt,",
@@ -1533,7 +1651,9 @@
        "世界を不死へと導く（能力を）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "erst innerhalb ...「…の中で初めて」。sich³ aneignen「身につける」。die Welt der Unsterblichkeit zuzuführen「世界を不死へ導く」（3格 der Unsterblichkeit）。"
+     ],
      "words": [
       {
        "w": "eignet",
@@ -1553,7 +1673,7 @@
     },
     {
      "de": "Ja, seine Aufgabe ist, aus dem Sterblichen selbst die Früchte für das Unsterbliche herauszuholen.",
-     "ja": "それどころか、人間の課題は、死すべきものそのものから不死のための実りを取り出すことである。",
+     "ja": "それどころか、人間の課題とは、死すべきものそのものの中から、不死なるもののための実りを取り出すことなのである。",
      "chunks": [
       [
        "Ja, seine Aufgabe ist,",
@@ -1564,7 +1684,9 @@
        "死すべきものそのものから不死のものための実りを取り出すことだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "aus ... herausholen「〜から取り出す」。selbst「そのもの」。"
+     ],
      "words": [
       {
        "w": "herauszuholen",
@@ -1577,7 +1699,7 @@
     },
     {
      "de": "Blickt er also auf sein Wesen, wie er es selbst in der Vergangenheit aufgebaut hat, so muß er sich sagen: Ich habe in mir die Elemente einer absterbenden Welt.",
-     "ja": "だから、過去に自分自身で築いた自分の本質を見るとき、人はこう自分に言わなければならない。わたしの中には死にゆく世界の要素がある。",
+     "ja": "ですから、過去に自分で築き上げてきた自分の本質を見つめるとき、人はこう自分に言わなければならない。私の中には、死に絶えつつある世界の要素がある。",
      "chunks": [
       [
        "Blickt er also auf sein Wesen,",
@@ -1596,12 +1718,14 @@
        "わたしの中には死にゆく世界の要素がある。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Blickt er ..., so ...「…を見るなら」。wie er es ... aufgebaut hat「自分で築いたような」。"
+     ],
      "words": []
     },
     {
      "de": "Sie arbeiten in mir, und nur allmählich kann ich ihre Macht durch die neuauflebenden unsterblichen brechen.",
-     "ja": "それはわたしの中で働いており、新しく生き返る不死の要素によって、少しずつしかその力を破ることはできない。",
+     "ja": "それは私の中ではたらいており、新しくよみがえってくる不死の要素によって、少しずつしかその力を打ち破ることはできない。",
      "chunks": [
       [
        "Sie arbeiten in mir,",
@@ -1612,32 +1736,36 @@
        "そして新しく生き返る不死の（要素）によって少しずつしかその力を破れない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "brechen「打ち破る」。die neuauflebenden unsterblichen (Elemente)。"
+     ],
      "words": [
       {
        "w": "neuauflebenden",
-       "lemma": "neuauflebend",
-       "pos": "形",
-       "ja": "新しく生き返る",
-       "aid": "w_7919e605cf"
+       "lemma": "neuaufleben",
+       "pos": "動詞",
+       "ja": "新たによみがえる",
+       "aid": "w_ee40ac7e36"
       }
      ]
     },
     {
      "de": "So geht des Menschen Weg vom Tode zum Leben.",
-     "ja": "こうして人間の道は、死から生へと向かう。",
+     "ja": "こうして人間の道は、死から生へと進んでいく。",
      "chunks": [
       [
        "So geht des Menschen Weg vom Tode zum Leben.",
        "こうして人間の道は死から生へと向かう。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "des Menschen Weg「人間の道」（2格が前置）。"
+     ],
      "words": []
     },
     {
      "de": "Könnte er mit vollem Bewußtsein in der Sterbestunde zu sich sprechen, so müßte er sich sagen: «Das Sterbende war mein Lehrmeister.",
-     "ja": "死の時に十分な意識で自分に語ることができるなら、人はこう言わなければならないだろう。「死にゆくものがわたしの師だった。",
+     "ja": "死の時に、十分に目覚めた意識で自分に語りかけることができるなら、人はこう言わずにはいられないだろう。「死にゆくものが私の師であった。",
      "chunks": [
       [
        "Könnte er mit vollem Bewußtsein in der Sterbestunde zu sich sprechen,",
@@ -1674,7 +1802,7 @@
     },
     {
      "de": "Daß ich sterbe, ist eine Wirkung der ganzen Vergangenheit, mit der ich verwoben bin.",
-     "ja": "わたしが死ぬのは、わたしが織りこまれている過去全体の作用である。",
+     "ja": "私が死ぬのは、私が織りこまれている過去全体が生んだ作用なのだ。",
      "chunks": [
       [
        "Daß ich sterbe, ist eine Wirkung der ganzen Vergangenheit,",
@@ -1685,7 +1813,9 @@
        "わたしが織りこまれている（過去の）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Daß ich sterbe が主語の名詞節。verwoben sein mit「〜と織り合わされている」。"
+     ],
      "words": [
       {
        "w": "verwoben",
@@ -1698,14 +1828,16 @@
     },
     {
      "de": "Aber das Feld des Sterblichen hat mir die Keime zum Unsterblichen gereift.",
-     "ja": "けれども、死すべきものの畑が、わたしに不死のものへの芽を熟させてくれた。",
+     "ja": "けれども、死すべきものの畑が、私のうちに不死なるものへの芽を実らせてくれた。",
      "chunks": [
       [
        "Aber das Feld des Sterblichen hat mir die Keime zum Unsterblichen gereift.",
        "けれども死すべきものの畑がわたしに不死のものへの芽を熟させた。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "reifen +3格 +4格「〜のために〜を熟させる」。das Feld「畑」。"
+     ],
      "words": [
       {
        "w": "gereift",
@@ -1718,19 +1850,21 @@
     },
     {
      "de": "Diese trage ich in eine andere Welt mit hinaus.",
-     "ja": "それをわたしは、ほかの世界へいっしょにもっていく。",
+     "ja": "その芽を、私はほかの世界へとたずさえていくのだ。",
      "chunks": [
       [
        "Diese trage ich in eine andere Welt mit hinaus.",
        "それをわたしはほかの世界へいっしょにもっていく。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "mit hinaustragen「いっしょに運び出す」。Diese = die Keime。"
+     ],
      "words": []
     },
     {
      "de": "Wenn es bloß auf das Vergangene ankäme, dann hätte ich überhaupt niemals geboren werden können.",
-     "ja": "過去だけが問題なら、わたしはそもそも決して生まれることができなかっただろう。",
+     "ja": "もし過去のことだけが問題なのであれば、私はそもそも決して生まれてくることができなかっただろう。",
      "chunks": [
       [
        "Wenn es bloß auf das Vergangene ankäme,",
@@ -1741,7 +1875,9 @@
        "わたしはそもそも決して生まれることができなかっただろう。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "es kommt auf ... an「…が問題である」の接続法II。hätte ... werden können は接続法II 過去。"
+     ],
      "words": [
       {
        "w": "ankäme",
@@ -1754,14 +1890,16 @@
     },
     {
      "de": "Das Leben des Vergangenen ist mit der Geburt abgeschlossen.",
-     "ja": "過去の生命は、誕生で閉じている。",
+     "ja": "過去の生命は、誕生とともに閉じられている。",
      "chunks": [
       [
        "Das Leben des Vergangenen ist mit der Geburt abgeschlossen.",
        "過去の生命は誕生で閉じている。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "ist abgeschlossen は状態受動。"
+     ],
      "words": [
       {
        "w": "abgeschlossen",
@@ -1774,27 +1912,29 @@
     },
     {
      "de": "Das Leben im Sinnlichen ist durch den neuen Lebenskeim dem allgemeinen Tode abgerungen.",
-     "ja": "感覚の中の生命は、新しい生命の芽によって、全体の死から勝ちとられたものである。",
+     "ja": "感覚の中での生命は、新しい生命の芽によって、全体の死から奪い取られたものなのである。",
      "chunks": [
       [
        "Das Leben im Sinnlichen ist durch den neuen Lebenskeim dem allgemeinen Tode abgerungen.",
        "感覚の中の生命は新しい生命の芽によって全体の死から勝ちとられた。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "abringen +3格 +4格「〜から〜をもぎ取る」。ist ... abgerungen は状態受動。"
+     ],
      "words": [
       {
        "w": "abgerungen",
        "lemma": "abringen",
-       "pos": "動 分離",
-       "ja": "苦労して勝ちとる（3格から）",
+       "pos": "動詞",
+       "ja": "(+3格)もぎ取る、勝ちとる",
        "aid": "w_31e6107003"
       }
      ]
     },
     {
      "de": "Die Zeit zwischen Geburt und Tod ist nur der Ausdruck dafür, wieviel das neue Leben der absterbenden Vergangenheit abringen konnte.",
-     "ja": "誕生から死までの時間は、新しい生命が死にゆく過去からどれだけを勝ちとれたかの表れにすぎない。",
+     "ja": "誕生から死までの時間は、新しい生命が死にゆく過去からどれだけをもぎ取ることができたかを表しているにすぎない。",
      "chunks": [
       [
        "Die Zeit zwischen Geburt und Tod ist nur der Ausdruck dafür,",
@@ -1805,26 +1945,30 @@
        "新しい生命が死にゆく過去からどれだけ勝ちとれたかの。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "der Ausdruck dafür, wieviel ...「どれだけ…かの表れ」。"
+     ],
      "words": []
     },
     {
      "de": "Und die Krankheit ist nichts als die Fortwirkung der absterbenden Teile dieser Vergangenheit.»",
-     "ja": "そして病気は、この過去の死にゆく部分が働きつづけていることにほかならない」。",
+     "ja": "そして病とは、この過去の死にゆく部分がはたらきつづけていることにほかならないのだ」。",
      "chunks": [
       [
        "Und die Krankheit ist nichts als die Fortwirkung der absterbenden Teile dieser Vergangenheit.»",
        "そして病気はこの過去の死にゆく部分が働きつづけていることにほかならない」。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "nichts als「…にほかならない」。Fortwirkung「継続する作用」。"
+     ],
      "words": [
       {
        "w": "Fortwirkung",
-       "lemma": "die Fortwirkung",
-       "pos": "名 女",
-       "ja": "働きつづけること",
-       "aid": "w_d5a03591ad"
+       "lemma": "Fortwirkung, die",
+       "pos": "名詞(女)",
+       "ja": "作用が続くこと",
+       "aid": "w_dce3dc2d15"
       }
      ]
     }
@@ -1836,7 +1980,7 @@
    "sentences": [
     {
      "de": "Aus all dem heraus findet die Frage ihre Antwort, warum der Mensch erst allmählich sich aus Verirrung und Unvollkommenheit zu der Wahrheit und dem Guten durcharbeitet.",
-     "ja": "このことすべてから、なぜ人間が迷いと不完全さから真理と善へと少しずつしか進んでいけないのか、という問いに答えが出る。",
+     "ja": "こうしたことすべてから、なぜ人間は、迷いと不完全さから真理と善へと、少しずつしか進んでいけないのか、という問いにも答えが出てくる。",
      "chunks": [
       [
        "Aus all dem heraus findet die Frage ihre Antwort,",
@@ -1851,7 +1995,9 @@
        "真理と善へと進んでいけないのか（という問いが）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Aus all dem heraus「これらすべてから」。die Frage ..., warum ...「なぜ…かという問い」。sich durcharbeiten「苦労して進む」。"
+     ],
      "words": [
       {
        "w": "Verirrung",
@@ -1863,15 +2009,15 @@
       {
        "w": "durcharbeitet",
        "lemma": "durcharbeiten (sich)",
-       "pos": "動 再帰",
-       "ja": "苦労して進む",
+       "pos": "動詞",
+       "ja": "苦労して進む、切り抜ける",
        "aid": "w_41bf84d3e8"
       }
      ]
     },
     {
      "de": "Seine Handlungen, Gefühle und Gedanken stehen zunächst unter der Herrschaft des Vergehenden und Absterbenden.",
-     "ja": "人間の行い、感情、思考は、さしあたり過ぎ去るもの、死にゆくものの支配のもとにある。",
+     "ja": "人間の行いと感情と考えは、さしあたり、過ぎ去るもの、死に絶えていくものの支配のもとにある。",
      "chunks": [
       [
        "Seine Handlungen, Gefühle und Gedanken stehen zunächst",
@@ -1882,7 +2028,9 @@
        "過ぎ去るもの、死にゆくものの支配のもとにある。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "unter der Herrschaft +2格「〜の支配のもとに」。das Vergehende「過ぎ去るもの」（名詞化）。"
+     ],
      "words": [
       {
        "w": "Herrschaft",
@@ -1902,14 +2050,16 @@
     },
     {
      "de": "Aus diesem sind seine sinnlich-physischen Organe herausgebildet.",
-     "ja": "感覚と肉体の器官は、そこから形づくられている。",
+     "ja": "感覚的・物質的な器官は、そこから形づくられているのである。",
      "chunks": [
       [
        "Aus diesem sind seine sinnlich-physischen Organe herausgebildet.",
        "そこから彼の感覚と肉体の器官は形づくられている。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sind herausgebildet は状態受動。Aus diesem「それから」= 過ぎ去るもの。"
+     ],
      "words": [
       {
        "w": "herausgebildet",
@@ -1922,7 +2072,7 @@
     },
     {
      "de": "Daher sind diese Organe und alles, was sie zunächst antreibt, selbst dem Vergehen geweiht.",
-     "ja": "だからこの器官も、それをさしあたり動かしているものもすべて、それ自身が過ぎ去る運命にある。",
+     "ja": "ですから、こうした器官も、さしあたりそれを動かしているものもすべて、それ自体が過ぎ去るよう定められている。",
      "chunks": [
       [
        "Daher sind diese Organe und alles, was sie zunächst antreibt,",
@@ -1933,7 +2083,9 @@
        "それ自身が過ぎ去ることに捧げられている。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "dem Vergehen geweiht「消滅に捧げられた、運命づけられた」。antreiben「駆り立てる」。"
+     ],
      "words": [
       {
        "w": "antreibt",
@@ -1945,15 +2097,15 @@
       {
        "w": "geweiht",
        "lemma": "weihen",
-       "pos": "動 他",
-       "ja": "捧げる（過去分詞）",
+       "pos": "動詞",
+       "ja": "捧げる、運命づける",
        "aid": "w_df757f73d8"
       }
      ]
     },
     {
      "de": "Nicht die Instinkte, Triebe, Leidenschaften und so weiter und die zu ihnen gehörigen Organe stellen ein Unvergängliches dar, sondern erst das wird unvergänglich sein, was als das Werk dieser Organe erscheint.",
-     "ja": "本能、衝動、情熱などと、それに属する器官が過ぎ去らないものを表しているのではなく、その器官の仕事として現れるものが初めて過ぎ去らないものになるだろう。",
+     "ja": "本能や衝動や情熱など、またそれに属する器官が、過ぎ去らないものを表しているのではない。そうした器官の仕事として現れてくるものこそが、初めて過ぎ去らないものになるのである。",
      "chunks": [
       [
        "Nicht die Instinkte, Triebe, Leidenschaften und so weiter",
@@ -1972,7 +2124,9 @@
        "その器官の仕事として現れるものが。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Nicht A ..., sondern erst B「AではなくBこそが初めて」。darstellen「表す」。das ..., was ...「…するもの」。"
+     ],
      "words": [
       {
        "w": "Leidenschaften",
@@ -1984,15 +2138,15 @@
       {
        "w": "Unvergängliches",
        "lemma": "unvergänglich",
-       "pos": "形",
-       "ja": "過ぎ去らない",
+       "pos": "形容詞",
+       "ja": "過ぎ去らない、不滅の",
        "aid": "w_ece3eb6e4a"
       }
      ]
     },
     {
      "de": "Erst wenn der Mensch aus dem Vergehenden alles herausgearbeitet hat, was herauszuarbeiten ist, wird er die Grundlage abstreifen können, aus welcher er herausgewachsen ist und die ihren Ausdruck in der physisch-sinnlichen Welt findet.",
-     "ja": "過ぎ去るものから、取り出すべきものをすべて取り出したとき初めて、人間は、自分が育ってきた土台、肉体と感覚世界に表れている土台を脱ぎ捨てることができるだろう。",
+     "ja": "過ぎ去るものの中から、取り出すべきものをすべて取り出したとき、そのときに初めて人間は、自分が育ってきた土台、物質的・感覚的な世界に表れているその土台を、脱ぎ捨てることができるだろう。",
      "chunks": [
       [
        "Erst wenn der Mensch aus dem Vergehenden alles herausgearbeitet hat,",
@@ -2015,7 +2169,9 @@
        "そして肉体と感覚世界に表れている（土台を）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "was herauszuarbeiten ist「取り出されるべきもの」（sein + zu 不定詞）。abstreifen「脱ぎ捨てる」。aus welcher ... und die ...：関係文が二つ。"
+     ],
      "words": [
       {
        "w": "herausgearbeitet",
@@ -2027,7 +2183,7 @@
       {
        "w": "abstreifen",
        "lemma": "abstreifen",
-       "pos": "動 分離",
+       "pos": "動詞",
        "ja": "脱ぎ捨てる",
        "aid": "w_b358c4d5de"
       },
@@ -2048,7 +2204,7 @@
    "sentences": [
     {
      "de": "So stellt der erste «Hüter der Schwelle» das Ebenbild des Menschen in seiner Doppelnatur dar, aus Vergänglichem und Unvergänglichem gemischt.",
-     "ja": "こうして最初の「境閾の守護霊」は、過ぎ去るものと過ぎ去らないものが混ざった、二重の性質をもつ人間の似姿を表している。",
+     "ja": "このように第一の「境閾の守護霊」は、過ぎ去るものと過ぎ去らないものとが混じりあった、二重の性質をもつ人間の写し姿を表している。",
      "chunks": [
       [
        "So stellt der erste «Hüter der Schwelle» das Ebenbild des Menschen in seiner Doppelnatur dar,",
@@ -2059,14 +2215,16 @@
        "過ぎ去るものと過ぎ去らないものから混ざった（似姿を）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "darstellen「表す」（分離動詞）。Ebenbild「写し、似姿」。aus ... gemischt「…から混ぜあわされた」は後置の分詞句。"
+     ],
      "words": [
       {
        "w": "Ebenbild",
-       "lemma": "das Ebenbild",
-       "pos": "名 中",
-       "ja": "似姿",
-       "aid": "w_ebff9f1475"
+       "lemma": "Ebenbild, das",
+       "pos": "名詞(中)",
+       "ja": "写し、似姿",
+       "aid": "w_ea7e5eea03"
       },
       {
        "w": "Doppelnatur",
@@ -2086,7 +2244,7 @@
     },
     {
      "de": "Und klar zeigt sich an ihm, was noch fehlt bis zur Erreichung der hehren Lichtgestalt, welche wieder die reine geistige Welt bewohnen kann.",
-     "ja": "そしてそこには、ふたたび純粋な霊界に住むことのできる気高い光の姿に達するまでに、まだ何が欠けているかがはっきり示されている。",
+     "ja": "そしてそこには、ふたたび純粋な霊界に住むことのできる気高い光の姿に達するまでに、まだ何が欠けているかが、はっきり示されている。",
      "chunks": [
       [
        "Und klar zeigt sich an ihm,",
@@ -2101,7 +2259,9 @@
        "ふたたび純粋な霊界に住むことのできる（光の姿）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich zeigen an +3格「〜に示される」。hehr「気高い」。welche の先行詞は Lichtgestalt。"
+     ],
      "words": [
       {
        "w": "Erreichung",
@@ -2113,8 +2273,8 @@
       {
        "w": "hehren",
        "lemma": "hehr",
-       "pos": "形",
-       "ja": "気高い",
+       "pos": "形容詞",
+       "ja": "気高い、崇高な",
        "aid": "w_73cf999497"
       },
       {
@@ -2134,7 +2294,7 @@
    "sentences": [
     {
      "de": "Der Grad der Verstricktheit mit der physisch-sinnlichen Natur wird dem Menschen durch den «Hüter der Schwelle» anschaulich.",
-     "ja": "肉体と感覚の性質にどれほど絡めとられているかが、「境閾の守護霊」によって人にありありと示される。",
+     "ja": "自分が物質的・感覚的な本性にどれほど絡めとられているかが、「境閾の守護霊」によって、人にありありと見えてくる。",
      "chunks": [
       [
        "Der Grad der Verstricktheit mit der physisch-sinnlichen Natur",
@@ -2145,14 +2305,16 @@
        "「境閾の守護霊」によって人にありありと示される。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Verstricktheit mit「〜との絡みあい」。anschaulich werden +3格「〜に目に見えるものになる」。"
+     ],
      "words": [
       {
        "w": "Verstricktheit",
-       "lemma": "die Verstricktheit",
-       "pos": "名 女",
+       "lemma": "Verstricktheit, die",
+       "pos": "名詞(女)",
        "ja": "絡めとられていること",
-       "aid": "w_5e28ac6a90"
+       "aid": "w_e440a208d2"
       },
       {
        "w": "anschaulich",
@@ -2165,7 +2327,7 @@
     },
     {
      "de": "Diese Verstricktheit drückt sich zunächst in dem Vorhandensein der Instinkte, Triebe, Begierden, egoistischen Wünsche, in allen Formen des Eigennutzes und so weiter aus.",
-     "ja": "この絡めとられた状態は、まず本能、衝動、欲望、利己的な願い、あらゆる形の私欲などがあることに表れる。",
+     "ja": "この絡めとられた状態は、まず、本能、衝動、欲望、利己的な願い、あらゆる形の私利私欲などがあることに表れている。",
      "chunks": [
       [
        "Diese Verstricktheit drückt sich zunächst in dem Vorhandensein der Instinkte, Triebe, Begierden, egoistischen Wünsche,",
@@ -2176,7 +2338,9 @@
        "あらゆる形の私欲などに。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich ausdrücken in「〜に表れる」（分離動詞で aus が文末）。Vorhandensein「存在すること」。"
+     ],
      "words": [
       {
        "w": "drückt",
@@ -2201,23 +2365,25 @@
       },
       {
        "w": "Eigennutzes",
-       "lemma": "der Eigennutz",
-       "pos": "名 男",
-       "ja": "私欲",
-       "aid": "w_1509d28b49"
+       "lemma": "Eigennutz, der",
+       "pos": "名詞(男)",
+       "ja": "私利私欲",
+       "aid": "w_2efd963603"
       }
      ]
     },
     {
      "de": "Sie kommt dann in der Angehörigkeit zu einer Rasse, einem Volke und so weiter zum Ausdruck.",
-     "ja": "それから、人種や民族などへの所属に表れる。",
+     "ja": "それから、ある人種や民族などに属していることにも表れている。",
      "chunks": [
       [
        "Sie kommt dann in der Angehörigkeit zu einer Rasse, einem Volke und so weiter zum Ausdruck.",
        "それから人種や民族などへの所属に表れる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "zum Ausdruck kommen「表現される」。Angehörigkeit zu「〜への所属」。"
+     ],
      "words": [
       {
        "w": "Angehörigkeit",
@@ -2230,14 +2396,16 @@
     },
     {
      "de": "Denn Völker und Rassen sind nur die verschiedenen Entwickelungsstufen zur reinen Menschheit hin.",
-     "ja": "というのも民族や人種は、純粋な人類へと向かう発達のさまざまな段階にすぎないからである。",
+     "ja": "というのも、民族や人種とは、純粋な人類へと向かう発達の、さまざまな段階にすぎないからである。",
      "chunks": [
       [
        "Denn Völker und Rassen sind nur die verschiedenen Entwickelungsstufen zur reinen Menschheit hin.",
        "というのも民族や人種は純粋な人類へと向かう発達のさまざまな段階にすぎない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "zu ... hin「〜へ向かって」。nur「…にすぎない」。"
+     ],
      "words": [
       {
        "w": "Entwickelungsstufen",
@@ -2250,7 +2418,7 @@
     },
     {
      "de": "Es steht eine Rasse, ein Volk um so höher, je vollkommener ihre Angehörigen den reinen, idealen Menschheitstypus zum Ausdrucke bringen, je mehr sie sich von dem physisch Vergänglichen zu dem übersinnlich Unvergänglichen durchgearbeitet haben.",
-     "ja": "人種や民族は、その属する人が純粋で理想的な人類の型をより完全に表すほど、肉体的に過ぎ去るものから超感覚的に過ぎ去らないものへとより進んでいるほど、高い位置にある。",
+     "ja": "人種や民族は、それに属する人々が純粋で理想的な人類の型をより完全に表し、物質的に過ぎ去るものから超感覚的に過ぎ去らないものへと、より深く進んでいるほど、それだけ高い段階に立っているのである。",
      "chunks": [
       [
        "Es steht eine Rasse, ein Volk um so höher,",
@@ -2287,7 +2455,7 @@
     },
     {
      "de": "Die Entwickelung des Menschen durch die Wiederverkörperungen in immer höher stehenden Volks-und Rassenformen ist daher ein Befreiungsprozeß.",
-     "ja": "だから、ますます高い民族や人種の形へと生まれ変わりを重ねていく人間の発達は、解放の過程なのである。",
+     "ja": "ですから、ますます高い段階にある民族や人種の形の中へと受肉をくり返していく人間の発達は、一つの解放の過程なのである。",
      "chunks": [
       [
        "Die Entwickelung des Menschen durch die Wiederverkörperungen",
@@ -2302,14 +2470,16 @@
        "だから解放の過程なのだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Wiederverkörperung「再受肉」。冠飾句 immer höher stehenden Volks- und Rassenformen。Befreiungsprozeß「解放の過程」。"
+     ],
      "words": [
       {
        "w": "Wiederverkörperungen",
-       "lemma": "die Wiederverkörperung",
-       "pos": "名 女 -en",
-       "ja": "生まれ変わり",
-       "aid": "w_8b51a7c774"
+       "lemma": "Wiederverkörperung, die",
+       "pos": "名詞(女)",
+       "ja": "再受肉",
+       "aid": "w_ab3b1230c0"
       },
       {
        "w": "Befreiungsprozeß",
@@ -2322,19 +2492,21 @@
     },
     {
      "de": "Zuletzt muß der Mensch in seiner harmonischen Vollkommenheit erscheinen.",
-     "ja": "最後には、人間は調和のとれた完全さのうちに現れなければならない。",
+     "ja": "最後には、人間は調和のとれた完全さの中に現れなければならない。",
      "chunks": [
       [
        "Zuletzt muß der Mensch in seiner harmonischen Vollkommenheit erscheinen.",
        "最後には人間は調和のとれた完全さのうちに現れなければならない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Zuletzt「最後に」。erscheinen「現れる」。"
+     ],
      "words": []
     },
     {
      "de": "– In einer ähnlichen Art ist der Durchgang durch immer reinere sittliche und religiöse Anschauungsformen eine Vervollkommnung.",
-     "ja": "同じように、ますます純粋な道徳や宗教の見方を通り抜けていくことも、完成への歩みである。",
+     "ja": "同じように、ますます純粋な道徳観や宗教観を経ていくことも、完成へと近づいていくことなのである。",
      "chunks": [
       [
        "– In einer ähnlichen Art ist der Durchgang durch immer reinere sittliche und religiöse Anschauungsformen",
@@ -2345,7 +2517,9 @@
        "完成への歩みだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "In einer ähnlichen Art「同じように」。Vervollkommnung「完成させること」。"
+     ],
      "words": [
       {
        "w": "sittliche",
@@ -2363,16 +2537,16 @@
       },
       {
        "w": "Vervollkommnung",
-       "lemma": "die Vervollkommnung",
-       "pos": "名 女",
-       "ja": "完成への歩み",
-       "aid": "w_d35c7d40f7"
+       "lemma": "Vervollkommnung, die",
+       "pos": "名詞(女)",
+       "ja": "完成へ近づくこと",
+       "aid": "w_32737cf1f7"
       }
      ]
     },
     {
      "de": "Denn jede sittliche Stufe enthält noch die Sucht nach dem Vergänglichen neben den idealistischen Zukunftskeimen.",
-     "ja": "というのも、どの道徳の段階にも、理想的な未来の芽と並んで、過ぎ去るものへの渇望がまだふくまれているからである。",
+     "ja": "というのも、どの道徳の段階にも、理想に満ちた未来の芽と並んで、過ぎ去るものを求める欲がまだふくまれているからである。",
      "chunks": [
       [
        "Denn jede sittliche Stufe enthält noch die Sucht nach dem Vergänglichen",
@@ -2383,14 +2557,16 @@
        "理想的な未来の芽と並んで。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "die Sucht nach「〜への渇望」。neben +3格「〜と並んで」。"
+     ],
      "words": [
       {
        "w": "Sucht",
-       "lemma": "die Sucht",
-       "pos": "名 女",
-       "ja": "渇望",
-       "aid": "w_b245b32f32"
+       "lemma": "Sucht, die",
+       "pos": "名詞(女)",
+       "ja": "渇望、病的な欲",
+       "aid": "w_14d5f73e54"
       },
       {
        "w": "Zukunftskeimen",
@@ -2409,7 +2585,7 @@
    "sentences": [
     {
      "de": "Nun erscheint in dem geschilderten «Hüter der Schwelle» nur das Ergebnis der verflossenen Zeit.",
-     "ja": "ところで、述べてきた「境閾の守護霊」に現れているのは、過ぎ去った時間の結果だけである。",
+     "ja": "さて、これまで述べてきた「境閾の守護霊」に現れているのは、過ぎ去った時の結果だけである。",
      "chunks": [
       [
        "Nun erscheint in dem geschilderten «Hüter der Schwelle»",
@@ -2420,12 +2596,14 @@
        "過ぎ去った時間の結果だけだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "verflossen「過ぎ去った」。erscheinen in「〜の中に現れる」。"
+     ],
      "words": [
       {
        "w": "verflossenen",
        "lemma": "verflossen",
-       "pos": "形",
+       "pos": "形容詞",
        "ja": "過ぎ去った",
        "aid": "w_4a2f50b2f7"
       }
@@ -2433,7 +2611,7 @@
     },
     {
      "de": "Und von den Zukunftskeimen ist nur dasjenige darinnen, was in dieser verflossenen Zeit hineingewoben worden ist.",
-     "ja": "そして未来の芽についても、そこにあるのは、この過ぎ去った時間に織りこまれたものだけである。",
+     "ja": "そして未来の芽についても、そこにあるのは、この過ぎ去った時のあいだに織りこまれたものだけである。",
      "chunks": [
       [
        "Und von den Zukunftskeimen ist nur dasjenige darinnen,",
@@ -2444,7 +2622,9 @@
        "この過ぎ去った時間に織りこまれたものだけ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "dasjenige, was ...「…するもの」。darinnen = darin。hineingewoben worden ist は現在完了の受動。"
+     ],
      "words": [
       {
        "w": "hineingewoben",
@@ -2457,7 +2637,7 @@
     },
     {
      "de": "Aber der Mensch muß in die zukünftige übersinnliche Welt alles mitbringen, was er aus der Sinnenwelt herausholen kann.",
-     "ja": "けれども人間は、感覚世界から取り出せるものをすべて、未来の超感覚世界へもっていかなければならない。",
+     "ja": "けれども人間は、感覚世界から取り出せるものをすべて、未来の超感覚的な世界へとたずさえていかなければならない。",
      "chunks": [
       [
        "Aber der Mensch muß in die zukünftige übersinnliche Welt alles mitbringen,",
@@ -2468,12 +2648,14 @@
        "感覚世界から取り出せる（すべてを）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "mitbringen「持っていく」。herausholen aus「〜から取り出す」。"
+     ],
      "words": []
     },
     {
      "de": "Wollte er nur das mitbringen, was in sein Gegenbild bloß aus der Vergangenheit hinein verwoben ist, so hätte er seine irdische Aufgabe nur teilweise erfüllt.",
-     "ja": "過去から自分の似姿に織りこまれたものだけをもっていこうとするなら、地上の課題を一部しか果たさなかったことになるだろう。",
+     "ja": "もし、ただ過去から自分の写し姿に織りこまれたものだけを持っていこうとするなら、地上の課題を一部しか果たさなかったことになるだろう。",
      "chunks": [
       [
        "Wollte er nur das mitbringen,",
@@ -2488,14 +2670,16 @@
        "彼は地上の課題を一部しか果たさなかったことになるだろう。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Wollte er ..., so hätte er ...：接続法II の仮定。Gegenbild「対像、写し」。"
+     ],
      "words": [
       {
        "w": "Gegenbild",
-       "lemma": "das Gegenbild",
-       "pos": "名 中",
-       "ja": "似姿、対になる像",
-       "aid": "w_3b9450cece"
+       "lemma": "Gegenbild, das",
+       "pos": "名詞(中)",
+       "ja": "対像、写し姿",
+       "aid": "w_3105ec0102"
       },
       {
        "w": "irdische",
@@ -2515,27 +2699,29 @@
     },
     {
      "de": "Deshalb gesellt sich nun zu dem «kleineren Hüter der Schwelle» nach einiger Zeit der größere.",
-     "ja": "だから「小さな境閾の守護霊」に、しばらくすると大きな守護者が加わる。",
+     "ja": "ですから、しばらくすると、「小さな境閾の守護霊」のもとに、大きな守護霊が加わってくるのである。",
      "chunks": [
       [
        "Deshalb gesellt sich nun zu dem «kleineren Hüter der Schwelle» nach einiger Zeit der größere.",
        "だから「小さな境閾の守護霊」にしばらくすると大きな（守護者）が加わる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich gesellen zu「〜に加わる」。der größere (Hüter)。"
+     ],
      "words": [
       {
        "w": "gesellt",
        "lemma": "gesellen (sich)",
-       "pos": "動 再帰",
-       "ja": "加わる（zu）",
+       "pos": "動詞",
+       "ja": "(zu +3格)加わる、仲間になる",
        "aid": "w_5787865459"
       }
      ]
     },
     {
      "de": "Wieder soll in erzählender Form dargelegt werden, was sich als Begegnung mit diesem zweiten «Hüter der Schwelle» abspielt.",
-     "ja": "この二人目の「境閾の守護霊」との出会いとして起こることを、ふたたび物語の形で述べよう。",
+     "ja": "この第二の「境閾の守護霊」との出会いとして起こることを、ふたたび物語の形で述べてみよう。",
      "chunks": [
       [
        "Wieder soll in erzählender Form dargelegt werden,",
@@ -2546,7 +2732,9 @@
        "この二人目の「境閾の守護霊」との出会いとして起こることを。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "soll ... dargelegt werden「述べられることにしよう」。sich abspielen「起こる、展開する」。"
+     ],
      "words": [
       {
        "w": "dargelegt",
@@ -2572,7 +2760,7 @@
    "sentences": [
     {
      "de": "Nachdem der Mensch erkannt hat, wovon er sich befreien muß, tritt ihm eine erhabene Lichtgestalt in den Weg.",
-     "ja": "人が、自分が何から自由にならなければならないかを知ったあと、気高い光の姿が行く手に現れる。",
+     "ja": "自分が何から自由にならなければならないかを知ったあと、人の行く手に、崇高な光の姿が立ちあらわれる。",
      "chunks": [
       [
        "Nachdem der Mensch erkannt hat, wovon er sich befreien muß,",
@@ -2583,7 +2771,9 @@
        "気高い光の姿が彼の行く手に現れる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Nachdem ...「…したあとで」。in den Weg treten +3格「〜の行く手に現れる」。erhaben「崇高な」。"
+     ],
      "words": [
       {
        "w": "befreien",
@@ -2595,27 +2785,29 @@
       {
        "w": "erhabene",
        "lemma": "erhaben",
-       "pos": "形",
-       "ja": "気高い",
+       "pos": "形容詞",
+       "ja": "崇高な、気高い",
        "aid": "w_cd885f57a1"
       }
      ]
     },
     {
      "de": "Deren Schönheit zu beschreiben ist schwierig in den Worten unserer Sprache.",
-     "ja": "その美しさを、わたしたちの言葉で描くのはむずかしい。",
+     "ja": "その美しさを、私たちの言葉で描きだすのはむずかしい。",
      "chunks": [
       [
        "Deren Schönheit zu beschreiben ist schwierig in den Worten unserer Sprache.",
        "その美しさを描くのはわたしたちの言葉ではむずかしい。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Deren は2格の指示代名詞（その光の姿の）。zu 不定詞句 Deren Schönheit zu beschreiben が主語。"
+     ],
      "words": []
     },
     {
      "de": "– Diese Begegnung findet statt, wenn sich die Organe des Denkens, Fühlens und Wollens auch für den physischen Leib so weit voneinander gelöst haben, daß die Regelung ihrer gegenseitigen Beziehungen nicht mehr durch sie selbst, sondern durch das höhere Bewußtsein geschieht, das sich nun ganz getrennt hat von den physischen Bedingungen.",
-     "ja": "この出会いは、思考、感情、意志の器官が肉体についてもたがいに十分に離れ、その相互の関係を整えるのがもはや器官そのものではなく、いまや肉体の条件からすっかり離れた高い意識によって行われるようになったときに起こる。",
+     "ja": "この出会いが起こるのは、思考と感情と意志の器官が肉体に関しても互いに十分離れて、その相互の関係を整えるのが、もはや器官そのものではなく、いまや肉体の条件からすっかり切り離された高次の意識によって行われるようになったときである。",
      "chunks": [
       [
        "– Diese Begegnung findet statt,",
@@ -2642,7 +2834,9 @@
        "いまや肉体の条件からすっかり離れた（意識）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "stattfinden「起こる」。so weit ..., daß ...「…するほどに」。nicht mehr durch sie selbst, sondern durch ...。"
+     ],
      "words": [
       {
        "w": "Regelung",
@@ -2654,7 +2848,7 @@
       {
        "w": "gegenseitigen",
        "lemma": "gegenseitig",
-       "pos": "形",
+       "pos": "形容詞",
        "ja": "相互の",
        "aid": "w_8ca249c483"
       },
@@ -2669,7 +2863,7 @@
     },
     {
      "de": "Die Organe des Denkens, Fühlens und Wollens sind dann die Werkzeuge in der Gewalt der menschlichen Seele geworden, die ihre Herrschaft über sie aus übersinnlichen Regionen ausübt.",
-     "ja": "そのとき思考、感情、意志の器官は、超感覚の領域から支配をふるう人間の魂の力のもとにある道具になっている。",
+     "ja": "そのとき思考と感情と意志の器官は、超感覚的な領域からそれらを支配する人間の魂の、意のままになる道具になっている。",
      "chunks": [
       [
        "Die Organe des Denkens, Fühlens und Wollens sind dann die Werkzeuge in der Gewalt der menschlichen Seele geworden,",
@@ -2680,7 +2874,9 @@
        "超感覚の領域からそれらに支配をふるう（魂の）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "in der Gewalt +2格「〜の支配下に」。Herrschaft ausüben über「〜を支配する」。"
+     ],
      "words": [
       {
        "w": "Gewalt",
@@ -2707,7 +2903,7 @@
     },
     {
      "de": "– Dieser so aus allen sinnlichen Banden befreiten Seele tritt nun der zweite «Hüter der Schwelle» entgegen und spricht etwa folgendes:",
-     "ja": "こうしてあらゆる感覚の束縛から解き放たれた魂に、いま二人目の「境閾の守護霊」が向かい合い、おおよそ次のように語る。",
+     "ja": "こうしてあらゆる感覚の束縛から解き放たれた魂の前に、いま第二の「境閾の守護霊」が立ち、おおよそ次のように語る。",
      "chunks": [
       [
        "– Dieser so aus allen sinnlichen Banden befreiten Seele",
@@ -2722,14 +2918,16 @@
        "おおよそ次のように語る。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "entgegentreten +3格「〜に向かいあう」。冠飾句 Dieser so aus allen sinnlichen Banden befreiten Seele（3格）。Bande「束縛」。"
+     ],
      "words": [
       {
        "w": "Banden",
-       "lemma": "das Band",
-       "pos": "名 中 -e",
-       "ja": "束縛、きずな",
-       "aid": "w_2dc9a9d7c9"
+       "lemma": "Band, das",
+       "pos": "名詞(中)",
+       "ja": "(複数Bande)絆、束縛",
+       "aid": "w_6117701ec1"
       },
       {
        "w": "tritt",
@@ -2755,7 +2953,9 @@
        "「あなたは感覚世界から離れた。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich loslösen aus「〜から離れる」の現在完了。"
+     ],
      "words": [
       {
        "w": "losgelöst",
@@ -2768,46 +2968,52 @@
     },
     {
      "de": "Dein Heimatrecht in der übersinnlichen Welt ist erworben.",
-     "ja": "超感覚世界に住む権利を得た。",
+     "ja": "超感覚的な世界に住む権利を、あなたは手に入れた。",
      "chunks": [
       [
        "Dein Heimatrecht in der übersinnlichen Welt ist erworben.",
        "超感覚世界での故郷の権利は得られた。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "ist erworben は状態受動「獲得されている」。Heimatrecht「居住権、故郷の権利」。"
+     ],
      "words": [
       {
        "w": "Heimatrecht",
-       "lemma": "das Heimatrecht",
-       "pos": "名 中",
-       "ja": "住む権利、故郷の権利",
-       "aid": "w_7adfb925ff"
+       "lemma": "Heimatrecht, das",
+       "pos": "名詞(中)",
+       "ja": "居住権",
+       "aid": "w_e681a47103"
       }
      ]
     },
     {
      "de": "Von hier aus kannst du nunmehr wirken.",
-     "ja": "これからはここから働くことができる。",
+     "ja": "これからあなたは、ここから働きかけることができる。",
      "chunks": [
       [
        "Von hier aus kannst du nunmehr wirken.",
        "これからはここから働くことができる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Von hier aus「ここから」。nunmehr「いまや」。"
+     ],
      "words": []
     },
     {
      "de": "Du brauchst um deinetwillen deine physische Leiblichkeit in gegenwärtiger Gestalt nicht mehr.",
-     "ja": "あなた自身のためには、いまの形の肉体はもう必要ない。",
+     "ja": "あなた自身のためなら、いまの形をした肉体は、もう必要ない。",
      "chunks": [
       [
        "Du brauchst um deinetwillen deine physische Leiblichkeit in gegenwärtiger Gestalt nicht mehr.",
        "あなた自身のためにはいまの形の肉体はもう必要ない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "um deinetwillen「あなたのために」。Leiblichkeit「肉体性、身体」。"
+     ],
      "words": [
       {
        "w": "deinetwillen",
@@ -2827,7 +3033,7 @@
     },
     {
      "de": "Wolltest du dir bloß die Fähigkeit erwerben, in dieser übersinnlichen Welt zu wohnen, du brauchtest nicht mehr in die sinnliche zurückzukehren.",
-     "ja": "この超感覚世界に住む能力を得たいだけなら、感覚世界へ戻る必要はもうないだろう。",
+     "ja": "もし、この超感覚的な世界に住む能力を手に入れたいだけなら、もう感覚世界に戻る必要はないだろう。",
      "chunks": [
       [
        "Wolltest du dir bloß die Fähigkeit erwerben,",
@@ -2842,7 +3048,9 @@
        "感覚の（世界）へ戻る必要はもうないだろう。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Wolltest du ..., du brauchtest ...：接続法II の仮定（主文も倒置せず du から始まる）。"
+     ],
      "words": [
       {
        "w": "zurückzukehren",
@@ -2855,19 +3063,21 @@
     },
     {
      "de": "Aber nun blicke auf mich.",
-     "ja": "けれども、いまわたしを見なさい。",
+     "ja": "けれども、いま私を見なさい。",
      "chunks": [
       [
        "Aber nun blicke auf mich.",
        "けれどもいまわたしを見なさい。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "blicke は命令形。blicken auf「〜を見る」。"
+     ],
      "words": []
     },
     {
      "de": "Sieh, wie unermeßlich erhaben ich über all dem stehe, was du heute bereits aus dir gemacht hast.",
-     "ja": "あなたが今日すでに自分からつくり上げたものすべてを、わたしがどれほど計りしれず超えているかを見なさい。",
+     "ja": "あなたが今日までに自分から作りあげてきたもののすべてを、私がどれほど計りがたく超えているかを見なさい。",
      "chunks": [
       [
        "Sieh, wie unermeßlich erhaben ich über all dem stehe,",
@@ -2878,20 +3088,22 @@
        "あなたが今日すでに自分からつくり上げた（すべてを）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Sieh は命令形。erhaben über「〜を超えている」。unermeßlich「計り知れない」。"
+     ],
      "words": [
       {
        "w": "unermeßlich",
        "lemma": "unermesslich",
-       "pos": "副",
-       "ja": "計りしれず",
+       "pos": "形容詞",
+       "ja": "計り知れない",
        "aid": "w_77aff4caf3"
       }
      ]
     },
     {
      "de": "Du bist zu der gegenwärtigen Stufe deiner Vollendung gekommen durch die Fähigkeiten, welche du in der Sinnenwelt entwickeln konntest, solange du noch auf sie angewiesen warst.",
-     "ja": "あなたがいまの完成の段階に来たのは、まだ感覚世界に頼っていたあいだに、そこで育てることのできた能力によってだ。",
+     "ja": "あなたがいまの完成の段階まで来られたのは、まだ感覚世界に頼っていたあいだに、そこで育てることのできた能力によってである。",
      "chunks": [
       [
        "Du bist zu der gegenwärtigen Stufe deiner Vollendung gekommen",
@@ -2906,7 +3118,9 @@
        "まだそれに頼っていたあいだに。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "angewiesen sein auf「〜に頼っている」。solange ...「…するあいだ」。"
+     ],
      "words": [
       {
        "w": "Vollendung",
@@ -2918,15 +3132,15 @@
       {
        "w": "angewiesen",
        "lemma": "angewiesen",
-       "pos": "形",
-       "ja": "頼っている（auf）",
+       "pos": "形容詞",
+       "ja": "(auf +4格)頼っている",
        "aid": "w_a2aecc8d1f"
       }
      ]
     },
     {
      "de": "Nun aber muß für dich eine Zeit beginnen, in welcher deine befreiten Kräfte weiter an dieser Sinnenwelt arbeiten.",
-     "ja": "けれどもいまや、解き放たれたあなたの力が、さらにこの感覚世界で働く時が始まらなければならない。",
+     "ja": "けれどもいまや、解き放たれたあなたの力が、さらにこの感覚世界のために働く時が始まらなければならない。",
      "chunks": [
       [
        "Nun aber muß für dich eine Zeit beginnen,",
@@ -2937,12 +3151,14 @@
        "解き放たれたあなたの力がさらにこの感覚世界で働く（時が）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "eine Zeit, in welcher ...「…する時」。arbeiten an +3格「〜に取り組む」。"
+     ],
      "words": []
     },
     {
      "de": "Bisher hast du nur dich selbst erlöst, nun kannst du als ein Befreiter alle deine Genossen in der Sinnenwelt mitbefreien.",
-     "ja": "これまであなたは自分だけを救った。いまや解き放たれた者として、感覚世界のすべての仲間をともに解き放つことができる。",
+     "ja": "これまであなたは、自分だけを救ってきた。いまや解き放たれた者として、感覚世界にいるすべての仲間を、ともに解き放つことができる。",
      "chunks": [
       [
        "Bisher hast du nur dich selbst erlöst,",
@@ -2953,13 +3169,15 @@
        "いまや解き放たれた者として感覚世界のすべての仲間をともに解き放てる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "erlösen「救う」。mitbefreien「ともに解放する」。als ein Befreiter「解放された者として」。"
+     ],
      "words": [
       {
        "w": "erlöst",
        "lemma": "erlösen",
-       "pos": "動 他",
-       "ja": "救う（過去分詞）",
+       "pos": "動詞",
+       "ja": "救う、解き放つ",
        "aid": "w_aaf1bf0135"
       },
       {
@@ -2980,7 +3198,7 @@
     },
     {
      "de": "Als einzelner hast du bis heute gestrebt; nun gliedere dich ein in das Ganze, damit du nicht nur dich mitbringst in die übersinnliche Welt, sondern alles andere, was in der sinnlichen vorhanden ist.",
-     "ja": "これまでは個人として努めてきた。いまは全体の中に加わりなさい。自分だけでなく、感覚世界にあるほかのすべてを、超感覚世界にもっていくために。",
+     "ja": "これまであなたは、一人の個人として努めてきた。いまは全体の中に加わりなさい。あなた自身だけでなく、感覚世界にあるほかのすべてのものをも、超感覚的な世界へとたずさえていくために。",
      "chunks": [
       [
        "Als einzelner hast du bis heute gestrebt;",
@@ -2999,20 +3217,22 @@
        "感覚の（世界）にあるほかのすべてを（もっていく）ために。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "gliedere dich ein は命令形（sich eingliedern in「〜に組みこまれる」）。damit ...「…するために」。nicht nur ..., sondern ...。"
+     ],
      "words": [
       {
        "w": "gliedere",
        "lemma": "eingliedern (sich)",
-       "pos": "動 再帰",
-       "ja": "加わる（命令形）",
+       "pos": "動詞",
+       "ja": "組みこまれる、加わる",
        "aid": "w_445a59399d"
       }
      ]
     },
     {
      "de": "Mit meiner Gestalt wirst du dich einst vereinigen können, aber ich kann kein Seliger sein, solange es noch Unselige gibt!",
-     "ja": "いつかあなたは、わたしの姿と一つになれるだろう。けれども、まだ救われない者がいるかぎり、わたしは救われた者ではありえない。",
+     "ja": "いつかあなたは、私の姿と一つになれるだろう。けれども、まだ救われない者がいるかぎり、私は至福の者ではありえないのだ。",
      "chunks": [
       [
        "Mit meiner Gestalt wirst du dich einst vereinigen können,",
@@ -3027,7 +3247,9 @@
        "まだ救われない者がいるかぎり。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich vereinigen mit「〜と一つになる」。kein Seliger「至福の者ではない」。solange「…するかぎり」。"
+     ],
      "words": [
       {
        "w": "vereinigen",
@@ -3054,14 +3276,16 @@
     },
     {
      "de": "Als einzelner Befreiter möchtest du immerhin schon heute in das Reich des Übersinnlichen eingehen.",
-     "ja": "解き放たれた個人として、あなたはともかく今日すぐにでも超感覚の国に入りたいかもしれない。",
+     "ja": "解き放たれた一人の個人として、あなたはそれでも、いますぐにでも超感覚の国に入りたいと思うかもしれない。",
      "chunks": [
       [
        "Als einzelner Befreiter möchtest du immerhin schon heute in das Reich des Übersinnlichen eingehen.",
        "解き放たれた個人としてあなたはともかく今日すぐ超感覚の国に入りたいかもしれない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "möchtest は願望「…したい」。immerhin「それでも、ともかく」。eingehen in「〜に入る」。"
+     ],
      "words": [
       {
        "w": "eingehen",
@@ -3074,7 +3298,7 @@
     },
     {
      "de": "Dann aber würdest du hinabschauen müssen auf die noch unerlösten Wesen der Sinnenwelt.",
-     "ja": "けれどもそうすれば、あなたは感覚世界のまだ救われない存在を見下ろさなければならないだろう。",
+     "ja": "けれどもそうすれば、あなたは感覚世界のまだ救われていない存在たちを、見下ろさなければならなくなるだろう。",
      "chunks": [
       [
        "Dann aber würdest du hinabschauen müssen",
@@ -3085,7 +3309,9 @@
        "感覚世界のまだ救われない存在を。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "würdest ... müssen は接続法II。hinabschauen auf「〜を見下ろす」。"
+     ],
      "words": [
       {
        "w": "hinabschauen",
@@ -3098,31 +3324,35 @@
     },
     {
      "de": "Und du hättest dein Schicksal von dem ihrigen getrennt.",
-     "ja": "そして、あなたの運命を彼らの運命から切り離したことになるだろう。",
+     "ja": "そしてあなたは、自分の運命を彼らの運命から切り離してしまったことになるだろう。",
      "chunks": [
       [
        "Und du hättest dein Schicksal von dem ihrigen getrennt.",
        "そしてあなたは自分の運命を彼らのものから切り離したことになるだろう。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "hättest ... getrennt は接続法II 過去。dem ihrigen「彼らのもの（運命）」。"
+     ],
      "words": []
     },
     {
      "de": "Aber ihr seid alle miteinander verbunden.",
-     "ja": "けれどもあなたがたはみな、たがいに結びついている。",
+     "ja": "けれども、あなたがたはみな互いに結ばれている。",
      "chunks": [
       [
        "Aber ihr seid alle miteinander verbunden.",
        "けれどもあなたがたはみなたがいに結びついている。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "ihr seid「あなたがたは…である」。ここで2人称複数に変わる。"
+     ],
      "words": []
     },
     {
      "de": "Ihr mußtet alle hinabsteigen in die Sinnenwelt, um aus ihr heraufzuholen die Kräfte für eine höhere.",
-     "ja": "高い世界のための力をそこから取り出すために、あなたがたはみな感覚世界へ降りなければならなかった。",
+     "ja": "より高い世界のための力をそこから汲み上げるために、あなたがたはみな、感覚世界へと降りていかなければならなかったのだ。",
      "chunks": [
       [
        "Ihr mußtet alle hinabsteigen in die Sinnenwelt,",
@@ -3133,7 +3363,9 @@
        "そこから高い（世界）のための力を取り出すために。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "hinabsteigen「降りる」。heraufholen「汲み上げる」。für eine höhere (Welt)。"
+     ],
      "words": [
       {
        "w": "hinabsteigen",
@@ -3153,7 +3385,7 @@
     },
     {
      "de": "Würdest du dich von ihnen trennen, so mißbrauchtest du die Kräfte, die du doch nur in Gemeinschaft mit ihnen hast entwickeln können.",
-     "ja": "彼らから離れるなら、彼らとともにしか育てることのできなかった力を悪用することになる。",
+     "ja": "もし彼らから離れるなら、あなたは、彼らとともにでなければ育てることのできなかった力を、悪用することになるだろう。",
      "chunks": [
       [
        "Würdest du dich von ihnen trennen,",
@@ -3168,20 +3400,22 @@
        "彼らとともにしか育てられなかった（力を）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Würdest du ..., so mißbrauchtest du ...：接続法II。hast entwickeln können は話法の助動詞の完了（副文で hast が前に出る）。"
+     ],
      "words": [
       {
        "w": "mißbrauchtest",
        "lemma": "missbrauchen",
-       "pos": "動 非分離",
-       "ja": "悪用する（接続法2式）",
+       "pos": "動詞",
+       "ja": "悪用する",
        "aid": "w_be1e318c97"
       }
      ]
     },
     {
      "de": "Wären sie nicht hinabgestiegen, so hättest es auch du nicht können; ohne sie fehlten dir die Kräfte zu deinem übersinnlichen Dasein.",
-     "ja": "彼らが降りなかったなら、あなたもできなかっただろう。彼らがいなければ、あなたには超感覚の生活のための力が欠けていただろう。",
+     "ja": "彼らが降りていかなかったなら、あなたにもそれはできなかっただろう。彼らがいなければ、超感覚的な生のための力は、あなたに欠けていたはずである。",
      "chunks": [
       [
        "Wären sie nicht hinabgestiegen, so hättest es auch du nicht können;",
@@ -3192,19 +3426,23 @@
        "彼らがいなければ超感覚の生活のための力があなたに欠けていただろう。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Wären sie nicht ..., so hättest es auch du nicht können：接続法II 過去。fehlten は接続法II。"
+     ],
      "words": []
     },
     {
      "de": "Du mußt diese Kräfte, die du mit ihnen errungen hast, auch mit ihnen teilen.",
-     "ja": "彼らとともに勝ちとったこの力を、あなたは彼らとも分かち合わなければならない。",
+     "ja": "彼らとともに勝ちとったこの力を、あなたは彼らとも分かちあわなければならない。",
      "chunks": [
       [
        "Du mußt diese Kräfte, die du mit ihnen errungen hast, auch mit ihnen teilen.",
        "彼らとともに勝ちとったこの力を彼らとも分かち合わなければならない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "erringen「勝ちとる」。teilen mit「〜と分かちあう」。"
+     ],
      "words": [
       {
        "w": "errungen",
@@ -3217,7 +3455,7 @@
     },
     {
      "de": "Ich wehre dir daher den Einlaß in die höchsten Gebiete der übersinnlichen Welt, solange du nicht alle deine erworbenen Kräfte zur Erlösung deiner Mitwelt verwendet hast.",
-     "ja": "だからわたしは、あなたが得た力をすべてまわりの世界の救いに使うまで、超感覚世界のもっとも高い領域へ入ることを拒む。",
+     "ja": "だから私は、あなたが手に入れた力をすべて、まわりの世界を救うために使い終えるまで、超感覚的な世界のもっとも高い領域へ入ることを、あなたに拒むのである。",
      "chunks": [
       [
        "Ich wehre dir daher den Einlaß in die höchsten Gebiete der übersinnlichen Welt,",
@@ -3228,7 +3466,9 @@
        "得た力をすべてまわりの世界の救いに使っていないかぎり。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wehren +3格 +4格「〜に〜を拒む」。Einlaß「入場」。Mitwelt「同時代の人々、まわりの世界」。"
+     ],
      "words": [
       {
        "w": "wehre",
@@ -3239,10 +3479,10 @@
       },
       {
        "w": "Einlaß",
-       "lemma": "der Einlass",
-       "pos": "名 男",
-       "ja": "入ること",
-       "aid": "w_016e47925b"
+       "lemma": "Einlass, der",
+       "pos": "名詞(男)",
+       "ja": "入ること、入場",
+       "aid": "w_f40fc4634e"
       },
       {
        "w": "Mitwelt",
@@ -3255,7 +3495,7 @@
     },
     {
      "de": "Du magst mit dem schon Erlangten dich in den unteren Gebieten der übersinnlichen Welt aufhalten; vor der Pforte zu den höheren stehe ich aber und wehre dir den Eintritt so lange, als du noch Kräfte hast, die unangewendet geblieben sind in der sinnlichen Welt.",
-     "ja": "すでに得たもので、超感覚世界の低い領域にとどまってもよい。けれども高い領域への門の前にわたしは立ち、感覚世界で使われずに残っている力をまだもっているかぎり、入ることを拒む。",
+     "ja": "すでに手に入れたものをもって、超感覚的な世界の低い領域にとどまるのはかまわない。けれども私は高い領域への門の前に立ち、感覚世界で使われないまま残っている力をあなたがまだもっているかぎり、あなたが入ることを拒みつづける。",
      "chunks": [
       [
        "Du magst mit dem schon Erlangten dich in den unteren Gebieten der übersinnlichen Welt aufhalten;",
@@ -3274,7 +3514,9 @@
        "感覚世界で使われずに残った力をまだもっているかぎり。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "mag は許容「…してもよい」。sich aufhalten「滞在する」。so lange, als ...「…するかぎり」。Pforte「門」。"
+     ],
      "words": [
       {
        "w": "Erlangten",
@@ -3292,10 +3534,10 @@
       },
       {
        "w": "Pforte",
-       "lemma": "die Pforte",
-       "pos": "名 女",
+       "lemma": "Pforte, die",
+       "pos": "名詞(女)",
        "ja": "門",
-       "aid": "w_cd30973b27"
+       "aid": "w_384b288217"
       },
       {
        "w": "unangewendet",
@@ -3308,7 +3550,7 @@
     },
     {
      "de": "Und willst du die deinigen nicht anwenden, so werden andere kommen, die sie anwenden; dann wird eine hohe übersinnliche Welt alle Früchte der sinnlichen aufnehmen; dir aber wird der Boden entzogen sein, mit dem du verwachsen warst.",
-     "ja": "そしてあなたが自分の力を使おうとしないなら、ほかの者が来てそれを使うだろう。そのとき高い超感覚世界は感覚世界のすべての実りを受け入れるが、あなたからは、根を下ろしていた土台が取り去られているだろう。",
+     "ja": "そして、あなたが自分の力を使おうとしないなら、それを使うほかの者たちがやって来るだろう。そのとき、高い超感覚的な世界は、感覚世界の実りをすべて受け入れるだろう。けれどもあなたからは、あなたが根を下ろしていた土台が取り去られているだろう。",
      "chunks": [
       [
        "Und willst du die deinigen nicht anwenden,",
@@ -3327,7 +3569,9 @@
        "けれどもあなたからは根を下ろしていた土台が取り去られているだろう。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "willst du ..., so ...：条件文。die deinigen「あなたのもの（力）」。wird ... entzogen sein は未来の状態受動。verwachsen sein mit「〜と癒着している、根を下ろしている」。"
+     ],
      "words": [
       {
        "w": "anwenden",
@@ -3354,14 +3598,16 @@
     },
     {
      "de": "Die geläuterte Welt wird sich über dich hinausentwickeln.",
-     "ja": "清められた世界は、あなたを越えて発展していくだろう。",
+     "ja": "浄められた世界は、あなたを置き去りにして発展していくだろう。",
      "chunks": [
       [
        "Die geläuterte Welt wird sich über dich hinausentwickeln.",
        "清められた世界はあなたを越えて発展していくだろう。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich hinausentwickeln über「〜を越えて発展する」。geläutert「浄められた」。"
+     ],
      "words": [
       {
        "w": "geläuterte",
@@ -3381,27 +3627,29 @@
     },
     {
      "de": "Du wirst von ihr ausgeschlossen sein.",
-     "ja": "あなたはそこから締め出されるだろう。",
+     "ja": "あなたは、その世界から締め出されるだろう。",
      "chunks": [
       [
        "Du wirst von ihr ausgeschlossen sein.",
        "あなたはそこから締め出されるだろう。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wird ... ausgeschlossen sein は未来の状態受動。"
+     ],
      "words": [
       {
        "w": "ausgeschlossen",
        "lemma": "ausschließen",
-       "pos": "動 分離",
-       "ja": "締め出す（過去分詞）",
+       "pos": "動詞",
+       "ja": "締め出す、排除する",
        "aid": "w_cbc5e3ce62"
       }
      ]
     },
     {
      "de": "So ist dein Pfad der schwarze, jene aber, von welchen du dich gesondert hast, gehen den weißen Pfad.»",
-     "ja": "そうしてあなたの道は黒い道であり、あなたが離れた者たちは白い道を行くのだ」。",
+     "ja": "そうなれば、あなたの道は黒い道である。けれども、あなたが離れていった者たちは、白い道を歩んでいくのだ」。",
      "chunks": [
       [
        "So ist dein Pfad der schwarze,",
@@ -3412,14 +3660,16 @@
        "あなたが離れた者たちは白い道を行くのだ」。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich sondern von「〜から離れる」。der schwarze (Pfad)。"
+     ],
      "words": [
       {
        "w": "Pfad",
-       "lemma": "der Pfad",
-       "pos": "名 男",
-       "ja": "道",
-       "aid": "w_63adf5380b"
+       "lemma": "Pfad, der",
+       "pos": "名詞(男)",
+       "ja": "小道、道",
+       "aid": "w_b72d91c573"
       },
       {
        "w": "gesondert",
@@ -3438,7 +3688,7 @@
    "sentences": [
     {
      "de": "So kündigt sich der «große Hüter» der Schwelle bald an, nachdem die Begegnung mit dem ersten Wächter erfolgt ist.",
-     "ja": "こうして「大きな」境閾の「守護者」は、最初の番人との出会いが起こったあと、まもなく現れる。",
+     "ja": "このようにして、第一の番人との出会いが起こってまもなく、「大きな守護霊」が姿を現すのである。",
      "chunks": [
       [
        "So kündigt sich der «große Hüter» der Schwelle bald an,",
@@ -3449,7 +3699,9 @@
        "最初の番人との出会いが起こったあと。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sich ankündigen「現れる、告げ知らされる」。nachdem ... erfolgt ist「…が起こったあと」。Wächter「番人」。"
+     ],
      "words": [
       {
        "w": "kündigt",
@@ -3460,10 +3712,10 @@
       },
       {
        "w": "Wächter",
-       "lemma": "der Wächter",
-       "pos": "名 男",
+       "lemma": "Wächter, der",
+       "pos": "名詞(男)",
        "ja": "番人",
-       "aid": "w_eab3c925fc"
+       "aid": "w_a20539f5ac"
       },
       {
        "w": "erfolgt",
@@ -3476,7 +3728,7 @@
     },
     {
      "de": "Der Eingeweihte weiß aber ganz genau, was ihm bevorsteht, wenn er den Lockungen eines vorzeitigen Aufenthaltes in der übersinnlichen Welt folgt.",
-     "ja": "けれども霊界参入者は、超感覚世界に早すぎる時期にとどまる誘いに従えば何が待っているかを、よく知っている。",
+     "ja": "けれども霊界参入者は、超感覚的な世界に早すぎる時期にとどまろうとする誘惑に従えば何が待っているかを、よくよく知っている。",
      "chunks": [
       [
        "Der Eingeweihte weiß aber ganz genau, was ihm bevorsteht,",
@@ -3487,14 +3739,16 @@
        "超感覚世界に早すぎる時期にとどまる誘いに従えば。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "bevorstehen +3格「〜を待ち受ける」。Lockung「誘惑」。vorzeitig「早すぎる」。"
+     ],
      "words": [
       {
        "w": "Lockungen",
-       "lemma": "die Lockung",
-       "pos": "名 女 -en",
-       "ja": "誘い",
-       "aid": "w_51c92f008c"
+       "lemma": "Lockung, die",
+       "pos": "名詞(女)",
+       "ja": "誘惑、誘い",
+       "aid": "w_6476bc84c7"
       },
       {
        "w": "vorzeitigen",
@@ -3514,7 +3768,7 @@
     },
     {
      "de": "Ein unbeschreiblicher Glanz geht von dem zweiten Hüter der Schwelle aus; die Vereinigung mit ihm steht als ein fernes Ziel vor der schauenden Seele.",
-     "ja": "二人目の境閾の守護霊からは言い表せない輝きが放たれる。彼と一つになることは、見る魂の前に遠い目標として立っている。",
+     "ja": "第二の境閾の守護霊からは、言葉に尽くせない輝きが放たれている。この守護霊と一つになることは、見る魂の前に、遠い目標として立っている。",
      "chunks": [
       [
        "Ein unbeschreiblicher Glanz geht von dem zweiten Hüter der Schwelle aus;",
@@ -3525,7 +3779,9 @@
        "彼との結びつきは見る魂の前に遠い目標として立っている。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "ausgehen von「〜から発する」（分離動詞）。unbeschreiblich「言い表せない」。"
+     ],
      "words": [
       {
        "w": "unbeschreiblicher",
@@ -3536,10 +3792,10 @@
       },
       {
        "w": "Glanz",
-       "lemma": "der Glanz",
-       "pos": "名 男",
+       "lemma": "Glanz, der",
+       "pos": "名詞(男)",
        "ja": "輝き",
-       "aid": "w_4f456a5050"
+       "aid": "w_8c68ed5c73"
       },
       {
        "w": "Vereinigung",
@@ -3552,7 +3808,7 @@
     },
     {
      "de": "Doch ebenso steht da die Gewißheit, daß diese Vereinigung erst möglich wird, wenn der Eingeweihte alle Kräfte, die ihm aus dieser Welt zugeflossen sind, auch aufgewendet hat im Dienste der Befreiung und Erlösung dieser Welt.",
-     "ja": "けれども同じように、この結びつきは、霊界参入者がこの世界から流れこんだ力をすべて、この世界の解放と救いのために使ったときに初めて可能になる、という確かさもそこにある。",
+     "ja": "けれども同じようにそこには、次の確かさも立っている。この結びつきが可能になるのは、霊界参入者が、この世界から流れこんできた力をすべて、この世界の解放と救済のために使い終えたときだけなのだ、と。",
      "chunks": [
       [
        "Doch ebenso steht da die Gewißheit,",
@@ -3571,7 +3827,9 @@
        "この世界の解放と救いのために使ったときに。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "die Gewißheit, daß ...「…という確信」。erst ..., wenn ...「…して初めて」。aufwenden「費やす」。im Dienste +2格「〜のために」。"
+     ],
      "words": [
       {
        "w": "zugeflossen",
@@ -3583,15 +3841,15 @@
       {
        "w": "aufgewendet",
        "lemma": "aufwenden",
-       "pos": "動 分離",
-       "ja": "使う、費やす（過去分詞）",
+       "pos": "動詞",
+       "ja": "費やす、用いる",
        "aid": "w_7e66a899ef"
       }
      ]
     },
     {
      "de": "Entschließt er sich, den Forderungen der höheren Lichtgestalt zu folgen, dann wird er beitragen können zur Befreiung des Menschengeschlechts.",
-     "ja": "高い光の姿の求めに従うと決めるなら、彼は人類の解放に寄与できるだろう。",
+     "ja": "高い光の姿の求めに従おうと決心するなら、その人は人類の解放に力を尽くせるだろう。",
      "chunks": [
       [
        "Entschließt er sich, den Forderungen der höheren Lichtgestalt zu folgen,",
@@ -3602,7 +3860,9 @@
        "彼は人類の解放に寄与できるだろう。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Entschließt er sich, ... zu 不定詞, dann ...：条件文。beitragen zu「〜に寄与する」。"
+     ],
      "words": [
       {
        "w": "Entschließt",
@@ -3629,14 +3889,16 @@
     },
     {
      "de": "Er bringt seine Gaben dar auf dem Opferaltar der Menschheit.",
-     "ja": "彼は自分の才能を、人類の犠牲の祭壇に捧げる。",
+     "ja": "その人は、自分のもつ賜物を、人類のための犠牲の祭壇に捧げるのである。",
      "chunks": [
       [
        "Er bringt seine Gaben dar auf dem Opferaltar der Menschheit.",
        "彼は自分の才能を人類の犠牲の祭壇に捧げる。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "darbringen「捧げる」（分離動詞）。Opferaltar「犠牲の祭壇」。"
+     ],
      "words": [
       {
        "w": "bringt",
@@ -3654,16 +3916,16 @@
       },
       {
        "w": "Opferaltar",
-       "lemma": "der Opferaltar",
-       "pos": "名 男",
+       "lemma": "Opferaltar, der",
+       "pos": "名詞(男)",
        "ja": "犠牲の祭壇",
-       "aid": "w_f99181d097"
+       "aid": "w_91b2312401"
       }
      ]
     },
     {
      "de": "Zieht er seine eigene vorzeitige Erhöhung in die übersinnliche Welt vor, dann schreitet die Menschheitsströmung über ihn hinweg.",
-     "ja": "早すぎる自分の超感覚世界への高まりを選ぶなら、人類の流れは彼を越えて進んでいく。",
+     "ja": "自分だけが早々と超感覚的な世界へ高められることを選ぶなら、人類の流れは、その人を越えて先へ進んでいってしまう。",
      "chunks": [
       [
        "Zieht er seine eigene vorzeitige Erhöhung in die übersinnliche Welt vor,",
@@ -3674,7 +3936,9 @@
        "人類の流れは彼を越えて進んでいく。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "vorziehen「より好む」（分離動詞）。hinwegschreiten über「〜を越えて進む」。"
+     ],
      "words": [
       {
        "w": "Zieht",
@@ -3701,19 +3965,21 @@
     },
     {
      "de": "Für sich selbst kann er nach seiner Befreiung aus der Sinnenwelt keine neuen Kräfte mehr gewinnen.",
-     "ja": "感覚世界から解き放たれたあとは、自分自身のために新しい力を得ることはもうできない。",
+     "ja": "感覚世界から解き放たれたあとでは、自分自身のために新しい力を得ることは、もはやできない。",
      "chunks": [
       [
        "Für sich selbst kann er nach seiner Befreiung aus der Sinnenwelt keine neuen Kräfte mehr gewinnen.",
        "感覚世界から解き放たれたあとは自分のために新しい力をもう得られない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "nach seiner Befreiung「解放のあとで」。keine ... mehr「もはや…ない」。"
+     ],
      "words": []
     },
     {
      "de": "Stellt er ihr seine Arbeit doch zur Verfügung, so geschieht es mit dem Verzicht, aus der Stätte seines ferneren Wirkens selbst für sich noch etwas zu holen.",
-     "ja": "それでも自分の働きを人類に差し出すなら、それは、今後働く場所から自分のためにまだ何かを得ることを断念して行われる。",
+     "ja": "それでもなお自分の働きを人類のために差し出すとしたら、それは、これから働く場から、自分のためにまだ何かを得ようとすることを断念して行うのである。",
      "chunks": [
       [
        "Stellt er ihr seine Arbeit doch zur Verfügung,",
@@ -3728,7 +3994,9 @@
        "今後働く場所から自分のためにまだ何かを得ることの（断念）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "zur Verfügung stellen「自由に使えるようにする」。ihr は Menschheit を受ける3格。mit dem Verzicht, ... zu 不定詞「…することを断念して」。"
+     ],
      "words": [
       {
        "w": "Verfügung",
@@ -3739,10 +4007,10 @@
       },
       {
        "w": "Verzicht",
-       "lemma": "der Verzicht",
-       "pos": "名 男",
-       "ja": "断念",
-       "aid": "w_b69de813ce"
+       "lemma": "Verzicht, der",
+       "pos": "名詞(男)",
+       "ja": "断念、放棄",
+       "aid": "w_fad586d988"
       },
       {
        "w": "Stätte",
@@ -3755,7 +4023,7 @@
     },
     {
      "de": "Man kann nur nicht sagen, es sei selbstverständlich, daß der Mensch den weißen Pfad wählen werde, wenn er so vor die Entscheidung gestellt wird.",
-     "ja": "ただ、このように決断の前に立たされたとき、人が白い道を選ぶのは当然だ、とは言えない。",
+     "ja": "ただ、そのように決断の前に立たされたとき、人が白い道を選ぶのは当然のことだ、とは言えない。",
      "chunks": [
       [
        "Man kann nur nicht sagen,",
@@ -3770,7 +4038,9 @@
        "このように決断の前に立たされたとき。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "es sei selbstverständlich は接続法I（間接話法）。vor die Entscheidung stellen「決断の前に立たせる」。"
+     ],
      "words": [
       {
        "w": "selbstverständlich",
@@ -3790,7 +4060,7 @@
     },
     {
      "de": "Das hängt nämlich ganz davon ab, ob er bei dieser Entscheidung schon so geläutert ist, daß keinerlei Selbstsucht ihm die Lockungen der Seligkeit begehrenswert erscheinen läßt.",
-     "ja": "というのもそれはすっかり、どんな利己心も至福の誘いを望ましく見せないほど、その決断の時にすでに清められているかどうかにかかっているからである。",
+     "ja": "というのもそれは、決断のときにすでに、どんな利己心も至福の誘惑を望ましいものに見せることがないほど、その人が浄められているかどうかに、すっかりかかっているからである。",
      "chunks": [
       [
        "Das hängt nämlich ganz davon ab,",
@@ -3805,7 +4075,9 @@
        "どんな利己心も至福の誘いを望ましく見せないほど。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "abhängen davon, ob ...「…かどうかにかかっている」。lassen + 不定詞「…させる」。begehrenswert「望ましい」。"
+     ],
      "words": [
       {
        "w": "Selbstsucht",
@@ -3824,22 +4096,24 @@
       {
        "w": "begehrenswert",
        "lemma": "begehrenswert",
-       "pos": "形",
-       "ja": "望ましい",
+       "pos": "形容詞",
+       "ja": "望ましい、欲しくなる",
        "aid": "w_fb23a4119a"
       }
      ]
     },
     {
      "de": "Denn diese Lockungen sind die denkbar größten.",
-     "ja": "というのも、その誘いは考えられるかぎり最大のものだからである。",
+     "ja": "その誘惑は、考えうるかぎり最大のものだからである。",
      "chunks": [
       [
        "Denn diese Lockungen sind die denkbar größten.",
        "というのもその誘いは考えられるかぎり最大のものだ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "denkbar「考えうる」＋最上級で「考えうるかぎり最も…」。"
+     ],
      "words": [
       {
        "w": "denkbar",
@@ -3852,31 +4126,35 @@
     },
     {
      "de": "Und auf der anderen Seite sind eigentlich gar keine besonderen Lockungen vorhanden.",
-     "ja": "そして反対側には、本来、特別な誘いはまったくない。",
+     "ja": "そして反対の側には、本来、特別な誘惑など何一つない。",
      "chunks": [
       [
        "Und auf der anderen Seite sind eigentlich gar keine besonderen Lockungen vorhanden.",
        "そして反対側には本来特別な誘いはまったくない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "gar keine「まったく…ない」。eigentlich「本来」。"
+     ],
      "words": []
     },
     {
      "de": "Hier spricht gar nichts zum Egoismus.",
-     "ja": "ここでは何もエゴイズムに語りかけない。",
+     "ja": "そこでは、何ひとつエゴイズムに語りかけてこない。",
      "chunks": [
       [
        "Hier spricht gar nichts zum Egoismus.",
        "ここでは何もエゴイズムに語りかけない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "sprechen zu「〜に語りかける」。gar nichts「何も…ない」。"
+     ],
      "words": []
     },
     {
      "de": "Was der Mensch in den höheren Regionen des Übersinnlichen erhalten wird, ist nichts, was zu ihm kommt, sondern lediglich etwas, das von ihm ausgeht: die Liebe zu seiner Mitwelt.",
-     "ja": "人が超感覚の高い領域で受け取るのは、自分のもとに来るものではなく、ただ自分から出ていくもの、つまりまわりの世界への愛である。",
+     "ja": "人が超感覚的なものの高い領域で受け取ることになるのは、自分のところへやって来るものではなく、ただ自分から出ていくもの、つまりまわりの世界への愛なのである。",
      "chunks": [
       [
        "Was der Mensch in den höheren Regionen des Übersinnlichen erhalten wird,",
@@ -3895,7 +4173,9 @@
        "まわりの世界への愛である。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "nichts, was ..., sondern lediglich etwas, das ...「…するものではなく、ただ…するもの」。ausgehen von「〜から出ていく」。"
+     ],
      "words": [
       {
        "w": "lediglich",
@@ -3915,7 +4195,7 @@
     },
     {
      "de": "Alles, was der Egoismus verlangt, wird nämlich durchaus nicht entbehrt auf dem schwarzen Pfade.",
-     "ja": "というのも、エゴイズムが求めるものはすべて、黒い道では決して欠けることがないからである。",
+     "ja": "というのも、エゴイズムが求めるものは、黒い道では決して不足することがないからである。",
      "chunks": [
       [
        "Alles, was der Egoismus verlangt,",
@@ -3926,20 +4206,22 @@
        "というのも黒い道では決して欠けることがない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "entbehren「なしで済ます、欠く」の受動 wird ... nicht entbehrt。durchaus nicht「決して…ない」。"
+     ],
      "words": [
       {
        "w": "entbehrt",
        "lemma": "entbehren",
-       "pos": "動 他",
-       "ja": "なしですます（過去分詞）",
+       "pos": "動詞",
+       "ja": "欠く、なしで済ます",
        "aid": "w_8c35e9d2ad"
       }
      ]
     },
     {
      "de": "Im Gegenteil: die Früchte dieses Pfades sind gerade die vollkommenste Befriedigung des Egoismus.",
-     "ja": "それどころか、この道の実りは、まさにエゴイズムのもっとも完全な満足なのである。",
+     "ja": "それどころか、この道の実りこそ、エゴイズムをもっとも完全に満たすものなのである。",
      "chunks": [
       [
        "Im Gegenteil: die Früchte dieses Pfades sind gerade",
@@ -3950,7 +4232,9 @@
        "エゴイズムのもっとも完全な満足だ。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Im Gegenteil「逆に」。Befriedigung「満足」。"
+     ],
      "words": [
       {
        "w": "Befriedigung",
@@ -3963,7 +4247,7 @@
     },
     {
      "de": "Und will jemand nur für sich die Seligkeit, so wird er ganz gewiß diesen schwarzen Pfad wandeln, denn er ist der für ihn angemessene.",
-     "ja": "そして自分のためだけに至福を望む人は、きっとこの黒い道を歩むだろう。それが彼にふさわしい道だからである。",
+     "ja": "そして自分のためだけに至福を望む人は、まずまちがいなくこの黒い道を歩むだろう。それがその人にふさわしい道だからである。",
      "chunks": [
       [
        "Und will jemand nur für sich die Seligkeit,",
@@ -3978,7 +4262,9 @@
        "それが彼にふさわしい（道）だから。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "will jemand ..., so ...：条件文。der für ihn angemessene (Pfad)。"
+     ],
      "words": [
       {
        "w": "angemessene",
@@ -3991,7 +4277,7 @@
     },
     {
      "de": "– Es darf daher niemand von den Okkultisten des weißen Pfades erwarten, daß sie ihm eine Anweisung zur Entwickelung des eigenen egoistischen Ich geben werden.",
-     "ja": "だから、白い道のオカルティストに、自分の利己的な自我を育てる手引きを期待してはならない。",
+     "ja": "ですから、白い道のオカルティストたちに、自分の利己的な自我を育てるための手引きを期待してはならない。",
      "chunks": [
       [
        "– Es darf daher niemand von den Okkultisten des weißen Pfades erwarten,",
@@ -4002,14 +4288,16 @@
        "自分の利己的な自我を育てる手引きを与えてくれると。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "erwarten von「〜に期待する」。Anweisung zu「〜のための指示」。"
+     ],
      "words": [
       {
        "w": "Okkultisten",
-       "lemma": "der Okkultist",
-       "pos": "名 男 -en",
-       "ja": "オカルティスト",
-       "aid": "w_9166075029"
+       "lemma": "Okkultist, der",
+       "pos": "名詞(男)",
+       "ja": "オカルティスト、秘教家",
+       "aid": "w_bc30320fe1"
       },
       {
        "w": "Anweisung",
@@ -4022,14 +4310,16 @@
     },
     {
      "de": "Für die Seligkeit des einzelnen haben sie nicht das allergeringste Interesse.",
-     "ja": "個人の至福には、彼らは少しの関心もない。",
+     "ja": "個人の至福には、彼らはほんのわずかの関心ももっていない。",
      "chunks": [
       [
        "Für die Seligkeit des einzelnen haben sie nicht das allergeringste Interesse.",
        "個人の至福には彼らは少しの関心もない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "nicht das allergeringste「ほんのわずかも…ない」。"
+     ],
      "words": [
       {
        "w": "allergeringste",
@@ -4042,26 +4332,30 @@
     },
     {
      "de": "Die mag jeder für sich erreichen.",
-     "ja": "それはだれもが自分で達すればよい。",
+     "ja": "それは、だれもが自分で達成すればよいことである。",
      "chunks": [
       [
        "Die mag jeder für sich erreichen.",
        "それはだれもが自分で達すればよい。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Die = die Seligkeit。mag は許容「…すればよい」。"
+     ],
      "words": []
     },
     {
      "de": "Sie zu beschleunigen ist nicht die Aufgabe der weißen Okkultisten.",
-     "ja": "それを早めることは、白いオカルティストの課題ではない。",
+     "ja": "それを早めてやることは、白いオカルティストたちの課題ではない。",
      "chunks": [
       [
        "Sie zu beschleunigen ist nicht die Aufgabe der weißen Okkultisten.",
        "それを早めることは白いオカルティストの課題ではない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Sie zu beschleunigen「それを早めること」が主語。"
+     ],
      "words": [
       {
        "w": "beschleunigen",
@@ -4074,7 +4368,7 @@
     },
     {
      "de": "Diesen liegt lediglich an der Entwickelung und Befreiung aller Wesen, die Menschen und Genossen des Menschen sind.",
-     "ja": "彼らにとって大事なのは、ただ、人間とその仲間であるすべての存在の発達と解放だけである。",
+     "ja": "彼らにとって大切なのは、ただ、人間と人間の仲間であるすべての存在の発達と解放だけなのである。",
      "chunks": [
       [
        "Diesen liegt lediglich an der Entwickelung und Befreiung aller Wesen,",
@@ -4085,7 +4379,9 @@
        "人間と人間の仲間である（存在の）。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "liegen an +3格 +3格「〜にとって〜が大事だ」：Diesen（3格）lediglich an der Entwickelung。"
+     ],
      "words": [
       {
        "w": "liegt",
@@ -4098,7 +4394,7 @@
     },
     {
      "de": "Daher geben sie nur Anweisungen, wie man seine Kräfte zur Mitarbeit an diesem Werke ausbilden kann.",
-     "ja": "だから彼らは、この仕事に協力するために自分の力をどう育てればよいか、その手引きだけを与える。",
+     "ja": "ですから彼らが与えるのは、この仕事に協力するために、自分の力をどう育てていけばよいかという手引きだけである。",
      "chunks": [
       [
        "Daher geben sie nur Anweisungen,",
@@ -4109,19 +4405,23 @@
        "この仕事への協力のために自分の力をどう育てられるかの。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "wie man ... kann「どうすれば…できるか」。Mitarbeit an「〜への協力」。"
+     ],
      "words": []
     },
     {
      "de": "Sie stellen daher die selbstlose Hingabe und Opferwilligkeit allen anderen Fähigkeiten voran.",
-     "ja": "だから彼らは、無私の献身と犠牲の意志を、ほかのすべての能力より先に置く。",
+     "ja": "ですから彼らは、無私の献身と、犠牲をいとわない心を、ほかのどんな能力よりも先に置くのである。",
      "chunks": [
       [
        "Sie stellen daher die selbstlose Hingabe und Opferwilligkeit allen anderen Fähigkeiten voran.",
        "だから彼らは無私の献身と犠牲の意志をほかのすべての能力より先に置く。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "voranstellen +3格「〜より前に置く」（分離動詞）。Opferwilligkeit「犠牲をいとわないこと」。"
+     ],
      "words": [
       {
        "w": "Hingabe",
@@ -4132,10 +4432,10 @@
       },
       {
        "w": "Opferwilligkeit",
-       "lemma": "die Opferwilligkeit",
-       "pos": "名 女",
-       "ja": "犠牲の意志",
-       "aid": "w_d21daa5810"
+       "lemma": "Opferwilligkeit, die",
+       "pos": "名詞(女)",
+       "ja": "犠牲をいとわない心",
+       "aid": "w_6f509ac2f1"
       },
       {
        "w": "stellen",
@@ -4148,7 +4448,7 @@
     },
     {
      "de": "Sie weisen niemand geradezu ab, denn auch der Egoistischste kann sich läutern.",
-     "ja": "彼らはだれも頭から拒みはしない。もっとも利己的な人も清められうるからである。",
+     "ja": "彼らは、だれをも頭から拒みはしない。もっとも利己的な人でさえ、浄められうるからである。",
      "chunks": [
       [
        "Sie weisen niemand geradezu ab,",
@@ -4159,7 +4459,9 @@
        "もっとも利己的な人も清められうるから。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "abweisen「拒む」（分離動詞）。geradezu「まっこうから」。der Egoistischste「もっとも利己的な人」（最上級の名詞化）。"
+     ],
      "words": [
       {
        "w": "weisen",
@@ -4179,7 +4481,7 @@
     },
     {
      "de": "Aber wer nur für sich etwas sucht, wird, solange er das tut, bei den Okkultisten nichts finden.",
-     "ja": "けれども自分のためだけに何かを求める人は、そうしているかぎり、オカルティストのもとで何も見出さないだろう。",
+     "ja": "けれども自分のためだけに何かを求める人は、そうしているかぎり、オカルティストのもとで何も見いだせないだろう。",
      "chunks": [
       [
        "Aber wer nur für sich etwas sucht,",
@@ -4190,12 +4492,14 @@
        "そうしているかぎりオカルティストのもとで何も見出さないだろう。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "solange er das tut「そうしているかぎり」。"
+     ],
      "words": []
     },
     {
      "de": "Selbst wenn diese ihm nicht ihre Hilfe entziehen; er, der Suchende, entzieht sich den Früchten der Hilfeleistung.",
-     "ja": "たとえ彼らがその人から助けを引っこめなくても、求める人のほうが、助けの実りから身を引いてしまうのである。",
+     "ja": "たとえ彼らがその人から助けを引っこめなくても、求めている当人のほうが、助けの実りから自分を遠ざけてしまうのである。",
      "chunks": [
       [
        "Selbst wenn diese ihm nicht ihre Hilfe entziehen;",
@@ -4206,7 +4510,9 @@
        "求める彼のほうが助けの実りから身を引く。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Selbst wenn ...「たとえ…でも」。sich entziehen +3格「〜から身を引く」。Hilfeleistung「援助」。"
+     ],
      "words": [
       {
        "w": "Hilfeleistung",
@@ -4219,7 +4525,7 @@
     },
     {
      "de": "Wer daher wirklich den Anweisungen der guten Geheimlehrer folgt, wird nach dem Übertreten der Schwelle die Forderungen des großen Hüters verstehen; wer diesen Anweisungen aber nicht folgt, der darf auch gar nicht hoffen, daß er je zur Schwelle durch sie kommen werde.",
-     "ja": "だから、善い神秘学の師の手引きに本当に従う人は、境閾を越えたあと、大きな守護者の求めを理解するだろう。けれどもこの手引きに従わない人は、それによって境閾に来られると望むことさえ決してできない。",
+     "ja": "ですから、善い神秘学の師たちの手引きに本当に従う人は、境閾を越えたあと、大きな守護霊の求めを理解するだろう。けれどもこの手引きに従わない人は、それによっていつか境閾にたどり着けると望むことさえ、まったくできないのである。",
      "chunks": [
       [
        "Wer daher wirklich den Anweisungen der guten Geheimlehrer folgt,",
@@ -4242,7 +4548,9 @@
        "それによっていつか境閾に来られると。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Wer ..., wird ...; wer ..., der ...。Übertreten「越えること」。werde は接続法I。"
+     ],
      "words": [
       {
        "w": "Geheimlehrer",
@@ -4262,19 +4570,21 @@
     },
     {
      "de": "Ihre Anweisungen führen zum Guten oder aber zu gar nichts.",
-     "ja": "彼らの手引きは善へ導くか、それとも何にも導かないかである。",
+     "ja": "彼らの手引きは、善へと導くか、さもなければ何にも導かないかのどちらかである。",
      "chunks": [
       [
        "Ihre Anweisungen führen zum Guten oder aber zu gar nichts.",
        "彼らの手引きは善へ導くか何にも導かない。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "A oder aber B「Aか、さもなくばB」。"
+     ],
      "words": []
     },
     {
      "de": "Denn eine Führung zur egoistischen Seligkeit und zum bloßen Leben in der übersinnlichen Welt liegt außerhalb der Grenzen ihrer Aufgabe.",
-     "ja": "というのも、利己的な至福や、ただ超感覚世界で生きることへの案内は、彼らの課題の範囲の外にあるからである。",
+     "ja": "というのも、利己的な至福へ、あるいはただ超感覚的な世界で生きることへと導くのは、彼らの課題の範囲の外にあるからである。",
      "chunks": [
       [
        "Denn eine Führung zur egoistischen Seligkeit",
@@ -4289,12 +4599,14 @@
        "彼らの課題の範囲の外にある。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "außerhalb der Grenzen +2格「〜の範囲外に」。Führung zu「〜への案内」。"
+     ],
      "words": []
     },
     {
      "de": "Diese ist von vornherein so veranlagt, daß sie den Schüler so lange von der überirdischen Welt fernhält, bis dieser sie mit dem Willen zur hingebenden Mitarbeit betritt.",
-     "ja": "その課題は初めから、学徒が献身的に協力する意志をもって超地上の世界に入るまで、学徒をそこから遠ざけておくように仕組まれている。",
+     "ja": "彼らの課題は、初めから、学徒が献身して協力しようとする意志をもってこの世を超えた世界に入るまでは、学徒をその世界から遠ざけておくように仕組まれているのである。",
      "chunks": [
       [
        "Diese ist von vornherein so veranlagt,",
@@ -4309,7 +4621,9 @@
        "学徒が献身的に協力する意志をもってそこに入るまで。"
       ]
      ],
-     "grammar": [],
+     "grammar": [
+      "Diese = ihre Aufgabe。so veranlagt, daß ...「…するように仕組まれた」。fernhalten von「〜から遠ざける」。so lange ..., bis ...。"
+     ],
      "words": [
       {
        "w": "vornherein",
@@ -4328,8 +4642,8 @@
       {
        "w": "überirdischen",
        "lemma": "überirdisch",
-       "pos": "形",
-       "ja": "超地上の",
+       "pos": "形容詞",
+       "ja": "この世を超えた、超地上的な",
        "aid": "w_eac396be58"
       },
       {

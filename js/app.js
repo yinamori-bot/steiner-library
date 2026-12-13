@@ -38,12 +38,12 @@ function route() {
   const [path, query] = h.split('?');
   const parts = path.split('/').filter(Boolean).map(decodeURIComponent);
   const params = new URLSearchParams(query || '');
-  const tab = { '': 'home', books: 'books', book: 'books', ga: 'ga', search: 'search', read: 'books', de: 'books', dewords: 'books' }[parts[0] || ''] || 'home';
+  const tab = { '': 'home', books: 'books', book: 'books', ga: 'ga', search: 'search', read: 'books', de: 'books', dework: 'books', dewords: 'books' }[parts[0] || ''] || 'home';
   document.querySelectorAll('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.tab === tab));
   $('#back').hidden = parts.length < 2 && !['read', 'settings', 'dewords'].includes(parts[0]);
   $('#topright').innerHTML = '';
   document.body.classList.toggle('reading', parts[0] === 'read');
-  if (!state.cat && !['settings', 'de', 'dewords'].includes(parts[0])) return renderImport();
+  if (!state.cat && !['settings', 'de', 'dework', 'dewords'].includes(parts[0])) return renderImport();
   window.scrollTo(0, 0);
   switch (parts[0]) {
     case undefined: return renderHome();
@@ -54,6 +54,7 @@ function route() {
     case 'read': return renderRead(params.get('f'), +params.get('s') || 0, params.get('p'), params.get('play') === '1');
     case 'settings': return renderSettings();
     case 'de': return renderDe(parts[1]);
+    case 'dework': return renderDeWork(parts[1]);
     case 'dewords': return renderDeWords();
   }
 }

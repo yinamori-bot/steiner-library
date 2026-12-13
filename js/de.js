@@ -63,10 +63,50 @@ async function loadDeIndex() {
 }
 const gaKey = g => String(g || '').toUpperCase().replace(/^GA0*/, 'GA');
 function deTextsFor(gas) { const ks = (gas || []).map(gaKey); return (DE.index ? DE.index.texts : []).filter(t => ks.includes(gaKey(t.ga))); }
+function deWorksFor(gas) {
+  const ks = (gas || []).map(gaKey);
+  const ws = (DE.index && DE.index.works) || deTextsFor(gas).map(t => ({ id: t.id, ga: t.ga, title_ja: t.title, title_de: '', parts: [{ id: t.id, ja: t.title, de: '', sentences: 0, note: t.note }] }));
+  return ws.filter(w => ks.includes(gaKey(w.ga)));
+}
+const deDone = id => Object.keys(DE.levels[id] || {}).length;
 function deLinks(gas) {
-  const ts = deTextsFor(gas);
-  if (!ts.length) return '';
-  return `<h3>ドイツ語原文で読む</h3>${ts.map(t => `<a class="row" href="#/de/${t.id}"><span class="t">${esc(t.title)}</span><div class="sub">${esc(t.note || '')}</div></a>`).join('')}`;
+  const ws = deWorksFor(gas);
+  if (!ws.length) return '';
+  return `<h3>ドイツ語原文で読む</h3>${ws.map(w => {
+    const n = w.parts.length, na = w.parts.filter(p => p.audio).length;
+    const tot = w.parts.reduce((a, p) => a + (p.sentences || 0), 0), done = w.parts.reduce((a, p) => a + deDone(p.id), 0);
+    const unit = /Kapitel|Nachwort/.test(w.parts[0].de) ? '章' : '講';
+    return `<a class="row" href="#/dework/${encodeURIComponent(w.id)}"><span class="t">${esc(w.title_ja)}${w.title_de ? `（${esc(w.title_de)}）` : ''}</span>
+      <div class="sub">原文と注釈 ${n}${unit}・${tot}文${na ? `・音声 ${na === n ? 'すべて' : na + unit + '分'}` : ''}${done ? `・既読 ${done}文` : ''}　目次へ ›</div></a>`;
+  }).join('')}`;
+}
+const workOf = id => ((DE.index && DE.index.works) || []).find(w => w.parts.some(p => p.id === id));
+
+const deSub = p => { const t = String(p.de || '').replace(/^Kapitel \d+:?\s*/, ''); return t ? esc(t) + ' ・ ' : ''; };
+// 著作・講演録ごとのページ：作品の情報と目次
+async function renderDeWork(id) {
+  await loadDeIndex();
+  const w = (DE.index.works || []).find(x => x.id === id);
+  if (!w) { view.innerHTML = '<p class="pad">この原文は見つかりませんでした。</p>'; return; }
+  setTitle(`${w.ga} 原文`);
+  const g = state.gaById && state.gaById[ga3(w.ga)];
+  const num = +String(w.ga).replace(/\D/g, '');
+  const kind = num <= 50 ? '著作' : '講演録';
+  const lect = w.parts.some(p => p.place);
+  const jb = w.ja_book && state.byId && state.byId[w.ja_book];
+  const tot = w.parts.reduce((a, p) => a + (p.sentences || 0), 0), done = w.parts.reduce((a, p) => a + deDone(p.id), 0);
+  view.innerHTML = `<article class="pad">
+    <h2><span class="ga">${esc(w.ga)}</span>${esc(w.title_ja)}</h2>
+    <p class="de">${esc(w.title_de)}</p>
+    <p>${kind}${!lect && w.date ? ` ・ ${esc(w.date)}` : ''}${g && lect ? ` ・ ${esc(g.year)}${g.place ? ' ・ ' + esc(g.place) : ''}` : ''}</p>
+    ${g && g.ja && g.ja !== w.title_ja ? `<p class="small">GA一覧の題：${esc(g.ja)}（${esc(g.de)}）</p>` : ''}
+    <p class="muted small">原文：${esc(w.source)}<br>注釈（意訳・前から読む訳・係り受け・単語）：${esc(w.annotator)}</p>
+    <p class="small">${g ? `<a class="link" href="#/ga/${g.ga}">${g.ga} のページ</a>` : ''}${jb ? `${g ? '　' : ''}<a class="link" href="#/book/${w.ja_book}">日本語訳の本（${esc(jb.title)}）</a>` : ''}</p>
+    <p class="small muted">既読 ${done} / ${tot} 文</p>
+    <h3>目次</h3>
+  </article>
+  ${w.parts.map(p => `<a class="row" href="#/de/${encodeURIComponent(p.id)}"><span class="t">${esc(p.ja)}</span>
+    <div class="sub">${deSub(p)}${lect ? esc([p.date, p.place].filter(Boolean).join(' ')) + ' ・ ' : ''}${p.sentences}文${p.audio ? ' <span class="badge audio">音声</span>' : ''}${deDone(p.id) ? ` ・ 既読 ${deDone(p.id)}文` : ''}</div></a>`).join('')}`;
 }
 
 // 原文の中の単語に印をつける（長い語句から順に）
@@ -126,7 +166,15 @@ function sentenceHtml(s, pi, si) {
     </div></div>`;
 }
 
+function deNav(id, top) {
+  const w = workOf(id); if (!w) return '';
+  const i = w.parts.findIndex(p => p.id === id), pv = w.parts[i - 1], nx = w.parts[i + 1];
+  const toc = `<a class="link" href="#/dework/${encodeURIComponent(w.id)}">目次へ</a>`;
+  if (top) return `<p class="small">${toc}${w.parts.length > 1 ? `（${i + 1} / ${w.parts.length}）` : ''}</p>`;
+  return `<p class="denav small">${pv ? `<a class="link" href="#/de/${encodeURIComponent(pv.id)}">‹ ${esc(pv.ja)}</a>` : ''}${pv || nx ? '<br>' : ''}${nx ? `<a class="link" href="#/de/${encodeURIComponent(nx.id)}">${esc(nx.ja)} ›</a>` : ''}<br>${toc}</p>`;
+}
 async function renderDe(id) {
+  await loadDeIndex();
   let d;
   try { d = await (await fetch(`de/${encodeURIComponent(id)}.json`)).json(); } catch { view.innerHTML = '<p class="pad">この原文データを読み込めませんでした。</p>'; return; }
   DE.cur = d;
@@ -137,6 +185,7 @@ async function renderDe(id) {
   view.innerHTML = `<article class="dereader ${Object.entries(DE.show).filter(([, v]) => !v).map(([k]) => 'no-' + k).join(' ')}">
     <div class="pad-x"><h2>${esc(d.title_de)} <span class="muted">— ${esc(d.part_de)}</span></h2>
     <p class="muted small">${esc(d.title_ja)} ${esc(d.part_ja)}／${esc(d.date)} ${esc(d.place)}／注釈：${esc(d.annotator)}<br>原文：${esc(d.source)}</p>
+    ${deNav(d.id, true)}
     ${d.ja_book && state.byId[d.ja_book] ? `<p class="small"><a class="link" href="#/book/${d.ja_book}">日本語訳の本（${esc(state.byId[d.ja_book].title)}）を開く</a></p>` : ''}
     ${bar}
     <p class="small muted" id="lvcount">${levelCount(d)}</p>
@@ -148,7 +197,7 @@ async function renderDe(id) {
       ${p.sentences.map((s, si) => sentenceHtml(s, pi, si)).join('')}
       ${p.free ? `<details class="free"><summary>段落の意訳</summary><p>${esc(p.free)}</p></details>` : ''}
     </section>`).join('')}
-    <div class="pad-x"><button class="btn" id="openall">すべての文を開く</button><button class="btn" id="closeall">すべて閉じる</button></div>
+    <div class="pad-x"><button class="btn" id="openall">すべての文を開く</button><button class="btn" id="closeall">すべて閉じる</button>${deNav(d.id, false)}</div>
   </article>
   <div id="wpop" class="wpop" hidden></div>`;
   const art = $('.dereader');

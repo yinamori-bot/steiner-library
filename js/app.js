@@ -53,7 +53,7 @@ function route() {
     case 'search': return renderSearch(params.get('q') || state.q);
     case 'read': return renderRead(params.get('f'), +params.get('s') || 0, params.get('p'), params.get('play') === '1');
     case 'settings': return renderSettings();
-    case 'de': return renderDe(parts[1]);
+    case 'de': return renderDe(parts[1], params.get('p'));
     case 'dework': return renderDeWork(parts[1]);
     case 'dewords': return renderDeWords();
   }
@@ -145,8 +145,11 @@ async function renderHome() {
   setTitle('シュタイナー図書館');
   $('#topright').innerHTML = `<a class="icon" href="#/settings" aria-label="設定">⚙︎</a>`;
   const ok = r => r.path && bookOfPath(r.path);
-  const recent = (await getRecent()).filter(ok), marks = (await getMarks()).filter(ok);
+  const recent = (await getRecent()).filter(r => r.de || ok(r)), marks = (await getMarks()).filter(ok);
   const item = (r, extra = '') => {
+    if (r.de) return `<a class="row" href="#/de/${encodeURIComponent(r.de)}?p=${r.p || 0}">
+      <div class="t">${esc(r.title || r.de)} <span class="badge text">原文</span></div>
+      <div class="sub">${esc(r.part || '')}${r.n ? ` ［${esc(String(r.n))}］` : ''}${extra}</div></a>`;
     const b = bookOfPath(r.path);
     return `<a class="row" href="#/read?f=${encodeURIComponent(r.path)}&s=${r.s}&p=${r.p || 0}">
       <div class="t">${esc(b ? b.title : r.path)}</div>

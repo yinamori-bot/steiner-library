@@ -173,7 +173,7 @@ function deNav(id, top) {
   if (top) return `<p class="small">${toc}${w.parts.length > 1 ? `（${i + 1} / ${w.parts.length}）` : ''}</p>`;
   return `<p class="denav small">${pv ? `<a class="link" href="#/de/${encodeURIComponent(pv.id)}">‹ ${esc(pv.ja)}</a>` : ''}${pv || nx ? '<br>' : ''}${nx ? `<a class="link" href="#/de/${encodeURIComponent(nx.id)}">${esc(nx.ja)} ›</a>` : ''}<br>${toc}</p>`;
 }
-async function renderDe(id) {
+async function renderDe(id, startP) {
   await loadDeIndex();
   let d;
   try { d = await (await fetch(`de/${encodeURIComponent(id)}.json`)).json(); } catch { view.innerHTML = '<p class="pad">この原文データを読み込めませんでした。</p>'; return; }
@@ -210,7 +210,23 @@ async function renderDe(id) {
   $('#closeall').onclick = () => art.querySelectorAll('.sent').forEach(x => { x.classList.remove('open'); x.querySelector('.ann').hidden = true; });
   const pop = $('#wpop');
   $('#derate').oninput = e => { DE.rate = +e.target.value; if (deAudio) deAudio.playbackRate = DE.rate; localStorage.deRate = DE.rate; $('#derateval').textContent = DE.rate.toFixed(2); };
-  state.cleanup = () => { if ('speechSynthesis' in window) speechSynthesis.cancel(); if (deAudio) { deAudio.pause(); deAudio = null; } };
+  // 読んでいる位置を覚えて「続きから」に出す
+  const paras = [...art.querySelectorAll('section.para')];
+  if (startP != null && paras[+startP]) paras[+startP].scrollIntoView({ block: 'start' });
+  let rtimer;
+  const remember = () => {
+    clearTimeout(rtimer);
+    rtimer = setTimeout(async () => {
+      let pi = paras.findIndex(el => el.getBoundingClientRect().bottom > 80);
+      if (pi < 0) pi = paras.length - 1;
+      const rec = (await getRecent()).filter(r => r.de !== d.id);
+      rec.unshift({ de: d.id, title: `${d.ga} ${d.title_ja}`, part: d.part_ja, p: pi, n: d.paragraphs[pi] ? d.paragraphs[pi].n : '', at: Date.now() });
+      await DB.put('state', 'recent', rec.slice(0, 30));
+    }, 600);
+  };
+  remember();
+  window.addEventListener('scroll', remember, { passive: true });
+  state.cleanup = () => { window.removeEventListener('scroll', remember); if ('speechSynthesis' in window) speechSynthesis.cancel(); if (deAudio) { deAudio.pause(); deAudio = null; } };
   const showVoice = () => { const el = $('#devoice'); if (!el) return; if (d.audio) { el.textContent = '音声：Qwen3-TTS で作ったドイツ語の音声です。'; return; } if (!('speechSynthesis' in window)) { el.textContent = 'この端末では読み上げが使えません。'; return; } const v = deVoice(); el.textContent = v ? `読み上げの声：${v.name}（${v.lang}）。音が出ないときは、消音スイッチと音量を確かめてください。` : 'ドイツ語の声が見つかりません（設定→アクセシビリティ→読み上げコンテンツ→声→ドイツ語）。'; };
   showVoice(); if ('speechSynthesis' in window) speechSynthesis.onvoiceschanged = showVoice;
   art.onclick = e => {

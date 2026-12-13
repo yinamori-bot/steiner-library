@@ -31,6 +31,11 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Die Einweihung | 定 ist | 述 die höchste der Stufen einer Geheimschulung",
+      "関係文 → Stufen | 接 über welche | 主 noch Andeutungen | 末 gegeben werden | 定 können | : in einer Schrift「書物の中で」。",
+      "関係文 → Andeutungen | 接 die#3 | 主 die#3 | 述 allgemein verständlich | 定 sind | : 先行詞から離れて文末。"
+     ],
      "words": [
       {
        "w": "Einweihung",
@@ -76,6 +81,10 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 前 Über alles | 定 sind | 主 Mitteilungen | 述 schwer verständlich",
+      "関係文 → alles | 接 was | 主 was | 定 liegt | : darüber liegen「それを越えている」。"
+     ],
      "words": [
       {
        "w": "Mitteilungen",
@@ -104,6 +113,10 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 前 dazu | 定 findet | 主 jeder | 4 den Weg",
+      "関係文 → jeder | 接 der | 主 der | 末 vorgedrungen | 定 ist | : bis zu den niederen Geheimnissen vordringen「低い秘密にまで達する」。durch die Vorbereitung, Erleuchtung und Einweihung。"
+     ],
      "words": [
       {
        "w": "Vorbereitung",
@@ -169,6 +182,10 @@
       "ohne eine solche の solche は Einweihung を受ける。",
       "erst「ようやく、〜になって初めて」。"
      ],
+     "struct": [
+      "主文 | 4 Das Wissen und Können | 定 könnte | 主 er | 末 erwerben | : 4格目的語が文頭。接続法II式「〜できたかもしれない」。ohne eine solche「それ（参入）なしには」。erst in einer sehr fernen Zukunft「はるか遠い未来になって初めて」。",
+      "関係文 → Wissen und Können | 接 das#2 | 主 das#2 | 3 einem Menschen | 末 zuteil | 定 wird | : jm. zuteil werden「〜に与えられる」。"
+     ],
      "words": [
       {
        "w": "Können",
@@ -221,6 +238,11 @@
       "eingeweiht werden は受動「参入させられる」。",
       "würde は接続法2式「（そうでなければ）〜するだろう」。sonst が「そうでなければ」の条件を表す。"
      ],
+     "struct": [
+      "関係文（主語になる） → erfährt | 接 Wer | 主 Wer | 末 eingeweiht | 定 wird | : 受動。",
+      "主文 | 定 erfährt | 4 etwas",
+      "関係文 → etwas | 接 was | 4 was | 主 er | 末 erfahren | 定 würde | : 接続法II式。sonst viel später, unter ganz anderen Verhältnissen。"
+     ],
      "words": [
       {
        "w": "erfährt",
@@ -263,6 +285,10 @@
      ],
      "grammar": [
       "so viel …, als ～「〜するだけのもの」。als dem Grade … entspricht「度合いに見合うだけ」。"
+     ],
+     "struct": [
+      "主文 | 主 Ein Mensch | 定 kann | 前 von den Geheimnissen des Daseins | 4 nur so viel | 末 erfahren | : so viel …, als 〜「〜に見合うだけ」。",
+      "副文（als） → so viel | 接 als | 3 dem Grade seiner Reife | 定 entspricht"
      ],
      "words": [
       {
@@ -318,6 +344,9 @@
      "grammar": [
       "Nur deshalb が文頭に出て強調。es gibt＋4格「〜がある」。"
      ],
+     "struct": [
+      "主文 | 定 gibt | 主 es | 4 Hindernisse | : zu den höheren Stufen des Wissens und Könnens は Hindernisse にかかる。"
+     ],
      "words": [
       {
        "w": "Hindernisse",
@@ -348,6 +377,11 @@
      "grammar": [
       "nicht früher …, als bis ～「〜するまでは…しない」。",
       "um … nicht … anzurichten「〜しないために」。Unheil anrichten「災いを引き起こす」。"
+     ],
+     "struct": [
+      "主文 | 主 Der Mensch | 定 soll | 4 ein Schießgewehr | 末 gebrauchen | : nicht früher …, als bis 〜「〜するまでは…しない」。",
+      "副文（als bis） → früher | 接 als bis | 主 er | 4 genügende Erfahrung | 定 hat",
+      "zu不定詞句（um … zu） → Erfahrung | 接 um | 4 Unheil | 末 anzurichten | : durch den Gebrauch。nicht「〜しないために」。"
      ],
      "words": [
       {
@@ -416,6 +450,12 @@
       "Würde … eingeweiht, so würde …：定動詞が文頭の条件文（wenn の省略）。接続法2式の非現実仮定。",
       "Erfahrung machen「経験を積む」。"
      ],
+     "struct": [
+      "副文（条件、wenn の省略） → so würde | 定 Würde | 主 jemand | 末 eingeweiht | : 接続法II式の受動。ohne weiteres「あっさりと」。",
+      "主文 | 定 würde#2 | 3 ihm | 主 die Erfahrung | 末 fehlen",
+      "関係文 → Erfahrung | 接 die#2 | 4 die#2 | 主 er | 末 machen | 定 wird | : durch die Verkörperungen in der Zukunft。",
+      "副文（bis） → machen | 接 bis | 3 ihm#2 | 主 die entsprechenden Geheimnisse | 末 zuteil | 定 werden | : im regelmäßigen Verlauf seiner Entwickelung。"
+     ],
      "words": [
       {
        "w": "ohne weiteres",
@@ -463,6 +503,9 @@
      "grammar": [
       "ersetzt sein は状態受動「置き換えられている」。"
      ],
+     "struct": [
+      "主文 | 定 müssen | 主 diese Erfahrungen | 前 durch etwas anderes | 末 ersetzt sein | : 状態受動「置き換えられていなければならない」。an der Pforte der Einweihung。"
+     ],
      "words": [
       {
        "w": "Pforte",
@@ -495,6 +538,9 @@
      ],
      "grammar": [
       "in et.³ bestehen「〜から成り立つ、〜にある」。In einem Ersatz … が文頭に出て、主語 die ersten Unterweisungen が後ろに来ている。"
+     ],
+     "struct": [
+      "主文 | 前 In einem Ersatz für künftige Erfahrungen | 定 bestehen | 主 die ersten Unterweisungen des Einweihungskandidaten | : in et.³ bestehen「〜にある」。"
      ],
      "words": [
       {
@@ -558,6 +604,12 @@
       "sich ergeben「生じる、結果として出てくる」。als regelmäßige Folge「規則正しい帰結として」。",
       "wie die … geschilderten の後に Übungen が省かれている。"
      ],
+     "struct": [
+      "主文 | 定 sind | 主 das | 述 die sogenannten «Proben» | : Es sind das …「それは〜である」。",
+      "関係文 → Proben | 接 die#2 | 4 die#2 | 主 er | 末 durchzumachen | 定 hat | : haben＋zu。",
+      "関係文 → Proben | 接 die#2 | 主 die#2 | 4 sich | 定 ergeben | : sich als … ergeben「〜として生じる」。als regelmäßige Folge des Seelenlebens。",
+      "副文（wenn） → ergeben | 接 wenn | 主 Übungen | 末 fortgesetzt | 定 werden | : wie die in den vorhergehenden Kapiteln geschilderten「前の章で述べたような」。"
+     ],
      "words": [
       {
        "w": "Proben",
@@ -614,6 +666,9 @@
      "grammar": [
       "wird … gesprochen は主語のない受動「語られる」。von et.³ sprechen「〜について語る」。"
      ],
+     "struct": [
+      "主文 | 前 Von diesen «Proben» | 定 wird | 末 gesprochen | : 主語のない受動。in Büchern oft。"
+     ],
      "words": []
     },
     {
@@ -636,6 +691,10 @@
      "grammar": [
       "in der Regel「たいてい、ふつうは」。",
       "hervorgerufen werden müssen「呼び起こされざるをえない」。"
+     ],
+     "struct": [
+      "主文 | 主 es | 定 ist | 述 nur natürlich",
+      "副文（daß） → es | 接 daß | 主 ganz falsche Vorstellungen | 末 hervorgerufen werden | 定 müssen | : von ihrer Natur「その本質について」。durch solche Besprechungen。in der Regel。"
      ],
      "words": [
       {
@@ -678,6 +737,10 @@
       "hindurchgehen は sein 支配なので完了形は ist … hindurchgegangen。",
       "jemals「かつて一度でも」。nichts … jemals で「一度も何も〜ない」。"
      ],
+     "struct": [
+      "関係文（主語になる） → hat | 接 wer | 主 wer | 末 hindurchgegangen | 定 ist | : durch et.⁴ hindurchgehen「〜を通り抜ける」。",
+      "主文 | 定 hat | 4 nichts von diesen Proben | 末 erfahren | : jemals。"
+     ],
      "words": [
       {
        "w": "hindurchgegangen",
@@ -698,6 +761,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Ein solcher | 定 kann | 4 sie | 末 beschreiben | : sachgemäß「事柄に即して」。"
+     ],
      "words": [
       {
        "w": "sachgemäß",
@@ -737,6 +803,10 @@
      "grammar": [
       "Dem Einzuweihenden は3格「参入を受けるべき人に」。sich jm. ergeben「〜に（結果として）現れる、開ける」。",
       "den höheren Welten は3格。et.³ angehören「〜に属する」。"
+     ],
+     "struct": [
+      "主文 | 3 Dem Einzuweihenden | 定 müssen | 4 sich | 主 gewisse Dinge und Tatsachen | 末 ergeben | : sich jm. ergeben「〜に現れてくる」。",
+      "関係文 → Dinge und Tatsachen | 接 die | 主 die | 3 den höheren Welten | 定 angehören"
      ],
      "words": [
       {
@@ -786,6 +856,11 @@
      "grammar": [
       "von denen … berichtet worden ist は Wahrnehmungen を受ける関係文（主語のない受動の現在完了）。",
       "bei Besprechung der …「〜を論じたときに」。"
+     ],
+     "struct": [
+      "主文 | 主 Er | 定 kann | 4 sie | 末 sehen und hören",
+      "副文（wenn） → kann | 接 wenn | 主 er#2 | 4 die geistigen Wahrnehmungen | 末 empfinden | 定 kann#2 | : wie Figuren, Farben, Töne und so weiter。",
+      "関係文 → Wahrnehmungen | 接 von denen | 末 berichtet worden | 定 ist | : 主語のない受動。bei Besprechung der …。"
      ],
      "words": [
       {
@@ -860,6 +935,11 @@
       "in et.³ bestehen「〜にある」。darinnen は darin の古い形で、後ろの daß 文を先取りする。",
       "eine wahrere Anschauung … als sie der Durchschnittsmensch besitzt：比較級 wahrere（より真実な）と als が離れている。sie は Anschauung を受ける。"
      ],
+     "struct": [
+      "主文 | 主 Die erste «Probe» | 定 besteht | 前 darinnen",
+      "副文（daß） → darinnen | 接 daß | 主 er | 4 eine wahrere Anschauung | 定 erlangt | : von den leiblichen Eigenschaften … が後ろに回されている。wahrere … als「〜より真の」。",
+      "副文（als） → wahrere | 接 als | 4 sie | 主 der Durchschnittsmensch | 定 besitzt"
+     ],
      "words": [
       {
        "w": "darinnen",
@@ -929,6 +1009,10 @@
       "Damit ist … gemeint「それで言われているのは」（状態受動）。",
       "et.⁴ et. nennen「〜を…と呼ぶ」。"
      ],
+     "struct": [
+      "主文 | 前 Damit | 定 ist | 主 das | 末 gemeint | : 状態受動「〜が意図されている」。",
+      "関係文 → das | 接 was | 4 was | 主 man | 述 wissenschaftliche Erkenntnis | 定 nennt"
+     ],
      "words": [
       {
        "w": "gemeint",
@@ -954,6 +1038,9 @@
      ],
      "grammar": [
       "es handelt sich um et.⁴「〜が問題である」。nicht um …, sondern um … が文頭に出ている。"
+     ],
+     "struct": [
+      "主文 | 前 nicht um Wissenschaft, sondern um Anschauung | 定 handelt | 主 es | 4 sich | : es handelt sich um et.⁴。前置詞句が文頭。"
      ],
      "words": [
       {
@@ -989,6 +1076,11 @@
      "grammar": [
       "erkennen lernen「認識できるようになる」。",
       "sich kundgeben「自分を表す、知らせる」。"
+     ],
+     "struct": [
+      "主文 | 主 der Vorgang | 定 ist | : so, daß「〜というものだ」。In der Regel。",
+      "副文（daß） → so | 接 daß | 主 der Einzuweihende | 末 erkennen | 定 lernt",
+      "間接疑問文 → erkennen | 接 wie | 4 sich | 主 die Naturdinge und Lebewesen | 定 kundgeben | : sich kundgeben「表れる」。für das geistige Ohr und geistige Auge。"
      ],
      "words": [
       {
@@ -1037,6 +1129,9 @@
      "grammar": [
       "unverhüllt「覆いのない」。– nackt – は言い換えの挿入。"
      ],
+     "struct": [
+      "主文 | 定 stehen | 主 diese Dinge | 述 unverhüllt – nackt – | : In einer gewissen Weise。vor dem Beschauer。"
+     ],
      "words": [
       {
        "w": "nackt",
@@ -1077,6 +1172,10 @@
      "grammar": [
       "Dem … Auge und dem … Ohre は3格「〜にとって」。sich verbergen「隠れている」。"
      ],
+     "struct": [
+      "主文 | 3 Dem sinnlichen Auge und dem sinnlichen Ohre | 定 verbergen | 4 sich | 主 die Eigenschaften | : sich jm. verbergen「〜から隠れる」。",
+      "関係文 → Eigenschaften | 接 die#2 | 4 die#2 | 主 man | 定 hört | : hört und sieht。da。"
+     ],
      "words": []
     },
     {
@@ -1094,6 +1193,9 @@
      ],
      "grammar": [
       "wie mit einem Schleier verhüllt「ヴェールで覆われているかのように」。"
+     ],
+     "struct": [
+      "主文 | 主 Sie | 定 sind | 末 verhüllt | : 状態受動。für dieses sinnliche Anschauen。wie mit einem Schleier。"
      ],
      "words": [
       {
@@ -1125,6 +1227,11 @@
      "grammar": [
       "Daß … wegfällt が主語の副文。",
       "et.⁴ als et. bezeichnen「〜を…と呼ぶ」。"
+     ],
+     "struct": [
+      "副文（daß、主語になる） → beruht | 接 Daß | 主 dieser Schleier | 定 wegfällt | : この daß 文が主語。für den Einzuweihenden。",
+      "主文 | 定 beruht | 前 auf einem Vorgang",
+      "関係文 → Vorgang | 接 den#2 | 4 den#2 | 主 man | 述 als «geistigen Verbrennungsprozeß» | 定 bezeichnet"
      ],
      "words": [
       {
@@ -1169,6 +1276,9 @@
      "grammar": [
       "wird … genannt は受動「呼ばれる」。nennen の4格が二つ（diese erste Probe と die «Feuerprobe»）だったものが受動で1格になっている。"
      ],
+     "struct": [
+      "主文 | 定 wird | 主 diese erste Probe | 述 die «Feuerprobe» | 末 genannt | : 受動。A⁴ B⁴ nennen の受動で、B は1格。"
+     ],
      "words": [
       {
        "w": "Feuerprobe",
@@ -1200,6 +1310,9 @@
      ],
      "grammar": [
       "mehr oder weniger「多かれ少なかれ」。durch die Feuerprobe「火の試練による」。"
+     ],
+     "struct": [
+      "主文 | 前 Für manche Menschen | 定 ist | 主 das gewöhnliche Leben selbst | 述 ein mehr oder weniger unbewußter Einweihungsprozeß | : durch die Feuerprobe。"
      ],
      "words": [
       {
@@ -1255,6 +1368,12 @@
       "Es sind das diejenigen, welche …「それは〜する人たちである」。",
       "von solcher Art …, daß ～ und daß ～「〜であり〜であるような種類の」。",
       "ertragen lernen「耐えることを学ぶ」。"
+     ],
+     "struct": [
+      "主文 | 定 sind | 主 das | 述 diejenigen | : Es sind das diejenigen「それは〜な人々だ」。",
+      "関係文 → diejenigen | 接 welche | 主 welche | 前 durch reiche Erfahrungen | 定 durchgehen | : von solcher Art, daß「〜するような種類の」。",
+      "副文（daß） → solcher Art | 接 daß | 主 ihr Selbstvertrauen, ihr Mut und ihre Standhaftigkeit | 述 groß | 定 werden | : in gesunder Weise。",
+      "副文（daß、und） → solcher Art | 接 daß#2 | 主 sie | 4 Leid, Enttäuschung, Mißlingen von Unternehmungen | 末 ertragen | 定 lernen | : mit Seelengröße … mit Ruhe und in ungebrochener Kraft。"
      ],
      "words": [
       {
@@ -1359,6 +1478,14 @@
       "es bedarf et.²「〜が必要である」。nur eines wenigen「ほんのわずかなことだけ」（2格）。",
       "so daß ～「その結果〜する」。"
      ],
+     "struct": [
+      "関係文（主語になる） → der | 接 Wer | 主 Wer | 4 Erfahrungen | 末 durchgemacht | 定 hat",
+      "主文 | 主 der | 定 ist | 述 ein Eingeweihter | : oft schon。",
+      "副文（ohne daß） → ist | 接 ohne daß | 主 er | 4 es | 定 weiß | : deutlich。",
+      "主文（セミコロンの後） | 主 es | 定 bedarf | 2 nur eines wenigen | : es bedarf et.²「〜が必要だ」。",
+      "zu不定詞句（um … zu） → bedarf | 接 um | 3 ihm | 4 geistige Ohren und Augen | 末 zu öffnen",
+      "副文（so daß） → öffnen | 接 so daß | 主 er#2 | 述 ein Hellsehender | 定 wird"
+     ],
      "words": [
       {
        "w": "Hellsehender",
@@ -1403,6 +1530,11 @@
      "grammar": [
       "das ist festzuhalten：sein＋zu 不定詞「〜されるべき」。",
       "werde は接続法1式。"
+     ],
+     "struct": [
+      "主文 | 主 das | 定 ist | 末 festzuhalten | : sein＋zu「心に留めておくべきだ」。",
+      "主文（コロンの後） | 定 handelt | 主 es | 4 sich | : bei einer wahren «Feuerprobe»。nicht darum, daß …。",
+      "副文（daß） → darum | 接 daß | 主 die Neugierde des Kandidaten | 末 befriedigt | 定 werde | : 接続法I式の受動。"
      ],
      "words": [
       {
@@ -1452,6 +1584,10 @@
       "Gewiß, …「たしかに〜だが」と後ろの Aber と対になる。",
       "keine Ahnung von et.³ haben「〜を思いもよらない」。"
      ],
+     "struct": [
+      "主文 | 主 er | 定 lernt | 4 außergewöhnliche Tatsachen | 末 kennen | : Gewiß「たしかに」。",
+      "関係文 → Tatsachen | 接 von denen | 主 andere Menschen | 4 keine Ahnung | 定 haben"
+     ],
      "words": [
       {
        "w": "außergewöhnliche",
@@ -1483,6 +1619,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 dieses Kennenlernen | 定 ist | 述 nicht das Ziel, sondern nur das Mittel zum Ziel"
+     ],
      "words": [
       {
        "w": "Mittel",
@@ -1529,6 +1668,11 @@
       "erwerbe は接続法1式（目的の内容）。sich³ et.⁴ erwerben「〜を身につける」。",
       "比較級 größeres, wahreres, höheren と ganz andere が、後ろの als … と対応する。"
      ],
+     "struct": [
+      "主文 | 主 Das Ziel | 定 ist | : 述語が daß 文。",
+      "副文（daß） → ist | 接 daß | 3 sich | 主 der Kandidat | 4 größeres und wahreres Selbstvertrauen, höheren Mut und eine ganz andere Seelengröße und Ausdauer | 定 erwerbe | : 接続法I式。durch die Erkenntnis der höheren Welten。",
+      "副文（als） → größeres | 接 als | 主 sie | 末 erlangt werden | 定 können | : in der Regel innerhalb der niederen Welt。"
+     ],
      "words": [
       {
        "w": "Ausdauer",
@@ -1562,6 +1706,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 前 Nach der «Feuerprobe» | 定 kann | 主 jeder Kandidat | 末 umkehren"
+     ],
      "words": [
       {
        "w": "umkehren",
@@ -1599,6 +1746,9 @@
      "grammar": [
       "gestärkt は過去分詞の副詞的用法「強められて」。in physischer und seelischer Beziehung「体と魂の面で」。",
       "wohl「おそらく」。erst「〜になってようやく」。"
+     ],
+     "struct": [
+      "主文 | 主 Er | 定 wird | 4 sein Leben | 末 fortsetzen | : gestärkt in physischer und seelischer Beziehung「肉体的にも魂的にも強められて」。und … die Einweihung fortsetzen も wird を共有。"
      ],
      "words": [
       {
@@ -1644,6 +1794,10 @@
      "grammar": [
       "In seiner gegenwärtigen の後に Verkörperung が省かれている。",
       "brauchbareres は brauchbar の比較級 brauchbarer に語尾 -es がついたもの。als … と対応。"
+     ],
+     "struct": [
+      "主文 | 前 In seiner gegenwärtigen | 定 wird | 主 er | 述 ein brauchbareres Glied der menschlichen Gesellschaft | 末 sein | : gegenwärtigen の後に Verkörperung が省かれている。",
+      "副文（als） → brauchbareres | 接 als | 主 er#2 | 定 war"
      ],
      "words": [
       {
@@ -1693,6 +1847,10 @@
      "grammar": [
       "In welcher Lage … auch … mag「どんな境遇にあろうとも」（譲歩）。sich befinden「（ある状態に）ある」。",
       "werden zugenommen haben は未来完了「増しているだろう」。"
+     ],
+     "struct": [
+      "副文（譲歩） → werden | 接 In welcher Lage | 主 er | 4 sich | 末 befinden | 定 mag | : in welcher … auch「どんな〜にあろうとも」。",
+      "主文 | 主 seine Festigkeit, seine Umsicht, sein günstiger Einfluß auf seine Mitmenschen, seine Entschlossenheit | 定 werden | 末 zugenommen haben | : 未来完了「増しているだろう」。"
      ],
      "words": [
       {
@@ -1778,6 +1936,11 @@
       "Will …, so muß …：条件文（wenn の省略）。muß … enthüllt werden は受動。",
       "wie solche … üblich sind の solche は Schriftsysteme を指す（複数）。"
      ],
+     "struct": [
+      "副文（条件、wenn の省略） → so muß | 定 Will | 主 der Kandidat | 4 die Geheimschulung | 末 fortsetzen | : nach vollbrachter Feuerprobe「火の試練を終えたのち」。",
+      "主文 | 定 muß | 3 ihm | 主 ein bestimmtes Schriftsystem | 末 enthüllt werden",
+      "副文（wie） → Schriftsystem | 接 wie | 主 solche | 述 üblich | 定 sind | : in der Geheimschulung。"
+     ],
      "words": [
       {
        "w": "vollbrachter",
@@ -1826,6 +1989,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 前 In diesen Schriftsystemen | 定 offenbaren | 4 sich | 主 die eigentlichen Geheimlehren"
+     ],
      "words": [
       {
        "w": "Geheimlehren",
@@ -1855,6 +2021,11 @@
      ],
      "grammar": [
       "weder A noch B「AでもBでもない」。"
+     ],
+     "struct": [
+      "主文 | 主 dasjenige | 定 kann | 末 ausgesprochen | : weder …, noch 〜「…でも〜でもない」。mit den Worten der gewöhnlichen Sprache unmittelbar。",
+      "関係文 → dasjenige | 接 was | 主 was | 述 wirklich «verborgen» (okkult) | 定 ist | : in den Dingen。",
+      "主文（noch） | 定 kann#2 | 主 es | 末 aufgezeichnet werden | : mit den gewöhnlichen Schriftsystemen。"
      ],
      "words": [
       {
@@ -1907,6 +2078,11 @@
      "grammar": [
       "so gut das geht「できるかぎり」。"
      ],
+     "struct": [
+      "主文 | 主 Diejenigen | 定 übersetzen | 4 die Lehren der Geheimwissenschaft | 前 in die gewöhnliche Sprache",
+      "関係文 → Diejenigen | 接 welche | 主 welche | 末 gelernt | 定 haben | : von den Eingeweihten。",
+      "副文（so gut） → übersetzen | 接 so gut | 主 das | 定 geht | : 「できるかぎり」。"
+     ],
      "words": [
       {
        "w": "übersetzen",
@@ -1933,6 +2109,10 @@
      "grammar": [
       "der Seele は3格。diese は die Seele を受ける。"
      ],
+     "struct": [
+      "主文 | 主 Die okkulte Schrift | 定 offenbart | 4 sich | 3 der Seele",
+      "副文（wenn） → offenbart | 接 wenn | 主 diese | 4 die geistige Wahrnehmung | 末 erlangt | 定 hat"
+     ],
      "words": []
     },
     {
@@ -1946,6 +2126,9 @@
      ],
      "grammar": [
       "steht … geschrieben「書かれている」（stehen＋過去分詞で状態を表す）。"
+     ],
+     "struct": [
+      "主文 | 主 diese Schrift | 定 steht | 末 geschrieben | : geschrieben stehen「書かれている」。in der geistigen Welt immer。"
      ],
      "words": []
     },
@@ -1964,6 +2147,10 @@
      ],
      "grammar": [
       "lesen lernen「読むことを学ぶ」。"
+     ],
+     "struct": [
+      "主文 | 主 Man | 定 lernt | 4 sie | : nicht so, wie 〜「〜のようにではなく」。",
+      "副文（wie） → so | 接 wie | 主 man#2 | 4 eine künstliche Schrift | 末 lesen | 定 lernt#2"
      ],
      "words": [
       {
@@ -2007,6 +2194,12 @@
      "grammar": [
       "et.³ entgegenwachsen「〜に向かって成長する」。wächst … entgegen と分かれている。",
       "sich gedrängt fühlen, … zu ～「〜せずにはいられないと感じる」。ここでは zu entziffern が前に出ている。"
+     ],
+     "struct": [
+      "主文 | 主 Man | 定 wächst | 3 der hellsichtigen Erkenntnis | 末 entgegen | : et.³ entgegenwachsen「〜へ向かって育つ」。vielmehr。in sachgemäßer Weise。",
+      "主文（und） | 定 entwickelt | 4 sich | 主 die Kraft | : während dieses Wachsens。wie eine seelische Fähigkeit。",
+      "関係文 → Kraft | 接 welche | 主 welche | 4 sich | 述 gedrängt | 定 fühlt | : sich gedrängt fühlen, … zu tun。",
+      "zu不定詞句 → gedrängt | 4 die vorhandenen Geschehnisse und Wesenheiten der geistigen Welt | 末 zu entziffern | : wie die Charaktere einer Schrift「文字のように」。"
      ],
      "words": [
       {
@@ -2088,6 +2281,10 @@
       "Es könnte sein, daß ～「〜ということもありうるだろう」（接続法2式）。",
       "wie von selbst「おのずと」。"
      ],
+     "struct": [
+      "主文 | 主 Es | 定 könnte | 末 sein | : 接続法II式「〜ということもありうる」。",
+      "副文（daß） → Es | 接 daß | 主 diese Kraft | 定 erwachen | : und mit ihr das Erleben der entsprechenden «Probe» も主語。mit der fortschreitenden Seelenentwickelung wie von selbst。定動詞 erwachen（複数）は文末。"
+     ],
      "words": [
       {
        "w": "fortschreitenden",
@@ -2125,6 +2322,11 @@
      "grammar": [
       "sicherer は sicher の比較級「より確実に」。",
       "Gewandtheit haben im Entziffern「解読に熟達している」。Entziffern は動詞の名詞化。"
+     ],
+     "struct": [
+      "主文 | 述 sicherer | 定 gelangt | 主 man | 前 zum Ziele | : Doch。",
+      "副文（wenn） → gelangt | 接 wenn | 主 man#2 | 4 die Anweisungen der erfahrenen Geheimforscher | 定 befolgt",
+      "関係文 → Geheimforscher | 接 die | 主 die | 4 Gewandtheit | 定 haben | : im Entziffern der okkulten Schrift。"
      ],
      "words": [
       {
@@ -2184,6 +2386,11 @@
       "ersonnen は ersinnen（考え出す）の過去分詞。sind … ersonnen は状態受動。",
       "den Kräften は3格。et.³ entsprechen「〜に対応する」。"
      ],
+     "struct": [
+      "主文 | 主 Die Zeichen der Geheimschrift | 定 sind | 末 ersonnen | : 状態受動。nicht willkürlich「恣意的に〜ではなく」。",
+      "主文（sondern） | 主 sie | 定 entsprechen | 3 den Kräften",
+      "関係文 → Kräften | 接 welche | 主 welche | 述 wirksam | 定 sind#2 | : in der Welt。"
+     ],
      "words": [
       {
        "w": "Zeichen",
@@ -2232,6 +2439,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Man | 定 lernt | 4 die Sprache der Dinge | : durch diese Zeichen。"
+     ],
      "words": []
     },
     {
@@ -2258,6 +2468,12 @@
      "grammar": [
       "Dem Kandidaten zeigt sich「志願者に明らかになる」。sich jm. zeigen「〜に明らかになる」。",
       "wahrzunehmen gelernt hat「知覚することを学んだ」。"
+     ],
+     "struct": [
+      "主文 | 3 Dem Kandidaten | 定 zeigt | 4 sich | : sich jm. zeigen。主語は daß 文。alsbald「まもなく」。",
+      "副文（daß） → zeigt | 接 daß | 主 die Zeichen | 3 den Figuren, Farben, Tönen und so weiter | 定 entsprechen",
+      "関係文 → Zeichen | 接 die#2 | 4 die#2 | 主 er | 定 kennenlernt",
+      "関係文 → Figuren | 接 die#3 | 4 die#3 | 主 er#2 | 末 wahrzunehmen gelernt | 定 hat | : während der Vorbereitung und Erleuchtung。"
      ],
      "words": [
       {
@@ -2292,6 +2508,10 @@
      "grammar": [
       "alles Vorhergehende「先行したことすべて」。現在分詞 vorhergehend の名詞化。"
      ],
+     "struct": [
+      "主文 | 主 Es | 定 zeigt | 4 sich | 3 ihm | : Es の中身が daß 文。",
+      "副文（daß） → Es | 接 daß | 主 alles Vorhergehende | 定 war | : nur wie ein Buchstabieren「つづりを一字ずつ拾うようなもの」。"
+     ],
      "words": [
       {
        "w": "Buchstabieren",
@@ -2321,6 +2541,10 @@
      "grammar": [
       "Jetzt erst「いまようやく」。anfangen, … zu ～「〜しはじめる」。"
      ],
+     "struct": [
+      "主文 | 定 fängt | 主 er | 末 an | : Jetzt erst「今ようやく」。",
+      "zu不定詞句 → fängt … an | 末 zu lesen | : in der höheren Welt。"
+     ],
      "words": []
     },
     {
@@ -2337,6 +2561,10 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 前 In einem großen Zusammenhang | 定 erscheint | 3 ihm | 主 alles",
+      "関係文 → alles | 接 was | 主 was | 述 vereinzelte Figur, Ton, Farbe | 定 war"
+     ],
      "words": [
       {
        "w": "vereinzelte",
@@ -2368,6 +2596,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 定 gewinnt | 主 er | 4 die rechte Sicherheit | : im Beobachten der höheren Welten。"
+     ],
      "words": []
     },
     {
@@ -2385,6 +2616,11 @@
      ],
      "grammar": [
       "ob ～「〜かどうか」。auch は「本当に」と強める。"
+     ],
+     "struct": [
+      "主文 | 定 konnte | 主 er | 末 wissen | : Vorher。nie mit Bestimmtheit。",
+      "間接疑問文 → wissen | 接 ob | 主 die Dinge | 末 gesehen#2 | 定 waren | : richtig gesehen sein「正しく見られていた」（状態受動）。",
+      "関係文 → Dinge | 接 die#2 | 4 die#2 | 主 er#2 | 末 gesehen | 定 hat"
      ],
      "words": [
       {
@@ -2414,6 +2650,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 定 kann | 主 eine geregelte Verständigung | 末 stattfinden | : zwischen dem Kandidaten und dem Eingeweihten。auf den Gebieten des höheren Wissens。"
+     ],
      "words": [
       {
        "w": "geregelte",
@@ -2461,6 +2700,10 @@
      ],
      "grammar": [
       "wie auch … gestaltet sein mag「どのような形であろうとも」（譲歩）。"
+     ],
+     "struct": [
+      "副文（譲歩） → kann | 接 wie | 主 das Zusammenleben eines Eingeweihten mit einem anderen Menschen | 末 gestaltet sein | 定 mag | : wie … auch「どのように〜であろうと」。im gewöhnlichen Leben。",
+      "主文（コロンの後） | 前 von dem höheren Wissen | 定 kann | 主 der Eingeweihte | 4 etwas | 末 mitteilen | : in unmittelbarer Gestalt。nur in der erwähnten Zeichensprache。"
      ],
      "words": [
       {
@@ -2515,6 +2758,9 @@
      "grammar": [
       "wird … bekannt mit et.³「〜を知るようになる」。bekannt werden mit の形。"
      ],
+     "struct": [
+      "主文 | 前 Durch diese Sprache | 定 wird | 主 der Geheimschüler | 述 bekannt | : mit et.³ bekannt werden「〜を知るようになる」。mit gewissen Verhaltungsmaßregeln für das Leben。"
+     ],
      "words": [
       {
        "w": "Verhaltungsmaßregeln",
@@ -2540,6 +2786,10 @@
      ],
      "grammar": [
       "kennenlernen「知るようになる」が lernt … kennen と分かれている。von denen は Pflichten を受ける関係代名詞（3格複数）。"
+     ],
+     "struct": [
+      "主文 | 主 Er | 定 lernt | 4 gewisse Pflichten | 末 kennen",
+      "関係文 → Pflichten | 接 von denen | 主 er#2 | 4 nichts | 末 gewußt | 定 hat"
      ],
      "words": [
       {
@@ -2570,6 +2820,12 @@
      ],
      "grammar": [
       "Und wenn …, so ～「そして〜なら、そのとき〜」。wie sie … の sie は Bedeutung を受ける。"
+     ],
+     "struct": [
+      "副文（wenn） → so kann | 接 wenn | 主 er | 4 diese Verhaltungsmaßregeln | 末 kennengelernt | 定 hat",
+      "主文 | 定 kann | 主 er#2 | 4 Dinge | 末 vollbringen",
+      "関係文 → Dinge | 接 die | 主 die | 4 eine Bedeutung | 定 haben",
+      "関係文（wie） → Bedeutung | 接 wie | 4 sie | 主 die Taten eines Uneingeweihten | 末 haben#2 | 定 können | : niemals。"
      ],
      "words": [
       {
@@ -2607,6 +2863,9 @@
      "grammar": [
       "von ... aus「〜から、〜を起点として」。"
      ],
+     "struct": [
+      "主文 | 主 Er | 定 handelt | : von den höheren Welten aus「高い世界から」。"
+     ],
      "words": []
     },
     {
@@ -2624,6 +2883,9 @@
      ],
      "grammar": [
       "können … verstanden werden は受動「理解されうる」。angedeutet は andeuten（ほのめかす）の過去分詞。"
+     ],
+     "struct": [
+      "主文 | 主 Die Anweisungen zu solchen Handlungen | 定 können | 末 verstanden werden | : nur in der angedeuteten Schrift。"
      ],
      "words": [
       {
@@ -2672,6 +2934,12 @@
      "grammar": [
       "Es muß … betont werden は受動「強調されねばならない」。es gibt＋4格「〜がいる」。"
      ],
+     "struct": [
+      "主文 | 主 Es | 定 muß | 末 betont werden",
+      "副文（daß） → betont | 接 daß | 主 es#2 | 4 Menschen | 定 gibt",
+      "関係文 → Menschen | 接 die | 主 die | 4 solche Handlungen | 末 auszuführen | 定 vermögen | : vermögen＋zu「〜できる」。unbewußt。",
+      "副文（trotzdem） → vermögen | 接 trotzdem | 主 sie | 4 nicht eine Geheimschulung | 末 durchgemacht | 定 haben | : trotzdem「〜にもかかわらず」（接続詞）。"
+     ],
      "words": [
       {
        "w": "auszuführen",
@@ -2712,6 +2980,9 @@
      "grammar": [
       "segnend, wohltuend は現在分詞の副詞的用法「〜しながら」。durchs = durch das。"
      ],
+     "struct": [
+      "主文 | 主 Solche «Helfer der Welt und Menschheit» | 定 schreiten | : segnend und wohltuend durchs Leben。"
+     ],
      "words": [
       {
        "w": "Helfer",
@@ -2751,6 +3022,11 @@
      ],
      "grammar": [
       "sind … verliehen worden は受動の現在完了。die hier nicht zu erörtern sind「ここで論じられるべきでない」（sein＋zu 不定詞）。"
+     ],
+     "struct": [
+      "主文 | 3 Ihnen | 定 sind | 主 Gaben | 末 verliehen worden | : 受動の現在完了。durch Gründe。",
+      "関係文 → Gründe | 接 die | 主 die | 末 zu erörtern | 定 sind#2 | : sein＋zu。hier nicht。",
+      "関係文 → Gaben | 接 die#2 | 主 die#2 | 述 übernatürlich | 定 erscheinen"
      ],
      "words": [
       {
@@ -2803,6 +3079,11 @@
      "grammar": [
       "Was …, ist lediglich das, daß ～「〜するものは、ただ〜ということだけだ」。dieser は「後者」＝神秘学徒。"
      ],
+     "struct": [
+      "関係文（主語になる） → ist | 接 Was | 主 Was | 4 sie | 前 von dem Geheimschüler | 定 unterscheidet",
+      "主文 | 定 ist | 述 lediglich das | : 中身が daß 文。",
+      "副文（daß） → das | 接 daß | 主 dieser | 定 handelt | : mit Bewußtsein, mit voller Einsicht in den ganzen Zusammenhang。"
+     ],
      "words": [
       {
        "w": "lediglich",
@@ -2835,6 +3116,10 @@
      ],
      "grammar": [
       "jenen は3格複数「あの人たちに」。was … beschert worden ist「贈られたもの」。"
+     ],
+     "struct": [
+      "主文 | 主 Er | 定 erringt | : eben durch Schulung。目的語は was 文。",
+      "関係文（目的語になる） → erringt | 接 was | 主 was | 3 jenen | 末 beschert worden | 定 ist | : von höheren Mächten。zum Heile der Welt。"
      ],
      "words": [
       {
@@ -2879,6 +3164,10 @@
      ],
      "grammar": [
       "halten für ～「〜とみなす」。darf … nicht「〜してはならない」。"
+     ],
+     "struct": [
+      "主文 | 4 Die Gottbegnadeten | 定 kann | 主 man | 末 verehren | : aufrichtig。",
+      "主文（セミコロンの後） | 定 darf | 主 man#2 | 4 die Arbeit der Schulung | 述 nicht für überflüssig | 末 halten | : deswegen。"
      ],
      "words": [
       {
@@ -2926,6 +3215,10 @@
      "grammar": [
       "Hat …, dann ～：wenn を省いた条件文（動詞が先頭）。"
      ],
+     "struct": [
+      "副文（条件、wenn の省略） → dann beginnt | 定 Hat | 主 der Geheimschüler | 4 die erwähnte Zeichenschrift | 末 gelernt",
+      "主文 | 定 beginnt | 主 eine weitere «Probe» | : für ihn。"
+     ],
      "words": [
       {
        "w": "Zeichenschrift",
@@ -2950,6 +3243,10 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 前 Durch diese | 定 muß | 4 sich | 末 erweisen | : sich erweisen「明らかになる」。主語は ob 文。",
+      "間接疑問文 → erweisen | 接 ob | 主 er | 4 sich#2 | 末 bewegen | 定 kann | : frei und sicher in der höheren Welt。"
+     ],
      "words": [
       {
        "w": "erweisen",
@@ -2982,6 +3279,9 @@
      ],
      "grammar": [
       "wird … bewogen は受動「動かされる」。bewegen（促す）は強変化 bewog, bewogen。"
+     ],
+     "struct": [
+      "主文 | 定 wird | 主 der Mensch | 末 bewogen | : 受動。durch Antriebe von außen。zu seinen Handlungen。"
      ],
      "words": [
       {
@@ -3016,6 +3316,10 @@
      "grammar": [
       "Er arbeitet dieses oder jenes「これやあれの仕事をする」。ihm は3格「彼に」。"
      ],
+     "struct": [
+      "主文 | 主 Er | 定 arbeitet | 4 dieses oder jenes",
+      "副文（weil） → arbeitet | 接 weil | 3 ihm | 主 die Verhältnisse | 4 diese oder jene Pflichten | 定 auferlegen | : jm. et.⁴ auferlegen「課す」。"
+     ],
      "words": [
       {
        "w": "auferlegen",
@@ -3046,6 +3350,11 @@
      "grammar": [
       "nicht/kaum brauchen + zu 不定詞「〜する必要はない」。"
      ],
+     "struct": [
+      "主文 | 主 Es | 定 braucht | 末 erwähnt zu werden | : 否定（kaum）＋brauchen＋zu「ほとんど言う必要もない」。",
+      "副文（daß） → Es | 接 daß | 主 der Geheimschüler | 4 keine seiner Pflichten | 末 versäumen | 定 darf | : im gewöhnlichen Leben。",
+      "副文（weil） → versäumen | 接 weil | 主 er | 定 lebt | : in höheren Welten。"
+     ],
      "words": [
       {
        "w": "versäumen",
@@ -3071,6 +3380,10 @@
      ],
      "grammar": [
       "außer acht lassen「無視する」。in der gewöhnlichen の後に Welt が省かれている。"
+     ],
+     "struct": [
+      "主文 | 主 Keine Pflicht in einer höheren Welt | 定 kann | 4 jemanden | 末 zwingen",
+      "zu不定詞句 → zwingen | 4 eine einzige seiner Pflichten | 末 außer acht zu lassen | : in der gewöhnlichen (Welt)。"
      ],
      "words": [
       {
@@ -3116,6 +3429,11 @@
      ],
      "grammar": [
       "wird von nichts abgehalten は受動「何によっても妨げられない」。ebensowenig「同様に〜ない」。"
+     ],
+     "struct": [
+      "主文 | 主 Der Familienvater | 定 bleibt | 述 ebenso guter Familienvater | : die Mutter ebenso gute Mutter も同じ形。",
+      "主文（並列） | 主 der Beamte | 定 wird | 末 abgehalten | : von nichts。ebensowenig der Soldat oder ein anderer。",
+      "副文（wenn） → bleibt | 接 wenn | 主 sie | 述 Geheimschüler | 定 werden"
      ],
      "words": [
       {
@@ -3165,6 +3483,11 @@
      "grammar": [
       "sich³ einen Begriff von et.³ machen「〜を思い描く」。"
      ],
+     "struct": [
+      "主文（コロンの後） | 主 alle die Eigenschaften | 定 steigern | 4 sich | : bei dem Geheimschüler。in einem Maße。",
+      "関係文 → Eigenschaften | 接 die#2 | 主 die#2 | 4 den Menschen | 述 tüchtig | 定 machen | : im Leben。",
+      "関係文 → Maße | 接 von dem | 3 sich#2 | 主 der Uneingeweihte | 4 keinen Begriff | 末 machen#2 | 定 kann | : sich³ von et.³ einen Begriff machen「〜を思い描く」。"
+     ],
      "words": [
       {
        "w": "tüchtig",
@@ -3213,6 +3536,11 @@
      "grammar": [
       "wenn … auch「〜としても」（譲歩）。rührt … her と分離動詞が分かれている。"
      ],
+     "struct": [
+      "副文（wenn … auch） → dann rührt | 接 wenn | 主 das | 3 dem Uneingeweihten | 定 erscheint | : nicht so。oft – nicht immer, sogar selten –。",
+      "主文 | 定 rührt | 主 das#2 | 末 her | : von et.³ herrühren。davon の中身が daß 文。",
+      "副文（daß） → davon | 接 daß | 主 er | 4 den Eingeweihten | 末 zu beurteilen | 定 vermag | : nicht immer richtig。"
+     ],
      "words": [
       {
        "w": "rührt",
@@ -3245,6 +3573,10 @@
      ],
      "grammar": [
       "letzterer「後者」＝霊界参入者。"
+     ],
+     "struct": [
+      "関係文（主語になる） → ist | 接 Was | 4 Was | 主 letzterer | 定 tut",
+      "主文 | 定 ist | 3 dem anderen | 述 nicht sogleich durchsichtig | : manchmal。"
      ],
      "words": [
       {
@@ -3279,6 +3611,9 @@
      "grammar": [
       "ist … zu bemerken「見られる、気づかれうる」（sein＋zu 不定詞）。wie gesagt「すでに言ったように」。"
      ],
+     "struct": [
+      "主文 | 主 das | 定 ist | 末 zu bemerken | : sein＋zu「見てとれる」。wie gesagt。nur in besonderen Fällen。"
+     ],
      "words": []
     }
    ],
@@ -3306,6 +3641,10 @@
      ],
      "grammar": [
       "冠詞 den と名詞 Angelangten のあいだに長い修飾語が入る（冠飾句）。"
+     ],
+     "struct": [
+      "主文 | 前 Für den auf der genannten Stufe der Einweihung Angelangten | 定 gibt | 主 es | 4 Pflichten | : der … Angelangte「〜に到達した者」。",
+      "関係文 → Pflichten | 接 zu denen | 主 kein äußerer Anstoß | 述 vorhanden | 定 ist"
      ],
      "words": [
       {
@@ -3336,6 +3675,10 @@
      ],
      "grammar": [
       "wird … veranlaßt は受動「促される」。nicht A, sondern nur B「AではなくBだけ」。welche は関係代名詞（Maßregeln を受ける）。"
+     ],
+     "struct": [
+      "主文 | 主 Er | 定 wird | 末 veranlaßt | : 受動。nicht durch äußere Verhältnisse, sondern nur durch jene Maßregeln。in diesen Dingen。",
+      "関係文 → Maßregeln | 接 welche | 主 welche | 3 ihm | 述 offenbar | 定 werden | : in der «verborgenen» Sprache。"
      ],
      "words": [
       {
@@ -3378,6 +3721,11 @@
      "grammar": [
       "geführt von …「〜に導かれて」（過去分詞構文）。ebenso … wie ～「〜と同じように」。"
      ],
+     "struct": [
+      "主文 | 定 muß | 主 er | 末 zeigen | : durch die zweite «Probe»。",
+      "副文（daß） → zeigen | 接 daß | 主 er#2 | 定 handelt | : geführt von einer solchen Maßregel「そうした規律に導かれて」。ebenso sicher und fest …, wie。",
+      "副文（wie） → ebenso | 接 wie | 主 etwa ein Beamter | 4 seine ihm obliegenden Pflichten | 定 vollführt | : ihm obliegenden「彼に課された」は冠飾句。"
+     ],
      "words": [
       {
        "w": "obliegenden",
@@ -3410,6 +3758,9 @@
      ],
      "grammar": [
       "wird … sich … gestellt fühlen「立たされていると感じるだろう」。sich gestellt fühlen は「置かれていると感じる」。"
+     ],
+     "struct": [
+      "主文 | 前 Zu diesem Zwecke | 定 wird | 主 der Kandidat | 4 sich | 述 gestellt | 末 fühlen | : sich vor et.⁴ gestellt fühlen「〜の前に立たされていると感じる」。durch die Geheimschulung。"
      ],
      "words": [
       {
@@ -3448,6 +3799,11 @@
      "grammar": [
       "Dieser は直前の der Kandidat を受ける。auf Grund dessen, was …「〜ことにもとづいて」。"
      ],
+     "struct": [
+      "主文 | 主 Dieser | 定 soll | 4 eine Handlung | 末 ausführen | : infolge von Wahrnehmungen「〜な知覚を受けて」。",
+      "関係文 → Wahrnehmungen | 接 die | 4 die | 主 er | 定 macht | : auf Grund dessen「〜に基づいて」。",
+      "関係文 → dessen | 接 was | 4 was | 主 er#2 | 末 gelernt | 定 hat | : auf der Vorbereitungs- und Erleuchtungsstufe。"
+     ],
      "words": [
       {
        "w": "infolge",
@@ -3485,6 +3841,11 @@
      "grammar": [
       "Und was …, das muß er erkennen：was 節を das で受け直す形。hat … auszuführen「行わねばならない」（haben＋zu 不定詞）。"
      ],
+     "struct": [
+      "関係文 → das | 接 was | 4 was | 主 er | 末 auszuführen | 定 hat | : haben＋zu。後ろの das が受け直す。",
+      "主文 | 4 das | 定 muß | 主 er#2 | 末 erkennen | : durch die gekennzeichnete Schrift。",
+      "関係文 → Schrift | 接 die#2 | 4 die#2 | 主 er#3 | 3 sich | 末 angeeignet | 定 hat#2"
+     ],
      "words": [
       {
        "w": "gekennzeichnete",
@@ -3518,6 +3879,11 @@
      "grammar": [
       "Erkennt er …, dann ～：wenn を省いた条件文。"
      ],
+     "struct": [
+      "副文（条件、wenn の省略） → dann hat | 定 Erkennt | 主 er | 4 seine Pflicht",
+      "副文（条件、続き） → dann hat | 定 handelt | 主 er#2 | : richtig。",
+      "主文 | 定 hat | 主 er#3 | 4 die Probe | 末 bestanden"
+     ],
      "words": [
       {
        "w": "bestanden",
@@ -3547,6 +3913,10 @@
      ],
      "grammar": [
       "an et.³ erkennen「〜で見分ける」。als … empfundenen は冠飾句「〜として感じられた」。der Geistesohren und -augen は2格。"
+     ],
+     "struct": [
+      "主文 | 主 Man | 定 erkennt | 4 den Erfolg | 前 an der Veränderung | : an et.³ erkennen「〜によって見分ける」。",
+      "関係文 → Veränderung | 接 die | 主 die | 4 sich | 定 vollzieht | : mit den … Wahrnehmungen der Geistesohren und -augen「霊の耳と目の知覚に」。als Figuren, Farben und Tönen empfundenen は冠飾句。durch die Handlung。"
      ],
      "words": [
       {
@@ -3585,6 +3955,10 @@
      "grammar": [
       "wird … angegeben は受動「示される」。empfunden werden も受動。"
      ],
+     "struct": [
+      "主文 | 定 wird | 末 angegeben | : 主語のない受動。In den Fortschritten der Geheimschulung。ganz genau。",
+      "間接疑問文 → angegeben | 接 wie | 主 diese Figuren und so weiter | 定 aussehen | : nach der Handlung。aussehen, empfunden werden。"
+     ],
      "words": [
       {
        "w": "Fortschritten",
@@ -3610,6 +3984,10 @@
      ],
      "grammar": [
       "vermag … hervorzubringen「引き起こすことができる」。"
+     ],
+     "struct": [
+      "主文 | 主 der Kandidat | 定 muß | 末 wissen",
+      "間接疑問文 → wissen | 接 wie | 主 er | 4 eine solche Veränderung | 末 hervorzubringen | 定 vermag"
      ],
      "words": [
       {
@@ -3648,6 +4026,12 @@
      ],
      "grammar": [
       "weil … so fehlt, wie … die Stütze fehlt「〜のときに支えが欠けているように、そのように欠けている」。dessen Grund「その底を」（dessen は Wasser を受ける）。"
+     ],
+     "struct": [
+      "主文 | 主 Man | 定 nennt | 4 diese Probe | 述 die «Wasserprobe»",
+      "副文（weil） → nennt | 接 weil | 3 dem Menschen | 主 die Stütze | 定 fehlt | : bei der Tätigkeit in diesen höheren Gebieten。durch die äußeren Verhältnisse。so …, wie 〜。",
+      "副文（wie） → so | 接 wie | 主 die Stütze#2 | 定 fehlt#2 | : beim Bewegen im Wasser。",
+      "関係文 → Wasser | 接 dessen Grund | 4 dessen Grund | 主 man#2 | 定 erreicht | : dessen（2格）は Wasser。"
      ],
      "words": [
       {
@@ -3688,6 +4072,10 @@
      ],
      "grammar": [
       "so oft …, bis ～「〜するまで何度でも」。"
+     ],
+     "struct": [
+      "主文 | 主 Der Vorgang | 定 muß | 末 wiederholt werden | : so oft …, bis「〜になるまで何度も」。",
+      "副文（bis） → so oft | 接 bis | 主 der Kandidat | 4 völlige Sicherheit | 定 hat"
      ],
      "words": []
     }
@@ -3733,6 +4121,12 @@
      "grammar": [
       "es handelt sich um et.⁴「〜が問題である」。bildet … aus は分離動詞 ausbilden「育てる」。solch … daß ～「非常に〜なので」。müßte は接続法2式「〜しなければならないだろう」。ihn は Grad を受ける。"
      ],
+     "struct": [
+      "主文 | 定 handelt | 主 es | 4 sich | 前 um das Erwerben einer Eigenschaft | : Auch bei dieser Probe。",
+      "主文（セミコロンの後） | 前 durch die Erfahrungen in der höheren Welt | 定 bildet | 主 der Mensch | 4 diese Eigenschaft | 末 aus | : in einem solch hohen Grade, daß …。in kurzer Zeit。",
+      "副文（daß） → solch | 接 daß | 主 er | 末 hindurchgehen | 定 müßte | : 接続法II式。im gewöhnlichen Verlaufe der Entwickelung。durch viele Verkörperungen。",
+      "zu不定詞句（um … zu） → müßte | 接 um#2 | 4 ihn | 末 zu erreichen | : ihn は Grad。"
+     ],
      "words": [
       {
        "w": "bildet",
@@ -3754,6 +4148,10 @@
      ],
      "grammar": [
       "es kommt auf et.⁴ an「〜が大切である」。worauf … は「〜であること（大切なこと）は」。"
+     ],
+     "struct": [
+      "関係文（主語になる） → ist | 接 Worauf | 主 es | 定 ankommt",
+      "主文 | 定 ist | 述 das Folgende"
      ],
      "words": []
     },
@@ -3784,6 +4182,11 @@
      ],
      "grammar": [
       "dem folgen, was …「〜であるものに従う」。folgen は3格をとる。sich ergeben「現れる、生じる」。"
+     ],
+     "struct": [
+      "主文 | 主 Der Kandidat | 定 darf | 3 dem#2 | 末 folgen | : lediglich。",
+      "zu不定詞句（um … zu） → darf | 接 um | 4 die angegebene Veränderung | 末 hervorzubringen | : auf dem höheren Gebiet des Daseins。",
+      "関係文 → dem | 接 was | 主 was | 4 sich | 3 ihm | 定 ergibt | : auf Grund seiner höheren Wahrnehmung und als Folge seines Lesens der verborgenen Schrift。"
      ],
      "words": [
       {
@@ -3822,6 +4225,13 @@
      ],
      "grammar": [
       "Würde er …, folgte er …：wenn を省いた接続法2式の条件文が二つ並ぶ。als geschehen soll「起こるべきこととは（違う）」。"
+     ],
+     "struct": [
+      "副文（条件、wenn の省略） → dann würde | 定 Würde | 主 er | 4 irgend etwas von seinen Wünschen, Meinungen und so weiter | 末 einmischen | : während seiner Handlung。",
+      "副文（条件、wenn の省略） → dann würde | 定 folgte | 主 er#2 | 3 nicht den Gesetzen | : 接続法II式。nur einen Augenblick。sondern seiner Willkür。",
+      "関係文 → Gesetzen | 接 die | 4 die | 主 er#3 | 述 als richtig | 末 erkannt | 定 hat",
+      "主文 | 定 würde#2 | 主 etwas ganz anderes | 末 geschehen",
+      "副文（als） → anderes | 接 als#2 | 末 geschehen#2 | 定 soll"
      ],
      "words": [
       {
@@ -3867,6 +4277,10 @@
      "grammar": [
       "verlöre（verlieren）、träte（eintreten）は接続法2式「〜するだろう」。"
      ],
+     "struct": [
+      "主文 | 定 verlöre | 主 der Kandidat | 4 die Richtung auf sein Ziel der Handlung | : 接続法II式。In diesem Falle。sofort。",
+      "並列の文（und） | 主 Verwirrung | 定 träte | 末 ein | : eintreten の接続法II式。"
+     ],
      "words": [
       {
        "w": "Verwirrung",
@@ -3904,6 +4318,10 @@
      "grammar": [
       "Gelegenheit haben, … zu ～「〜する機会がある」。in reichlichstem Maße「このうえなく豊かに」（最上級）。"
      ],
+     "struct": [
+      "主文 | 定 hat | 主 der Mensch | 4 Gelegenheit | : Daher。durch diese Probe。in reichlichstem Maße。",
+      "zu不定詞句 → Gelegenheit | 4 seine Selbstbeherrschung | 末 auszubilden"
+     ],
      "words": [
       {
        "w": "reichlichstem",
@@ -3931,6 +4349,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 前 darauf | 定 kommt | 主 es | 末 an"
+     ],
      "words": []
     },
     {
@@ -3952,6 +4373,11 @@
      ],
      "grammar": [
       "kann … bestanden werden「合格されうる」（受動）。von denen …, die「〜する人たちによって」。"
+     ],
+     "struct": [
+      "主文 | 定 kann | 主 diese Probe | 末 bestanden werden | : von denen leichter「〜な人々によってより容易に」。",
+      "関係文 → denen | 接 die | 主 die | 末 gegangen | 定 sind | : vor der Einweihung。durch ein Leben。",
+      "関係文 → Leben | 接 das | 主 das | 3 ihnen | 4 die Erwerbung der Selbstbeherrschung | 末 gebracht | 定 hat"
      ],
      "words": [
       {
@@ -3998,6 +4424,14 @@
      ],
      "grammar": [
       "Wer …, der ist ～「〜する人、その人は〜」。mit Hintansetzung「〜を後回しにして」。gar zu gerne「ついつい」。"
+     ],
+     "struct": [
+      "関係文（主語になる） → der | 接 Wer | 主 Wer | 3 sich | 4 die Fähigkeit | 末 erworben | 定 hat",
+      "zu不定詞句 → Fähigkeit | 3 hohen Grundsätzen und Idealen | 末 zu folgen | : mit Hintansetzung der persönlichen Laune und Willkür「個人的な気まぐれを後回しにして」。",
+      "関係文（主語になる） → der | 接 wer#2 | 主 wer#2 | 定 versteht | : verstehen, … zu tun。",
+      "zu不定詞句 → versteht | 4 die Pflicht | 末 zu erfüllen | : auch immer da, wo …。",
+      "関係文 → da | 接 wo | 主 die Neigungen und Sympathien | 末 ablenken | 定 wollen | : gar zu gerne「とても〜したがる」。von dieser Pflicht。",
+      "主文 | 主 der#2 | 定 ist | 述 ein Eingeweihter | : unbewußt schon mitten im gewöhnlichen Leben。"
      ],
      "words": [
       {
@@ -4053,6 +4487,10 @@
      "grammar": [
       "damit … bestehe「合格するために」（接続法1式は古い書き方）。"
      ],
+     "struct": [
+      "主文 | 主 nur ein Geringes | 定 wird | 述 notwendig | 末 sein",
+      "副文（damit） → notwendig | 接 damit | 主 er | 4 die geschilderte Probe | 定 bestehe | : 接続法I式。"
+     ],
      "words": [
       {
        "w": "Geringes",
@@ -4086,6 +4524,11 @@
      ],
      "grammar": [
       "es muß gesagt werden「言われねばならない」（受動）。in der Regel「ふつう、通例」。"
+     ],
+     "struct": [
+      "主文 | 主 es | 定 muß | 末 gesagt werden | : Ja … sogar「それどころか」。",
+      "副文（daß） → gesagt | 接 daß | 主 ein gewisser schon im Leben unbewußt erlangter Grad von Einweihung | 述 durchaus notwendig | 末 sein | 定 wird | : in der Regel。",
+      "zu不定詞句（um … zu） → notwendig | 接 um | 4 die zweite Probe | 末 zu bestehen"
      ],
      "words": []
     },
@@ -4129,6 +4572,15 @@
      "grammar": [
       "wie es …, so wird es …「〜であるように、そのように〜」。es wird jm. schwer, … zu ～「〜するのが〜にとって難しくなる」。"
      ],
+     "struct": [
+      "副文（wie） → so wird | 接 wie | 主 es | 3 vielen Menschen | 述 schwer | 定 wird | : es wird jm. schwer, … zu tun「〜するのは〜にとって難しい」。",
+      "関係文 → Menschen | 接 die | 主 die | 末 schreiben gelernt | 定 haben | : in der Jugend nicht richtig。",
+      "zu不定詞句 → schwer | 4 dies | 末 nachzuholen",
+      "副文（wenn） → nachzuholen | 接 wenn | 主 sie | 4 die volle Lebensreife | 末 erlangt | 定 haben#2",
+      "主文 | 定 wird#2 | 主 es#2 | 述 schwer#2 | : so wird es auch schwer。",
+      "zu不定詞句 → schwer#2 | 4 den notwendigen Grad von Selbstbeherrschung | 末 auszubilden | : beim Einblicke in die höheren Welten。",
+      "副文（wenn） → auszubilden | 接 wenn#2 | 主 man | 4 einen gewissen Grad | 3 sich | 末 angeeignet | 定 hat | : darinnen。schon vorher。im alltäglichen Leben。"
+     ],
      "words": [
       {
        "w": "nachzuholen",
@@ -4166,6 +4618,11 @@
      "grammar": [
       "sich ändern「変わる」。"
      ],
+     "struct": [
+      "主文 | 主 Die Dinge der physischen Welt | 定 ändern | 4 sich",
+      "副文（譲歩） → ändern | 接 was | 4 was | 主 wir | 定 wünschen | : was … auch「何を〜しようとも」。wünschen, begehren。",
+      "副文（譲歩） → ändern | 接 was immer | 主 wir#2 | 4 für Neigungen | 定 haben | : was immer … für「どんな〜を」。"
+     ],
      "words": [
       {
        "w": "begehren",
@@ -4190,6 +4647,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 前 In den höheren Welten | 定 sind | 主 unsere Wünsche, Begierden und Neigungen | 述 von Wirkung | : von Wirkung sein「作用をもつ」。für die Dinge。"
+     ],
      "words": []
     },
     {
@@ -4215,6 +4675,11 @@
      ],
      "grammar": [
       "sich in der Gewalt haben「自分を抑えている」。"
+     ],
+     "struct": [
+      "副文（条件、wenn の省略） → so müssen | 定 Wollen | 主 wir | 前 auf die Dinge | 末 wirken | : da。in entsprechender Weise。",
+      "主文 | 定 müssen | 主 wir#2 | 4 uns | 末 haben | : sich in seiner Gewalt haben「自分を制している」。",
+      "並列 → müssen | 定 müssen#2 | 3 lediglich den richtigen Maßregeln | 末 folgen | : und keinerlei Willkür unterworfen sein も müssen を共有。"
      ],
      "words": [
       {
@@ -4258,6 +4723,10 @@
      ],
      "grammar": [
       "in Betracht kommen「考慮に入る、問題になる」。die は Eigenschaft を受ける関係代名詞。"
+     ],
+     "struct": [
+      "主文 | 主 Eine Eigenschaft des Menschen | 定 ist | 述 eine unbedingt gesunde und sichere Urteilskraft",
+      "関係文 → Eigenschaft | 接 die | 主 die | 末 in Betracht | 定 kommt | : in Betracht kommen「問題になる、考慮される」。auf dieser Stufe der Einweihung。"
      ],
      "words": [
       {
@@ -4312,6 +4781,12 @@
       "auf et.⁴ sehen「〜に目を配る」が受動 muß … gesehen werden になっている。einer solchen の後に Urteilskraft が省かれている。auf dieser の後に Stufe が省かれている。",
       "so …, daß ～「〜であるように」。"
      ],
+     "struct": [
+      "主文 | 前 Auf die Heranbildung einer solchen | 定 muß | 末 gesehen werden | : auf et.⁴ sehen「〜に目を向ける」の受動（主語なし）。schon auf allen früheren Stufen。",
+      "主文（セミコロンの後） | 定 muß#2 | 主 es | 4 sich | 末 erweisen | : es の中身が ob 文。auf dieser (Stufe)。",
+      "間接疑問文 → erweisen | 接 ob | 主 der Kandidat | 4 sie | 定 handhabt | : sie は Urteilskraft。so …, daß。",
+      "副文（daß） → so | 接 daß | 主 er | 述 geeignet | 定 ist | : für den wahren Erkenntnispfad。"
+     ],
      "words": [
       {
        "w": "Heranbildung",
@@ -4360,6 +4835,10 @@
      "grammar": [
       "nur dann …, wenn ～「〜のときにだけ」。A von B unterscheiden「AをBから見分ける」。"
      ],
+     "struct": [
+      "主文 | 主 Er | 定 kann | 末 weiterkommen | : nur dann, wenn …「〜のときにだけ」。",
+      "副文（wenn） → dann | 接 wenn | 主 er#2 | 4 Illusion, wesenlose Phantasiegebilde, Aberglauben und alle Art von Blendwerk | 前 von der wahren Wirklichkeit | 末 unterscheiden | 定 kann#2"
+     ],
      "words": [
       {
        "w": "wesenlose",
@@ -4407,6 +4886,9 @@
      "grammar": [
       "auf den niederen の後に Stufen が省かれている。"
      ],
+     "struct": [
+      "主文 | 前 auf den höheren Stufen des Daseins | 定 ist | 主 das | 述 schwieriger | : zunächst。als auf den niederen。"
+     ],
      "words": []
     },
     {
@@ -4428,6 +4910,11 @@
      ],
      "grammar": [
       "liebgewordene「愛着のある、好きになった」（lieb werden の過去分詞から）。es kommt auf et.⁴ an「〜が問題である」。"
+     ],
+     "struct": [
+      "主文 | 定 muß | 主 jedes Vorurteil, jede liebgewordene Meinung | 末 schwinden | : Da。in bezug auf die Dinge。",
+      "関係文 → Dinge | 接 auf die | 主 es | 定 ankommt",
+      "主文（セミコロンの後） | 主 einzig und allein die Wahrheit | 定 muß#2 | 述 Richtschnur | 末 sein"
      ],
      "words": [
       {
@@ -4480,6 +4967,11 @@
      "grammar": [
       "Bereitschaft …, … zu ～「〜する用意」。solches は「そうしたこと」。"
      ],
+     "struct": [
+      "主文 | 主 Vollkommene Bereitschaft | 定 muß | 述 vorhanden | 末 sein",
+      "zu不定詞句 → Bereitschaft | 4 einen Gedanken, eine Ansicht, eine Neigung | 末 aufzugeben | : sofort。",
+      "副文（wenn） → aufzugeben | 接 wenn | 主 das logische Denken | 4 solches | 定 fordert"
+     ],
      "words": [
       {
        "w": "Bereitschaft",
@@ -4527,6 +5019,10 @@
      "grammar": [
       "ist nur zu erlangen「得られるだけだ」（sein＋zu 不定詞）。schonen「いたわる、かばう」。"
      ],
+     "struct": [
+      "主文 | 主 Gewißheit in höheren Welten | 定 ist | 末 zu erlangen | : sein＋zu。nur …, wenn。",
+      "副文（wenn） → ist | 接 wenn | 主 man | 4 die eigene Meinung | 定 schont | : nie。"
+     ],
      "words": [
       {
        "w": "schont",
@@ -4562,6 +5058,10 @@
      ],
      "grammar": [
       "Denkungsart「考え方」。die は Denkungsart を受ける。zu et.³ neigen「〜に傾く」。"
+     ],
+     "struct": [
+      "主文 | 主 Menschen mit einer Denkungsart | 定 können | 4 keinen Fortschritt | 末 machen | : auf dem Geheimpfade。",
+      "関係文 → Denkungsart | 接 die | 主 die | 前 zur Phantastik, zum Aberglauben | 定 neigt"
      ],
      "words": [
       {
@@ -4599,6 +5099,9 @@
      "grammar": [
       "Geheimjünger は Geheimschüler と同じ「神秘学徒」。ja は「〜なのだから」と念を押す。"
      ],
+     "struct": [
+      "主文 | 4 Ein kostbares Gut | 定 soll | 主 der Geheimjünger | 末 erringen | : ja「なにしろ」。"
+     ],
      "words": [
       {
        "w": "kostbares",
@@ -4635,6 +5138,9 @@
      "grammar": [
       "Zweifel an et.³「〜についての疑い」。werden … genommen は受動。"
      ],
+     "struct": [
+      "主文 | 主 Alle Zweifel an den höheren Welten | 定 werden | 末 genommen | : 受動。von ihm。"
+     ],
      "words": [
       {
        "w": "Zweifel",
@@ -4657,6 +5163,9 @@
      "grammar": [
       "Diese は die höheren Welten を受ける。sich enthüllen「姿を現す」。"
      ],
+     "struct": [
+      "主文 | 主 Diese | 定 enthüllen | 4 sich | : in ihren Gesetzen。vor seinen Blicken。"
+     ],
      "words": []
     },
     {
@@ -4674,6 +5183,10 @@
      ],
      "grammar": [
       "sich täuschen lassen「欺かれる」（lassen＋不定詞）。solange「〜するあいだは」。"
+     ],
+     "struct": [
+      "主文 | 主 er | 定 kann | 4 dieses Gut | 末 erringen | : nicht。",
+      "副文（solange） → kann | 接 solange | 主 er#2 | 4 sich | 末 täuschen | 定 läßt | : sich von et.³ täuschen lassen「〜に欺かれる」。von Blendwerken und Illusionen。"
      ],
      "words": [
       {
@@ -4702,6 +5215,10 @@
       "mit jm. durchgehen「（馬などが）〜を乗せたまま暴走する、〜の制御を離れる」。",
       "wäre, durchgingen は接続法2式「もし〜なら、〜だろう」。"
      ],
+     "struct": [
+      "主文 | 述 Schlimm | 定 wäre | 主 es | : 接続法II式。es の中身が wenn 文。für ihn。",
+      "副文（wenn） → es | 接 wenn | 主 seine Phantasie, seine Vorurteile | 前 mit seinem Verstande | 定 durchgingen | : mit jm. durchgehen「（感情などが）〜を制しきれなくする」。"
+     ],
      "words": [
       {
        "w": "durchgingen",
@@ -4726,6 +5243,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Träumer und Phantasten | 定 sind | 述 ebenso ungeeignet | : für den Geheimpfad。wie abergläubische Personen。"
+     ],
      "words": [
       {
        "w": "Phantasten",
@@ -4755,6 +5275,9 @@
      "grammar": [
       "kann nicht genug betont werden「十分に強調されることはありえない」＝どれほど強調してもしすぎることはない。"
      ],
+     "struct": [
+      "主文 | 主 Das alles | 定 kann | 末 betont werden | : nicht genug「いくら〜してもしすぎることはない」。"
+     ],
      "words": []
     },
     {
@@ -4776,6 +5299,9 @@
      ],
      "grammar": [
       "lauern「待ち伏せる」。主語は die schlimmsten Feinde。"
+     ],
+     "struct": [
+      "主文 | 前 in Träumerei, Phantastik und Aberglauben | 定 lauern | 主 die schlimmsten Feinde | : auf dem Wege zu Erkenntnissen in höheren Welten。"
      ],
      "words": [
       {
@@ -4830,6 +5356,13 @@
      "grammar": [
       "Es braucht … niemand zu glauben「だれも信じる必要はない」。verlorengehe は接続法1式（間接話法）。",
       "weil … und weil …：二つの理由を並べ、「〜だからといって」と否定される。"
+     ],
+     "struct": [
+      "主文 | 主 niemand | 定 braucht | 末 zu glauben | : 否定＋brauchen＋zu「〜と思う必要はない」。",
+      "副文（daß） → glauben | 接 daß | 3 dem Geheimjünger | 主 die Poesie des Lebens, die Begeisterungsfähigkeit | 定 verlorengehe | : 接続法I式。",
+      "副文（weil） → verlorengehe | 接 weil | 主 die Worte | 定 stehen | : über dem Tore。コロンの後が言葉の中身。",
+      "関係文 → Tore | 接 das | 主 das | 前 zur zweiten Probe der Einweihung | 定 führt",
+      "副文（weil、並列） → verlorengehe | 接 weil#2 | 主 er | 末 lesen | 定 muß | : an der Eingangspforte zur ersten Probe。bereits。"
      ],
      "words": [
       {
@@ -4898,6 +5431,10 @@
      "grammar": [
       "Ist …, so ～：wenn を省いた条件文。auf jn. warten「〜を待つ」。"
      ],
+     "struct": [
+      "副文（条件、wenn の省略） → so wartet | 定 Ist | 主 der Kandidat | 末 vorgeschritten | : in dieser Art。weit genug。",
+      "主文 | 定 wartet | 主 die dritte «Probe» | 前 auf ihn"
+     ],
      "words": [
       {
        "w": "vorgeschritten",
@@ -4920,6 +5457,9 @@
      "grammar": [
       "wird … fühlbar「感じられるようになる」。dieser の後に Probe が省かれている。"
      ],
+     "struct": [
+      "主文 | 3 ihm | 定 wird | 主 kein Ziel | 述 fühlbar | : Bei dieser。"
+     ],
      "words": [
       {
        "w": "fühlbar",
@@ -4940,6 +5480,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 定 ist | 主 alles | 末 gelegt | : 状態受動。Es は穴埋め。in seine eigene Hand。"
+     ],
      "words": []
     },
     {
@@ -4958,6 +5501,10 @@
      "grammar": [
       "wo は Lage を受ける関係副詞。zum Handeln「行動へと」（動詞の名詞化）。"
      ],
+     "struct": [
+      "主文 | 主 Er | 定 befindet | 4 sich | 前 in einer Lage",
+      "関係文 → Lage | 接 wo | 4 ihn | 主 nichts | 前 zum Handeln | 定 veranlaßt"
+     ],
      "words": []
     },
     {
@@ -4970,6 +5517,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Er | 定 muß | 4 seinen Weg | 末 finden | : ganz allein aus sich。"
+     ],
      "words": []
     },
     {
@@ -4986,6 +5536,10 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Dinge oder Personen | 定 sind | 述 nicht da",
+      "関係文 → Dinge oder Personen | 接 die | 主 die | 4 ihn | 前 zu etwas | 定 bewegen"
+     ],
      "words": []
     },
     {
@@ -5003,6 +5557,10 @@
      ],
      "grammar": [
       "Nichts und niemand …, als nur er selbst「ただ彼自身以外、何ものもだれも〜ない」。"
+     ],
+     "struct": [
+      "主文 | 主 Nichts und niemand | 定 kann | 3 ihm | 4 die Kraft | 末 geben | : jetzt。als nur er selbst「彼自身のほかには」。",
+      "関係文 → Kraft | 接 die#2 | 4 die#2 | 主 er | 定 braucht"
      ],
      "words": []
     },
@@ -5025,6 +5583,11 @@
      ],
      "grammar": [
       "Fände …, so stände ～：wenn を省いた接続法2式の条件文。"
+     ],
+     "struct": [
+      "副文（条件、wenn の省略） → so stände | 定 Fände | 主 er | 4 diese Kraft | : 接続法II式。nicht in sich selbst。",
+      "主文 | 定 stände | 主 er#2 | 末 da | : 接続法II式。sehr bald wieder。",
+      "関係文 → da | 接 wo | 主 er#3 | 末 gestanden | 定 hat | : vorher。"
      ],
      "words": [
       {
@@ -5063,6 +5626,11 @@
      "grammar": [
       "nur wenige …, … nicht finden werden「見つけられない人はわずかだろう」＝ほとんどの人は見つける。"
      ],
+     "struct": [
+      "主文 | 定 muß | 主 man | 末 sagen | : Doch。",
+      "副文（daß） → sagen | 接 daß | 主 nur wenige von denen | 4 diese Kraft | 末 finden | 定 werden | : hier nicht。",
+      "関係文 → denen | 接 welche | 主 welche | 4 die vorigen Proben | 末 bestanden | 定 haben"
+     ],
      "words": [
       {
        "w": "vorigen",
@@ -5088,6 +5656,10 @@
      ],
      "grammar": [
       "entweder … oder ～「〜か〜かのどちらか」。zurückbleiben「取り残される」。"
+     ],
+     "struct": [
+      "主文 | 主 Man | 定 bleibt | 末 zurück | : entweder … oder。schon vorher。",
+      "並列の文（oder） | 主 man#2 | 定 besteht | : auch hier。"
      ],
      "words": [
       {
@@ -5115,6 +5687,11 @@
      "grammar": [
       "Alles, was …, das besteht darin(nen), … zu ～「〜することにある」。mit sich zurechtkommen「自分と折り合いをつける」。"
      ],
+     "struct": [
+      "関係文 → Alles | 接 was | 主 was | 述 nötig | 定 ist",
+      "主文 | 主 das | 定 besteht | : darinnen の中身が zu 不定詞句。Alles … を das で受け直す。",
+      "zu不定詞句 → darinnen | 末 zurecht zu kommen | : mit sich selbst zurechtkommen「自分自身と折り合いをつける」。rasch。"
+     ],
      "words": [
       {
        "w": "zurecht",
@@ -5139,6 +5716,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 定 muß | 主 man | 4 sein «höheres Selbst» | 末 finden | : Denn。hier。im wahrsten Sinne des Wortes。"
+     ],
      "words": [
       {
        "w": "Selbst",
@@ -5164,6 +5744,10 @@
      ],
      "grammar": [
       "auf et.⁴ hören「〜に耳を傾ける」。"
+     ],
+     "struct": [
+      "主文 | 定 muß | 主 Man | 4 sich | 末 entschließen | : rasch。",
+      "zu不定詞句 → entschließen | 前 auf die Eingebung des Geistes | 末 zu hören | : in allen Dingen。"
      ],
      "words": [
       {
@@ -5196,6 +5780,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 4 Zeit zu irgendwelchen Bedenken, Zweifeln und so weiter | 定 hat | 主 man | : hier nicht mehr。"
+     ],
      "words": [
       {
        "w": "Bedenken",
@@ -5221,6 +5808,10 @@
      ],
      "grammar": [
       "würde … beweisen は接続法2式「証明するだけだろう」。"
+     ],
+     "struct": [
+      "主文 | 主 Jede Minute Zögerung | 定 würde | 末 beweisen | : 接続法II式。nur。",
+      "副文（daß） → beweisen | 接 daß | 主 man | 述 reif | 定 ist | : noch nicht。"
      ],
      "words": [
       {
@@ -5255,6 +5846,11 @@
      "grammar": [
       "Was abhält, … zu ～「〜するのを妨げるもの」。muß … überwunden werden は受動。"
      ],
+     "struct": [
+      "関係文（主語になる） → muß | 接 Was | 主 Was | 定 abhält | : von et.³ abhalten「妨げる」。",
+      "zu不定詞句 → abhält | 前 auf den Geist | 末 zu hören",
+      "主文 | 定 muß | 末 überwunden werden | : 受動。kühn。主語は Was 文。"
+     ],
      "words": [
       {
        "w": "kühn",
@@ -5279,6 +5875,10 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Es | 定 kommt | 末 an | : es kommt darauf an, … zu「〜が大切である」。",
+      "zu不定詞句 → darauf | 4 Geistesgegenwart | 末 zu beweisen | : in dieser Lage。"
+     ],
      "words": [
       {
        "w": "Geistesgegenwart",
@@ -5309,6 +5909,10 @@
      "grammar": [
       "es auf et.⁴ abgesehen haben/sein「〜をねらっている」。"
      ],
+     "struct": [
+      "主文 | 主 das | 定 ist | 述 die Eigenschaft",
+      "関係文 → Eigenschaft | 接 auf deren vollkommene Ausbildung | 主 es | 末 abgesehen | 定 ist#2 | : es ist auf et.⁴ abgesehen「〜が狙われている」。auf dieser Entwickelungsstufe。"
+     ],
      "words": [
       {
        "w": "abgesehen",
@@ -5334,6 +5938,10 @@
      ],
      "grammar": [
       "an die は Verlockungen を受ける（an et.⁴ gewöhnt sein「〜に慣れている」）。aufhören「やむ」が hören … auf と分かれる。"
+     ],
+     "struct": [
+      "主文 | 主 Alle Verlockungen zum Handeln, ja selbst zum Denken | 定 hören | 末 auf",
+      "関係文 → Verlockungen | 接 an die | 主 ein Mensch | 述 gewöhnt | 定 war | : vorher。"
      ],
      "words": [
       {
@@ -5366,6 +5974,10 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "zu不定詞句（um … zu） → darf | 接 Um | 述 untätig | 末 zu bleiben | : nicht。",
+      "主文 | 定 darf | 主 der Mensch | 4 sich selbst | 末 verlieren | : nicht。"
+     ],
      "words": [
       {
        "w": "untätig",
@@ -5392,6 +6004,10 @@
      "grammar": [
       "sich an et.⁴ halten「〜にしがみつく」。an den は Punkt を受ける。"
      ],
+     "struct": [
+      "主文 | 前 in sich selbst | 定 kann | 主 er | 4 den einzigen festen Punkt | 末 finden | : Denn nur。",
+      "関係文 → Punkt | 接 an den | 主 er#2 | 4 sich#2 | 末 zu halten | 定 vermag | : sich an et.⁴ halten「〜につかまる」。"
+     ],
      "words": []
     },
     {
@@ -5417,6 +6033,11 @@
      ],
      "grammar": [
       "ohne … zu ～「〜することなしに」。Zurückgewiesensein「突き返されていること」（過去分詞＋sein の名詞化）。"
+     ],
+     "struct": [
+      "主文 | 主 Niemand | 定 sollte | 4 eine Antipathie | 末 empfinden | : gegen dieses Zurückgewiesensein auf sich selbst「この自分自身へ差し戻されている状態に対して」。",
+      "関係文 → Niemand | 接 der | 主 der | 4 dies | 定 liest | : hier。",
+      "zu不定詞句（ohne … zu） → liest | 接 ohne | 述 vertraut | 末 zu sein | : mit den Sachen。weiter。"
      ],
      "words": [
       {
@@ -5458,6 +6079,10 @@
      "grammar": [
       "es bedeutet …, wenn ～「〜することは〜を意味する」。es は wenn 節を先に受ける。"
      ],
+     "struct": [
+      "主文 | 主 es | 定 bedeutet | 4 die schönste Glückseligkeit | : Denn。für den Menschen。es の中身が wenn 文。",
+      "副文（wenn） → es | 接 wenn | 主 er | 4 die geschilderte Probe | 定 besteht"
+     ],
      "words": [
       {
        "w": "Glückseligkeit",
@@ -5493,6 +6118,9 @@
      ],
      "grammar": [
       "nicht weniger als …「〜に劣らず」。"
+     ],
+     "struct": [
+      "主文 | 定 ist | 主 das gewöhnliche Leben | 述 eine Geheimschule | : nicht weniger als in den anderen Fällen。auch für diesen Punkt。für viele Menschen。schon。"
      ],
      "words": [
       {
@@ -5532,6 +6160,11 @@
      "grammar": [
       "et.² fähig sein「〜ができる」（2格支配）。",
       "Personen, die …, ihnen ist ～：前に出した Personen を ihnen で受け直す。es dahin bringen, daß …「〜するところまでこぎつける」。vor … gestellt「〜の前に立たされて」。"
+     ],
+     "struct": [
+      "主文 | 3 ihnen | 定 ist | 主 das Leben | 述 eine solche Schulung | : 文頭の Personen … を ihnen で受け直す。",
+      "関係文 → Personen | 接 die | 主 die | 4 es | 末 dahin gebracht | 定 haben | : es dahin bringen, daß「〜にまでなる」。",
+      "副文（daß） → dahin | 接 daß | 主 sie | 2 eines raschen Entschlusses | 述 fähig | 定 sind | : et.² fähig sein「〜ができる」。ohne Zögern, ohne viel Bedenken。vor … Lebensaufgaben gestellt「〜な人生の課題の前に立たされても」は分詞句。"
      ],
      "words": [
       {
@@ -5576,6 +6209,11 @@
      ],
      "grammar": [
       "diejenigen, wo …「〜であるような状況」。diejenigen は Lagen を受ける。"
+     ],
+     "struct": [
+      "主文 | 主 Die geeigneten Lagen | 定 sind | 述 diejenigen",
+      "関係文 → diejenigen | 接 wo | 主 ein erfolgreiches Handeln | 述 unmöglich | 定 wird | : sofort。",
+      "副文（wenn） → wird | 接 wenn | 主 der Mensch | 定 eingreift | : nicht rasch。"
      ],
      "words": [
       {
@@ -5624,6 +6262,14 @@
       "bei der Hand sein「すぐに用意ができている」。in Sicht sein「迫っている、見えている」。wäre は接続法2式「起こってしまっているだろう」。",
       "Wer …, und wer …, der hat ～：wer 節を二つ並べ、der で受ける。"
      ],
+     "struct": [
+      "関係文（主語になる） → der | 接 Wer | 主 Wer | 述 bei der Hand | 定 ist | : bei der Hand sein「すぐ手が出る」。rasch。",
+      "zu不定詞句 → ist | 末 zuzugreifen",
+      "副文（wenn） → zuzugreifen | 接 wenn | 主 ein Unglück | 前 in Sicht | 定 ist#2",
+      "副文（während） → zuzugreifen | 接 während | 主 das Unglück | 末 geschehen | 定 wäre | : 接続法II式「〜してしまっていただろう」。durch einige Augenblicke Zögerung。bereits。",
+      "関係文（主語になる、並列） → der | 接 wer#2 | 主 wer#2 | 4 eine solche rasche Entschlußfähigkeit | 前 zu einer bleibenden Eigenschaft | 末 gemacht | 定 hat | : bei sich。",
+      "主文 | 主 der#2 | 定 hat#2 | 4 die Reife | 末 erworben | : unbewußt。für die dritte «Probe»。"
+     ],
      "words": [
       {
        "w": "zuzugreifen",
@@ -5664,6 +6310,9 @@
      "grammar": [
       "es kommt auf et.⁴ an「〜が大切である」。ihr は die Probe を受ける。"
      ],
+     "struct": [
+      "主文 | 前 auf die Heranbildung der unbedingten Geistesgegenwart | 定 kommt | 主 es | 末 an | : Denn。bei ihr。"
+     ],
      "words": []
     },
     {
@@ -5697,6 +6346,12 @@
      ],
      "grammar": [
       "sich weder auf A stützen noch auf B, sondern auf C「AにもBにも頼れず、Cに頼る」。dasjenige, was …「〜であるもの」。"
+     ],
+     "struct": [
+      "主文 | 主 Man | 定 nennt | 4 sie | 述 die «Luftprobe» | : in den Geheimschulen。",
+      "副文（weil） → nennt | 接 weil | 主 der Kandidat | 4 sich | 前 auf den festen Boden der äußeren Veranlassungen | 末 stützen | 定 kann | : weder … noch …, sondern「〜でも〜でもなく〜に」。bei ihr。",
+      "関係文 → dasjenige | 接 was | 主 was | 4 sich#2 | 定 ergibt | : aus den Farben, Formen und so weiter。",
+      "関係文 → Farben, Formen | 接 die#2 | 4 die#2 | 主 er | 末 kennengelernt | 定 hat | : durch Vorbereitung und Erleuchtung。"
      ],
      "words": [
       {
@@ -5751,6 +6406,10 @@
      "grammar": [
       "Hat …, dann ～：wenn を省いた条件文。"
      ],
+     "struct": [
+      "副文（条件、wenn の省略） → dann darf | 定 Hat | 主 der Geheimjünger | 4 diese Probe | 末 bestanden",
+      "主文 | 定 darf | 主 er | 4 den «Tempel der höheren Erkenntnisse» | 末 betreten"
+     ],
      "words": [
       {
        "w": "Tempel",
@@ -5783,6 +6442,10 @@
      ],
      "grammar": [
       "was … zu sagen ist「言われうること」（sein＋zu 不定詞）。allerspärlichst は spärlich（乏しい）の最上級を aller- で強めたもの。"
+     ],
+     "struct": [
+      "関係文（主語になる） → kann | 接 Was | 主 Was | 末 zu sagen | 定 ist | : darüber weiter。",
+      "主文 | 定 kann | 述 die allerspärlichste Andeutung | 末 sein | : nur。"
      ],
      "words": [
       {
@@ -5817,6 +6480,13 @@
      ],
      "grammar": [
       "wird … ausgedrückt は受動「表される」。habe … zu leisten は接続法1式の間接話法「立てなければならない（と）」。"
+     ],
+     "struct": [
+      "関係文（主語になる） → wird | 接 Was | 主 Was | 末 zu leisten | 定 ist | : jetzt。",
+      "主文 | 定 wird | 末 ausgedrückt | : 受動。oft。so …, daß。",
+      "副文（daß） → so | 接 daß | 主 man | 定 sagt | : コロンの後が言われる内容。",
+      "主文（引用、接続法I） → sagt | 主 der Geheimjünger | 定 habe | 4 einen «Eid» | 末 zu leisten#2 | : haben＋zu「〜しなければならない」。",
+      "zu不定詞句 → Eid | 4 nichts von den Geheimlehren | 末 zu «verraten»"
      ],
      "words": [
       {
@@ -5865,6 +6535,9 @@
      "grammar": [
       "Doch sind …：Doch のあとで動詞が前に出ている。"
      ],
+     "struct": [
+      "主文 | 定 sind | 主 die Ausdrücke «Eid» und «verraten» | 述 keineswegs sachgemäß und sogar zunächst irreführend | : Doch。"
+     ],
      "words": [
       {
        "w": "keineswegs",
@@ -5892,6 +6565,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 定 handelt | 主 Es | 4 sich | 前 um keinen «Eid» | : im gewöhnlichen Sinne des Wortes。"
+     ],
      "words": []
     },
     {
@@ -5904,6 +6580,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 定 macht | 主 Man | 4 eine Erfahrung | : vielmehr。auf dieser Stufe der Entwickelung。"
+     ],
      "words": []
     },
     {
@@ -5921,6 +6600,11 @@
      ],
      "grammar": [
       "et.⁴ in den Dienst von et.³ stellen「〜を…の役に立てる」。"
+     ],
+     "struct": [
+      "主文 | 主 Man | 定 lernt",
+      "間接疑問文 → lernt | 接 wie | 主 man#2 | 4 die Geheimlehre | 定 anwendet",
+      "間接疑問文 → lernt | 接 wie#2 | 主 man#3 | 4 sie | 前 in den Dienst der Menschheit | 定 stellt"
      ],
      "words": [
       {
@@ -5943,6 +6627,10 @@
      ],
      "grammar": [
       "erst recht「初めて本当に」。anfangen, … zu ～「〜しはじめる」。"
+     ],
+     "struct": [
+      "主文 | 主 Man | 定 fängt | 末 an",
+      "zu不定詞句 → fängt … an | 4 die Welt | 末 zu verstehen | : erst recht「本当に初めて」。"
      ],
      "words": [
       {
@@ -5973,6 +6661,10 @@
      ],
      "grammar": [
       "Nicht auf A …, sondern vielmehr auf B「AではなくむしろBが（大切だ）」。es kommt auf et.⁴ an。sie は die höheren Wahrheiten を受ける。"
+     ],
+     "struct": [
+      "主文 | 前 Nicht auf das «Verschweigen» der höheren Wahrheiten | 定 kommt | 主 es | 末 an | : nicht …, sondern vielmehr auf …。",
+      "zu不定詞句 → Art, Takt | 4 sie | 末 zu vertreten | : sie は höheren Wahrheiten。"
      ],
      "words": [
       {
@@ -6014,6 +6706,10 @@
      "grammar": [
       "Worüber …, das ist ～：worüber 節を das で受け直す。"
      ],
+     "struct": [
+      "関係文 → das | 接 Worüber | 主 man | 末 «schweigen» | 定 lernt",
+      "主文 | 主 das | 定 ist | 述 etwas ganz anderes"
+     ],
      "words": []
     },
     {
@@ -6035,6 +6731,11 @@
      ],
      "grammar": [
       "sich³ et.⁴ aneignen「身につける」が eignet sich … an と分かれる。worüber は vieles を受ける。"
+     ],
+     "struct": [
+      "主文 | 定 eignet | 主 Man | 4 diese herrliche Eigenschaft | 3 sich | : sich³ et.⁴ aneignen「身につける」。nämlich。in bezug auf vieles。",
+      "関係文 → vieles | 接 worüber | 主 man#2 | 末 geredet | 定 hat | : vorher。",
+      "関係文 → Art | 接 wie | 主 man#3 | 末 geredet#2 | 定 hat#2"
      ],
      "words": [
       {
@@ -6066,6 +6767,11 @@
      "grammar": [
       "wäre, stellte は接続法2式。der, welcher …「〜する者」。so gut und soweit「できるかぎりよく、できるかぎりの範囲で」。"
      ],
+     "struct": [
+      "主文 | 述 Ein schlechter Eingeweihter | 定 wäre | 主 der | : 接続法II式。",
+      "関係文 → der | 接 welcher | 主 welcher | 4 die erfahrenen Geheimnisse | 前 in den Dienst der Welt | 定 stellte | : 接続法II式。nicht。",
+      "副文（so gut … wie） → stellte | 接 so gut und soweit | 主 dies | 述 möglich | 定 ist | : nur「およそ〜な限り」。"
+     ],
      "words": []
     },
     {
@@ -6083,6 +6789,10 @@
      ],
      "grammar": [
       "kein anderes … als allein ～「〜以外にほかの〜はない」。von seiten dessen, der …「〜する人の側からの」。"
+     ],
+     "struct": [
+      "主文 | 定 gibt | 主 Es | 4 kein anderes Hindernis | : für die Mitteilung auf diesem Gebiete。als allein das Nichtverstehen von seiten dessen「〜の側の無理解のほかには」。",
+      "関係文 → dessen | 接 der | 主 der | 末 empfangen | 定 soll"
      ],
      "words": [
       {
@@ -6117,6 +6827,9 @@
      "grammar": [
       "sich zu et.³ eignen「〜に向いている」。"
      ],
+     "struct": [
+      "主文 | 前 Zum beliebigen Reden | 定 eignen | 4 sich | 主 die höheren Geheimnisse | : sich zu et.³ eignen「〜に向いている」。allerdings nicht。"
+     ],
      "words": [
       {
        "w": "eignen",
@@ -6142,6 +6855,11 @@
      ],
      "grammar": [
       "niemandem は3格、der … はそれを受ける関係代名詞。"
+     ],
+     "struct": [
+      "主文 | 定 ist | 3 niemandem | 主 etwas | 述 «verboten» | : es は穴埋め。",
+      "zu不定詞句 → etwas | 末 zu sagen",
+      "関係文 → niemandem | 接 der | 主 der | 4 die beschriebene Stufe der Entwickelung | 末 erlangt | 定 hat"
      ],
      "words": [
       {
@@ -6169,6 +6887,9 @@
      "grammar": [
       "auferlegen「課す」が legt … auf と分かれる。dahingehend「その趣旨の」。"
      ],
+     "struct": [
+      "主文 | 主 Kein anderer Mensch und kein Wesen | 定 legt | 3 ihm | 4 einen dahingehenden «Eid» | 末 auf | : jm. et.⁴ auferlegen「課す」。"
+     ],
      "words": [
       {
        "w": "dahingehenden",
@@ -6189,6 +6910,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Alles | 定 ist | 末 gestellt | : 状態受動。in seine eigene Verantwortlichkeit。"
+     ],
      "words": [
       {
        "w": "Verantwortlichkeit",
@@ -6215,6 +6939,12 @@
      "grammar": [
       "Was er lernt, ist, … zu finden「彼が学ぶのは〜を見つけることである」。hat zu tun「なすべきである」。"
      ],
+     "struct": [
+      "関係文（主語になる） → ist | 接 Was | 4 Was | 主 er | 定 lernt",
+      "主文 | 定 ist",
+      "zu不定詞句 → ist | 末 zu finden | : in jeder Lage。ganz durch sich selbst。",
+      "関係文（目的語になる） → finden | 接 was#2 | 4 was#2 | 主 er#2 | 末 zu tun | 定 hat"
+     ],
      "words": []
     },
     {
@@ -6236,6 +6966,11 @@
      ],
      "grammar": [
       "nichts, als daß …「〜ということ以外の何ものでもない」。reif …, … tragen zu können「担えるまでに熟した」。"
+     ],
+     "struct": [
+      "主文 | 主 der «Eid» | 定 bedeutet | 4 nichts | : nichts, als daß …「〜ということ以外の何ものでもない」。",
+      "副文（daß） → nichts | 接 daß | 主 der Mensch | 述 reif | 末 geworden | 定 ist",
+      "zu不定詞句 → reif | 4 eine solche Verantwortung | 末 tragen zu können"
      ],
      "words": [
       {
@@ -6272,6 +7007,11 @@
      ],
      "grammar": [
       "Ist …, dann ～：wenn を省いた条件文。zu et.³ reif werden「〜へと熟する」。dasjenige, was …「〜であるもの」。"
+     ],
+     "struct": [
+      "副文（条件、wenn の省略） → dann erhält | 定 Ist | 主 der Kandidat | 述 reif | 末 geworden | : zu dem Beschriebenen。",
+      "主文 | 定 erhält | 主 er | 4 dasjenige",
+      "関係文 → dasjenige | 接 was | 4 was | 主 man | 述 als den «Vergessenheitstrunk» | 定 bezeichnet | : sinnbildlich。"
      ],
      "words": [
       {
@@ -6310,6 +7050,11 @@
      "grammar": [
       "wird … eingeweiht は受動「参入させられる」。sich stören lassen「邪魔される」。ohne … zu ～「〜することなく」。"
      ],
+     "struct": [
+      "主文 | 主 Er | 定 wird | 末 eingeweiht | : 受動。nämlich。in das Geheimnis。",
+      "間接疑問文 → Geheimnis | 接 wie | 主 man | 末 wirken | 定 kann",
+      "zu不定詞句（ohne … zu） → wirken | 接 ohne | 4 sich | 末 stören zu lassen | : sich stören lassen「邪魔される」。durch das niedere Gedächtnis fortwährend。"
+     ],
      "words": [
       {
        "w": "Gedächtnis",
@@ -6330,6 +7075,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 主 Das | 定 ist | 述 notwendig | : für den Eingeweihten。"
+     ],
      "words": []
     },
     {
@@ -6347,6 +7095,9 @@
      ],
      "grammar": [
       "Vertrauen in et.⁴「〜への信頼」。"
+     ],
+     "struct": [
+      "主文 | 主 er | 定 muß | 4 das volle Vertrauen | 末 haben | : Denn。stets。in die unmittelbare Gegenwart。"
      ],
      "words": [
       {
@@ -6373,6 +7124,10 @@
      ],
      "grammar": [
       "zerstören können「壊すことができる」（話法の助動詞＋不定詞は文末）。die は Schleier（複数）を受ける。"
+     ],
+     "struct": [
+      "主文 | 主 Er | 定 muß | 4 die Schleier der Erinnerung | 末 zerstören können",
+      "関係文 → Schleier | 接 die#2 | 主 die#2 | 4 sich | 末 ausbreiten | : in jedem Augenblick des Lebens。um den Menschen。"
      ],
      "words": [
       {
@@ -6418,6 +7173,12 @@
      "grammar": [
       "nach dem beurteilen, was …「〜ことにもとづいて判断する」。et.³ unterworfen sein「〜にさらされている」。"
      ],
+     "struct": [
+      "副文（wenn） → so bin | 接 Wenn | 主 ich | 4 etwas | 末 beurteile | : nach dem「〜に基づいて」。",
+      "関係文 → etwas | 接 was | 主 was | 3 mir | 定 begegnet | : heute。",
+      "関係文 → dem | 接 was#2 | 4 was#2 | 主 ich#2 | 末 erfahren | 定 habe | : gestern。",
+      "主文 | 定 bin | 主 ich#3 | 3 vielfachen Irrtümern | 述 unterworfen | : et.³ unterworfen sein「〜を免れない」。"
+     ],
      "words": [
       {
        "w": "begegnet",
@@ -6451,6 +7212,10 @@
      "grammar": [
       "ist … gemeint「意味されている」。verleugne は接続法1式（間接話法）。"
      ],
+     "struct": [
+      "主文 | 定 ist | 末 gemeint | : 状態受動。Natürlich。damit nicht。主語は daß 文。",
+      "副文（daß） → gemeint | 接 daß | 主 man | 4 seine im Leben gewonnene Erfahrung | 定 verleugne | : 接続法I式。im Leben gewonnene は冠飾句。"
+     ],
      "words": [
       {
        "w": "verleugne",
@@ -6476,6 +7241,10 @@
      ],
      "grammar": [
       "sich³ et.⁴ gegenwärtig halten「〜を心にとどめておく」。so gut man kann「できるかぎり」。"
+     ],
+     "struct": [
+      "主文 | 主 Man | 定 soll | 3 sich | 4 sie | 述 gegenwärtig | 末 halten | : sich³ et.⁴ gegenwärtig halten「〜を常に心にとどめる」。immer。",
+      "副文（so gut … wie） → halten | 接 so gut | 主 man#2 | 定 kann | : so gut man kann「できる限り」。"
      ],
      "words": [
       {
@@ -6506,6 +7275,11 @@
      ],
      "grammar": [
       "auf sich wirken lassen「自分に作用させる」。ungetrübt は「濁らされずに」（trüben の過去分詞＋un-）。"
+     ],
+     "struct": [
+      "主文 | 定 muß | 主 man | 4 die Fähigkeit | 末 haben | : Aber。als Eingeweihter。",
+      "zu不定詞句 → Fähigkeit | 4 jedes neue Erlebnis | 末 zu beurteilen | : aus sich selbst。",
+      "zu不定詞句（並列） → Fähigkeit | 4 es | 末 wirken zu lassen | : ungetrübt durch alle Vergangenheit。auf sich。"
      ],
      "words": [
       {
@@ -6551,6 +7325,10 @@
      "grammar": [
       "auf et.⁴ gefaßt sein「〜を覚悟している」。darauf … daß で中身を示す。ein jegliches「どの〜も」。"
      ],
+     "struct": [
+      "主文 | 主 Ich | 定 muß | 述 gefaßt | 末 sein | : auf et.⁴ gefaßt sein「〜を覚悟している」。in jedem Augenblicke。darauf の中身が daß 文。",
+      "副文（daß） → darauf | 接 daß | 3 mir | 主 ein jegliches Ding oder Wesen | 4 eine ganz neue Offenbarung | 末 bringen | 定 kann"
+     ],
      "words": [
       {
        "w": "jegliches",
@@ -6591,6 +7369,10 @@
      "grammar": [
       "Beurteile ich …, so ～：wenn を省いた条件文。"
      ],
+     "struct": [
+      "副文（条件、wenn の省略） → so bin | 定 Beurteile | 主 ich | 4 das Neue | 前 nach dem Alten",
+      "主文 | 定 bin | 主 ich#2 | 3 dem Irrtum | 述 unterworfen"
+     ],
      "words": []
     },
     {
@@ -6608,6 +7390,11 @@
      ],
      "grammar": [
       "Gerade dadurch …, daß ～「まさに〜することによって」。jn. befähigen, … zu ～「〜に…する能力を与える」。"
+     ],
+     "struct": [
+      "主文 | 定 wird | 3 mir | 主 die Erinnerung an alte Erfahrungen | 述 am nützlichsten | : Gerade dadurch の中身が daß 文。",
+      "副文（daß） → dadurch | 接 daß | 主 sie | 4 mich | 定 befähigt",
+      "zu不定詞句 → befähigt | 4 Neues | 末 zu sehen"
      ],
      "words": [
       {
@@ -6646,6 +7433,11 @@
      "grammar": [
       "Hätte …, so würde ～：接続法2式の非現実の条件文。"
      ],
+     "struct": [
+      "副文（条件、wenn の省略） → so würde | 定 Hätte | 主 ich | 4 eine bestimmte Erfahrung | : 接続法II式。nicht。",
+      "主文 | 定 würde | 主 ich#2 | 4 die Eigenschaft eines Dinges oder eines Wesens | 末 sehen | : vielleicht gar nicht。",
+      "関係文 → Eigenschaft | 接 die#2 | 主 die#2 | 3 mir | 定 entgegentreten"
+     ],
      "words": [
       {
        "w": "entgegentreten",
@@ -6676,6 +7468,9 @@
      "grammar": [
       "zum Sehen des Neuen「新しいものを見るために」（動詞の名詞化）。"
      ],
+     "struct": [
+      "主文 | 前 zum Sehen des Neuen | 定 soll | 主 die Erfahrung | 末 dienen | : Aber eben。nicht zur Beurteilung des Neuen nach dem Alten。"
+     ],
      "words": [
       {
        "w": "Beurteilung",
@@ -6703,6 +7498,9 @@
       ]
      ],
      "grammar": [],
+     "struct": [
+      "主文 | 定 erlangt | 主 der Eingeweihte | 4 ganz bestimmte Fähigkeiten | : In dieser Beziehung。"
+     ],
      "words": []
     },
     {
@@ -6720,6 +7518,10 @@
      ],
      "grammar": [
       "sich enthüllen「姿を現す」。ihm は霊界参入者。"
+     ],
+     "struct": [
+      "主文 | 定 enthüllen | 4 sich | 3 ihm | 主 viele Dinge | : Dadurch。",
+      "関係文 → Dinge | 接 die | 主 die | 3 dem Uneingeweihten | 述 verborgen | 定 bleiben"
      ],
      "words": []
     }
@@ -6744,6 +7546,10 @@
      ],
      "grammar": [
       "verabreichen「（薬などを）与える」。wird … verabreicht は受動。"
+     ],
+     "struct": [
+      "主文 | 主 Der zweite «Trank» | 定 ist | 述 der «Gedächtnistrank»",
+      "関係文 → Trank | 接 der#2 | 主 der#2 | 3 dem Eingeweihten | 末 verabreicht | 定 wird"
      ],
      "words": [
       {
@@ -6785,6 +7591,10 @@
      "grammar": [
       "ihn は Trank を受ける。gegenwärtig haben「現前させておく」。"
      ],
+     "struct": [
+      "主文 | 定 erlangt | 主 er | 4 die Fähigkeit | : Durch ihn。",
+      "zu不定詞句 → Fähigkeit | 4 höhere Geheimnisse | 述 gegenwärtig | 末 zu haben | : stets im Geiste。"
+     ],
      "words": []
     },
     {
@@ -6798,6 +7608,9 @@
      ],
      "grammar": [
       "würde … ausreichen は接続法2式「足りるだろう」。"
+     ],
+     "struct": [
+      "主文 | 定 würde | 主 das gewöhnliche Gedächtnis | 末 ausreichen | : Dazu。nicht。接続法II式。"
      ],
      "words": [
       {
@@ -6821,6 +7634,9 @@
      "grammar": [
       "eins werden mit et.³「〜と一つになる」。"
      ],
+     "struct": [
+      "主文 | 主 Man | 定 muß | 述 ganz eins | 末 werden | : mit den höheren Wahrheiten。"
+     ],
      "words": []
     },
     {
@@ -6842,6 +7658,11 @@
      ],
      "grammar": [
       "nicht nur …, sondern ～「〜だけでなく〜」。sie は die höheren Wahrheiten。"
+     ],
+     "struct": [
+      "主文 | 主 Man | 定 muß | 4 sie | 末 wissen | : nicht nur …, sondern。",
+      "並列 → muß | 末 handhaben | : ganz selbstverständlich in lebendigem Tun。",
+      "副文（wie） → handhaben | 接 wie | 主 man#2 | 定 ißt | : und trinkt。als gewöhnlicher Mensch。"
      ],
      "words": [
       {
@@ -6872,6 +7693,9 @@
      "grammar": [
       "Übung, Gewöhnung, Neigung が述語で、主語 sie（真理）が後ろにある。"
      ],
+     "struct": [
+      "主文 | 述 Übung, Gewöhnung, Neigung | 定 müssen | 主 sie | 末 werden"
+     ],
      "words": [
       {
        "w": "Gewöhnung",
@@ -6901,6 +7725,11 @@
      ],
      "grammar": [
       "nicht … zu ～ brauchen「〜する必要はない」。sich darstellen「表れる」。"
+     ],
+     "struct": [
+      "主文 | 主 Man | 定 muß | 末 nachzudenken brauchen | : gar nicht。über sie。in gewöhnlichem Sinne。",
+      "主文（セミコロンの後） | 主 sie#2 | 定 müssen | 4 sich | 末 darstellen | : durch den Menschen selbst。",
+      "並列 → müssen | 末 fließen | : durch ihn。wie die Lebensfunktionen seines Organismus。"
      ],
      "words": [
       {
@@ -6941,6 +7770,10 @@
      ],
      "grammar": [
       "sich zu dem machen, wozu …「〜であるものへと自分をする」。im physischen の後に Sinne が省かれている。"
+     ],
+     "struct": [
+      "主文 | 定 macht | 主 er | 4 sich | 前 zu dem | : So。in geistigem Sinne immer mehr。",
+      "関係文 → dem | 接 wozu | 4 ihn | 主 die Natur | 末 gemacht | 定 hat | : im physischen。"
      ],
      "words": []
     }

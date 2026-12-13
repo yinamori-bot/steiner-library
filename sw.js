@@ -1,5 +1,5 @@
 // アプリの部品だけをキャッシュする（ネット優先）。本文・目録は IndexedDB にあり、ここには入れない。
-const CACHE = 'slib-v20';
+const CACHE = 'slib-v21';
 const ASSETS = ['./', 'index.html', 'style.css', 'js/app.js', 'js/db.js', 'js/audio.js', 'js/de.js', 'manifest.webmanifest', 'icon.svg', 'icon.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS))); self.skipWaiting(); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('slib-') && k !== CACHE).map(k => caches.delete(k))))); self.clients.claim(); });

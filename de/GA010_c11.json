@@ -8,14 +8,14 @@
  "source": "Rudolf Steiner Online Archiv のテキスト（rsarchive.org/Books/GA010/German/）。明らかな読み取りの乱れは直しました。",
  "ja_book": "f-233e99e5",
  "part_de": "Kapitel 11: Leben und Tod - der grosse Hüter der Schwelle",
- "part_ja": "第11章 生と死 大いなる境域の守護者",
+ "part_ja": "第11章 生と死 境閾の大守護霊",
  "annotator": "Claude",
  "paragraphs": [
   {
    "sentences": [
     {
      "de": "Es ist geschildert worden, wie bedeutsam für den Menschen die Begegnung mit dem sogenannten kleineren Hüter der «Schwelle» dadurch ist, daß er in diesem ein übersinnliches Wesen gewahr wird, das er gewissermaßen selbst hervorgebracht hat.",
-     "ja": "いわゆる小さな「境域」の守護者との出会いが人にとってどれほど意味深いかを述べてきた。人はこの守護者の中に、いわば自分自身で生み出した超感覚的な存在に気づくからである。",
+     "ja": "いわゆる小さな「境閾」の守護者との出会いが人にとってどれほど意味深いかを述べてきた。人はこの守護者の中に、いわば自分自身で生み出した超感覚的な存在に気づくからである。",
      "chunks": [
       [
        "Es ist geschildert worden,",
@@ -23,7 +23,7 @@
       ],
       [
        "wie bedeutsam für den Menschen die Begegnung mit dem sogenannten kleineren Hüter der «Schwelle» dadurch ist,",
-       "いわゆる小さな「境域」の守護者との出会いが人にとってどれほど意味深いかを、"
+       "いわゆる小さな「境閾」の守護者との出会いが人にとってどれほど意味深いかを、"
       ],
       [
        "daß er in diesem ein übersinnliches Wesen gewahr wird,",
@@ -493,11 +493,11 @@
     },
     {
      "de": "– Es gehört nämlich zu den wichtigsten Erlebnissen des Eingeweihten, daß er die sinnlich sichtbare Natur in ihrem wahren Werte besser kennen und schätzen lernt, als er dies vor seiner Geistesschulung konnte.",
-     "ja": "というのも、秘儀参入者のもっとも大切な体験の一つは、感覚に見える自然を、霊の修行の前にできたよりもよく、その本当の価値において知り、尊ぶようになることだからである。",
+     "ja": "というのも、霊界参入者のもっとも大切な体験の一つは、感覚に見える自然を、霊の修行の前にできたよりもよく、その本当の価値において知り、尊ぶようになることだからである。",
      "chunks": [
       [
        "– Es gehört nämlich zu den wichtigsten Erlebnissen des Eingeweihten,",
-       "というのも秘儀参入者のもっとも大切な体験の一つだ、"
+       "というのも霊界参入者のもっとも大切な体験の一つだ、"
       ],
       [
        "daß er die sinnlich sichtbare Natur in ihrem wahren Werte besser kennen und schätzen lernt,",
@@ -514,7 +514,7 @@
        "w": "Eingeweihten",
        "lemma": "der Eingeweihte",
        "pos": "名 男",
-       "ja": "秘儀参入者",
+       "ja": "霊界参入者",
        "aid": "w_d9e40f9f96"
       },
       {
@@ -528,11 +528,11 @@
     },
     {
      "de": "Diese Erkenntnis wird ihm gerade durch seinen Einblick in die übersinnliche Welt.",
-     "ja": "この認識は、まさに超感覚の世界をのぞき見ることで与えられる。",
+     "ja": "この認識は、まさに超感覚世界をのぞき見ることで与えられる。",
      "chunks": [
       [
        "Diese Erkenntnis wird ihm gerade durch seinen Einblick in die übersinnliche Welt.",
-       "この認識はまさに超感覚の世界をのぞき見ることで彼に与えられる。"
+       "この認識はまさに超感覚世界をのぞき見ることで彼に与えられる。"
       ]
      ],
      "grammar": [],
@@ -548,7 +548,7 @@
     },
     {
      "de": "Wer einen solchen Einblick nicht getan hat und sich deshalb vielleicht nur der Ahnung hingibt, daß die übersinnlichen Gebiete die unendlich wertvolleren sind, der kann die sinnliche Welt unterschätzen.",
-     "ja": "そうしてのぞき見たことがなく、そのため、超感覚の領域のほうが無限に価値があるとただ予感するだけかもしれない人は、感覚の世界を軽んじることがありうる。",
+     "ja": "そうしてのぞき見たことがなく、そのため、超感覚の領域のほうが無限に価値があるとただ予感するだけかもしれない人は、感覚世界を軽んじることがありうる。",
      "chunks": [
       [
        "Wer einen solchen Einblick nicht getan hat",
@@ -564,7 +564,7 @@
       ],
       [
        "der kann die sinnliche Welt unterschätzen.",
-       "感覚の世界を軽んじうる。"
+       "感覚世界を軽んじうる。"
       ]
      ],
      "grammar": [],
@@ -698,11 +698,11 @@
     },
     {
      "de": "Man kann ebensowenig in einer geistigen Welt mit geistigen Augen geboren werden, wenn man diese nicht in der sinnlichen sich gebildet hat, wie das Kind nicht mit physischen Augen geboren werden könnte, wenn diese sich nicht im Mutterleibe gebildet hätten.",
-     "ja": "感覚の世界で霊の目をつくっていなければ、霊の世界に霊の目をもって生まれることはできない。それは、母の胎内で目ができていなければ、子どもが肉体の目をもって生まれてこられないのと同じである。",
+     "ja": "感覚世界で霊の目をつくっていなければ、霊界に霊の目をもって生まれることはできない。それは、母の胎内で目ができていなければ、子どもが肉体の目をもって生まれてこられないのと同じである。",
      "chunks": [
       [
        "Man kann ebensowenig in einer geistigen Welt mit geistigen Augen geboren werden,",
-       "霊の世界に霊の目をもって生まれることは同じようにできない、"
+       "霊界に霊の目をもって生まれることは同じようにできない、"
       ],
       [
        "wenn man diese nicht in der sinnlichen sich gebildet hat,",
@@ -737,13 +737,13 @@
     }
    ],
    "n": 1,
-   "free": "いわゆる小さな「境域の守護者」との出会いが人にとってどれほど意味深いかを述べてきました。人はそこで、いわば自分自身が生み出した超感覚的な存在に気づくからです。その存在の体は、それまで見えなかった自分の行い、感情、思考の結果からできています。そしてこの見えない力が、自分の運命と性格の原因になってきたのです。人は、過去に自分自身で現在の土台を置いてきたことを知り、自分の傾向や習慣、出会った運命の打撃、好き嫌いや幸不幸の理由がわかるようになります。見える人生が見えない原因によって理解できるようになり、病気と健康、死と誕生といった人生の本質的な事実もベールを脱ぎます。誕生の前に、自分をふたたび人生へ導き入れずにはいなかった原因を自分で織ってきたことに気づくのです。人は、自分の中にあるものが、この見える世界で不完全な形で築かれ、この同じ世界でしか完成へと導かれないことを知ります。ほかの世界にはそれを仕上げる機会がないからです。ですから死が、さしあたり自分を永遠にこの世界から引き離すことはできません。「わたしは、ほかの世界では得られない性質を得るためにこの世界の人生を必要としていたから、かつて初めてこの世界に来た。この世界で得られるものをすべて自分の中で育て上げるまで、この世界と結びついていなければならない。ほかの世界でよい協力者になれるのは、感覚の世界でそのための能力をすべて得ることによってだけなのだ」。秘儀参入者のもっとも大切な体験の一つは、感覚の自然を、霊の修行の前よりもずっとよく、その本当の価値において知り、尊ぶようになることです。この認識はまさに超感覚の世界をのぞき見ることで与えられます。のぞき見たことのない人は、超感覚の領域のほうがはるかに価値があるとただ予感して、感覚の世界を軽んじるかもしれません。けれどものぞき見た人は、見える現実での体験がなければ、見えない世界ではまったく無力だろうと知っています。見えない世界で生きるには、そのための能力と道具が必要であり、それは見える世界でしか得られません。霊的に見えるようにならなければならず、その「高い」世界のための視力は、「低い」世界での体験によって少しずつ育てられるのです。子どもが母の胎内で目をつくっていなければ肉体の目をもって生まれてこられないように、感覚の世界で霊の目をつくっていなければ、霊の世界に霊の目をもって生まれることはできません。"
+   "free": "いわゆる小さな「境閾の守護霊」との出会いが人にとってどれほど意味深いかを述べてきました。人はそこで、いわば自分自身が生み出した超感覚的な存在に気づくからです。その存在の体は、それまで見えなかった自分の行い、感情、思考の結果からできています。そしてこの見えない力が、自分の運命と性格の原因になってきたのです。人は、過去に自分自身で現在の土台を置いてきたことを知り、自分の傾向や習慣、出会った運命の打撃、好き嫌いや幸不幸の理由がわかるようになります。見える人生が見えない原因によって理解できるようになり、病気と健康、死と誕生といった人生の本質的な事実もベールを脱ぎます。誕生の前に、自分をふたたび人生へ導き入れずにはいなかった原因を自分で織ってきたことに気づくのです。人は、自分の中にあるものが、この見える世界で不完全な形で築かれ、この同じ世界でしか完成へと導かれないことを知ります。ほかの世界にはそれを仕上げる機会がないからです。ですから死が、さしあたり自分を永遠にこの世界から引き離すことはできません。「わたしは、ほかの世界では得られない性質を得るためにこの世界の人生を必要としていたから、かつて初めてこの世界に来た。この世界で得られるものをすべて自分の中で育て上げるまで、この世界と結びついていなければならない。ほかの世界でよい協力者になれるのは、感覚世界でそのための能力をすべて得ることによってだけなのだ」。霊界参入者のもっとも大切な体験の一つは、感覚の自然を、霊の修行の前よりもずっとよく、その本当の価値において知り、尊ぶようになることです。この認識はまさに超感覚世界をのぞき見ることで与えられます。のぞき見たことのない人は、超感覚の領域のほうがはるかに価値があるとただ予感して、感覚世界を軽んじるかもしれません。けれどものぞき見た人は、見える現実での体験がなければ、見えない世界ではまったく無力だろうと知っています。見えない世界で生きるには、そのための能力と道具が必要であり、それは見える世界でしか得られません。霊的に見えるようにならなければならず、その「高い」世界のための視力は、「低い」世界での体験によって少しずつ育てられるのです。子どもが母の胎内で目をつくっていなければ肉体の目をもって生まれてこられないように、感覚世界で霊の目をつくっていなければ、霊界に霊の目をもって生まれることはできません。"
   },
   {
    "sentences": [
     {
      "de": "Von diesem Gesichtspunkte aus wird man auch einsehen, warum die «Schwelle» zur übersinnlichen Welt von einem «Hüter» bewacht wird.",
-     "ja": "この観点から、超感覚の世界への「境域」がなぜ「守護者」に守られているのかもわかるだろう。",
+     "ja": "この観点から、超感覚世界への「境閾」がなぜ「守護者」に守られているのかもわかるだろう。",
      "chunks": [
       [
        "Von diesem Gesichtspunkte aus wird man auch einsehen,",
@@ -751,7 +751,7 @@
       ],
       [
        "warum die «Schwelle» zur übersinnlichen Welt von einem «Hüter» bewacht wird.",
-       "超感覚の世界への「境域」がなぜ「守護者」に守られているのかが。"
+       "超感覚世界への「境閾」がなぜ「守護者」に守られているのかが。"
       ]
      ],
      "grammar": [],
@@ -867,17 +867,17 @@
     }
    ],
    "n": 2,
-   "free": "この観点から、超感覚の世界への「境域」がなぜ「守護者」に守られているのかもわかるでしょう。人が必要な能力を身につける前に、あの領域を本当にのぞき見ることは、決して許されてはならないのです。ですから死のたびに、まだほかの世界で働く力のない人がその世界に入るとき、その体験の前にはベールが引かれます。人は、すっかり熟したときに初めてそれを見るべきなのです。"
+   "free": "この観点から、超感覚世界への「境閾」がなぜ「守護者」に守られているのかもわかるでしょう。人が必要な能力を身につける前に、あの領域を本当にのぞき見ることは、決して許されてはならないのです。ですから死のたびに、まだほかの世界で働く力のない人がその世界に入るとき、その体験の前にはベールが引かれます。人は、すっかり熟したときに初めてそれを見るべきなのです。"
   },
   {
    "sentences": [
     {
      "de": "Betritt der Geheimschüler die übersinnliche Welt, dann erhält das Leben für ihn einen ganz neuen Sinn, er sieht in der sinnlichen Welt den Keimboden für eine höhere.",
-     "ja": "秘教の弟子が超感覚の世界に入ると、人生は彼にとってまったく新しい意味をもつ。彼は感覚の世界に、高い世界のための苗床を見る。",
+     "ja": "神秘学徒が超感覚世界に入ると、人生は彼にとってまったく新しい意味をもつ。彼は感覚世界に、高い世界のための苗床を見る。",
      "chunks": [
       [
        "Betritt der Geheimschüler die übersinnliche Welt,",
-       "秘教の弟子が超感覚の世界に入ると、"
+       "神秘学徒が超感覚世界に入ると、"
       ],
       [
        "dann erhält das Leben für ihn einen ganz neuen Sinn,",
@@ -885,7 +885,7 @@
       ],
       [
        "er sieht in der sinnlichen Welt den Keimboden für eine höhere.",
-       "彼は感覚の世界に高い（世界）のための苗床を見る。"
+       "彼は感覚世界に高い（世界）のための苗床を見る。"
       ]
      ],
      "grammar": [],
@@ -964,7 +964,7 @@
     },
     {
      "de": "In eine Vergangenheit schaut er, in welcher diese sinnliche Welt noch nicht war.",
-     "ja": "彼は、この感覚の世界がまだなかった過去を見る。",
+     "ja": "彼は、この感覚世界がまだなかった過去を見る。",
      "chunks": [
       [
        "In eine Vergangenheit schaut er,",
@@ -972,7 +972,7 @@
       ],
       [
        "in welcher diese sinnliche Welt noch nicht war.",
-       "この感覚の世界がまだなかった（過去を）。"
+       "この感覚世界がまだなかった（過去を）。"
       ]
      ],
      "grammar": [],
@@ -980,7 +980,7 @@
     },
     {
      "de": "Denn über das Vorurteil, daß die übersinnliche Welt sich aus der sinnlichen entwickelt habe, ist er längst hinweg.",
-     "ja": "というのも、超感覚の世界が感覚の世界から発展したという偏見を、彼はとうに越えているからである。",
+     "ja": "というのも、超感覚世界が感覚世界から発展したという偏見を、彼はとうに越えているからである。",
      "chunks": [
       [
        "Denn über das Vorurteil,",
@@ -988,7 +988,7 @@
       ],
       [
        "daß die übersinnliche Welt sich aus der sinnlichen entwickelt habe,",
-       "超感覚の世界が感覚の（世界）から発展したという（偏見を）、"
+       "超感覚世界が感覚の（世界）から発展したという（偏見を）、"
       ],
       [
        "ist er längst hinweg.",
@@ -1024,7 +1024,7 @@
     },
     {
      "de": "Er sieht, daß er selbst, bevor er zum ersten Male in diese sinnliche Welt gekommen ist, einer übersinnlichen angehört hat.",
-     "ja": "彼は、自分自身が、初めてこの感覚の世界に来る前には、超感覚の世界に属していたことを見る。",
+     "ja": "彼は、自分自身が、初めてこの感覚世界に来る前には、超感覚世界に属していたことを見る。",
      "chunks": [
       [
        "Er sieht, daß er selbst,",
@@ -1032,7 +1032,7 @@
       ],
       [
        "bevor er zum ersten Male in diese sinnliche Welt gekommen ist,",
-       "初めてこの感覚の世界に来る前には、"
+       "初めてこの感覚世界に来る前には、"
       ],
       [
        "einer übersinnlichen angehört hat.",
@@ -1044,11 +1044,11 @@
     },
     {
      "de": "Aber diese einstige übersinnliche Welt brauchte den Durchgang durch die sinnliche.",
-     "ja": "けれども、このかつての超感覚の世界は、感覚の世界を通り抜けることを必要としていた。",
+     "ja": "けれども、このかつての超感覚世界は、感覚世界を通り抜けることを必要としていた。",
      "chunks": [
       [
        "Aber diese einstige übersinnliche Welt brauchte den Durchgang durch die sinnliche.",
-       "けれどもこのかつての超感覚の世界は感覚の（世界）を通り抜けることを必要とした。"
+       "けれどもこのかつての超感覚世界は感覚の（世界）を通り抜けることを必要とした。"
       ]
      ],
      "grammar": [],
@@ -1091,7 +1091,7 @@
     },
     {
      "de": "Erst wenn sich innerhalb des sinnlichen Reiches Wesen entwickelt haben werden mit entsprechenden Fähigkeiten, kann die übersinnliche wieder ihren Fortgang nehmen.",
-     "ja": "感覚の領域の中で、ふさわしい能力をもつ存在が育ったときに初めて、超感覚の世界はふたたび先へ進むことができる。",
+     "ja": "感覚の領域の中で、ふさわしい能力をもつ存在が育ったときに初めて、超感覚世界はふたたび先へ進むことができる。",
      "chunks": [
       [
        "Erst wenn sich innerhalb des sinnlichen Reiches Wesen entwickelt haben werden",
@@ -1190,11 +1190,11 @@
     },
     {
      "de": "Er weist auf eine höhere Stufe der übersinnlichen Welt.",
-     "ja": "それは超感覚の世界のより高い段階を指し示している。",
+     "ja": "それは超感覚世界のより高い段階を指し示している。",
      "chunks": [
       [
        "Er weist auf eine höhere Stufe der übersinnlichen Welt.",
-       "それは超感覚の世界のより高い段階を指し示す。"
+       "それは超感覚世界のより高い段階を指し示す。"
       ]
      ],
      "grammar": [],
@@ -1210,7 +1210,7 @@
     },
     {
      "de": "In dieser werden die Früchte sein, die in der sinnlichen ausgebildet werden.",
-     "ja": "そこには、感覚の世界で育てられる実りがあるだろう。",
+     "ja": "そこには、感覚世界で育てられる実りがあるだろう。",
      "chunks": [
       [
        "In dieser werden die Früchte sein,",
@@ -1226,7 +1226,7 @@
     },
     {
      "de": "Die letztere als solche wird überwunden; ihre Ergebnisse aber einer höheren einverleibt sein.",
-     "ja": "感覚の世界そのものは乗り越えられるが、その成果は高い世界に取り入れられるだろう。",
+     "ja": "感覚世界そのものは乗り越えられるが、その成果は高い世界に取り入れられるだろう。",
      "chunks": [
       [
        "Die letztere als solche wird überwunden;",
@@ -1257,17 +1257,17 @@
     }
    ],
    "n": 3,
-   "free": "秘教の弟子が超感覚の世界に入ると、人生はまったく新しい意味をもちます。弟子は感覚の世界に、高い世界のための苗床を見ます。ある意味では、「低い」世界のない「高い」世界は欠けたものに見えるでしょう。二つの見通しが開けます。一つは過去へ、もう一つは未来へ。弟子は、この感覚の世界がまだなかった過去を見ます。超感覚の世界が感覚の世界から発展したという偏見はとうに越えていて、超感覚のものが先にあり、感覚のものはすべてそこから発展したと知っています。自分自身も、初めてこの感覚の世界に来る前は超感覚の世界に属していたことを見ます。けれどもそのかつての超感覚の世界は、感覚の世界を通り抜けることを必要としていました。それなしにはさらに発展することはできなかったのです。感覚の領域の中で、ふさわしい能力をもつ存在が育ったとき、超感覚の世界はふたたび先へ進むことができます。その存在とは人間です。人間は霊的なあり方の不完全な段階から生じ、その中で、高い世界でさらに働くのにふさわしい完全さへと導かれていきます。ここに未来への見通しがつながります。それは超感覚の世界のより高い段階を指し示しています。そこには、感覚の世界で育てられた実りがあるでしょう。感覚の世界そのものは乗り越えられますが、その成果は高い世界に取り入れられるのです。"
+   "free": "神秘学徒が超感覚世界に入ると、人生はまったく新しい意味をもちます。学徒は感覚世界に、高い世界のための苗床を見ます。ある意味では、「低い」世界のない「高い」世界は欠けたものに見えるでしょう。二つの見通しが開けます。一つは過去へ、もう一つは未来へ。学徒は、この感覚世界がまだなかった過去を見ます。超感覚世界が感覚世界から発展したという偏見はとうに越えていて、超感覚のものが先にあり、感覚のものはすべてそこから発展したと知っています。自分自身も、初めてこの感覚世界に来る前は超感覚世界に属していたことを見ます。けれどもそのかつての超感覚世界は、感覚世界を通り抜けることを必要としていました。それなしにはさらに発展することはできなかったのです。感覚の領域の中で、ふさわしい能力をもつ存在が育ったとき、超感覚世界はふたたび先へ進むことができます。その存在とは人間です。人間は霊的なあり方の不完全な段階から生じ、その中で、高い世界でさらに働くのにふさわしい完全さへと導かれていきます。ここに未来への見通しがつながります。それは超感覚世界のより高い段階を指し示しています。そこには、感覚世界で育てられた実りがあるでしょう。感覚世界そのものは乗り越えられますが、その成果は高い世界に取り入れられるのです。"
   },
   {
    "sentences": [
     {
      "de": "Damit ist das Verständnis gegeben für Krankheit und Tod in der sinnlichen Welt.",
-     "ja": "これで、感覚の世界での病気と死を理解する手がかりが与えられる。",
+     "ja": "これで、感覚世界での病気と死を理解する手がかりが与えられる。",
      "chunks": [
       [
        "Damit ist das Verständnis gegeben für Krankheit und Tod in der sinnlichen Welt.",
-       "これで感覚の世界での病気と死の理解が与えられる。"
+       "これで感覚世界での病気と死の理解が与えられる。"
       ]
      ],
      "grammar": [],
@@ -1275,7 +1275,7 @@
     },
     {
      "de": "Der Tod ist nämlich nichts anderes als der Ausdruck dafür, daß die einstige übersinnliche Welt an einem Punkte angekommen war, von dem aus sie durch sich selbst nicht weitergehen konnte.",
-     "ja": "というのも死とは、かつての超感覚の世界が、自分の力だけではもう先へ進めない地点に来ていたことの表れにほかならないからである。",
+     "ja": "というのも死とは、かつての超感覚世界が、自分の力だけではもう先へ進めない地点に来ていたことの表れにほかならないからである。",
      "chunks": [
       [
        "Der Tod ist nämlich nichts anderes als der Ausdruck dafür,",
@@ -1283,7 +1283,7 @@
       ],
       [
        "daß die einstige übersinnliche Welt an einem Punkte angekommen war,",
-       "かつての超感覚の世界がある地点に来ていたことの、"
+       "かつての超感覚世界がある地点に来ていたことの、"
       ],
       [
        "von dem aus sie durch sich selbst nicht weitergehen konnte.",
@@ -1830,7 +1830,7 @@
     }
    ],
    "n": 4,
-   "free": "これで、感覚の世界での病気と死を理解する手がかりが与えられます。死とは、かつての超感覚の世界が、自分の力だけではもう先へ進めない地点に来たことの表れにほかなりません。新しい生命の力を受け取らなかったなら、全体の死が必要だったでしょう。こうしてこの新しい生命は、全体の死に対する戦いになりました。死にかけ、かたまっていく世界の名残から、新しい世界の芽が花開いたのです。ですから世界には死と生があり、ものごとはゆっくりと移り変わります。古い世界の死にゆく部分は、そこから生まれた新しい生命の芽にまだくっついています。それがもっともはっきり表れているのが人間です。人間は、古い世界から残ったものを覆いとして身にまとい、その覆いの中で、未来に生きる存在の芽が育っています。人間はこうして二重の存在、死すべきものと不死のものです。死すべきものは終わりの状態に、不死のものは始まりの状態にあります。けれども感覚と肉体に表れるこの二重の世界の中でこそ、人間は世界を不死へと導く能力を身につけるのです。死すべきものそのものから不死のための実りを取り出すことが、人間の課題です。ですから過去に自分で築いた自分の本質を見るとき、人はこう言わなければなりません。わたしの中には死にゆく世界の要素があり、それはわたしの中で働いている。新しく生き返る不死の要素によって、少しずつしかその力を破ることはできない、と。こうして人間の道は死から生へと向かいます。死の時に十分な意識で自分に語れるなら、こう言うでしょう。「死にゆくものがわたしの師だった。わたしが死ぬのは、わたしが織りこまれている過去全体の作用だ。けれども死すべきものの畑が、わたしの中に不死のものへの芽を熟させてくれた。それをわたしはほかの世界へもっていく。過去だけが問題なら、わたしはそもそも生まれることができなかっただろう。過去の生命は誕生で閉じている。感覚の中の生命は、新しい生命の芽によって全体の死から勝ちとられたものだ。誕生から死までの時間は、新しい生命が死にゆく過去からどれだけを勝ちとれたかの表れにすぎない。そして病気は、その過去の死にゆく部分が働きつづけていることにほかならない」。"
+   "free": "これで、感覚世界での病気と死を理解する手がかりが与えられます。死とは、かつての超感覚世界が、自分の力だけではもう先へ進めない地点に来たことの表れにほかなりません。新しい生命の力を受け取らなかったなら、全体の死が必要だったでしょう。こうしてこの新しい生命は、全体の死に対する戦いになりました。死にかけ、かたまっていく世界の名残から、新しい世界の芽が花開いたのです。ですから世界には死と生があり、ものごとはゆっくりと移り変わります。古い世界の死にゆく部分は、そこから生まれた新しい生命の芽にまだくっついています。それがもっともはっきり表れているのが人間です。人間は、古い世界から残ったものを覆いとして身にまとい、その覆いの中で、未来に生きる存在の芽が育っています。人間はこうして二重の存在、死すべきものと不死のものです。死すべきものは終わりの状態に、不死のものは始まりの状態にあります。けれども感覚と肉体に表れるこの二重の世界の中でこそ、人間は世界を不死へと導く能力を身につけるのです。死すべきものそのものから不死のための実りを取り出すことが、人間の課題です。ですから過去に自分で築いた自分の本質を見るとき、人はこう言わなければなりません。わたしの中には死にゆく世界の要素があり、それはわたしの中で働いている。新しく生き返る不死の要素によって、少しずつしかその力を破ることはできない、と。こうして人間の道は死から生へと向かいます。死の時に十分な意識で自分に語れるなら、こう言うでしょう。「死にゆくものがわたしの師だった。わたしが死ぬのは、わたしが織りこまれている過去全体の作用だ。けれども死すべきものの畑が、わたしの中に不死のものへの芽を熟させてくれた。それをわたしはほかの世界へもっていく。過去だけが問題なら、わたしはそもそも生まれることができなかっただろう。過去の生命は誕生で閉じている。感覚の中の生命は、新しい生命の芽によって全体の死から勝ちとられたものだ。誕生から死までの時間は、新しい生命が死にゆく過去からどれだけを勝ちとれたかの表れにすぎない。そして病気は、その過去の死にゆく部分が働きつづけていることにほかならない」。"
   },
   {
    "sentences": [
@@ -1992,7 +1992,7 @@
     },
     {
      "de": "Erst wenn der Mensch aus dem Vergehenden alles herausgearbeitet hat, was herauszuarbeiten ist, wird er die Grundlage abstreifen können, aus welcher er herausgewachsen ist und die ihren Ausdruck in der physisch-sinnlichen Welt findet.",
-     "ja": "過ぎ去るものから、取り出すべきものをすべて取り出したとき初めて、人間は、自分が育ってきた土台、肉体と感覚の世界に表れている土台を脱ぎ捨てることができるだろう。",
+     "ja": "過ぎ去るものから、取り出すべきものをすべて取り出したとき初めて、人間は、自分が育ってきた土台、肉体と感覚世界に表れている土台を脱ぎ捨てることができるだろう。",
      "chunks": [
       [
        "Erst wenn der Mensch aus dem Vergehenden alles herausgearbeitet hat,",
@@ -2012,7 +2012,7 @@
       ],
       [
        "und die ihren Ausdruck in der physisch-sinnlichen Welt findet.",
-       "そして肉体と感覚の世界に表れている（土台を）。"
+       "そして肉体と感覚世界に表れている（土台を）。"
       ]
      ],
      "grammar": [],
@@ -2042,17 +2042,17 @@
     }
    ],
    "n": 5,
-   "free": "このことすべてから、なぜ人間が迷いと不完全さから真理と善へと、少しずつしか進んでいけないのかという問いに答えが出ます。人間の行い、感情、思考は、さしあたり過ぎ去るもの、死にゆくものの支配のもとにあります。感覚と肉体の器官は、そこから形づくられたものです。ですからこの器官も、それをさしあたり動かしているものもすべて、それ自身が過ぎ去る運命にあります。本能、衝動、情熱などや、それに属する器官が過ぎ去らないものなのではなく、その器官の仕事として現れるものが初めて過ぎ去らないものになるのです。過ぎ去るものから取り出せるものをすべて取り出したとき初めて、人間は、自分が育ってきた土台、肉体と感覚の世界に表れている土台を脱ぎ捨てることができるでしょう。"
+   "free": "このことすべてから、なぜ人間が迷いと不完全さから真理と善へと、少しずつしか進んでいけないのかという問いに答えが出ます。人間の行い、感情、思考は、さしあたり過ぎ去るもの、死にゆくものの支配のもとにあります。感覚と肉体の器官は、そこから形づくられたものです。ですからこの器官も、それをさしあたり動かしているものもすべて、それ自身が過ぎ去る運命にあります。本能、衝動、情熱などや、それに属する器官が過ぎ去らないものなのではなく、その器官の仕事として現れるものが初めて過ぎ去らないものになるのです。過ぎ去るものから取り出せるものをすべて取り出したとき初めて、人間は、自分が育ってきた土台、肉体と感覚世界に表れている土台を脱ぎ捨てることができるでしょう。"
   },
   {
    "sentences": [
     {
      "de": "So stellt der erste «Hüter der Schwelle» das Ebenbild des Menschen in seiner Doppelnatur dar, aus Vergänglichem und Unvergänglichem gemischt.",
-     "ja": "こうして最初の「境域の守護者」は、過ぎ去るものと過ぎ去らないものが混ざった、二重の性質をもつ人間の似姿を表している。",
+     "ja": "こうして最初の「境閾の守護霊」は、過ぎ去るものと過ぎ去らないものが混ざった、二重の性質をもつ人間の似姿を表している。",
      "chunks": [
       [
        "So stellt der erste «Hüter der Schwelle» das Ebenbild des Menschen in seiner Doppelnatur dar,",
-       "こうして最初の「境域の守護者」は二重の性質をもつ人間の似姿を表す、"
+       "こうして最初の「境閾の守護霊」は二重の性質をもつ人間の似姿を表す、"
       ],
       [
        "aus Vergänglichem und Unvergänglichem gemischt.",
@@ -2086,7 +2086,7 @@
     },
     {
      "de": "Und klar zeigt sich an ihm, was noch fehlt bis zur Erreichung der hehren Lichtgestalt, welche wieder die reine geistige Welt bewohnen kann.",
-     "ja": "そしてそこには、ふたたび純粋な霊の世界に住むことのできる気高い光の姿に達するまでに、まだ何が欠けているかがはっきり示されている。",
+     "ja": "そしてそこには、ふたたび純粋な霊界に住むことのできる気高い光の姿に達するまでに、まだ何が欠けているかがはっきり示されている。",
      "chunks": [
       [
        "Und klar zeigt sich an ihm,",
@@ -2098,7 +2098,7 @@
       ],
       [
        "welche wieder die reine geistige Welt bewohnen kann.",
-       "ふたたび純粋な霊の世界に住むことのできる（光の姿）。"
+       "ふたたび純粋な霊界に住むことのできる（光の姿）。"
       ]
      ],
      "grammar": [],
@@ -2128,13 +2128,13 @@
     }
    ],
    "n": 6,
-   "free": "こうして最初の「境域の守護者」は、過ぎ去るものと過ぎ去らないものが混ざった二重の性質をもつ人間の似姿を表しています。そしてそこには、ふたたび純粋な霊の世界に住むことのできる気高い光の姿に達するまでに、まだ何が欠けているかがはっきり示されています。"
+   "free": "こうして最初の「境閾の守護霊」は、過ぎ去るものと過ぎ去らないものが混ざった二重の性質をもつ人間の似姿を表しています。そしてそこには、ふたたび純粋な霊界に住むことのできる気高い光の姿に達するまでに、まだ何が欠けているかがはっきり示されています。"
   },
   {
    "sentences": [
     {
      "de": "Der Grad der Verstricktheit mit der physisch-sinnlichen Natur wird dem Menschen durch den «Hüter der Schwelle» anschaulich.",
-     "ja": "肉体と感覚の性質にどれほど絡めとられているかが、「境域の守護者」によって人にありありと示される。",
+     "ja": "肉体と感覚の性質にどれほど絡めとられているかが、「境閾の守護霊」によって人にありありと示される。",
      "chunks": [
       [
        "Der Grad der Verstricktheit mit der physisch-sinnlichen Natur",
@@ -2142,7 +2142,7 @@
       ],
       [
        "wird dem Menschen durch den «Hüter der Schwelle» anschaulich.",
-       "「境域の守護者」によって人にありありと示される。"
+       "「境閾の守護霊」によって人にありありと示される。"
       ]
      ],
      "grammar": [],
@@ -2403,17 +2403,17 @@
     }
    ],
    "n": 7,
-   "free": "肉体と感覚の性質にどれほど絡めとられているかが、「境域の守護者」によって人にありありと示されます。この絡めとられた状態は、まず本能、衝動、欲望、利己的な願い、あらゆる形の私欲などがあることに表れます。それから、人種や民族などへの所属に表れます。民族や人種は、純粋な人類へと向かう発達のさまざまな段階にすぎないからです。人種や民族は、その属する人が純粋で理想的な人類の型をより完全に表すほど、肉体的に過ぎ去るものから超感覚的に過ぎ去らないものへとより進んでいるほど、高い位置にあります。ですから、ますます高い民族や人種の形へと生まれ変わりを重ねていく人間の発達は、解放の過程なのです。最後には、人間は調和のとれた完全さのうちに現れなければなりません。同じように、ますます純粋な道徳や宗教の見方を通り抜けていくことも、完成への歩みです。どの道徳の段階にも、理想的な未来の芽と並んで、過ぎ去るものへの渇望がまだふくまれているからです。"
+   "free": "肉体と感覚の性質にどれほど絡めとられているかが、「境閾の守護霊」によって人にありありと示されます。この絡めとられた状態は、まず本能、衝動、欲望、利己的な願い、あらゆる形の私欲などがあることに表れます。それから、人種や民族などへの所属に表れます。民族や人種は、純粋な人類へと向かう発達のさまざまな段階にすぎないからです。人種や民族は、その属する人が純粋で理想的な人類の型をより完全に表すほど、肉体的に過ぎ去るものから超感覚的に過ぎ去らないものへとより進んでいるほど、高い位置にあります。ですから、ますます高い民族や人種の形へと生まれ変わりを重ねていく人間の発達は、解放の過程なのです。最後には、人間は調和のとれた完全さのうちに現れなければなりません。同じように、ますます純粋な道徳や宗教の見方を通り抜けていくことも、完成への歩みです。どの道徳の段階にも、理想的な未来の芽と並んで、過ぎ去るものへの渇望がまだふくまれているからです。"
   },
   {
    "sentences": [
     {
      "de": "Nun erscheint in dem geschilderten «Hüter der Schwelle» nur das Ergebnis der verflossenen Zeit.",
-     "ja": "ところで、述べてきた「境域の守護者」に現れているのは、過ぎ去った時間の結果だけである。",
+     "ja": "ところで、述べてきた「境閾の守護霊」に現れているのは、過ぎ去った時間の結果だけである。",
      "chunks": [
       [
        "Nun erscheint in dem geschilderten «Hüter der Schwelle»",
-       "ところで述べてきた「境域の守護者」に現れているのは"
+       "ところで述べてきた「境閾の守護霊」に現れているのは"
       ],
       [
        "nur das Ergebnis der verflossenen Zeit.",
@@ -2457,15 +2457,15 @@
     },
     {
      "de": "Aber der Mensch muß in die zukünftige übersinnliche Welt alles mitbringen, was er aus der Sinnenwelt herausholen kann.",
-     "ja": "けれども人間は、感覚の世界から取り出せるものをすべて、未来の超感覚の世界へもっていかなければならない。",
+     "ja": "けれども人間は、感覚世界から取り出せるものをすべて、未来の超感覚世界へもっていかなければならない。",
      "chunks": [
       [
        "Aber der Mensch muß in die zukünftige übersinnliche Welt alles mitbringen,",
-       "けれども人間は未来の超感覚の世界へすべてをもっていかなければならない、"
+       "けれども人間は未来の超感覚世界へすべてをもっていかなければならない、"
       ],
       [
        "was er aus der Sinnenwelt herausholen kann.",
-       "感覚の世界から取り出せる（すべてを）。"
+       "感覚世界から取り出せる（すべてを）。"
       ]
      ],
      "grammar": [],
@@ -2515,11 +2515,11 @@
     },
     {
      "de": "Deshalb gesellt sich nun zu dem «kleineren Hüter der Schwelle» nach einiger Zeit der größere.",
-     "ja": "だから「小さな境域の守護者」に、しばらくすると大きな守護者が加わる。",
+     "ja": "だから「小さな境閾の守護霊」に、しばらくすると大きな守護者が加わる。",
      "chunks": [
       [
        "Deshalb gesellt sich nun zu dem «kleineren Hüter der Schwelle» nach einiger Zeit der größere.",
-       "だから「小さな境域の守護者」にしばらくすると大きな（守護者）が加わる。"
+       "だから「小さな境閾の守護霊」にしばらくすると大きな（守護者）が加わる。"
       ]
      ],
      "grammar": [],
@@ -2535,7 +2535,7 @@
     },
     {
      "de": "Wieder soll in erzählender Form dargelegt werden, was sich als Begegnung mit diesem zweiten «Hüter der Schwelle» abspielt.",
-     "ja": "この二人目の「境域の守護者」との出会いとして起こることを、ふたたび物語の形で述べよう。",
+     "ja": "この二人目の「境閾の守護霊」との出会いとして起こることを、ふたたび物語の形で述べよう。",
      "chunks": [
       [
        "Wieder soll in erzählender Form dargelegt werden,",
@@ -2543,7 +2543,7 @@
       ],
       [
        "was sich als Begegnung mit diesem zweiten «Hüter der Schwelle» abspielt.",
-       "この二人目の「境域の守護者」との出会いとして起こることを。"
+       "この二人目の「境閾の守護霊」との出会いとして起こることを。"
       ]
      ],
      "grammar": [],
@@ -2566,7 +2566,7 @@
     }
    ],
    "n": 8,
-   "free": "ところで、述べてきた「境域の守護者」に現れているのは、過ぎ去った時間の結果だけです。未来の芽も、その過ぎ去った時間に織りこまれたものしかふくまれていません。けれども人間は、感覚の世界から取り出せるものをすべて、未来の超感覚の世界へもっていかなければなりません。過去から自分の似姿に織りこまれたものだけをもっていこうとするなら、地上の課題を一部しか果たさなかったことになるでしょう。ですから「小さな境域の守護者」に、しばらくすると大きな守護者が加わります。この二人目の「境域の守護者」との出会いとして起こることを、ふたたび物語の形で述べましょう。"
+   "free": "ところで、述べてきた「境閾の守護霊」に現れているのは、過ぎ去った時間の結果だけです。未来の芽も、その過ぎ去った時間に織りこまれたものしかふくまれていません。けれども人間は、感覚世界から取り出せるものをすべて、未来の超感覚世界へもっていかなければなりません。過去から自分の似姿に織りこまれたものだけをもっていこうとするなら、地上の課題を一部しか果たさなかったことになるでしょう。ですから「小さな境閾の守護霊」に、しばらくすると大きな守護者が加わります。この二人目の「境閾の守護霊」との出会いとして起こることを、ふたたび物語の形で述べましょう。"
   },
   {
    "sentences": [
@@ -2707,7 +2707,7 @@
     },
     {
      "de": "– Dieser so aus allen sinnlichen Banden befreiten Seele tritt nun der zweite «Hüter der Schwelle» entgegen und spricht etwa folgendes:",
-     "ja": "こうしてあらゆる感覚の束縛から解き放たれた魂に、いま二人目の「境域の守護者」が向かい合い、おおよそ次のように語る。",
+     "ja": "こうしてあらゆる感覚の束縛から解き放たれた魂に、いま二人目の「境閾の守護霊」が向かい合い、おおよそ次のように語る。",
      "chunks": [
       [
        "– Dieser so aus allen sinnlichen Banden befreiten Seele",
@@ -2715,7 +2715,7 @@
       ],
       [
        "tritt nun der zweite «Hüter der Schwelle» entgegen",
-       "いま二人目の「境域の守護者」が向かい合い、"
+       "いま二人目の「境閾の守護霊」が向かい合い、"
       ],
       [
        "und spricht etwa folgendes:",
@@ -2742,17 +2742,17 @@
     }
    ],
    "n": 9,
-   "free": "人が、自分が何から自由にならなければならないかを知ったあと、気高い光の姿が行く手に現れます。その美しさをわたしたちの言葉で描くのはむずかしいことです。この出会いは、思考、感情、意志の器官が肉体についてもたがいに十分に離れ、その相互の関係を整えるのがもはや器官そのものではなく、肉体の条件からすっかり離れた高い意識になったときに起こります。そのとき思考、感情、意志の器官は、超感覚の領域から支配をふるう人間の魂の手にある道具になっています。こうしてあらゆる感覚の束縛から解き放たれた魂に、二人目の「境域の守護者」が向かい合い、おおよそ次のように語ります。"
+   "free": "人が、自分が何から自由にならなければならないかを知ったあと、気高い光の姿が行く手に現れます。その美しさをわたしたちの言葉で描くのはむずかしいことです。この出会いは、思考、感情、意志の器官が肉体についてもたがいに十分に離れ、その相互の関係を整えるのがもはや器官そのものではなく、肉体の条件からすっかり離れた高い意識になったときに起こります。そのとき思考、感情、意志の器官は、超感覚の領域から支配をふるう人間の魂の手にある道具になっています。こうしてあらゆる感覚の束縛から解き放たれた魂に、二人目の「境閾の守護霊」が向かい合い、おおよそ次のように語ります。"
   },
   {
    "sentences": [
     {
      "de": "«Du hast dich losgelöst aus der Sinnenwelt.",
-     "ja": "「あなたは感覚の世界から離れた。",
+     "ja": "「あなたは感覚世界から離れた。",
      "chunks": [
       [
        "«Du hast dich losgelöst aus der Sinnenwelt.",
-       "「あなたは感覚の世界から離れた。"
+       "「あなたは感覚世界から離れた。"
       ]
      ],
      "grammar": [],
@@ -2768,11 +2768,11 @@
     },
     {
      "de": "Dein Heimatrecht in der übersinnlichen Welt ist erworben.",
-     "ja": "超感覚の世界に住む権利を得た。",
+     "ja": "超感覚世界に住む権利を得た。",
      "chunks": [
       [
        "Dein Heimatrecht in der übersinnlichen Welt ist erworben.",
-       "超感覚の世界での故郷の権利は得られた。"
+       "超感覚世界での故郷の権利は得られた。"
       ]
      ],
      "grammar": [],
@@ -2827,7 +2827,7 @@
     },
     {
      "de": "Wolltest du dir bloß die Fähigkeit erwerben, in dieser übersinnlichen Welt zu wohnen, du brauchtest nicht mehr in die sinnliche zurückzukehren.",
-     "ja": "この超感覚の世界に住む能力を得たいだけなら、感覚の世界へ戻る必要はもうないだろう。",
+     "ja": "この超感覚世界に住む能力を得たいだけなら、感覚世界へ戻る必要はもうないだろう。",
      "chunks": [
       [
        "Wolltest du dir bloß die Fähigkeit erwerben,",
@@ -2835,7 +2835,7 @@
       ],
       [
        "in dieser übersinnlichen Welt zu wohnen,",
-       "この超感覚の世界に住む（能力を）、"
+       "この超感覚世界に住む（能力を）、"
       ],
       [
        "du brauchtest nicht mehr in die sinnliche zurückzukehren.",
@@ -2891,7 +2891,7 @@
     },
     {
      "de": "Du bist zu der gegenwärtigen Stufe deiner Vollendung gekommen durch die Fähigkeiten, welche du in der Sinnenwelt entwickeln konntest, solange du noch auf sie angewiesen warst.",
-     "ja": "あなたがいまの完成の段階に来たのは、まだ感覚の世界に頼っていたあいだに、そこで育てることのできた能力によってだ。",
+     "ja": "あなたがいまの完成の段階に来たのは、まだ感覚世界に頼っていたあいだに、そこで育てることのできた能力によってだ。",
      "chunks": [
       [
        "Du bist zu der gegenwärtigen Stufe deiner Vollendung gekommen",
@@ -2899,7 +2899,7 @@
       ],
       [
        "durch die Fähigkeiten, welche du in der Sinnenwelt entwickeln konntest,",
-       "感覚の世界で育てることのできた能力によってだ、"
+       "感覚世界で育てることのできた能力によってだ、"
       ],
       [
        "solange du noch auf sie angewiesen warst.",
@@ -2926,7 +2926,7 @@
     },
     {
      "de": "Nun aber muß für dich eine Zeit beginnen, in welcher deine befreiten Kräfte weiter an dieser Sinnenwelt arbeiten.",
-     "ja": "けれどもいまや、解き放たれたあなたの力が、さらにこの感覚の世界で働く時が始まらなければならない。",
+     "ja": "けれどもいまや、解き放たれたあなたの力が、さらにこの感覚世界で働く時が始まらなければならない。",
      "chunks": [
       [
        "Nun aber muß für dich eine Zeit beginnen,",
@@ -2934,7 +2934,7 @@
       ],
       [
        "in welcher deine befreiten Kräfte weiter an dieser Sinnenwelt arbeiten.",
-       "解き放たれたあなたの力がさらにこの感覚の世界で働く（時が）。"
+       "解き放たれたあなたの力がさらにこの感覚世界で働く（時が）。"
       ]
      ],
      "grammar": [],
@@ -2942,7 +2942,7 @@
     },
     {
      "de": "Bisher hast du nur dich selbst erlöst, nun kannst du als ein Befreiter alle deine Genossen in der Sinnenwelt mitbefreien.",
-     "ja": "これまであなたは自分だけを救った。いまや解き放たれた者として、感覚の世界のすべての仲間をともに解き放つことができる。",
+     "ja": "これまであなたは自分だけを救った。いまや解き放たれた者として、感覚世界のすべての仲間をともに解き放つことができる。",
      "chunks": [
       [
        "Bisher hast du nur dich selbst erlöst,",
@@ -2950,7 +2950,7 @@
       ],
       [
        "nun kannst du als ein Befreiter alle deine Genossen in der Sinnenwelt mitbefreien.",
-       "いまや解き放たれた者として感覚の世界のすべての仲間をともに解き放てる。"
+       "いまや解き放たれた者として感覚世界のすべての仲間をともに解き放てる。"
       ]
      ],
      "grammar": [],
@@ -2980,7 +2980,7 @@
     },
     {
      "de": "Als einzelner hast du bis heute gestrebt; nun gliedere dich ein in das Ganze, damit du nicht nur dich mitbringst in die übersinnliche Welt, sondern alles andere, was in der sinnlichen vorhanden ist.",
-     "ja": "これまでは個人として努めてきた。いまは全体の中に加わりなさい。自分だけでなく、感覚の世界にあるほかのすべてを、超感覚の世界にもっていくために。",
+     "ja": "これまでは個人として努めてきた。いまは全体の中に加わりなさい。自分だけでなく、感覚世界にあるほかのすべてを、超感覚世界にもっていくために。",
      "chunks": [
       [
        "Als einzelner hast du bis heute gestrebt;",
@@ -2992,7 +2992,7 @@
       ],
       [
        "damit du nicht nur dich mitbringst in die übersinnliche Welt,",
-       "自分だけを超感覚の世界にもっていくのでなく、"
+       "自分だけを超感覚世界にもっていくのでなく、"
       ],
       [
        "sondern alles andere, was in der sinnlichen vorhanden ist.",
@@ -3074,7 +3074,7 @@
     },
     {
      "de": "Dann aber würdest du hinabschauen müssen auf die noch unerlösten Wesen der Sinnenwelt.",
-     "ja": "けれどもそうすれば、あなたは感覚の世界のまだ救われない存在を見下ろさなければならないだろう。",
+     "ja": "けれどもそうすれば、あなたは感覚世界のまだ救われない存在を見下ろさなければならないだろう。",
      "chunks": [
       [
        "Dann aber würdest du hinabschauen müssen",
@@ -3082,7 +3082,7 @@
       ],
       [
        "auf die noch unerlösten Wesen der Sinnenwelt.",
-       "感覚の世界のまだ救われない存在を。"
+       "感覚世界のまだ救われない存在を。"
       ]
      ],
      "grammar": [],
@@ -3122,11 +3122,11 @@
     },
     {
      "de": "Ihr mußtet alle hinabsteigen in die Sinnenwelt, um aus ihr heraufzuholen die Kräfte für eine höhere.",
-     "ja": "高い世界のための力をそこから取り出すために、あなたがたはみな感覚の世界へ降りなければならなかった。",
+     "ja": "高い世界のための力をそこから取り出すために、あなたがたはみな感覚世界へ降りなければならなかった。",
      "chunks": [
       [
        "Ihr mußtet alle hinabsteigen in die Sinnenwelt,",
-       "あなたがたはみな感覚の世界へ降りなければならなかった、"
+       "あなたがたはみな感覚世界へ降りなければならなかった、"
       ],
       [
        "um aus ihr heraufzuholen die Kräfte für eine höhere.",
@@ -3217,11 +3217,11 @@
     },
     {
      "de": "Ich wehre dir daher den Einlaß in die höchsten Gebiete der übersinnlichen Welt, solange du nicht alle deine erworbenen Kräfte zur Erlösung deiner Mitwelt verwendet hast.",
-     "ja": "だからわたしは、あなたが得た力をすべてまわりの世界の救いに使うまで、超感覚の世界のもっとも高い領域へ入ることを拒む。",
+     "ja": "だからわたしは、あなたが得た力をすべてまわりの世界の救いに使うまで、超感覚世界のもっとも高い領域へ入ることを拒む。",
      "chunks": [
       [
        "Ich wehre dir daher den Einlaß in die höchsten Gebiete der übersinnlichen Welt,",
-       "だからわたしはあなたに超感覚の世界のもっとも高い領域へ入ることを拒む、"
+       "だからわたしはあなたに超感覚世界のもっとも高い領域へ入ることを拒む、"
       ],
       [
        "solange du nicht alle deine erworbenen Kräfte zur Erlösung deiner Mitwelt verwendet hast.",
@@ -3255,11 +3255,11 @@
     },
     {
      "de": "Du magst mit dem schon Erlangten dich in den unteren Gebieten der übersinnlichen Welt aufhalten; vor der Pforte zu den höheren stehe ich aber und wehre dir den Eintritt so lange, als du noch Kräfte hast, die unangewendet geblieben sind in der sinnlichen Welt.",
-     "ja": "すでに得たもので、超感覚の世界の低い領域にとどまってもよい。けれども高い領域への門の前にわたしは立ち、感覚の世界で使われずに残っている力をまだもっているかぎり、入ることを拒む。",
+     "ja": "すでに得たもので、超感覚世界の低い領域にとどまってもよい。けれども高い領域への門の前にわたしは立ち、感覚世界で使われずに残っている力をまだもっているかぎり、入ることを拒む。",
      "chunks": [
       [
        "Du magst mit dem schon Erlangten dich in den unteren Gebieten der übersinnlichen Welt aufhalten;",
-       "すでに得たもので超感覚の世界の低い領域にとどまってもよい。"
+       "すでに得たもので超感覚世界の低い領域にとどまってもよい。"
       ],
       [
        "vor der Pforte zu den höheren stehe ich aber",
@@ -3271,7 +3271,7 @@
       ],
       [
        "als du noch Kräfte hast, die unangewendet geblieben sind in der sinnlichen Welt.",
-       "感覚の世界で使われずに残った力をまだもっているかぎり。"
+       "感覚世界で使われずに残った力をまだもっているかぎり。"
       ]
      ],
      "grammar": [],
@@ -3308,7 +3308,7 @@
     },
     {
      "de": "Und willst du die deinigen nicht anwenden, so werden andere kommen, die sie anwenden; dann wird eine hohe übersinnliche Welt alle Früchte der sinnlichen aufnehmen; dir aber wird der Boden entzogen sein, mit dem du verwachsen warst.",
-     "ja": "そしてあなたが自分の力を使おうとしないなら、ほかの者が来てそれを使うだろう。そのとき高い超感覚の世界は感覚の世界のすべての実りを受け入れるが、あなたからは、根を下ろしていた土台が取り去られているだろう。",
+     "ja": "そしてあなたが自分の力を使おうとしないなら、ほかの者が来てそれを使うだろう。そのとき高い超感覚世界は感覚世界のすべての実りを受け入れるが、あなたからは、根を下ろしていた土台が取り去られているだろう。",
      "chunks": [
       [
        "Und willst du die deinigen nicht anwenden,",
@@ -3320,7 +3320,7 @@
       ],
       [
        "dann wird eine hohe übersinnliche Welt alle Früchte der sinnlichen aufnehmen;",
-       "そのとき高い超感覚の世界は感覚の（世界）のすべての実りを受け入れる。"
+       "そのとき高い超感覚世界は感覚の（世界）のすべての実りを受け入れる。"
       ],
       [
        "dir aber wird der Boden entzogen sein, mit dem du verwachsen warst.",
@@ -3432,17 +3432,17 @@
     }
    ],
    "n": 10,
-   "free": "「あなたは感覚の世界から離れた。超感覚の世界に住む権利を得た。これからはここから働くことができる。あなた自身のためには、いまの形の肉体はもう必要ない。この超感覚の世界に住む能力を得たいだけなら、感覚の世界へ戻る必要はもうないだろう。けれどもわたしを見なさい。あなたがすでに自分からつくり上げたものすべてを、わたしがどれほど計りしれず超えているかを見なさい。あなたがいまの完成の段階に来たのは、まだ感覚の世界に頼っていたあいだにそこで育てることのできた能力によってだ。けれどもいまや、解き放たれたあなたの力が、さらにこの感覚の世界で働く時が始まらなければならない。これまであなたは自分だけを救った。いまや解き放たれた者として、感覚の世界のすべての仲間をともに解き放つことができる。これまでは個人として努めてきた。いまは全体の中に加わりなさい。自分だけでなく、感覚の世界にあるほかのすべてを超感覚の世界にもっていくために。いつかあなたはわたしの姿と一つになれるだろう。けれども、まだ救われない者がいるかぎり、わたしは救われた者ではありえない。解き放たれた個人として、あなたはいますぐ超感覚の国に入りたいかもしれない。けれどもそうすれば、感覚の世界のまだ救われない存在を見下ろさなければならず、あなたの運命を彼らの運命から切り離したことになる。けれどもあなたがたはみな結びついている。高い世界のための力を取り出すために、みな感覚の世界へ降りなければならなかった。彼らから離れれば、彼らとともにしか育てられなかった力を悪用することになる。彼らが降りなかったなら、あなたも降りられなかった。彼らがいなければ超感覚の生活のための力が欠けていた。彼らとともに勝ちとった力は、彼らとも分かち合わなければならない。だからわたしは、得た力をすべてまわりの世界の救いに使うまで、超感覚の世界のもっとも高い領域へ入ることを拒む。すでに得たもので、超感覚の世界の低い領域にとどまってもよい。けれども高い領域への門の前にわたしは立ち、感覚の世界で使われずに残っている力があるかぎり、入ることを拒む。あなたが自分の力を使おうとしないなら、ほかの者が来て使うだろう。そのとき高い超感覚の世界は、感覚の世界のすべての実りを受け入れる。けれどもあなたからは、根を下ろしていた土台が取り去られる。清められた世界はあなたを越えて発展し、あなたはそこから締め出される。そうしてあなたの道は黒い道となり、あなたが離れた者たちは白い道を行くのだ」。"
+   "free": "「あなたは感覚世界から離れた。超感覚世界に住む権利を得た。これからはここから働くことができる。あなた自身のためには、いまの形の肉体はもう必要ない。この超感覚世界に住む能力を得たいだけなら、感覚世界へ戻る必要はもうないだろう。けれどもわたしを見なさい。あなたがすでに自分からつくり上げたものすべてを、わたしがどれほど計りしれず超えているかを見なさい。あなたがいまの完成の段階に来たのは、まだ感覚世界に頼っていたあいだにそこで育てることのできた能力によってだ。けれどもいまや、解き放たれたあなたの力が、さらにこの感覚世界で働く時が始まらなければならない。これまであなたは自分だけを救った。いまや解き放たれた者として、感覚世界のすべての仲間をともに解き放つことができる。これまでは個人として努めてきた。いまは全体の中に加わりなさい。自分だけでなく、感覚世界にあるほかのすべてを超感覚世界にもっていくために。いつかあなたはわたしの姿と一つになれるだろう。けれども、まだ救われない者がいるかぎり、わたしは救われた者ではありえない。解き放たれた個人として、あなたはいますぐ超感覚の国に入りたいかもしれない。けれどもそうすれば、感覚世界のまだ救われない存在を見下ろさなければならず、あなたの運命を彼らの運命から切り離したことになる。けれどもあなたがたはみな結びついている。高い世界のための力を取り出すために、みな感覚世界へ降りなければならなかった。彼らから離れれば、彼らとともにしか育てられなかった力を悪用することになる。彼らが降りなかったなら、あなたも降りられなかった。彼らがいなければ超感覚の生活のための力が欠けていた。彼らとともに勝ちとった力は、彼らとも分かち合わなければならない。だからわたしは、得た力をすべてまわりの世界の救いに使うまで、超感覚世界のもっとも高い領域へ入ることを拒む。すでに得たもので、超感覚世界の低い領域にとどまってもよい。けれども高い領域への門の前にわたしは立ち、感覚世界で使われずに残っている力があるかぎり、入ることを拒む。あなたが自分の力を使おうとしないなら、ほかの者が来て使うだろう。そのとき高い超感覚世界は、感覚世界のすべての実りを受け入れる。けれどもあなたからは、根を下ろしていた土台が取り去られる。清められた世界はあなたを越えて発展し、あなたはそこから締め出される。そうしてあなたの道は黒い道となり、あなたが離れた者たちは白い道を行くのだ」。"
   },
   {
    "sentences": [
     {
      "de": "So kündigt sich der «große Hüter» der Schwelle bald an, nachdem die Begegnung mit dem ersten Wächter erfolgt ist.",
-     "ja": "こうして「大きな」境域の「守護者」は、最初の番人との出会いが起こったあと、まもなく現れる。",
+     "ja": "こうして「大きな」境閾の「守護者」は、最初の番人との出会いが起こったあと、まもなく現れる。",
      "chunks": [
       [
        "So kündigt sich der «große Hüter» der Schwelle bald an,",
-       "こうして境域の「大きな守護者」はまもなく現れる、"
+       "こうして境閾の「大きな守護者」はまもなく現れる、"
       ],
       [
        "nachdem die Begegnung mit dem ersten Wächter erfolgt ist.",
@@ -3476,15 +3476,15 @@
     },
     {
      "de": "Der Eingeweihte weiß aber ganz genau, was ihm bevorsteht, wenn er den Lockungen eines vorzeitigen Aufenthaltes in der übersinnlichen Welt folgt.",
-     "ja": "けれども秘儀参入者は、超感覚の世界に早すぎる時期にとどまる誘いに従えば何が待っているかを、よく知っている。",
+     "ja": "けれども霊界参入者は、超感覚世界に早すぎる時期にとどまる誘いに従えば何が待っているかを、よく知っている。",
      "chunks": [
       [
        "Der Eingeweihte weiß aber ganz genau, was ihm bevorsteht,",
-       "けれども秘儀参入者は何が待っているかをよく知っている、"
+       "けれども霊界参入者は何が待っているかをよく知っている、"
       ],
       [
        "wenn er den Lockungen eines vorzeitigen Aufenthaltes in der übersinnlichen Welt folgt.",
-       "超感覚の世界に早すぎる時期にとどまる誘いに従えば。"
+       "超感覚世界に早すぎる時期にとどまる誘いに従えば。"
       ]
      ],
      "grammar": [],
@@ -3514,11 +3514,11 @@
     },
     {
      "de": "Ein unbeschreiblicher Glanz geht von dem zweiten Hüter der Schwelle aus; die Vereinigung mit ihm steht als ein fernes Ziel vor der schauenden Seele.",
-     "ja": "二人目の境域の守護者からは言い表せない輝きが放たれる。彼と一つになることは、見る魂の前に遠い目標として立っている。",
+     "ja": "二人目の境閾の守護霊からは言い表せない輝きが放たれる。彼と一つになることは、見る魂の前に遠い目標として立っている。",
      "chunks": [
       [
        "Ein unbeschreiblicher Glanz geht von dem zweiten Hüter der Schwelle aus;",
-       "言い表せない輝きが二人目の境域の守護者から放たれる。"
+       "言い表せない輝きが二人目の境閾の守護霊から放たれる。"
       ],
       [
        "die Vereinigung mit ihm steht als ein fernes Ziel vor der schauenden Seele.",
@@ -3552,7 +3552,7 @@
     },
     {
      "de": "Doch ebenso steht da die Gewißheit, daß diese Vereinigung erst möglich wird, wenn der Eingeweihte alle Kräfte, die ihm aus dieser Welt zugeflossen sind, auch aufgewendet hat im Dienste der Befreiung und Erlösung dieser Welt.",
-     "ja": "けれども同じように、この結びつきは、秘儀参入者がこの世界から流れこんだ力をすべて、この世界の解放と救いのために使ったときに初めて可能になる、という確かさもそこにある。",
+     "ja": "けれども同じように、この結びつきは、霊界参入者がこの世界から流れこんだ力をすべて、この世界の解放と救いのために使ったときに初めて可能になる、という確かさもそこにある。",
      "chunks": [
       [
        "Doch ebenso steht da die Gewißheit,",
@@ -3564,7 +3564,7 @@
       ],
       [
        "wenn der Eingeweihte alle Kräfte, die ihm aus dieser Welt zugeflossen sind,",
-       "秘儀参入者がこの世界から流れこんだ力をすべて"
+       "霊界参入者がこの世界から流れこんだ力をすべて"
       ],
       [
        "auch aufgewendet hat im Dienste der Befreiung und Erlösung dieser Welt.",
@@ -3663,11 +3663,11 @@
     },
     {
      "de": "Zieht er seine eigene vorzeitige Erhöhung in die übersinnliche Welt vor, dann schreitet die Menschheitsströmung über ihn hinweg.",
-     "ja": "早すぎる自分の超感覚の世界への高まりを選ぶなら、人類の流れは彼を越えて進んでいく。",
+     "ja": "早すぎる自分の超感覚世界への高まりを選ぶなら、人類の流れは彼を越えて進んでいく。",
      "chunks": [
       [
        "Zieht er seine eigene vorzeitige Erhöhung in die übersinnliche Welt vor,",
-       "早すぎる自分の超感覚の世界への高まりを選ぶなら、"
+       "早すぎる自分の超感覚世界への高まりを選ぶなら、"
       ],
       [
        "dann schreitet die Menschheitsströmung über ihn hinweg.",
@@ -3701,11 +3701,11 @@
     },
     {
      "de": "Für sich selbst kann er nach seiner Befreiung aus der Sinnenwelt keine neuen Kräfte mehr gewinnen.",
-     "ja": "感覚の世界から解き放たれたあとは、自分自身のために新しい力を得ることはもうできない。",
+     "ja": "感覚世界から解き放たれたあとは、自分自身のために新しい力を得ることはもうできない。",
      "chunks": [
       [
        "Für sich selbst kann er nach seiner Befreiung aus der Sinnenwelt keine neuen Kräfte mehr gewinnen.",
-       "感覚の世界から解き放たれたあとは自分のために新しい力をもう得られない。"
+       "感覚世界から解き放たれたあとは自分のために新しい力をもう得られない。"
       ]
      ],
      "grammar": [],
@@ -4219,15 +4219,15 @@
     },
     {
      "de": "Wer daher wirklich den Anweisungen der guten Geheimlehrer folgt, wird nach dem Übertreten der Schwelle die Forderungen des großen Hüters verstehen; wer diesen Anweisungen aber nicht folgt, der darf auch gar nicht hoffen, daß er je zur Schwelle durch sie kommen werde.",
-     "ja": "だから、善い秘教の師の手引きに本当に従う人は、境域を越えたあと、大きな守護者の求めを理解するだろう。けれどもこの手引きに従わない人は、それによって境域に来られると望むことさえ決してできない。",
+     "ja": "だから、善い神秘学の師の手引きに本当に従う人は、境閾を越えたあと、大きな守護者の求めを理解するだろう。けれどもこの手引きに従わない人は、それによって境閾に来られると望むことさえ決してできない。",
      "chunks": [
       [
        "Wer daher wirklich den Anweisungen der guten Geheimlehrer folgt,",
-       "だから善い秘教の師の手引きに本当に従う人は、"
+       "だから善い神秘学の師の手引きに本当に従う人は、"
       ],
       [
        "wird nach dem Übertreten der Schwelle die Forderungen des großen Hüters verstehen;",
-       "境域を越えたあと大きな守護者の求めを理解するだろう。"
+       "境閾を越えたあと大きな守護者の求めを理解するだろう。"
       ],
       [
        "wer diesen Anweisungen aber nicht folgt,",
@@ -4239,7 +4239,7 @@
       ],
       [
        "daß er je zur Schwelle durch sie kommen werde.",
-       "それによっていつか境域に来られると。"
+       "それによっていつか境閾に来られると。"
       ]
      ],
      "grammar": [],
@@ -4248,7 +4248,7 @@
        "w": "Geheimlehrer",
        "lemma": "der Geheimlehrer",
        "pos": "名 男",
-       "ja": "秘教の師",
+       "ja": "神秘学の師",
        "aid": "w_6fd7f31880"
       },
       {
@@ -4274,7 +4274,7 @@
     },
     {
      "de": "Denn eine Führung zur egoistischen Seligkeit und zum bloßen Leben in der übersinnlichen Welt liegt außerhalb der Grenzen ihrer Aufgabe.",
-     "ja": "というのも、利己的な至福や、ただ超感覚の世界で生きることへの案内は、彼らの課題の範囲の外にあるからである。",
+     "ja": "というのも、利己的な至福や、ただ超感覚世界で生きることへの案内は、彼らの課題の範囲の外にあるからである。",
      "chunks": [
       [
        "Denn eine Führung zur egoistischen Seligkeit",
@@ -4282,7 +4282,7 @@
       ],
       [
        "und zum bloßen Leben in der übersinnlichen Welt",
-       "ただ超感覚の世界で生きることへの案内は"
+       "ただ超感覚世界で生きることへの案内は"
       ],
       [
        "liegt außerhalb der Grenzen ihrer Aufgabe.",
@@ -4294,7 +4294,7 @@
     },
     {
      "de": "Diese ist von vornherein so veranlagt, daß sie den Schüler so lange von der überirdischen Welt fernhält, bis dieser sie mit dem Willen zur hingebenden Mitarbeit betritt.",
-     "ja": "その課題は初めから、弟子が献身的に協力する意志をもって超地上の世界に入るまで、弟子をそこから遠ざけておくように仕組まれている。",
+     "ja": "その課題は初めから、学徒が献身的に協力する意志をもって超地上の世界に入るまで、学徒をそこから遠ざけておくように仕組まれている。",
      "chunks": [
       [
        "Diese ist von vornherein so veranlagt,",
@@ -4302,11 +4302,11 @@
       ],
       [
        "daß sie den Schüler so lange von der überirdischen Welt fernhält,",
-       "弟子をそれまで超地上の世界から遠ざけておくように、"
+       "学徒をそれまで超地上の世界から遠ざけておくように、"
       ],
       [
        "bis dieser sie mit dem Willen zur hingebenden Mitarbeit betritt.",
-       "弟子が献身的に協力する意志をもってそこに入るまで。"
+       "学徒が献身的に協力する意志をもってそこに入るまで。"
       ]
      ],
      "grammar": [],
@@ -4343,7 +4343,7 @@
     }
    ],
    "n": 11,
-   "free": "こうして「大きな守護者」は、最初の番人との出会いのあとまもなく現れます。秘儀参入者は、超感覚の世界に早すぎる時期にとどまる誘いに従えば何が待っているかを、よく知っています。二人目の守護者からは言い表せない輝きが放たれ、彼と一つになることは、見る魂の前に遠い目標として立っています。けれども同時に、その結びつきは、この世界から流れこんだ力をすべてこの世界の解放と救いのために使ったときに初めて可能になる、という確かさもそこにあります。高い光の姿の求めに従うと決めるなら、人類の解放に寄与できるでしょう。自分の才能を人類の犠牲の祭壇に捧げるのです。早すぎる自分の高まりを選ぶなら、人類の流れは彼を越えて進んでいきます。感覚の世界から解き放たれたあとは、自分のために新しい力を得ることはもうできません。それでも働きを人類に差し出すなら、それは今後働く場所から自分のために何かを得ることを断念して行われます。このように決断の前に立たされたとき、人が白い道を選ぶのは当然だとは言えません。それは、どんな利己心も至福の誘いを望ましく見せないほど、その時までに清められているかにかかっています。その誘いは考えられるかぎり最大のものであり、反対側には特別な誘いはまったくありません。ここでは何もエゴイズムに語りかけないのです。人が超感覚の高い領域で受け取るのは、自分のもとに来るものではなく、自分から出ていくもの、まわりの世界への愛だけです。エゴイズムが求めるものは黒い道で決して欠けることはなく、その実りはまさにエゴイズムのもっとも完全な満足です。自分のためだけに至福を望む人は、きっとその黒い道を歩むでしょう。それが彼にふさわしい道だからです。ですから白い道のオカルティストに、自分の利己的な自我を育てる手引きを期待してはなりません。個人の至福には少しの関心もありません。それはだれもが自分で達すればよく、それを早めることは白いオカルティストの課題ではありません。彼らにとって大事なのは、人間とその仲間であるすべての存在の発達と解放だけです。ですから彼らは、その仕事に協力するための力の育て方だけを示し、無私の献身と犠牲の意志をほかのすべての能力より先に置きます。だれも頭から拒みはしません。もっとも利己的な人も清められうるからです。けれども自分のためだけに何かを求める人は、そうしているかぎり彼らのもとで何も見出さないでしょう。彼らが助けを引っこめなくても、求める人のほうが助けの実りから身を引いてしまうのです。ですから善い秘教の師の手引きに本当に従う人は、境域を越えたあと大きな守護者の求めを理解するでしょう。従わない人は、それによって境域に来られると望むことさえできません。彼らの手引きは善へ導くか、何にも導かないかです。利己的な至福や、ただ超感覚の世界で生きることへの案内は、彼らの課題の外にあるからです。その課題は初めから、弟子が献身的に協力する意志をもって入るまで、弟子を超地上の世界から遠ざけておくように仕組まれているのです。"
+   "free": "こうして「大きな守護者」は、最初の番人との出会いのあとまもなく現れます。霊界参入者は、超感覚世界に早すぎる時期にとどまる誘いに従えば何が待っているかを、よく知っています。二人目の守護者からは言い表せない輝きが放たれ、彼と一つになることは、見る魂の前に遠い目標として立っています。けれども同時に、その結びつきは、この世界から流れこんだ力をすべてこの世界の解放と救いのために使ったときに初めて可能になる、という確かさもそこにあります。高い光の姿の求めに従うと決めるなら、人類の解放に寄与できるでしょう。自分の才能を人類の犠牲の祭壇に捧げるのです。早すぎる自分の高まりを選ぶなら、人類の流れは彼を越えて進んでいきます。感覚世界から解き放たれたあとは、自分のために新しい力を得ることはもうできません。それでも働きを人類に差し出すなら、それは今後働く場所から自分のために何かを得ることを断念して行われます。このように決断の前に立たされたとき、人が白い道を選ぶのは当然だとは言えません。それは、どんな利己心も至福の誘いを望ましく見せないほど、その時までに清められているかにかかっています。その誘いは考えられるかぎり最大のものであり、反対側には特別な誘いはまったくありません。ここでは何もエゴイズムに語りかけないのです。人が超感覚の高い領域で受け取るのは、自分のもとに来るものではなく、自分から出ていくもの、まわりの世界への愛だけです。エゴイズムが求めるものは黒い道で決して欠けることはなく、その実りはまさにエゴイズムのもっとも完全な満足です。自分のためだけに至福を望む人は、きっとその黒い道を歩むでしょう。それが彼にふさわしい道だからです。ですから白い道のオカルティストに、自分の利己的な自我を育てる手引きを期待してはなりません。個人の至福には少しの関心もありません。それはだれもが自分で達すればよく、それを早めることは白いオカルティストの課題ではありません。彼らにとって大事なのは、人間とその仲間であるすべての存在の発達と解放だけです。ですから彼らは、その仕事に協力するための力の育て方だけを示し、無私の献身と犠牲の意志をほかのすべての能力より先に置きます。だれも頭から拒みはしません。もっとも利己的な人も清められうるからです。けれども自分のためだけに何かを求める人は、そうしているかぎり彼らのもとで何も見出さないでしょう。彼らが助けを引っこめなくても、求める人のほうが助けの実りから身を引いてしまうのです。ですから善い神秘学の師の手引きに本当に従う人は、境閾を越えたあと大きな守護者の求めを理解するでしょう。従わない人は、それによって境閾に来られると望むことさえできません。彼らの手引きは善へ導くか、何にも導かないかです。利己的な至福や、ただ超感覚世界で生きることへの案内は、彼らの課題の外にあるからです。その課題は初めから、学徒が献身的に協力する意志をもって入るまで、学徒を超地上の世界から遠ざけておくように仕組まれているのです。"
   }
  ],
  "total_paragraphs": 11

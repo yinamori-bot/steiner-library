@@ -157,11 +157,41 @@ async function renderHome() {
   };
   view.innerHTML = `
     <section><h2 class="pad-x">最近読んだ本</h2>
-      ${recent.length ? recent.slice(0, 15).map(r => item(r, ` ・ ${ago(r.at)}`)).join('') : '<p class="pad muted">まだありません。「本」か「GA一覧」から探して開いてください。</p>'}
+      ${recent.length ? recent.slice(0, 15).map(r => `<div class="swipe" data-key="${esc(recKey(r))}"><div class="swdel">削除</div>${item(r, ` ・ ${ago(r.at)}`)}</div>`).join('') : '<p class="pad muted">まだありません。「本」か「GA一覧」から探して開いてください。</p>'}
     </section>
     <section><h2 class="pad-x">しおり</h2>
       ${marks.length ? marks.slice().reverse().map(m => item(m, `<br><span class="snip">${esc(m.snip)}</span>`)).join('') : '<p class="pad muted">読書中に段落の左端をタップすると、しおりが付きます。</p>'}
     </section>`;
+  view.querySelectorAll('.swipe').forEach(swipeToDelete);
+}
+const recKey = r => r.de ? 'de:' + r.de : 'f:' + r.path;
+// 最近読んだ本：左にスライドすると消す（確認なし）
+function swipeToDelete(box) {
+  const row = box.querySelector('.row');
+  let x0 = null, y0 = 0, dx = 0, moved = false, horiz = null;
+  row.addEventListener('pointerdown', e => { x0 = e.clientX; y0 = e.clientY; dx = 0; moved = false; horiz = null; row.style.transition = 'none'; });
+  row.addEventListener('pointermove', e => {
+    if (x0 == null) return;
+    const ddx = e.clientX - x0, ddy = e.clientY - y0;
+    if (horiz == null && (Math.abs(ddx) > 8 || Math.abs(ddy) > 8)) horiz = Math.abs(ddx) > Math.abs(ddy);
+    if (!horiz) return;
+    dx = Math.min(0, ddx); if (dx < -8) moved = true;
+    row.style.transform = `translateX(${dx}px)`;
+  });
+  const end = async () => {
+    if (x0 == null) return; x0 = null;
+    row.style.transition = 'transform .2s';
+    if (dx < -Math.min(120, row.offsetWidth * 0.35)) {
+      row.style.transform = 'translateX(-100%)';
+      box.style.transition = 'height .2s'; box.style.height = box.offsetHeight + 'px';
+      requestAnimationFrame(() => { box.style.height = '0px'; });
+      const key = box.dataset.key;
+      await DB.put('state', 'recent', (await getRecent()).filter(r => recKey(r) !== key));
+      setTimeout(() => box.remove(), 220);
+    } else row.style.transform = '';
+  };
+  row.addEventListener('pointerup', end); row.addEventListener('pointercancel', end);
+  row.addEventListener('click', e => { if (moved) { e.preventDefault(); moved = false; } }, true);
 }
 function ago(t) {
   const d = (Date.now() - t) / 60000;

@@ -179,3 +179,8 @@ td.cspk { width: 30px; padding-right: 0; }
 .str { border-bottom: none !important; text-decoration: none !important; }
 .stnote { font-size: 13px; margin-top: 2px; }
 .stleg { display: flex; flex-wrap: wrap; gap: 2px 10px; font-size: 11px; margin-top: 6px; }
+
+/* 最近読んだ本：左スライドで削除 */
+.swipe { position: relative; overflow: hidden; background: #d9534f; }
+.swipe .swdel { position: absolute; right: 16px; top: 50%; transform: translateY(-50%); color: #fff; font-weight: 600; font-size: 14px; }
+.swipe .row { position: relative; touch-action: pan-y; user-select: none; -webkit-user-select: none; }

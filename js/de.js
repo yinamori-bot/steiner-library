@@ -55,7 +55,7 @@ function setLevel(tid, sid, lv) {
   return m[sid] || '';
 }
 function levelCount(d) { const m = DE.levels[d.id] || {}; const n = d.paragraphs.reduce((a, p) => a + p.sentences.length, 0); return `既読 ${Object.keys(m).length} / ${n} 文`; }
-const DE_PARTS = [['chunks', '前から読む'], ['ja', '文の意訳'], ['grammar', '係り受け'], ['words', '単語']];
+const DE_PARTS = [['ja', '文の意訳'], ['chunks', '前から読む'], ['grammar', '係り受け'], ['words', '単語']];
 const saveDeWords = () => { localStorage.deWords = JSON.stringify(DE.words); updateWordBadge(); };
 
 async function loadDeIndex() {
@@ -202,8 +202,8 @@ function sentenceHtml(s, pi, si) {
     <div class="sline"><button class="spk" data-aid="s${pi}-${si}" data-say="${esc(s.de)}" aria-label="文を読み上げ">▶</button><p class="dex">${markWords(s.de, s.words || [])}</p></div>
     <div class="ann" hidden>
       <div class="lvbar">${DE_LEVELS.map(([k, l]) => `<button class="lvb lb-${k}${lv === k ? ' on' : ''}" data-lv="${k}">${l}</button>`).join('')}</div>
-      <div class="part chunks"><table class="fw">${s.chunks.map((c, ci) => `<tr><td class="cspk"><button class="spk sm" data-aid="c${pi}-${si}-${ci}" data-say="${esc(c[0])}" aria-label="句を読み上げ">▶</button></td><td class="cde">${esc(c[0])}</td><td class="cja">${esc(c[1])}</td></tr>`).join('')}</table></div>
       <div class="part ja"><p class="sja">${esc(s.ja)}</p></div>
+      <div class="part chunks"><table class="fw">${s.chunks.map((c, ci) => `<tr><td class="cspk"><button class="spk sm" data-aid="c${pi}-${si}-${ci}" data-say="${esc(c[0])}" aria-label="句を読み上げ">▶</button></td><td class="cde">${esc(c[0])}</td><td class="cja">${esc(c[1])}</td></tr>`).join('')}</table></div>
       <div class="part grammar">${structHtml(s)}<ul>${(s.grammar || []).map(g => `<li>${esc(g)}</li>`).join('')}</ul></div>
       <div class="part words">${(s.words || []).map(wordRow).join('')}</div>
     </div></div>`;

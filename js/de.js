@@ -292,6 +292,10 @@ async function renderDe(id, startP) {
     const sent = e.target.closest('.sent');
     if (dw && sent) {
       const [pi, si] = sent.dataset.id.split('-').map(Number);
+      const key = sent.dataset.id + ':' + dw.dataset.w;
+      // 同じ単語をもう一度タップしたら閉じる
+      if (!pop.hidden && pop.dataset.key === key) { pop.hidden = true; pop.dataset.key = ''; return; }
+      pop.dataset.key = key;
       const w = d.paragraphs[pi].sentences[si].words[+dw.dataset.w];
       pop.innerHTML = wordRow(w) + '<button class="icon pclose" aria-label="閉じる">×</button>';
       pop.hidden = false;
@@ -306,7 +310,7 @@ async function renderDe(id, startP) {
     const spk = e.target.closest('.spk'); if (spk) return speakDe(spk.dataset.say, spk);
     const add = e.target.closest('.addw');
     if (add) { toggleWord(add.dataset.lemma); return; }
-    if (e.target.closest('.pclose')) pop.hidden = true;
+    if (e.target.closest('.pclose')) { pop.hidden = true; pop.dataset.key = ''; }
   };
 }
 

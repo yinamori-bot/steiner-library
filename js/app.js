@@ -169,15 +169,16 @@ const recKey = r => r.de ? 'de:' + r.de : 'f:' + r.path;
 function swipeToDelete(box) {
   const row = box.querySelector('.row');
   let x0 = null, y0 = 0, dx = 0, moved = false, horiz = null;
-  row.addEventListener('pointerdown', e => { x0 = e.clientX; y0 = e.clientY; dx = 0; moved = false; horiz = null; row.style.transition = 'none'; });
-  row.addEventListener('pointermove', e => {
+  const start = (x, y) => { x0 = x; y0 = y; dx = 0; moved = false; horiz = null; row.style.transition = 'none'; };
+  const move = (x, y, ev) => {
     if (x0 == null) return;
-    const ddx = e.clientX - x0, ddy = e.clientY - y0;
+    const ddx = x - x0, ddy = y - y0;
     if (horiz == null && (Math.abs(ddx) > 8 || Math.abs(ddy) > 8)) horiz = Math.abs(ddx) > Math.abs(ddy);
     if (!horiz) return;
+    if (ev && ev.cancelable) ev.preventDefault();  // 横に動かしている間は画面のスクロールを止める
     dx = Math.min(0, ddx); if (dx < -8) moved = true;
     row.style.transform = `translateX(${dx}px)`;
-  });
+  };
   const end = async () => {
     if (x0 == null) return; x0 = null;
     row.style.transition = 'transform .2s';
@@ -190,8 +191,17 @@ function swipeToDelete(box) {
       setTimeout(() => box.remove(), 220);
     } else row.style.transform = '';
   };
-  row.addEventListener('pointerup', end); row.addEventListener('pointercancel', end);
-  row.addEventListener('click', e => { if (moved) { e.preventDefault(); moved = false; } }, true);
+  // iPhone：タッチイベント
+  row.addEventListener('touchstart', e => { const t = e.touches[0]; start(t.clientX, t.clientY); }, { passive: true });
+  row.addEventListener('touchmove', e => { const t = e.touches[0]; move(t.clientX, t.clientY, e); }, { passive: false });
+  row.addEventListener('touchend', end); row.addEventListener('touchcancel', end);
+  // パソコン：マウス
+  row.addEventListener('mousedown', e => { start(e.clientX, e.clientY); e.preventDefault(); });
+  window.addEventListener('mousemove', e => move(e.clientX, e.clientY));
+  window.addEventListener('mouseup', end);
+  row.addEventListener('click', e => { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
+  row.addEventListener('dragstart', e => e.preventDefault());
+  row.setAttribute('draggable', 'false');
 }
 function ago(t) {
   const d = (Date.now() - t) / 60000;

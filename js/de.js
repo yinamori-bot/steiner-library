@@ -15,9 +15,10 @@ function normLemma(x) {
     .replace(/^\s*(der|die|das|sich)\s+/i, '').replace(/\s+/g, ' ').trim().toLowerCase();
 }
 const inAnki = lemma => DE.anki.has(normLemma(lemma));
-function setAnkiList(lines) {
+function setAnkiList(lines, file) {
   DE.anki = new Set(lines.map(normLemma).filter(Boolean));
   DE.ankiAt = new Date().toLocaleString('ja-JP');
+  if (file) DE.ankiAt += `、ファイルの更新 ${new Date(file.lastModified).toLocaleString('ja-JP')}・${lines.filter(l => l.trim()).length}行`;
   localStorage.deAnki = JSON.stringify([...DE.anki]); localStorage.deAnkiAt = DE.ankiAt;
 }
 // 読み上げ（iPhone の音声合成。ドイツ語の声を選ぶ）
@@ -335,7 +336,7 @@ function renderDeWords() {
     </p>
     <button class="btn" id="copy" ${DE.words.length ? '' : 'disabled'}>文字としてコピー</button>
     <h3>Ankiに登録済みの単語</h3>
-    <p>${DE.anki.size ? `${DE.anki.size}語（${esc(DE.ankiAt)} 取り込み）。原文の下線は、登録済みが灰色、未登録が赤です。` : 'まだ取り込んでいません。今は原文の下線がすべて赤です。'}</p>
+    <p>${DE.anki.size ? `${DE.anki.size}語（${esc(DE.ankiAt).replace('、', ' 取り込み、')}${DE.ankiAt.includes('、') ? '' : ' 取り込み'}）。原文の下線は、登録済みが灰色、未登録が赤です。` : 'まだ取り込んでいません。今は原文の下線がすべて赤です。'}</p>
     <label class="btn file">Ankiの単語一覧を取り込む<input type="file" id="ankifile" accept=".txt,.tsv,.csv,text/plain"></label>
     <p class="muted small">Mac が書き出す「Anki単語.txt」（1行1語）を選びます。Anki に単語を足したら、書き出し直して取り込み直してください。</p>
     <h3>ショートカットの名前</h3>
@@ -348,7 +349,7 @@ function renderDeWords() {
   };
   $('#clear').onclick = () => { DE.words = []; saveDeWords(); renderDeWords(); };
   $('#copy').onclick = () => navigator.clipboard.writeText(DE.words.join('\n')).then(() => { $('#copy').textContent = 'コピーしました'; });
-  $('#ankifile').onchange = async e => { const t = await e.target.files[0].text(); setAnkiList(t.split(/\r?\n/).map(l => l.split('\t')[0])); renderDeWords(); };
+  $('#ankifile').onchange = async e => { const f = e.target.files[0]; const t = await f.text(); setAnkiList(t.split(/\r?\n/).map(l => l.split('\t')[0]), f); renderDeWords(); };
   $('#scname').onchange = e => { DE.shortcut = e.target.value.trim() || 'ドイツ語単語に追加'; localStorage.deShortcut = DE.shortcut; renderDeWords(); };
   state.cleanup = () => { view.onclick = null; };
 }

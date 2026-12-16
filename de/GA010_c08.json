@@ -135,7 +135,8 @@
        "w": "in bezug auf",
        "lemma": "in bezug auf",
        "pos": "前",
-       "ja": "〜について",
+       "ja": "in 〜の中で｜Bezug 関係｜auf 〜に",
+       "note": "in bezug auf 〜について",
        "aid": "w_ad0e5a287a"
       },
       {
@@ -244,7 +245,8 @@
        "w": "anknüpfen",
        "lemma": "anknüpfen",
        "pos": "動 分離",
-       "ja": "an et.⁴ anknüpfen 〜に結びつく",
+       "ja": "つながる",
+       "note": "an et.⁴ anknüpfen 〜に結びつく",
        "aid": "w_483ff33edd"
       }
      ]
@@ -885,7 +887,8 @@
        "w": "ausdehnt",
        "lemma": "ausdehnen",
        "pos": "動 分離",
-       "ja": "sich ausdehnen 広がる",
+       "ja": "広げる、伸ばす",
+       "note": "sich ausdehnen 広がる",
        "aid": "w_7767ccf973"
       }
      ]
@@ -1172,7 +1175,8 @@
        "w": "vollzieht",
        "lemma": "vollziehen",
        "pos": "動 再帰",
-       "ja": "sich vollziehen 行われる",
+       "ja": "行う",
+       "note": "sich vollziehen 行われる",
        "aid": "w_60118105df"
       },
       {
@@ -1569,7 +1573,8 @@
        "w": "fällt",
        "lemma": "fallen",
        "pos": "動 自",
-       "ja": "jm. schwer fallen 〜にとって難しい",
+       "ja": "落ちる",
+       "note": "jm. schwer fallen 〜にとって難しい",
        "aid": "w_18033d6854"
       },
       {
@@ -1613,10 +1618,11 @@
      "words": [
       {
        "w": "unklaren",
-       "lemma": "im unklaren bleiben",
-       "pos": "熟語",
-       "ja": "はっきりしないままでいる",
-       "aid": "w_b4acb44f80"
+       "lemma": "unklar",
+       "pos": "形",
+       "ja": "不明瞭な、はっきりしない",
+       "note": "im unklaren bleiben はっきりしないままでいる",
+       "aid": "w_a291ea414c"
       }
      ]
     },
@@ -1671,7 +1677,8 @@
        "w": "verfällt",
        "lemma": "verfallen",
        "pos": "動 自",
-       "ja": "in et.⁴ verfallen 〜に陥る",
+       "ja": "陥る、衰える",
+       "note": "in et.⁴ verfallen 〜に陥る",
        "aid": "w_387ddb24e7"
       }
      ]
@@ -2027,10 +2034,11 @@
       },
       {
        "w": "beruhen",
-       "lemma": "et.⁴ auf sich beruhen lassen",
-       "pos": "熟語",
-       "ja": "〜をそのままにしておく",
-       "aid": "w_ef01ee88f8"
+       "lemma": "beruhen",
+       "pos": "動",
+       "ja": "基づく、よる",
+       "note": "et.⁴ auf sich beruhen lassen 〜をそのままにしておく",
+       "aid": "w_0a49365987"
       }
      ]
     },
@@ -3001,7 +3009,8 @@
        "w": "Betracht",
        "lemma": "der Betracht",
        "pos": "名 男",
-       "ja": "in Betracht kommen 問題になる",
+       "ja": "考慮、考察",
+       "note": "in Betracht kommen 問題になる",
        "aid": "w_a074aaacc6"
       }
      ]
@@ -3043,7 +3052,8 @@
        "w": "Vorschein",
        "lemma": "der Vorschein",
        "pos": "名 男",
-       "ja": "zum Vorschein kommen 現れる",
+       "ja": "現れ（zum Vorschein で）",
+       "note": "zum Vorschein kommen 現れる",
        "aid": "w_8c6a1b0291"
       }
      ]
@@ -3171,7 +3181,8 @@
        "w": "klarwerden",
        "lemma": "klarwerden",
        "pos": "動 分離",
-       "ja": "sich³ klarwerden はっきりさせる",
+       "ja": "はっきりする",
+       "note": "sich³ klarwerden はっきりさせる",
        "aid": "w_2cba0c0a7d"
       },
       {
@@ -3392,10 +3403,11 @@
       },
       {
        "w": "greifende",
-       "lemma": "um sich greifen",
-       "pos": "熟語",
-       "ja": "広がる（現在分詞）",
-       "aid": "w_2fabd84ab4"
+       "lemma": "greifen",
+       "pos": "動",
+       "ja": "つかむ、手を伸ばす",
+       "note": "um sich greifen 広がる（現在分詞）",
+       "aid": "w_2d6ec10ec2"
       },
       {
        "w": "Erweiterung",
@@ -3561,7 +3573,8 @@
        "w": "nähert",
        "lemma": "nähern",
        "pos": "動 再帰",
-       "ja": "sich et.³ nähern 〜に近づく",
+       "ja": "近づける",
+       "note": "sich et.³ nähern 〜に近づく",
        "aid": "w_2e9b9256c9"
       },
       {

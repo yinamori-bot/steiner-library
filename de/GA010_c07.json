@@ -555,7 +555,8 @@
        "w": "spiegeln",
        "lemma": "spiegeln",
        "pos": "動 再帰",
-       "ja": "sich spiegeln 映る",
+       "ja": "映す",
+       "note": "sich spiegeln 映る",
        "aid": "w_cee62bec79"
       }
      ]
@@ -636,7 +637,8 @@
        "w": "widerspiegelt",
        "lemma": "widerspiegeln",
        "pos": "動 分離",
-       "ja": "sich widerspiegeln 映る",
+       "ja": "映し出す、反映する",
+       "note": "sich widerspiegeln 映る",
        "aid": "w_30a529fd60"
       },
       {
@@ -738,7 +740,8 @@
        "w": "mischen",
        "lemma": "einmischen",
        "pos": "動 分離",
-       "ja": "sich einmischen 混じる",
+       "ja": "混ぜ込む",
+       "note": "sich einmischen 混じる",
        "aid": "w_a870e212e8"
       }
      ]
@@ -1020,7 +1023,8 @@
        "w": "befindet",
        "lemma": "befinden",
        "pos": "動 再帰",
-       "ja": "sich befinden いる、ある",
+       "ja": "判断する、見なす",
+       "note": "sich befinden いる、ある",
        "aid": "w_93e39a6276"
       }
      ]
@@ -1381,7 +1385,8 @@
        "w": "Geltung",
        "lemma": "die Geltung",
        "pos": "名 女",
-       "ja": "zur Geltung kommen 効力を発揮する",
+       "ja": "効力、承認",
+       "note": "zur Geltung kommen 効力を発揮する",
        "aid": "w_674b5df010"
       }
      ]
@@ -1874,7 +1879,8 @@
        "w": "bedient",
        "lemma": "bedienen",
        "pos": "動 再帰",
-       "ja": "sich et.² bedienen 〜を使う",
+       "ja": "仕える、給仕する",
+       "note": "sich et.² bedienen 〜を使う",
        "aid": "w_22f03f4257"
       }
      ]
@@ -1915,7 +1921,8 @@
        "w": "rechnet",
        "lemma": "rechnen",
        "pos": "動 他",
-       "ja": "et.⁴ zu et.³ rechnen 〜を〜に数える",
+       "ja": "計算する、数える",
+       "note": "et.⁴ zu et.³ rechnen 〜を〜に数える",
        "aid": "w_bb176c9728"
       }
      ]
@@ -2752,7 +2759,8 @@
        "w": "Besitz",
        "lemma": "der Besitz",
        "pos": "名 男",
-       "ja": "in Besitz nehmen 自分のものにする",
+       "ja": "所有",
+       "note": "in Besitz nehmen 自分のものにする",
        "aid": "w_2e07912716"
       }
      ]
@@ -3016,7 +3024,8 @@
        "w": "erstreckt",
        "lemma": "erstrecken",
        "pos": "動 再帰",
-       "ja": "sich auf et.⁴ erstrecken 〜に及ぶ",
+       "ja": "（再帰）及ぶ、広がる",
+       "note": "sich auf et.⁴ erstrecken 〜に及ぶ",
        "aid": "w_c131a05c16"
       },
       {
@@ -3138,7 +3147,8 @@
        "w": "ausnehmen",
        "lemma": "ausnehmen",
        "pos": "動 再帰",
-       "ja": "sich ausnehmen 〜のように見える",
+       "ja": "取り出す、除く",
+       "note": "sich ausnehmen 〜のように見える",
        "aid": "w_9c2e5303eb"
       }
      ]
@@ -3530,7 +3540,8 @@
        "w": "verhalten",
        "lemma": "verhalten",
        "pos": "動 再帰",
-       "ja": "sich zu et.³ verhalten 〜に対して〜の関係にある",
+       "ja": "抑える；（sich ～）ふるまう",
+       "note": "sich zu et.³ verhalten 〜に対して〜の関係にある",
        "aid": "w_417a7c0e48"
       }
      ]

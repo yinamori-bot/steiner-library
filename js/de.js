@@ -134,7 +134,7 @@ function markWords(de, words) {
 
 function wordRow(w) {
   const on = DE.words.includes(w.lemma);
-  return `<div class="wrow"><button class="spk sm" data-aid="${w.aid || ''}" data-say="${esc(w.lemma.replace(/\s*\(.*\)$/, ''))}" aria-label="単語を読み上げ">▶</button><div class="wl"><b class="${inAnki(w.lemma) ? 'known' : 'unknown'}">${esc(w.lemma)}</b>${inAnki(w.lemma) ? ' <span class="muted small">Anki登録済み</span>' : ''} <span class="muted small">${esc(w.pos)}</span>${w.w !== w.lemma ? ` <span class="muted small">（${esc(w.w)}）</span>` : ''}<div>${esc(w.ja)}</div>${w.note ? `<div class="muted small">${esc(w.note)}</div>` : ''}</div>
+  return `<div class="wrow"><button class="spk sm" data-aid="${w.aid || ''}" data-say="${esc(w.lemma.replace(/\s*\(.*\)$/, ''))}" aria-label="単語を読み上げ">▶</button><div class="wl"><b class="${inAnki(w.lemma) ? 'known' : 'unknown'}">${esc(w.lemma)}</b>${inAnki(w.lemma) ? ' <span class="muted small">Anki登録済み</span>' : ''} <span class="muted small">${esc(w.pos)}</span>${w.w !== w.lemma ? ` <span class="muted small">（${esc(w.w)}）</span>` : ''}<div>${esc(w.ja)}</div>${w.note ? `<div class="widi"><span class="widl">熟語・用法</span>${w.note.split(' ／ ').map(x => `<div>${esc(x)}</div>`).join('')}</div>` : ''}</div>
     <button class="addw ${on ? 'on' : ''}" data-lemma="${esc(w.lemma)}" aria-label="単語帳へ">${on ? '✓' : '＋'}</button></div>`;
 }
 

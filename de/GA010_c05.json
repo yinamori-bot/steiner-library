@@ -311,10 +311,11 @@
      "words": [
       {
        "w": "zukommen",
-       "lemma": "zukommen lassen",
-       "pos": "熟語",
-       "ja": "jm. et.⁴ zukommen lassen 〜に…を授ける",
-       "aid": "w_227d2689a9"
+       "lemma": "zukommen",
+       "pos": "動",
+       "ja": "（3格に）与えられる、ふさわしい",
+       "note": "jm. et.⁴ zukommen lassen 〜に…を授ける",
+       "aid": "w_8dfcca93d3"
       },
       {
        "w": "gliche",
@@ -458,7 +459,8 @@
        "w": "eingehen",
        "lemma": "eingehen",
        "pos": "動 分離",
-       "ja": "auf et.⁴ eingehen 〜に応じる、取り組む",
+       "ja": "入る、応じる",
+       "note": "auf et.⁴ eingehen 〜に応じる、取り組む",
        "aid": "w_1f9ba8dcee"
       }
      ]
@@ -493,7 +495,8 @@
        "w": "beklagen",
        "lemma": "beklagen",
        "pos": "動 再帰",
-       "ja": "sich beklagen 不平を言う",
+       "ja": "嘆く",
+       "note": "sich beklagen 不平を言う",
        "aid": "w_3538d92631"
       }
      ]
@@ -646,7 +649,8 @@
        "w": "beziehen",
        "lemma": "beziehen",
        "pos": "動 再帰",
-       "ja": "sich auf et.⁴ beziehen 〜に関わる",
+       "ja": "関係づける、受け取る",
+       "note": "sich auf et.⁴ beziehen 〜に関わる",
        "aid": "w_4bae8a78bb"
       }
      ]
@@ -888,7 +892,8 @@
        "w": "begeben",
        "lemma": "begeben",
        "pos": "動 再帰",
-       "ja": "sich auf den Weg begeben 道に踏み出す",
+       "ja": "（再帰）赴く、起こる",
+       "note": "sich auf den Weg begeben 道に踏み出す",
        "aid": "w_449d86669e"
       }
      ]
@@ -1011,7 +1016,8 @@
        "w": "trachten",
        "lemma": "trachten",
        "pos": "動 自",
-       "ja": "nach et.³ trachten 〜を目指して努める",
+       "ja": "努める、得ようとする",
+       "note": "nach et.³ trachten 〜を目指して努める",
        "aid": "w_84a034663a"
       }
      ]
@@ -1161,7 +1167,8 @@
        "w": "bestreben",
        "lemma": "bestreben",
        "pos": "動 再帰",
-       "ja": "sich bestreben 努める",
+       "ja": "（再帰）努める",
+       "note": "sich bestreben 努める",
        "aid": "w_77638f81b8"
       }
      ]
@@ -1501,7 +1508,8 @@
        "w": "schieben",
        "lemma": "schieben",
        "pos": "動 他",
-       "ja": "auf et.⁴ schieben 〜のせいにする",
+       "ja": "押す、押しやる",
+       "note": "auf et.⁴ schieben 〜のせいにする",
        "aid": "w_6cc005e8e7"
       },
       {
@@ -1702,7 +1710,8 @@
        "w": "bringt",
        "lemma": "abbringen",
        "pos": "動 分離",
-       "ja": "von et.³ abbringen 〜からそらす",
+       "ja": "そらせる、やめさせる",
+       "note": "von et.³ abbringen 〜からそらす",
        "aid": "w_7b5da48e11"
       }
      ]
@@ -1811,7 +1820,8 @@
        "w": "zurechtfinden",
        "lemma": "zurechtfinden",
        "pos": "動 再帰",
-       "ja": "sich zurechtfinden 道を見出す、なじむ",
+       "ja": "（再帰）勝手がわかる、なじむ",
+       "note": "sich zurechtfinden 道を見出す、なじむ",
        "aid": "w_9ab8371b1f"
       }
      ]
@@ -1840,10 +1850,11 @@
      "words": [
       {
        "w": "gerecht",
-       "lemma": "gerecht werden",
-       "pos": "熟語",
-       "ja": "（3格に）正しく応える",
-       "aid": "w_9ffe2a275f"
+       "lemma": "gerecht",
+       "pos": "形",
+       "ja": "公正な、正しい",
+       "note": "gerecht werden （3格に）正しく応える",
+       "aid": "w_cec8631b59"
       }
      ]
     },
@@ -1929,10 +1940,11 @@
       },
       {
        "w": "geltend",
-       "lemma": "geltend machen",
-       "pos": "熟語",
-       "ja": "sich geltend machen 幅をきかせる",
-       "aid": "w_3d8d5bf7d2"
+       "lemma": "geltend",
+       "pos": "形",
+       "ja": "通用している、有効な",
+       "note": "sich geltend machen 幅をきかせる",
+       "aid": "w_6ce31730fc"
       }
      ]
     },
@@ -2145,7 +2157,8 @@
        "w": "verhalten",
        "lemma": "verhalten",
        "pos": "動 再帰",
-       "ja": "sich verhalten ふるまう",
+       "ja": "抑える；（sich ～）ふるまう",
+       "note": "sich verhalten ふるまう",
        "aid": "w_417a7c0e48"
       }
      ]
@@ -2327,10 +2340,11 @@
       },
       {
        "w": "angedeihen",
-       "lemma": "angedeihen lassen",
-       "pos": "熟語",
-       "ja": "jm. et.⁴ angedeihen lassen 〜に…を施す",
-       "aid": "w_de7e6f95b8"
+       "lemma": "angedeihen",
+       "pos": "動",
+       "ja": "（lassen とともに）授けられる",
+       "note": "jm. et.⁴ angedeihen lassen 〜に…を施す",
+       "aid": "w_8627179154"
       }
      ]
     },
@@ -2449,7 +2463,8 @@
        "w": "umsetzen",
        "lemma": "umsetzen",
        "pos": "動 再帰",
-       "ja": "sich in et.⁴ umsetzen 〜に移される",
+       "ja": "置き換える、移す",
+       "note": "sich in et.⁴ umsetzen 〜に移される",
        "aid": "w_b82b8be4c6"
       }
      ]
@@ -2923,7 +2938,8 @@
        "w": "zum mindesten",
        "lemma": "zum mindesten",
        "pos": "熟語",
-       "ja": "少なくとも",
+       "ja": "zum（zu dem）〜に｜mindest 最も少ない",
+       "note": "zum mindesten 少なくとも",
        "aid": "w_d8a4dc4303"
       }
      ]
@@ -3255,7 +3271,8 @@
        "w": "ringenden",
        "lemma": "ringen",
        "pos": "動 自",
-       "ja": "nach et.³ ringen 〜を求めて奮闘する（現在分詞）",
+       "ja": "格闘する、奮闘する",
+       "note": "nach et.³ ringen 〜を求めて奮闘する（現在分詞）",
        "aid": "w_cfe3867933"
       }
      ]
@@ -3406,7 +3423,8 @@
        "w": "gedeutet",
        "lemma": "deuten",
        "pos": "動 自",
-       "ja": "auf et.⁴ deuten 〜を指し示す（過去分詞）",
+       "ja": "解釈する、指し示す",
+       "note": "auf et.⁴ deuten 〜を指し示す（過去分詞）",
        "aid": "w_8fa7d73a0d"
       },
       {
@@ -3420,7 +3438,8 @@
        "w": "gefaßten",
        "lemma": "fassen",
        "pos": "動 他",
-       "ja": "einen Entschluß fassen 決断を下す（過去分詞）",
+       "ja": "つかむ、とらえる",
+       "note": "einen Entschluß fassen 決断を下す（過去分詞）",
        "aid": "w_3915657cf4"
       }
      ]
@@ -3455,7 +3474,8 @@
        "w": "abzukommen",
        "lemma": "abkommen",
        "pos": "動 分離",
-       "ja": "von et.³ abkommen 〜から離れる",
+       "ja": "それる、離れる",
+       "note": "von et.³ abkommen 〜から離れる",
        "aid": "w_2f889fc76d"
       }
      ]
@@ -3600,7 +3620,8 @@
        "w": "ausleben",
        "lemma": "ausleben",
        "pos": "動 再帰",
-       "ja": "sich ausleben 存分に表れる、生き尽くされる",
+       "ja": "（再帰）存分に生きる、現れ出る",
+       "note": "sich ausleben 存分に表れる、生き尽くされる",
        "aid": "w_d07f466c35"
       },
       {
@@ -3649,7 +3670,8 @@
        "w": "umzusetzen",
        "lemma": "umsetzen",
        "pos": "動 分離",
-       "ja": "in die Tat umsetzen 実行に移す",
+       "ja": "置き換える、移す",
+       "note": "in die Tat umsetzen 実行に移す",
        "aid": "w_b82b8be4c6"
       },
       {
@@ -3758,7 +3780,8 @@
        "w": "erklären",
        "lemma": "erklären",
        "pos": "動 再帰",
-       "ja": "sich bereit erklären 用意があると表明する",
+       "ja": "説明する、宣言する",
+       "note": "sich bereit erklären 用意があると表明する",
        "aid": "w_42760d060a"
       }
      ]
@@ -3909,7 +3932,8 @@
        "w": "geneigt",
        "lemma": "geneigt",
        "pos": "形",
-       "ja": "zu et.³ geneigt sein 〜に心が向いている",
+       "ja": "傾いた、気が向いた",
+       "note": "zu et.³ geneigt sein 〜に心が向いている",
        "aid": "w_c35998186d"
       }
      ]
@@ -4035,7 +4059,8 @@
        "w": "vereinigen",
        "lemma": "vereinigen",
        "pos": "動 再帰",
-       "ja": "sich vereinigen 一つになる",
+       "ja": "一つにする",
+       "note": "sich vereinigen 一つになる",
        "aid": "w_5df3d811b6"
       },
       {
@@ -4208,7 +4233,8 @@
        "w": "bereitfinden",
        "lemma": "bereitfinden",
        "pos": "動 再帰",
-       "ja": "sich bereitfinden 〜する気になる",
+       "ja": "（再帰）〜する気になる",
+       "note": "sich bereitfinden 〜する気になる",
        "aid": "w_e44b2b0f59"
       }
      ]
@@ -4617,7 +4643,8 @@
        "w": "erweitern",
        "lemma": "erweitern",
        "pos": "動 再帰",
-       "ja": "sich erweitern 広がる",
+       "ja": "広げる",
+       "note": "sich erweitern 広がる",
        "aid": "w_edb368523f"
       }
      ]
@@ -4920,7 +4947,8 @@
        "w": "einläßt",
        "lemma": "einlassen",
        "pos": "動 再帰",
-       "ja": "sich in/auf et.⁴ einlassen 〜に関わる",
+       "ja": "入れる、中へ通す",
+       "note": "sich in/auf et.⁴ einlassen 〜に関わる",
        "aid": "w_f8504219d1"
       }
      ]
@@ -5643,7 +5671,8 @@
        "w": "erhoben",
        "lemma": "erheben",
        "pos": "動 再帰",
-       "ja": "sich erheben 高まる（過去分詞）",
+       "ja": "上げる、高める",
+       "note": "sich erheben 高まる（過去分詞）",
        "aid": "w_ce0f081f0d"
       }
      ]

@@ -62,7 +62,8 @@
        "w": "gewahr",
        "lemma": "gewahr",
        "pos": "形",
-       "ja": "gewahr werden 気づく",
+       "ja": "気づいている",
+       "note": "gewahr werden 気づく",
        "aid": "w_8c389ff0af"
       },
       {
@@ -1227,7 +1228,8 @@
        "w": "hinweg",
        "lemma": "hinweg",
        "pos": "副",
-       "ja": "über … hinweg sein ～を越えている",
+       "ja": "越えて、去って",
+       "note": "über … hinweg sein ～を越えている",
        "aid": "w_fc55797de6"
       }
      ]
@@ -2165,7 +2167,8 @@
        "w": "ankäme",
        "lemma": "ankommen",
        "pos": "動 分離",
-       "ja": "auf … ankommen ～が問題である（接続法2式）",
+       "ja": "到達する",
+       "note": "auf … ankommen ～が問題である（接続法2式）",
        "aid": "w_99dea21290"
       }
      ]
@@ -3435,7 +3438,8 @@
        "w": "deinetwillen",
        "lemma": "deinetwillen",
        "pos": "副",
-       "ja": "um deinetwillen あなたのために",
+       "ja": "おまえのために",
+       "note": "um deinetwillen あなたのために",
        "aid": "w_0d4291f732"
       },
       {
@@ -4555,7 +4559,8 @@
        "w": "Verfügung",
        "lemma": "die Verfügung",
        "pos": "名 女",
-       "ja": "zur Verfügung stellen 差し出す",
+       "ja": "自由に使えること",
+       "note": "zur Verfügung stellen 差し出す",
        "aid": "w_b17d6cf3ec"
       },
       {
@@ -4996,7 +5001,8 @@
        "w": "liegt",
        "lemma": "liegen",
        "pos": "動 自",
-       "ja": "an … liegen（3格にとって）～が大事である",
+       "ja": "横たわっている、置かれている",
+       "note": "an … liegen（3格にとって）～が大事である",
        "aid": "w_5a1c3a81c7"
       }
      ]
@@ -5276,7 +5282,8 @@
        "w": "vornherein",
        "lemma": "vornherein",
        "pos": "副",
-       "ja": "von vornherein 初めから",
+       "ja": "（von vornherein で）初めから",
+       "note": "von vornherein 初めから",
        "aid": "w_946ab94ae9"
       },
       {

@@ -1456,7 +1456,8 @@
        "w": "gewahr",
        "lemma": "gewahr",
        "pos": "形",
-       "ja": "（gewahr werden で）気づく",
+       "ja": "気づいている",
+       "note": "（gewahr werden で）気づく",
        "aid": "w_8c389ff0af"
       },
       {
@@ -1873,7 +1874,8 @@
        "w": "zwar",
        "lemma": "zwar",
        "pos": "副",
-       "ja": "（aber と組んで）確かに〜ではあるが",
+       "ja": "確かに（aber と組む）",
+       "note": "（aber と組んで）確かに〜ではあるが",
        "aid": "w_892e049b0f"
       },
       {
@@ -2880,7 +2882,8 @@
        "w": "verhält",
        "lemma": "verhalten",
        "pos": "動",
-       "ja": "（es verhält sich ～）事情は〜である",
+       "ja": "抑える；（sich ～）ふるまう",
+       "note": "（es verhält sich ～）事情は〜である",
        "aid": "w_417a7c0e48"
       },
       {
@@ -4746,7 +4749,8 @@
        "w": "erst recht",
        "lemma": "erst recht",
        "pos": "熟語",
-       "ja": "なおさら、いっそう",
+       "ja": "erst 最初に、やっと｜recht 正しく、まさに",
+       "note": "erst recht なおさら、いっそう",
        "aid": "w_2f996937fb"
       },
       {
@@ -5006,7 +5010,8 @@
        "w": "unter sich",
        "lemma": "unter sich",
        "pos": "熟語",
-       "ja": "自分たちの間に",
+       "ja": "unter 〜の下に、〜の間で｜sich 自分たち",
+       "note": "unter sich 自分たちの間に",
        "aid": "w_a6a9e8bf39"
       }
      ]
@@ -5248,7 +5253,8 @@
        "w": "So etwas",
        "lemma": "so etwas",
        "pos": "熟語",
-       "ja": "そのようなもの",
+       "ja": "so そのように｜etwas 何か",
+       "note": "so etwas そのようなもの",
        "aid": "w_c9fdfc5b26"
       }
      ]
@@ -5428,7 +5434,8 @@
        "w": "nichts anderes",
        "lemma": "nichts anderes",
        "pos": "熟語",
-       "ja": "他の何も〜ない",
+       "ja": "nichts 何も〜ない｜anderes 他のもの",
+       "note": "nichts anderes 他の何も〜ない",
        "aid": "w_82367e64f7"
       }
      ]
@@ -6206,7 +6213,8 @@
        "w": "alles mögliche",
        "lemma": "alles Mögliche",
        "pos": "熟語",
-       "ja": "ありとあらゆること",
+       "ja": "alles すべて｜möglich 可能な",
+       "note": "alles Mögliche ありとあらゆること",
        "aid": "w_f5ac0480e3"
       },
       {
@@ -6881,7 +6889,8 @@
        "w": "von jeher",
        "lemma": "von jeher",
        "pos": "熟語",
-       "ja": "昔から",
+       "ja": "von 〜から｜jeher 昔から（von jeher で）",
+       "note": "von jeher 昔から",
        "aid": "w_a17ec459d5"
       },
       {
@@ -8359,7 +8368,8 @@
        "w": "handelt",
        "lemma": "handeln",
        "pos": "動",
-       "ja": "（es handelt sich um ～）〜が問題である",
+       "ja": "行動する、扱う、商う",
+       "note": "（es handelt sich um ～）〜が問題である",
        "aid": "w_71e697f4a2"
       },
       {
@@ -8490,7 +8500,8 @@
        "w": "in der Tat",
        "lemma": "in der Tat",
        "pos": "熟語",
-       "ja": "実際に",
+       "ja": "in 〜の中で｜Tat 行い、事実",
+       "note": "in der Tat 実際に",
        "aid": "w_69b6eeafc5"
       },
       {
@@ -8731,7 +8742,8 @@
        "w": "imstande",
        "lemma": "imstande",
        "pos": "形",
-       "ja": "（imstande sein, zu ～）〜できる",
+       "ja": "〜できる状態で",
+       "note": "（imstande sein, zu ～）〜できる",
        "aid": "w_e0fd7dda57"
       },
       {
@@ -11151,7 +11163,8 @@
        "w": "zum Beispiel",
        "lemma": "zum Beispiel",
        "pos": "熟語",
-       "ja": "たとえば",
+       "ja": "zum（zu dem）〜に｜Beispiel 例",
+       "note": "zum Beispiel たとえば",
        "aid": "w_254ea52301"
       }
      ]

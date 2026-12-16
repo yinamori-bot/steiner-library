@@ -520,7 +520,8 @@
        "w": "eröffnen",
        "lemma": "eröffnen",
        "pos": "動 再帰",
-       "ja": "sich eröffnen 開ける",
+       "ja": "開く",
+       "note": "sich eröffnen 開ける",
        "aid": "w_9a8fe55249"
       }
      ]
@@ -569,7 +570,8 @@
        "w": "bemächtigen",
        "lemma": "bemächtigen",
        "pos": "動 再帰",
-       "ja": "sich et.² bemächtigen 〜をとらえる、支配する",
+       "ja": "（再帰＋2格）わがものにする",
+       "note": "sich et.² bemächtigen 〜をとらえる、支配する",
        "aid": "w_f180540626"
       }
      ]
@@ -713,7 +715,8 @@
        "w": "täuscht",
        "lemma": "hinwegtäuschen",
        "pos": "動 分離",
-       "ja": "sich über et.⁴ hinwegtäuschen 〜をごまかして見ないようにする",
+       "ja": "（über et.⁴）見えなくする、ごまかす",
+       "note": "sich über et.⁴ hinwegtäuschen 〜をごまかして見ないようにする",
        "aid": "w_b4d5953b1a"
       }
      ]
@@ -787,7 +790,8 @@
        "w": "befunden",
        "lemma": "befinden",
        "pos": "動 他",
-       "ja": "für ... befinden 〜と判定する（過去分詞）",
+       "ja": "判断する、見なす",
+       "note": "für ... befinden 〜と判定する（過去分詞）",
        "aid": "w_93e39a6276"
       }
      ]
@@ -836,7 +840,8 @@
        "w": "gestaltet",
        "lemma": "gestalten",
        "pos": "動 再帰",
-       "ja": "sich zu et.³ gestalten 〜の形になる",
+       "ja": "形づくる",
+       "note": "sich zu et.³ gestalten 〜の形になる",
        "aid": "w_b5a592a05f"
       }
      ]
@@ -861,7 +866,8 @@
        "w": "prägt",
        "lemma": "ausprägen",
        "pos": "動 分離",
-       "ja": "sich ausprägen はっきり表れる",
+       "ja": "刻印する、はっきり形づくる",
+       "note": "sich ausprägen はっきり表れる",
        "aid": "w_edfa21fcb2"
       }
      ]
@@ -1338,7 +1344,8 @@
        "w": "zurückzieht",
        "lemma": "zurückziehen",
        "pos": "動 再帰",
-       "ja": "sich zurückziehen 身を引く",
+       "ja": "引き戻す、撤回する",
+       "note": "sich zurückziehen 身を引く",
        "aid": "w_b7cc14c14c"
       }
      ]
@@ -1674,7 +1681,8 @@
        "w": "aufklärt",
        "lemma": "aufklären",
        "pos": "動 分離",
-       "ja": "sich über et.⁴ aufklären 〜について明らかにする",
+       "ja": "解明する、啓蒙する",
+       "note": "sich über et.⁴ aufklären 〜について明らかにする",
        "aid": "w_c1d7ed0d9a"
       }
      ]
@@ -2115,7 +2123,8 @@
        "w": "verwirklichen",
        "lemma": "verwirklichen",
        "pos": "動 再帰",
-       "ja": "sich verwirklichen 実現する",
+       "ja": "実現する",
+       "note": "sich verwirklichen 実現する",
        "aid": "w_c8ddfeb6d1"
       }
      ]
@@ -2359,10 +2368,11 @@
      "words": [
       {
        "w": "imstande",
-       "lemma": "imstande sein",
-       "pos": "熟語",
-       "ja": "〜できる",
-       "aid": "w_778eca19b9"
+       "lemma": "imstande",
+       "pos": "副",
+       "ja": "〜できる状態で",
+       "note": "imstande sein 〜できる",
+       "aid": "w_e0fd7dda57"
       },
       {
        "w": "fallenzulassen",
@@ -2957,7 +2967,8 @@
        "w": "stellen",
        "lemma": "einstellen",
        "pos": "動 再帰",
-       "ja": "sich einstellen 現れる",
+       "ja": "合わせる、やめる",
+       "note": "sich einstellen 現れる",
        "aid": "w_5a22cc8de9"
       },
       {
@@ -3165,7 +3176,8 @@
        "w": "abhängt",
        "lemma": "abhängen",
        "pos": "動 分離",
-       "ja": "von et.³ abhängen 〜にかかっている",
+       "ja": "〜しだいである、依存する",
+       "note": "von et.³ abhängen 〜にかかっている",
        "aid": "w_1d98f877dc"
       },
       {
@@ -3232,7 +3244,8 @@
        "w": "verschließen",
        "lemma": "verschließen",
        "pos": "動 再帰",
-       "ja": "sich vor et.³ verschließen 〜に目を閉ざす",
+       "ja": "閉じこめる、鍵をかける",
+       "note": "sich vor et.³ verschließen 〜に目を閉ざす",
        "aid": "w_220b6d9c1f"
       },
       {
@@ -3478,16 +3491,18 @@
       },
       {
        "w": "bemüht",
-       "lemma": "bemüht sein",
-       "pos": "熟語",
-       "ja": "努める",
-       "aid": "w_e8c1f1be4f"
+       "lemma": "bemüht",
+       "pos": "形",
+       "ja": "努力している",
+       "note": "bemüht sein 努める",
+       "aid": "w_7315d3aa19"
       },
       {
        "w": "in Rede stehenden",
        "lemma": "in Rede stehen",
        "pos": "熟語",
-       "ja": "話題になっている",
+       "ja": "in 〜の中で｜Rede 話、話題｜stehen 立っている",
+       "note": "in Rede stehen 話題になっている",
        "aid": "w_fedbc17aa6"
       }
      ]
@@ -3524,7 +3539,8 @@
        "w": "widmen",
        "lemma": "widmen",
        "pos": "動 再帰",
-       "ja": "sich et.³ widmen 〜に取り組む",
+       "ja": "ささげる",
+       "note": "sich et.³ widmen 〜に取り組む",
        "aid": "w_2813307be6"
       }
      ]
@@ -3559,7 +3575,8 @@
        "w": "seinigen",
        "lemma": "seinig",
        "pos": "代",
-       "ja": "der seinige 彼のもの",
+       "ja": "彼の（もの）",
+       "note": "der seinige 彼のもの",
        "aid": "w_b0a0f6755a"
       },
       {
@@ -3591,7 +3608,8 @@
        "w": "zurückhalten",
        "lemma": "zurückhalten",
        "pos": "動 分離",
-       "ja": "mit et.³ zurückhalten 〜を控える",
+       "ja": "引きとめる",
+       "note": "mit et.³ zurückhalten 〜を控える",
        "aid": "w_1caac4fbee"
       }
      ]
@@ -3715,7 +3733,8 @@
        "w": "Eigenem",
        "lemma": "eigen",
        "pos": "形",
-       "ja": "aus Eigenem 自分自身から",
+       "ja": "自分自身の",
+       "note": "aus Eigenem 自分自身から",
        "aid": "w_dabf3521a6"
       },
       {
@@ -3950,14 +3969,16 @@
        "w": "wirken",
        "lemma": "einwirken",
        "pos": "動 分離",
-       "ja": "auf jn. einwirken 〜に作用する",
+       "ja": "作用する",
+       "note": "auf jn. einwirken 〜に作用する",
        "aid": "w_051a816fc7"
       },
       {
        "w": "gliedert",
        "lemma": "gliedern",
        "pos": "動 再帰",
-       "ja": "sich gliedern 分節する",
+       "ja": "分節する",
+       "note": "sich gliedern 分節する",
        "aid": "w_a13d75987c"
       },
       {
@@ -4219,7 +4240,8 @@
        "w": "eingeprägt",
        "lemma": "einprägen",
        "pos": "動 分離",
-       "ja": "sich³ et.⁴ einprägen 心に刻む（過去分詞）",
+       "ja": "刻みこむ、印象づける",
+       "note": "sich³ et.⁴ einprägen 心に刻む（過去分詞）",
        "aid": "w_c819c5784f"
       }
      ]
@@ -4309,7 +4331,8 @@
        "w": "vervollkommnet",
        "lemma": "vervollkommnen",
        "pos": "動 再帰",
-       "ja": "sich vervollkommnen 完成する",
+       "ja": "完成させる",
+       "note": "sich vervollkommnen 完成する",
        "aid": "w_4611aef996"
       }
      ]
@@ -4464,10 +4487,11 @@
       },
       {
        "w": "fertig",
-       "lemma": "fertig werden",
-       "pos": "熟語",
-       "ja": "mit et.³ fertig werden 〜を片づける",
-       "aid": "w_6d15c24c55"
+       "lemma": "fertig",
+       "pos": "形",
+       "ja": "出来上がった、終わった",
+       "note": "mit et.³ fertig werden 〜を片づける",
+       "aid": "w_52ce9e1197"
       }
      ]
     },
@@ -4587,7 +4611,8 @@
        "w": "gewarnt",
        "lemma": "warnen",
        "pos": "動 他",
-       "ja": "vor et.³ warnen 〜について警告する（過去分詞）",
+       "ja": "警告する",
+       "note": "vor et.³ warnen 〜について警告する（過去分詞）",
        "aid": "w_1f16809892"
       }
      ]
@@ -4729,7 +4754,8 @@
        "w": "einzulassen",
        "lemma": "einlassen",
        "pos": "動 再帰",
-       "ja": "sich auf et.⁴ einlassen 〜に関わる",
+       "ja": "入れる、中へ通す",
+       "note": "sich auf et.⁴ einlassen 〜に関わる",
        "aid": "w_f8504219d1"
       }
      ]
@@ -4857,7 +4883,8 @@
        "w": "Kampfe ums Dasein",
        "lemma": "der Kampf ums Dasein",
        "pos": "熟語",
-       "ja": "生存競争",
+       "ja": "Kampf 闘い｜ums（um das）〜をめぐって｜Dasein 生存、存在",
+       "note": "der Kampf ums Dasein 生存競争",
        "aid": "w_93b4df6445"
       }
      ]
@@ -4987,7 +5014,8 @@
        "w": "ab und zu",
        "lemma": "ab und zu",
        "pos": "熟語",
-       "ja": "ときおり",
+       "ja": "ab 離れて｜und そして｜zu 〜へ",
+       "note": "ab und zu ときおり",
        "aid": "w_d6654b117b"
       },
       {
@@ -5122,10 +5150,11 @@
      "words": [
       {
        "w": "gestellt",
-       "lemma": "gestellt sein",
-       "pos": "熟語",
-       "ja": "gut gestellt sein 恵まれた立場にある",
-       "aid": "w_ab3f9c803e"
+       "lemma": "stellen",
+       "pos": "動",
+       "ja": "置く、立てる（gestellt は過去分詞）",
+       "note": "gut gestellt sein 恵まれた立場にある",
+       "aid": "w_983579a8f7"
       },
       {
        "w": "Tannenluft",
@@ -5188,7 +5217,8 @@
        "w": "begriffenen",
        "lemma": "begriffen",
        "pos": "形",
-       "ja": "in et.³ begriffen sein 〜の途中である",
+       "ja": "（〜の）途中にある",
+       "note": "in et.³ begriffen sein 〜の途中である",
        "aid": "w_732524fb13"
       },
       {

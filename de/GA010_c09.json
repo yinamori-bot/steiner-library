@@ -425,7 +425,8 @@
        "w": "hingedeutet",
        "lemma": "hindeuten",
        "pos": "動 分離",
-       "ja": "auf et.⁴ hindeuten 〜をほのめかす（過去分詞）",
+       "ja": "指し示す、ほのめかす",
+       "note": "auf et.⁴ hindeuten 〜をほのめかす（過去分詞）",
        "aid": "w_533ee4970b"
       }
      ]
@@ -705,7 +706,8 @@
        "w": "verlassen",
        "lemma": "verlassen",
        "pos": "動 再帰",
-       "ja": "sich auf et.⁴ verlassen 〜に頼る",
+       "ja": "去る、見捨てる",
+       "note": "sich auf et.⁴ verlassen 〜に頼る",
        "aid": "w_b5fbd02d2d"
       }
      ]
@@ -921,7 +923,8 @@
        "w": "handeln",
        "lemma": "handeln",
        "pos": "動 自",
-       "ja": "von et.³ handeln 〜を扱う",
+       "ja": "行動する、扱う、商う",
+       "note": "von et.³ handeln 〜を扱う",
        "aid": "w_71e697f4a2"
       },
       {
@@ -1083,7 +1086,8 @@
        "w": "ausmalen",
        "lemma": "ausmalen",
        "pos": "動 分離",
-       "ja": "sich³ et.⁴ ausmalen 思い描く",
+       "ja": "色を塗る、描き出す",
+       "note": "sich³ et.⁴ ausmalen 思い描く",
        "aid": "w_7688b57571"
       },
       {
@@ -1126,7 +1130,8 @@
        "w": "an allen Ecken und Enden",
        "lemma": "an allen Ecken und Enden",
        "pos": "熟語",
-       "ja": "いたるところで",
+       "ja": "an 〜で｜alle すべての｜Ecke 角｜Ende 端",
+       "note": "an allen Ecken und Enden いたるところで",
        "aid": "w_88cb7e66e7"
       },
       {
@@ -1452,10 +1457,11 @@
       },
       {
        "w": "zuteil",
-       "lemma": "zuteil werden",
-       "pos": "熟語",
-       "ja": "（3格に）与えられる",
-       "aid": "w_7674aa8894"
+       "lemma": "zuteil",
+       "pos": "副",
+       "ja": "（人に）分け与えられて",
+       "note": "zuteil werden （3格に）与えられる",
+       "aid": "w_72fd4c4bc5"
       }
      ]
     },
@@ -2002,7 +2008,8 @@
        "w": "geschritten",
        "lemma": "schreiten",
        "pos": "動 自",
-       "ja": "an et.⁴ schreiten 〜に取りかかる（過去分詞）",
+       "ja": "歩む、進む",
+       "note": "an et.⁴ schreiten 〜に取りかかる（過去分詞）",
        "aid": "w_6390fa1b5c"
       }
      ]
@@ -2029,10 +2036,11 @@
      "words": [
       {
        "w": "vor sich",
-       "lemma": "vor sich gehen",
-       "pos": "熟語",
-       "ja": "起こる",
-       "aid": "w_e9fa50effc"
+       "lemma": "gehen",
+       "pos": "動",
+       "ja": "行く、進む",
+       "note": "vor sich gehen 起こる",
+       "aid": "w_fbd50dafc7"
       }
      ]
     },
@@ -2300,7 +2308,8 @@
        "w": "aufbaut",
        "lemma": "aufbauen",
        "pos": "動 分離",
-       "ja": "sich auf et.³ aufbauen 〜の上に築かれる",
+       "ja": "組み立てる",
+       "note": "sich auf et.³ aufbauen 〜の上に築かれる",
        "aid": "w_7b732c2fd2"
       }
      ]
@@ -2413,7 +2422,8 @@
        "w": "verspricht",
        "lemma": "versprechen",
        "pos": "動 他",
-       "ja": "sich³ et.⁴ versprechen 〜を期待する",
+       "ja": "約束する",
+       "note": "sich³ et.⁴ versprechen 〜を期待する",
        "aid": "w_8696adab9c"
       },
       {
@@ -2865,7 +2875,8 @@
        "w": "einstellt",
        "lemma": "einstellen",
        "pos": "動 再帰",
-       "ja": "sich einstellen 生じる",
+       "ja": "合わせる、やめる",
+       "note": "sich einstellen 生じる",
        "aid": "w_5a22cc8de9"
       }
      ]
@@ -3996,7 +4007,8 @@
        "w": "begeben",
        "lemma": "begeben",
        "pos": "動 再帰",
-       "ja": "sich in et.⁴ begeben 〜に身をゆだねる",
+       "ja": "（再帰）赴く、起こる",
+       "note": "sich in et.⁴ begeben 〜に身をゆだねる",
        "aid": "w_449d86669e"
       }
      ]
@@ -4868,10 +4880,11 @@
      "words": [
       {
        "w": "Eintrag",
-       "lemma": "et.³ Eintrag tun",
-       "pos": "熟語",
-       "ja": "〜を損なう",
-       "aid": "w_cb938e2804"
+       "lemma": "der Eintrag",
+       "pos": "名 男",
+       "ja": "記入；（古）損害",
+       "note": "et.³ Eintrag tun 〜を損なう",
+       "aid": "w_1cfd408504"
       },
       {
        "w": "Hast",
@@ -5156,7 +5169,8 @@
        "w": "aus dem Felde schlagen",
        "lemma": "jn. aus dem Felde schlagen",
        "pos": "熟語",
-       "ja": "打ち負かす",
+       "ja": "aus 〜から｜Feld 野原、戦場｜schlagen 打つ",
+       "note": "jn. aus dem Felde schlagen 打ち負かす",
        "aid": "w_5dca6193fe"
       }
      ]

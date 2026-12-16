@@ -191,3 +191,7 @@ td.cspk { width: 30px; padding-right: 0; }
 .swipe { position: relative; overflow: hidden; background: #d9534f; }
 .swipe .swdel { position: absolute; right: 16px; top: 50%; transform: translateY(-50%); color: #fff; font-weight: 600; font-size: 14px; }
 .swipe .row { position: relative; touch-action: pan-y; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; -webkit-user-drag: none; }
+
+/* 単語の意味：単語そのものの意味の下に熟語・用法 */
+.widi { margin-top: 4px; padding-top: 4px; border-top: 1px dashed var(--line); font-size: 13px; }
+.widi .widl { display: inline-block; font-size: 11px; color: var(--muted); margin-bottom: 1px; }

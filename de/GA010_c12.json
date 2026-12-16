@@ -545,7 +545,8 @@
        "w": "begriffen",
        "lemma": "begriffen",
        "pos": "形",
-       "ja": "in … begriffen sein ～の最中である",
+       "ja": "（〜の）途中にある",
+       "note": "in … begriffen sein ～の最中である",
        "aid": "w_732524fb13"
       },
       {
@@ -671,10 +672,11 @@
      "words": [
       {
        "w": "geht",
-       "lemma": "vor sich gehen",
+       "lemma": "gehen",
        "pos": "動",
-       "ja": "起こる",
-       "aid": "w_e9fa50effc"
+       "ja": "行く、進む",
+       "note": "vor sich gehen 起こる",
+       "aid": "w_fbd50dafc7"
       }
      ]
     },
@@ -713,7 +715,8 @@
        "w": "Abrede",
        "lemma": "die Abrede",
        "pos": "名 女",
-       "ja": "in Abrede stellen 否定する",
+       "ja": "取り決め、申し合わせ",
+       "note": "in Abrede stellen 否定する",
        "aid": "w_11b12a0758"
       },
       {
@@ -1293,7 +1296,8 @@
        "w": "zutage",
        "lemma": "zutage",
        "pos": "副",
-       "ja": "zutage treten 明るみに出る",
+       "ja": "明るみに",
+       "note": "zutage treten 明るみに出る",
        "aid": "w_5164dc604c"
       },
       {
@@ -2679,7 +2683,8 @@
        "w": "Irre",
        "lemma": "die Irre",
        "pos": "名 女",
-       "ja": "in die Irre führen 迷わせる",
+       "ja": "迷い、迷路",
+       "note": "in die Irre führen 迷わせる",
        "aid": "w_4e3ccbc968"
       },
       {

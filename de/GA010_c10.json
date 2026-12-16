@@ -37,7 +37,8 @@
        "w": "Erheben",
        "lemma": "erheben",
        "pos": "動 再帰",
-       "ja": "sich erheben 昇る（名詞化）",
+       "ja": "上げる、高める",
+       "note": "sich erheben 昇る（名詞化）",
        "aid": "w_ce0f081f0d"
       },
       {
@@ -1189,7 +1190,8 @@
        "w": "kümmern",
        "lemma": "kümmern",
        "pos": "動 再帰",
-       "ja": "sich um jn. kümmern 〜を気にかける",
+       "ja": "気にかけさせる、かまう",
+       "note": "sich um jn. kümmern 〜を気にかける",
        "aid": "w_9de392e300"
       }
      ]
@@ -2805,7 +2807,8 @@
        "w": "laden",
        "lemma": "laden",
        "pos": "動 他",
-       "ja": "auf sich laden 背負う",
+       "ja": "積む、負わせる",
+       "note": "auf sich laden 背負う",
        "aid": "w_6566acabef"
       }
      ]
@@ -3155,7 +3158,8 @@
        "w": "rechnen",
        "lemma": "rechnen",
        "pos": "動 自",
-       "ja": "mit … rechnen 考えに入れる",
+       "ja": "計算する、数える",
+       "note": "mit … rechnen 考えに入れる",
        "aid": "w_bb176c9728"
       }
      ]

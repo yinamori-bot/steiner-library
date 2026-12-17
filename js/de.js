@@ -263,11 +263,25 @@ async function renderDe(id, startP) {
     rtimer = setTimeout(async () => {
       let pi = paras.findIndex(el => el.getBoundingClientRect().bottom > 80);
       if (pi < 0) pi = paras.length - 1;
+      // 段落を読み終えた印（意訳を開いて閉じた・次の段落の文を開いた）があれば、そちらを優先
+      if (markP != null) { if (pi < markP - 1) markP = null; else if (markP > pi) pi = Math.min(markP, paras.length - 1); }
       const rec = (await getRecent()).filter(r => r.de !== d.id);
       rec.unshift({ de: d.id, title: `${d.ga} ${d.title_ja}`, part: d.part_ja, p: pi, n: d.paragraphs[pi] ? d.paragraphs[pi].n : '', at: Date.now() });
       await DB.put('state', 'recent', rec.slice(0, 30));
     }, 600);
   };
+  let markP = null;
+  // 段落の意訳を開いて閉じたら、その段落は読み終えたとみなし、次の段落の先頭を続きの位置にする
+  art.addEventListener('toggle', e => {
+    const det = e.target; if (!det.matches || !det.matches('details.free')) return;
+    const pi = paras.indexOf(det.closest('section.para'));
+    if (det.open) det.dataset.seen = '1'; else if (det.dataset.seen && pi >= 0) { markP = pi + 1; remember(); }
+  }, true);
+  // 文を開いたら、その文の段落を今いる段落とみなす
+  art.addEventListener('click', e => {
+    const sent = e.target.closest('.sent'); if (!sent || !e.target.closest('.dex')) return;
+    setTimeout(() => { if (!sent.classList.contains('open')) return; const pi = +sent.dataset.id.split('-')[0]; if (markP == null || pi >= markP - 1) { markP = pi; remember(); } }, 0);
+  });
   remember();
   window.addEventListener('scroll', remember, { passive: true });
   state.cleanup = () => { window.removeEventListener('scroll', remember); if ('speechSynthesis' in window) speechSynthesis.cancel(); if (deAudio) { deAudio.pause(); deAudio = null; } };

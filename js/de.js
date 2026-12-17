@@ -256,7 +256,9 @@ async function renderDe(id, startP) {
   $('#derate').oninput = e => { DE.rate = +e.target.value; if (deAudio) deAudio.playbackRate = DE.rate; localStorage.deRate = DE.rate; $('#derateval').textContent = DE.rate.toFixed(2); };
   // 読んでいる位置を覚えて「続きから」に出す
   const paras = [...art.querySelectorAll('section.para')];
-  if (startP != null && paras[+startP]) paras[+startP].scrollIntoView({ block: 'start' });
+  // 段落番号 [n] が上のバーに隠れないよう、バーの高さぶん下げて表示する
+  const goPara = el => { const h = ($('header#top') || { offsetHeight: 0 }).offsetHeight; window.scrollTo(0, el.getBoundingClientRect().top + window.scrollY - h - 4); };
+  if (startP != null && paras[+startP]) { goPara(paras[+startP]); requestAnimationFrame(() => goPara(paras[+startP])); }
   let rtimer;
   const remember = () => {
     clearTimeout(rtimer);

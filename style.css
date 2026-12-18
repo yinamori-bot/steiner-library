@@ -195,3 +195,8 @@ td.cspk { width: 30px; padding-right: 0; }
 /* 単語の意味：単語そのものの意味の下に熟語・用法 */
 .widi { margin-top: 4px; padding-top: 4px; border-top: 1px dashed var(--line); font-size: 13px; }
 .widi .widl { display: inline-block; font-size: 11px; color: var(--muted); margin-bottom: 1px; }
+
+/* 未登録候補 */
+.badge.cand { background: #9a7b4f; }
+.ask { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 10px; user-select: text; -webkit-user-select: text; }
+.book table th { text-align: left; white-space: nowrap; padding-right: 12px; }

@@ -1,0 +1,2244 @@
+{
+"built": "2026-12-18",
+"note": "Notion「書籍 / Steiner」に無いシュタイナー邦訳書の候補。出典: 出版社・紀伊國屋・寺石悦章「シュタイナー全集邦訳リスト」",
+"items": [
+{
+"title": "境域の秘密",
+"translators": "竹腰郁子・高橋巖",
+"publisher": "春秋社",
+"date": "2026-01",
+"ga": [
+"GA147"
+],
+"isbn": "9784393325766",
+"ebook": "有",
+"note": "",
+"group": "new",
+"id": "c000"
+},
+{
+"title": "自由の哲学［新版］",
+"translators": "森章吾",
+"publisher": "イザラ書房",
+"date": "2026-03",
+"ga": [
+"GA004"
+],
+"isbn": "9784756501608",
+"ebook": "",
+"note": "2017年版とは別の版",
+"group": "new",
+"id": "c001"
+},
+{
+"title": "農業講座［新装版］",
+"translators": "新田義之・市村温司・佐々木和子",
+"publisher": "イザラ書房",
+"date": "2026-05",
+"ga": [
+"GA327"
+],
+"isbn": "9784756501660",
+"ebook": "",
+"note": "2000年版とは別の版",
+"group": "new",
+"id": "c002"
+},
+{
+"title": "大天使たちの時代",
+"translators": "浅田豊",
+"publisher": "涼風書林",
+"date": "2026",
+"ga": [
+"GA240"
+],
+"isbn": "",
+"ebook": "",
+"note": "カルマ的関連の秘教的考察",
+"group": "new",
+"id": "c003"
+},
+{
+"title": "我々はどこから来たのか、何者なのか、どこへ行くのか",
+"translators": "内村真澄",
+"publisher": "PUBFUN",
+"date": "2026",
+"ga": [
+"GA053",
+"GA194",
+"GA236"
+],
+"isbn": "",
+"ebook": "",
+"note": "講演集",
+"group": "new",
+"id": "c004"
+},
+{
+"title": "キリストの祭祀とドルイドの祭祀",
+"translators": "内村真澄",
+"publisher": "パブファンセルフ",
+"date": "2026",
+"ga": [
+"GA096",
+"GA224",
+"GA228"
+],
+"isbn": "",
+"ebook": "",
+"note": "講演集",
+"group": "new",
+"id": "c005"
+},
+{
+"title": "「怒り・真理・祈り」の使命",
+"translators": "小倉大輔",
+"publisher": "",
+"date": "2026",
+"ga": [
+"GA058",
+"GA059",
+"GA159"
+],
+"isbn": "",
+"ebook": "",
+"note": "出版社不明",
+"group": "new",
+"id": "c006"
+},
+{
+"title": "神秘劇",
+"translators": "高橋巖・飯塚立人編",
+"publisher": "春秋社",
+"date": "2025-11",
+"ga": [
+"GA014"
+],
+"isbn": "9784393325735",
+"ebook": "有",
+"note": "四部作の全訳",
+"group": "new",
+"id": "c007"
+},
+{
+"title": "社会問題の核心［新装版］",
+"translators": "高橋巖",
+"publisher": "春秋社",
+"date": "2025-09",
+"ga": [
+"GA023",
+"GA024"
+],
+"isbn": "9784393325759",
+"ebook": "有",
+"note": "2010年版の改題新装",
+"group": "new",
+"id": "c008"
+},
+{
+"title": "社会の未来［新装版］ 1919年の講演録",
+"translators": "高橋巖",
+"publisher": "春秋社",
+"date": "2025-09",
+"ga": [
+"GA023",
+"GA189",
+"GA332a"
+],
+"isbn": "9784393325742",
+"ebook": "有",
+"note": "2009年版の新装",
+"group": "new",
+"id": "c009"
+},
+{
+"title": "シュタイナーのカルマ論［新装版］",
+"translators": "高橋巖",
+"publisher": "春秋社",
+"date": "2025-06",
+"ga": [
+"GA120"
+],
+"isbn": "9784393325728",
+"ebook": "有",
+"note": "",
+"group": "new",
+"id": "c010"
+},
+{
+"title": "シュタイナーの言葉［新装版］",
+"translators": "高橋巖・飯塚立人編",
+"publisher": "春秋社",
+"date": "2025-06",
+"ga": [],
+"isbn": "9784393325711",
+"ebook": "有",
+"note": "",
+"group": "new",
+"id": "c011"
+},
+{
+"title": "［3］宗教治療・教育・人生",
+"translators": "高橋巖・飯塚立人編",
+"publisher": "春秋社",
+"date": "2025",
+"ga": [
+"GA308",
+"GA318"
+],
+"isbn": "",
+"ebook": "",
+"note": "「霊界から社会へ」三部作の3",
+"group": "new",
+"id": "c012"
+},
+{
+"title": "［2］エジプトの神話と秘儀",
+"translators": "高橋巖・飯塚立人編",
+"publisher": "春秋社",
+"date": "2025",
+"ga": [
+"GA106"
+],
+"isbn": "",
+"ebook": "",
+"note": "同シリーズの2",
+"group": "new",
+"id": "c013"
+},
+{
+"title": "太陽の門と月の門",
+"translators": "丹羽敏雄・浅田豊",
+"publisher": "涼風書林",
+"date": "2025",
+"ga": [
+"GA240"
+],
+"isbn": "",
+"ebook": "",
+"note": "",
+"group": "new",
+"id": "c014"
+},
+{
+"title": "星を解く",
+"translators": "内村真澄",
+"publisher": "PUBFUN",
+"date": "2025-03",
+"ga": [
+"GA058",
+"GA137",
+"GA181"
+],
+"isbn": "",
+"ebook": "",
+"note": "未訳講演3つ",
+"group": "new",
+"id": "c015"
+},
+{
+"title": "［1］霊界から社会へ到る道",
+"translators": "高橋巖・飯塚立人編",
+"publisher": "春秋社",
+"date": "2024",
+"ga": [
+"GA035",
+"GA036",
+"GA130",
+"GA150",
+"GA152",
+"GA162",
+"GA189"
+],
+"isbn": "",
+"ebook": "",
+"note": "同シリーズの1",
+"group": "new",
+"id": "c016"
+},
+{
+"title": "人間生活の運命を形成するカルマ",
+"translators": "浅田豊",
+"publisher": "涼風書林",
+"date": "2024",
+"ga": [
+"GA239"
+],
+"isbn": "",
+"ebook": "",
+"note": "",
+"group": "new",
+"id": "c017"
+},
+{
+"title": "シュタイナー医学講義",
+"translators": "小林國力ほか",
+"publisher": "水声社",
+"date": "2024",
+"ga": [
+"GA313"
+],
+"isbn": "",
+"ebook": "",
+"note": "",
+"group": "new",
+"id": "c018"
+},
+{
+"title": "アントロポゾフィーのこころのこよみ",
+"translators": "鈴木一博",
+"publisher": "HannoGiBooks",
+"date": "2024",
+"ga": [
+"GA040"
+],
+"isbn": "",
+"ebook": "",
+"note": "",
+"group": "new",
+"id": "c019"
+},
+{
+"title": "シュタイナーの人間発達論 バイオグラフィーワークの背景",
+"translators": "内村真澄",
+"publisher": "イザラ書房",
+"date": "2023-12",
+"ga": [
+"GA058",
+"GA061",
+"GA176",
+"GA184",
+"GA201",
+"GA233a",
+"GA318"
+],
+"isbn": "9784756501592",
+"ebook": "",
+"note": "",
+"group": "new",
+"id": "c020"
+},
+{
+"title": "現代における個々人と人類の霊的成長とカルマ",
+"translators": "丹羽敏雄",
+"publisher": "涼風書林",
+"date": "2023",
+"ga": [
+"GA240"
+],
+"isbn": "",
+"ebook": "",
+"note": "",
+"group": "new",
+"id": "c021"
+},
+{
+"title": "シュタイナーの霊的天文学",
+"translators": "内村真澄",
+"publisher": "NextPublishing Authors Press",
+"date": "2023",
+"ga": [
+"GA136"
+],
+"isbn": "",
+"ebook": "",
+"note": "",
+"group": "new",
+"id": "c022"
+},
+{
+"title": "ミカエルの太陽諸力によるキリスト教の深化",
+"translators": "丹羽敏雄",
+"publisher": "涼風書林",
+"date": "2022",
+"ga": [
+"GA240"
+],
+"isbn": "",
+"ebook": "",
+"note": "",
+"group": "new",
+"id": "c023"
+},
+{
+"title": "アントロポゾフィー運動と現代の霊的生活",
+"translators": "浅田豊",
+"publisher": "涼風書林",
+"date": "2022",
+"ga": [
+"GA238"
+],
+"isbn": "",
+"ebook": "",
+"note": "",
+"group": "new",
+"id": "c024"
+},
+{
+"title": "シュタイナーの人間発達論①",
+"translators": "内村真澄",
+"publisher": "NextPublishing Authors Press",
+"date": "2022",
+"ga": [
+"GA061",
+"GA184"
+],
+"isbn": "",
+"ebook": "",
+"note": "",
+"group": "new",
+"id": "c025"
+},
+{
+"title": "シュタイナーの人間発達論②",
+"translators": "内村真澄",
+"publisher": "NextPublishing Authors Press",
+"date": "2022",
+"ga": [
+"GA176",
+"GA201",
+"GA318"
+],
+"isbn": "",
+"ebook": "",
+"note": "",
+"group": "new",
+"id": "c026"
+},
+{
+"title": "シュタイナーの人間発達論③",
+"translators": "内村真澄",
+"publisher": "NextPublishing Authors Press",
+"date": "2022",
+"ga": [
+"GA058",
+"GA233a"
+],
+"isbn": "",
+"ebook": "",
+"note": "",
+"group": "new",
+"id": "c027"
+},
+{
+"title": "死後の星めぐり",
+"translators": "内村真澄",
+"publisher": "NextPublishing Authors Press",
+"date": "2022",
+"ga": [
+"GA140"
+],
+"isbn": "",
+"ebook": "",
+"note": "",
+"group": "new",
+"id": "c028"
+},
+{
+"title": "アントロポゾフィー運動のカルマ的関連",
+"translators": "浅田豊",
+"publisher": "涼風書林",
+"date": "2021",
+"ga": [
+"GA237"
+],
+"isbn": "",
+"ebook": "",
+"note": "",
+"group": "new",
+"id": "c029"
+},
+{
+"title": "カルマ的・宇宙的関連から観た人生",
+"translators": "丹羽敏雄",
+"publisher": "涼風書林",
+"date": "2021",
+"ga": [
+"GA239"
+],
+"isbn": "",
+"ebook": "",
+"note": "",
+"group": "new",
+"id": "c030"
+},
+{
+"title": "カルマ認識と霊的・宗教的人生への衝動",
+"translators": "丹羽敏雄",
+"publisher": "涼風書林",
+"date": "2021",
+"ga": [
+"GA239"
+],
+"isbn": "",
+"ebook": "",
+"note": "",
+"group": "new",
+"id": "c031"
+},
+{
+"title": "人間と人類への霊的導き",
+"translators": "藤本佳志",
+"publisher": "本の研究社",
+"date": "2020",
+"ga": [
+"GA015"
+],
+"isbn": "",
+"ebook": "",
+"note": "",
+"group": "new",
+"id": "c032"
+},
+{
+"title": "シュタイナー世直し問答",
+"translators": "西川隆範",
+"publisher": "風濤社",
+"date": "2009",
+"ga": [
+"GA332a",
+"GA341"
+],
+"isbn": "",
+"ebook": "",
+"note": "",
+"group": "old",
+"id": "c033"
+},
+{
+"title": "自然と人間の生活",
+"translators": "西川隆範",
+"publisher": "風濤社",
+"date": "2004",
+"ga": [
+"GA223",
+"GA349",
+"GA350",
+"GA351",
+"GA352",
+"GA354"
+],
+"isbn": "",
+"ebook": "",
+"note": "",
+"group": "old",
+"id": "c034"
+},
+{
+"title": "天地の未来（初版）",
+"translators": "西川隆範",
+"publisher": "風濤社",
+"date": "2011",
+"ga": [
+"GA107",
+"GA118",
+"GA174b"
+],
+"isbn": "",
+"ebook": "",
+"note": "",
+"group": "old",
+"id": "c035"
+},
+{
+"title": "テオゾフィー",
+"translators": "鈴木一博",
+"publisher": "ルドルフ・シュタイナーハウス",
+"date": "1998",
+"ga": [
+"GA009"
+],
+"isbn": "",
+"ebook": "",
+"note": "",
+"group": "old",
+"id": "c036"
+},
+{
+"title": "聖き夜との考えとわたしなる秘密",
+"translators": "鈴木一博",
+"publisher": "日本アントロポゾフィー協会",
+"date": "1992",
+"ga": [
+"GA165"
+],
+"isbn": "",
+"ebook": "",
+"note": "",
+"group": "old",
+"id": "c037"
+},
+{
+"title": "霊界の境域（初版）",
+"translators": "西川隆範",
+"publisher": "水声社",
+"date": "1986",
+"ga": [
+"GA012",
+"GA017"
+],
+"isbn": "",
+"ebook": "",
+"note": "",
+"group": "old",
+"id": "c038"
+},
+{
+"title": "オイリュトミー",
+"translators": "高橋巖",
+"publisher": "泰流社",
+"date": "1986",
+"ga": [
+"GA279"
+],
+"isbn": "",
+"ebook": "",
+"note": "",
+"group": "old",
+"id": "c039"
+},
+{
+"title": "現代の教育はどうあるべきか",
+"translators": "佐々木正昭",
+"publisher": "人智学出版社",
+"date": "1985",
+"ga": [
+"GA307"
+],
+"isbn": "",
+"ebook": "",
+"note": "",
+"group": "old",
+"id": "c040"
+},
+{
+"title": "教育の基礎としての一般人間学",
+"translators": "高橋巖",
+"publisher": "創林社",
+"date": "1985",
+"ga": [
+"GA293"
+],
+"isbn": "",
+"ebook": "",
+"note": "",
+"group": "old",
+"id": "c041"
+},
+{
+"title": "教育の基礎となる一般人間学",
+"translators": "新田義之",
+"publisher": "人智学出版社",
+"date": "1980",
+"ga": [
+"GA293"
+],
+"isbn": "",
+"ebook": "",
+"note": "",
+"group": "old",
+"id": "c042"
+},
+{
+"title": "農業講座",
+"translators": "新田義之ほか",
+"publisher": "人智学出版社",
+"date": "1987",
+"ga": [
+"GA327"
+],
+"isbn": "",
+"ebook": "",
+"note": "",
+"group": "old",
+"id": "c043"
+},
+{
+"title": "アカシャ年代記より",
+"translators": "高橋巖",
+"publisher": "国書刊行会",
+"date": "1984",
+"ga": [
+"GA011"
+],
+"isbn": "",
+"ebook": "",
+"note": "",
+"group": "old",
+"id": "c044"
+},
+{
+"title": "古い民俗伝承による聖夜劇 オーバーウーファーの聖夜劇",
+"translators": "隅田みどり・森尾朋子",
+"publisher": "自費出版",
+"date": "2001",
+"ga": [
+"GA043"
+],
+"isbn": "",
+"ebook": "",
+"note": "",
+"group": "old",
+"id": "c045"
+},
+{
+"title": "トマス・アクィナスの哲学",
+"translators": "神秘学遊戯団",
+"publisher": "シュタイナー研究室",
+"date": "",
+"ga": [
+"GA074"
+],
+"isbn": "",
+"ebook": "",
+"note": "",
+"group": "old",
+"id": "c046"
+},
+{
+"title": "神秘学概論",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA013"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう35",
+"group": "kindle",
+"no": 35,
+"id": "c047"
+},
+{
+"title": "四つの神秘劇　GA14　その1",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA014"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう29",
+"group": "kindle",
+"no": 29,
+"id": "c048"
+},
+{
+"title": "四つの神秘劇　GA14　その2",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA014"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう30",
+"group": "kindle",
+"no": 30,
+"id": "c049"
+},
+{
+"title": "個人と人類の霊的導き",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA015"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう8",
+"group": "kindle",
+"no": 8,
+"id": "c050"
+},
+{
+"title": "人間の謎",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA020"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう42",
+"group": "kindle",
+"no": 42,
+"id": "c051"
+},
+{
+"title": "魂の謎",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA021"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう92",
+"group": "kindle",
+"no": 92,
+"id": "c052"
+},
+{
+"title": "人間と宇宙の思考＆緑の蛇と百合の童話",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA022"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう61",
+"group": "kindle",
+"no": 61,
+"id": "c053"
+},
+{
+"title": "三層構造の社会秩序",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA023"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう23",
+"group": "kindle",
+"no": 23,
+"id": "c054"
+},
+{
+"title": "三層構造の社会秩序と現代の状況についてのエッセイ",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA024"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう24",
+"group": "kindle",
+"no": 24,
+"id": "c055"
+},
+{
+"title": "人智学の原理",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA026"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう59",
+"group": "kindle",
+"no": 59,
+"id": "c056"
+},
+{
+"title": "セラピーの基礎　霊的知識による治癒術の拡張",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA027"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう25",
+"group": "kindle",
+"no": 25,
+"id": "c057"
+},
+{
+"title": "化学の結婚",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA035"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう82",
+"group": "kindle",
+"no": 82,
+"id": "c058"
+},
+{
+"title": "オーバーウーファーのクリスマス劇",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA043"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう68",
+"group": "kindle",
+"no": 68,
+"id": "c059"
+},
+{
+"title": "魂と世界観に関する霊的な教え",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA052"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう84",
+"group": "kindle",
+"no": 84,
+"id": "c060"
+},
+{
+"title": "魂と霊に関する知識",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA056"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう95",
+"group": "kindle",
+"no": 95,
+"id": "c061"
+},
+{
+"title": "どこでどのように霊を見出すか",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA057"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう99",
+"group": "kindle",
+"no": 99,
+"id": "c062"
+},
+{
+"title": "祝祭劇パンドラ＆魂の変容 魂の体験の道　その1",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA058"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう86",
+"group": "kindle",
+"no": 86,
+"id": "c063"
+},
+{
+"title": "魂の変容 魂の体験の道 その2 ＆人智学から観た子供の教育",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA059"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう89",
+"group": "kindle",
+"no": 89,
+"id": "c064"
+},
+{
+"title": "霊と物質　生と死",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA066"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう100",
+"group": "kindle",
+"no": 100,
+"id": "c065"
+},
+{
+"title": "自然科学のさまざまな分野と天文学の関係",
+"translators": "",
+"publisher": "Kindle",
+"date": "",
+"ga": [
+"GA073a"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "",
+"group": "kindle",
+"no": 999,
+"id": "c066"
+},
+{
+"title": "西洋と東洋の世界的対立性",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA083"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう18",
+"group": "kindle",
+"no": 18,
+"id": "c067"
+},
+{
+"title": "秘教の基本要素",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA093a"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう101",
+"group": "kindle",
+"no": 101,
+"id": "c068"
+},
+{
+"title": "霊的科学的な人間学",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA107"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう103",
+"group": "kindle",
+"no": 103,
+"id": "c069"
+},
+{
+"title": "ヨハネの福音書と他の三つの福音書との関係",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA112"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう60",
+"group": "kindle",
+"no": 60,
+"id": "c070"
+},
+{
+"title": "エーテル界におけるキリストの降臨",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA118"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう75",
+"group": "kindle",
+"no": 75,
+"id": "c071"
+},
+{
+"title": "ゲルマン神話北欧神話との関連における個々の魂の使命",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA121"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう73",
+"group": "kindle",
+"no": 73,
+"id": "c072"
+},
+{
+"title": "秘教的キリスト教とローゼンクロイツの使命",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA130"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう76",
+"group": "kindle",
+"no": 76,
+"id": "c073"
+},
+{
+"title": "アカシックリサーチより第五の福音書",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA148"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう77",
+"group": "kindle",
+"no": 77,
+"id": "c074"
+},
+{
+"title": "ゴルゴダの秘儀の前兆",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA152"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう74",
+"group": "kindle",
+"no": 74,
+"id": "c075"
+},
+{
+"title": "人間の内なる本質そして死と再生の間の生命",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA153"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう71",
+"group": "kindle",
+"no": 71,
+"id": "c076"
+},
+{
+"title": "人間と元素霊の世界との関わり",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA158"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう44",
+"group": "kindle",
+"no": 44,
+"id": "c077"
+},
+{
+"title": "霊学の光に照らされた芸術的実存的問い",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA162"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう85",
+"group": "kindle",
+"no": 85,
+"id": "c078"
+},
+{
+"title": "偶然、必然、そして摂理――想像的認識と死後の出来事",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA163"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう97",
+"group": "kindle",
+"no": 97,
+"id": "c079"
+},
+{
+"title": "思考の価値",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA164"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう55",
+"group": "kindle",
+"no": 55,
+"id": "c080"
+},
+{
+"title": "宇宙と個人　12の気分",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA169"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう41",
+"group": "kindle",
+"no": 41,
+"id": "c081"
+},
+{
+"title": "宇宙と人間の変容＆ゴルゴダの謎を理解するための基礎",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA175"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう66",
+"group": "kindle",
+"no": 66,
+"id": "c082"
+},
+{
+"title": "闇の霊の転落",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA177"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう5",
+"group": "kindle",
+"no": 5,
+"id": "c083"
+},
+{
+"title": "個別の霊的存在と人間の魂におけるその働き",
+"translators": "",
+"publisher": "Kindle",
+"date": "",
+"ga": [
+"GA178"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "",
+"group": "kindle",
+"no": 999,
+"id": "c084"
+},
+{
+"title": "地上の死と宇宙的な命",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA181"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう72",
+"group": "kindle",
+"no": 72,
+"id": "c085"
+},
+{
+"title": "死は生の変容",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA182"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう54",
+"group": "kindle",
+"no": 54,
+"id": "c086"
+},
+{
+"title": "意識の問題として捉えた社会的問題",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA189"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう27",
+"group": "kindle",
+"no": 27,
+"id": "c087"
+},
+{
+"title": "意識の問題としての社会問題",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA191"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう98",
+"group": "kindle",
+"no": 98,
+"id": "c088"
+},
+{
+"title": "社会問題と教育問題の霊学的考察",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA192"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう108",
+"group": "kindle",
+"no": 108,
+"id": "c089"
+},
+{
+"title": "社会形態の基礎としての精神科学",
+"translators": "",
+"publisher": "Kindle",
+"date": "",
+"ga": [
+"GA199"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "",
+"group": "kindle",
+"no": 999,
+"id": "c090"
+},
+{
+"title": "シラーの美的書簡＆新しい霊性と20世紀のキリスト体験",
+"translators": "",
+"publisher": "Kindle",
+"date": "",
+"ga": [
+"GA200"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "",
+"group": "kindle",
+"no": 999,
+"id": "c091"
+},
+{
+"title": "小宇宙と大宇宙の対応関係",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA201"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう40",
+"group": "kindle",
+"no": 40,
+"id": "c092"
+},
+{
+"title": "地球規模の発展に対する人類の責任",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA203"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう102",
+"group": "kindle",
+"no": 102,
+"id": "c093"
+},
+{
+"title": "世界の魂そして世界の霊になる人間　その1",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA205"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう37",
+"group": "kindle",
+"no": 37,
+"id": "c094"
+},
+{
+"title": "世界の魂そして世界の霊になる人間　その2",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA206"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう38",
+"group": "kindle",
+"no": 38,
+"id": "c095"
+},
+{
+"title": "人間の質問と宇宙からの答え",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA213"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう48",
+"group": "kindle",
+"no": 48,
+"id": "c096"
+},
+{
+"title": "三位一体の神秘",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA214"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう43",
+"group": "kindle",
+"no": 43,
+"id": "c097"
+},
+{
+"title": "人智学における哲学、宇宙論、そして宗教",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA215"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう58",
+"group": "kindle",
+"no": 58,
+"id": "c098"
+},
+{
+"title": "若い世代へ",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA217"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう51",
+"group": "kindle",
+"no": 51,
+"id": "c099"
+},
+{
+"title": "知的な堕落・罪からの霊的な高揚",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA220"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう67",
+"group": "kindle",
+"no": 67,
+"id": "c100"
+},
+{
+"title": "地上の知識と天上の洞察",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA221"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう57",
+"group": "kindle",
+"no": 57,
+"id": "c101"
+},
+{
+"title": "文化という現象ー人智学の三つの視点",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA225"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう78",
+"group": "kindle",
+"no": 78,
+"id": "c102"
+},
+{
+"title": "意識の進化",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA227"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう47",
+"group": "kindle",
+"no": 47,
+"id": "c103"
+},
+{
+"title": "秘儀知識と秘儀の中心地",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA232"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう81",
+"group": "kindle",
+"no": 81,
+"id": "c104"
+},
+{
+"title": "人類の秘儀史の一部としての復活祭",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA233a"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう79",
+"group": "kindle",
+"no": 79,
+"id": "c105"
+},
+{
+"title": "人智学的世界観への入門",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA234"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう33",
+"group": "kindle",
+"no": 33,
+"id": "c106"
+},
+{
+"title": "カルマ的な人間関係について　その1",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA235"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう9",
+"group": "kindle",
+"no": 9,
+"id": "c107"
+},
+{
+"title": "シュタイナー講義：カルマ的な人間関係",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA235"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう番外編",
+"group": "kindle",
+"no": 999,
+"id": "c108"
+},
+{
+"title": "カルマ的な人間関係について　その2",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA236"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう10",
+"group": "kindle",
+"no": 10,
+"id": "c109"
+},
+{
+"title": "カルマ的な人間関係について　その3",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA237"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう11",
+"group": "kindle",
+"no": 11,
+"id": "c110"
+},
+{
+"title": "カルマ的な人間関係について　その4",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA238"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう12",
+"group": "kindle",
+"no": 12,
+"id": "c111"
+},
+{
+"title": "カルマ的な人間関係について　その5＆その7",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA239"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう14",
+"group": "kindle",
+"no": 14,
+"id": "c112"
+},
+{
+"title": "シュタイナー講義：カルマ的な人間関係2",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA239"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう番外編",
+"group": "kindle",
+"no": 999,
+"id": "c113"
+},
+{
+"title": "カルマ的な人間関係について　その6＆その8",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA240"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう15",
+"group": "kindle",
+"no": 15,
+"id": "c114"
+},
+{
+"title": "秘儀参入者の意識　霊的探究の真の道と誤った道",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA243"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう107",
+"group": "kindle",
+"no": 107,
+"id": "c115"
+},
+{
+"title": "ファーストクラスでの講義1",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA270"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう13",
+"group": "kindle",
+"no": 13,
+"id": "c116"
+},
+{
+"title": "ファーストクラスでの講義2",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA270"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう20",
+"group": "kindle",
+"no": 20,
+"id": "c117"
+},
+{
+"title": "ファーストクラスでの講義3",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA270"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう31",
+"group": "kindle",
+"no": 31,
+"id": "c118"
+},
+{
+"title": "秘教的な象徴印と柱の図像",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA284"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう105",
+"group": "kindle",
+"no": 105,
+"id": "c119"
+},
+{
+"title": "色の本質",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA291"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう45",
+"group": "kindle",
+"no": 45,
+"id": "c120"
+},
+{
+"title": "教育芸術　方法論と教授法",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA294"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう46",
+"group": "kindle",
+"no": 46,
+"id": "c121"
+},
+{
+"title": "教育芸術　ゼミナール討議",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA295"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう106",
+"group": "kindle",
+"no": 106,
+"id": "c122"
+},
+{
+"title": "ヴァルドルフ学校　職員会議の記録　その1",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA300a"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう63",
+"group": "kindle",
+"no": 63,
+"id": "c123"
+},
+{
+"title": "ヴァルドルフ学校　職員会議の記録　その2",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA300b"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう65",
+"group": "kindle",
+"no": 65,
+"id": "c124"
+},
+{
+"title": "ヴァルドルフ学校　職員会議の記録　その3",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA300c"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう69",
+"group": "kindle",
+"no": 69,
+"id": "c125"
+},
+{
+"title": "霊科学による教育 教授術の刷新",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA301"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう90",
+"group": "kindle",
+"no": 90,
+"id": "c126"
+},
+{
+"title": "人間性への知識に基づいた教育と指導",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA302a"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう36",
+"group": "kindle",
+"no": 36,
+"id": "c127"
+},
+{
+"title": "人間の健全な発達",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA303"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう83",
+"group": "kindle",
+"no": 83,
+"id": "c128"
+},
+{
+"title": "若い医師たちへの講義",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA316"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう7",
+"group": "kindle",
+"no": 7,
+"id": "c129"
+},
+{
+"title": "牧会医学講座",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA318"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう21",
+"group": "kindle",
+"no": 21,
+"id": "c130"
+},
+{
+"title": "物理学発展のための精神的科学的衝動",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA320"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう39",
+"group": "kindle",
+"no": 39,
+"id": "c131"
+},
+{
+"title": "温かさの講座（熱理論）",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA321"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう50",
+"group": "kindle",
+"no": 50,
+"id": "c132"
+},
+{
+"title": "自然科学の境界線",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA322"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう96",
+"group": "kindle",
+"no": 96,
+"id": "c133"
+},
+{
+"title": "自然科学のさまざまな分野と天文学の関係",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA323"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう22",
+"group": "kindle",
+"no": 22,
+"id": "c134"
+},
+{
+"title": "自然科学そして人類の歴史的発展 古代から現在まで",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA325"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう94",
+"group": "kindle",
+"no": 94,
+"id": "c135"
+},
+{
+"title": "農業講座",
+"translators": "",
+"publisher": "Kindle",
+"date": "",
+"ga": [
+"GA327"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "",
+"group": "kindle",
+"no": 999,
+"id": "c136"
+},
+{
+"title": "農業論",
+"translators": "",
+"publisher": "Kindle",
+"date": "",
+"ga": [
+"GA327"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "",
+"group": "kindle",
+"no": 999,
+"id": "c137"
+},
+{
+"title": "現代の大きな問いと人智学的な霊的知識・上巻",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA336"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう52",
+"group": "kindle",
+"no": 52,
+"id": "c138"
+},
+{
+"title": "現代の大きな問いと人智学的な霊的知識・下巻",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA336"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう53",
+"group": "kindle",
+"no": 53,
+"id": "c139"
+},
+{
+"title": "社会的実践その1",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA337a"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう104",
+"group": "kindle",
+"no": 104,
+"id": "c140"
+},
+{
+"title": "国民経済学講義",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA340"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "",
+"group": "kindle",
+"no": 999,
+"id": "c141"
+},
+{
+"title": "黙示録と司祭の活動",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA346"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう19",
+"group": "kindle",
+"no": 19,
+"id": "c142"
+},
+{
+"title": "黙示録と司祭の働き",
+"translators": "",
+"publisher": "Kindle",
+"date": "",
+"ga": [
+"GA346"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "",
+"group": "kindle",
+"no": 999,
+"id": "c143"
+},
+{
+"title": "体魂霊の観点から人間を理解する、及び地球の初期状態について",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA347"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう70",
+"group": "kindle",
+"no": 70,
+"id": "c144"
+},
+{
+"title": "健康と病気",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA348"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう32",
+"group": "kindle",
+"no": 32,
+"id": "c145"
+},
+{
+"title": "地上における人間の生活とキリスト教の本質",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA349"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう56",
+"group": "kindle",
+"no": 56,
+"id": "c146"
+},
+{
+"title": "宇宙のリズムと人間のリズム",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA350"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう64",
+"group": "kindle",
+"no": 64,
+"id": "c147"
+},
+{
+"title": "人類の歴史と文明国の世界観",
+"translators": "訳者不詳",
+"publisher": "Kindle（シュタイナーを読もう）",
+"date": "",
+"ga": [
+"GA353"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "シュタイナーを読もう49",
+"group": "kindle",
+"no": 49,
+"id": "c148"
+},
+{
+"title": "地球と人類の進化および星の影響",
+"translators": "",
+"publisher": "Kindle",
+"date": "",
+"ga": [
+"GA354"
+],
+"isbn": "",
+"ebook": "電子版のみ",
+"note": "",
+"group": "kindle",
+"no": 999,
+"id": "c149"
+}
+]
+}

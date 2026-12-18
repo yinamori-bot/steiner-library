@@ -6,13 +6,14 @@ const $ = (s, r = document) => r.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const view = $('#view');
 const state = { cat: null, books: [], byId: {}, ga: [], gaById: {}, sections: {}, textCache: new Map(),
-  filters: { who: 'all', owned: 'all', text: 'all', sort: 'ga' }, gaFilter: 'books', q: '' };
+  filters: { who: 'all', owned: 'all', text: 'all', sort: 'ga', reg: 'notion', cg: 'new', csort: 'year' }, gaFilter: 'books', q: '', cands: [], candById: {} };
 
 // ---------- 起動 ----------
 async function boot() {
   const cat = await DB.get('data', 'catalog');
   if (cat) { setCatalog(cat); await buildAudioMap().catch(() => {}); }
   await loadDeIndex();
+  await loadCands();
   window.addEventListener('hashchange', route);
   $('#back').onclick = () => history.back();
   route();
@@ -38,7 +39,7 @@ function route() {
   const [path, query] = h.split('?');
   const parts = path.split('/').filter(Boolean).map(decodeURIComponent);
   const params = new URLSearchParams(query || '');
-  const tab = { '': 'home', books: 'books', book: 'books', ga: 'ga', search: 'search', read: 'books', de: 'books', dework: 'books', dewords: 'books' }[parts[0] || ''] || 'home';
+  const tab = { '': 'home', books: 'books', book: 'books', cand: 'books', ga: 'ga', search: 'search', read: 'books', de: 'books', dework: 'books', dewords: 'books' }[parts[0] || ''] || 'home';
   document.querySelectorAll('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.tab === tab));
   $('#back').hidden = parts.length < 2 && !['read', 'settings', 'dewords'].includes(parts[0]);
   $('#topright').innerHTML = '';
@@ -49,6 +50,7 @@ function route() {
     case undefined: return renderHome();
     case 'books': return renderBooks();
     case 'book': return renderBook(parts[1]);
+    case 'cand': return renderCand(parts[1]);
     case 'ga': return parts[1] ? renderGA(parts[1]) : renderGAList();
     case 'search': return renderSearch(params.get('q') || state.q);
     case 'read': return renderRead(params.get('f'), +params.get('s') || 0, params.get('p'), params.get('play') === '1');
@@ -249,9 +251,11 @@ function seg(name, cur, opts) {
 function renderBooks() {
   setTitle('本');
   const f = state.filters;
+  if (f.reg === 'cand') return renderCands();
   const list = filterBooks();
   view.innerHTML = `
     <div class="filters pad">
+      ${regSeg()}
       ${seg('who', f.who, [['all', 'すべての著者'], ['steiner', 'シュタイナー'], ['other', 'ほかの著者']])}
       ${seg('owned', f.owned, [['all', '所蔵すべて'], ['own', '持っている'], ['not', '持っていない']])}
       ${seg('text', f.text, [['all', '本文すべて'], ['yes', '本文あり'], ['no', '本文なし']])}
@@ -263,6 +267,85 @@ function renderBooks() {
     const v = e.target.dataset.v; if (!v) return;
     state.filters[s.dataset.name] = v; renderBooks();
   });
+}
+
+// ---------- 未登録候補（Notion にまだ無い邦訳書） ----------
+// candidates.json は書誌情報だけ（公開してよいもの）。登録はチャットで Claude に頼み、済んだものは一覧から外す。
+async function loadCands() {
+  try {
+    const r = await fetch('candidates.json', { cache: 'no-cache' });
+    const j = await r.json();
+    state.cands = j.items || [];
+    for (const c of state.cands) c.ga = (c.ga || []).map(ga3);
+    state.candById = Object.fromEntries(state.cands.map(c => [c.id, c]));
+    state.candBuilt = j.built;
+  } catch (e) { state.cands = []; }
+}
+function regSeg() {
+  return seg('reg', state.filters.reg, [['notion', '登録済みの本'], ['cand', `未登録候補 ${state.cands.length}`]]);
+}
+const CAND_GROUPS = [['new', '2020年以降'], ['kindle', 'Kindle'], ['old', '2019年以前'], ['all', 'すべて']];
+function candRow(c) {
+  const ga = c.ga.length ? c.ga.slice(0, 3).join('・') + (c.ga.length > 3 ? '…' : '') : '';
+  const sub = [c.group === 'kindle' && c.note ? c.note.replace('シュタイナーを読もう', '読もう ') : '', c.translators && (c.translators === '訳者不詳' ? c.translators : c.translators + ' 訳'), c.group === 'kindle' ? '' : c.publisher, c.date].filter(Boolean).join(' ・ ');
+  return `<a class="row" href="#/cand/${c.id}">
+    <div class="t">${esc(c.title)}</div>
+    <div class="sub">${ga ? `<span class="ga">${esc(ga)}</span>` : ''}${esc(sub)} <span class="badge cand">未登録</span>${c.ebook && c.ebook !== '電子版のみ' ? '<span class="badge text">電子版</span>' : ''}</div></a>`;
+}
+function renderCands() {
+  const f = state.filters;
+  let list = state.cands.filter(c => f.cg === 'all' || c.group === f.cg);
+  if (f.cg === 'kindle') list.sort((a, b) => (a.no || 999) - (b.no || 999) || firstGA(a) - firstGA(b));
+  else if (f.csort === 'ga') list.sort((a, b) => firstGA(a) - firstGA(b));
+  else list.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+  view.innerHTML = `
+    <div class="filters pad">
+      ${regSeg()}
+      ${seg('cg', f.cg, CAND_GROUPS)}
+      ${f.cg === 'kindle' ? '' : seg('csort', f.csort, [['year', '新しい順'], ['ga', 'GA順']])}
+      <p class="muted small">Notion「書籍 / Steiner」にまだ無いシュタイナーの邦訳書です（${esc(state.candBuilt || '')} 調べ）。登録したい本を開いて「登録を頼む」を押し、チャットに貼ってください。</p>
+      <div class="muted count">${list.length} 件</div>
+    </div>
+    <div id="list">${list.map(candRow).join('') || '<p class="pad muted">ありません。</p>'}</div>`;
+  view.querySelectorAll('.seg').forEach(s => s.onclick = e => {
+    const v = e.target.dataset.v; if (!v) return;
+    state.filters[s.dataset.name] = v; renderBooks();
+  });
+}
+function candAsk(c) {
+  return `「${c.title}」（${[c.translators && c.translators !== '訳者不詳' ? c.translators + '訳' : '', c.publisher, c.date, c.isbn ? 'ISBN ' + c.isbn : ''].filter(Boolean).join('、')}）をNotionに登録して`;
+}
+function renderCand(id) {
+  const c = state.candById[id];
+  if (!c) return go('#/books');
+  setTitle(c.title);
+  const gaChips = c.ga.map(g => `<a class="chip" href="#/ga/${g}">${g}${state.gaById[g] && state.gaById[g].ja ? ` ${esc(state.gaById[g].ja)}` : ''}</a>`).join('');
+  const same = state.books.filter(b => b.title.replace(/[\s　【［].*$/, '') === c.title.replace(/[\s　【［（].*$/, ''));
+  const ask = candAsk(c);
+  view.innerHTML = `
+    <article class="pad book">
+      <h2>${esc(c.title)}</h2>
+      <p class="who">ルドルフ・シュタイナー${c.translators ? ` ／ ${esc(c.translators)}${c.translators === '訳者不詳' ? '' : ' 訳'}` : ''}</p>
+      <p><span class="badge cand">未登録</span></p>
+      ${gaChips ? `<div class="chips">${gaChips}</div>` : ''}
+      <div class="tablewrap"><table>
+        <tr><th>出版社</th><td>${esc(c.publisher || '？')}</td></tr>
+        <tr><th>刊行</th><td>${esc(c.date || '？')}</td></tr>
+        ${c.isbn ? `<tr><th>ISBN</th><td>${esc(c.isbn)}</td></tr>` : ''}
+        <tr><th>電子版</th><td>${esc(c.ebook || '未確認')}</td></tr>
+        ${c.note ? `<tr><th>メモ</th><td>${esc(c.note)}</td></tr>` : ''}
+      </table></div>
+      ${c.isbn ? `<p><a class="btn" href="https://www.kinokuniya.co.jp/f/dsg-01-${esc(c.isbn)}" target="_blank" rel="noopener">紀伊國屋で見る</a></p>` : ''}
+      ${same.length ? `<h3>Notion にある同じ題の本</h3>${same.map(bookRow).join('')}` : ''}
+      <h3>Notion への登録</h3>
+      <p class="muted small">下の文をコピーして、チャットで Claude に送ってください。内容説明・目次などを調べて登録し、分からないところは聞き返します。</p>
+      <p class="ask">${esc(ask)}</p>
+      <button class="btn primary" id="copyask">登録を頼む（文をコピー）</button>
+    </article>`;
+  $('#copyask').onclick = async () => {
+    try { await navigator.clipboard.writeText(ask); $('#copyask').textContent = 'コピーしました'; }
+    catch (e) { $('#copyask').textContent = 'コピーできませんでした。上の文を長押しでコピーしてください'; }
+  };
 }
 
 // ---------- 本の詳しい情報 ----------
@@ -328,7 +411,8 @@ function renderGA(id) {
       ${deLinks([g.ga])}
       <h3>このGAを収めた本</h3>
     </article>
-    ${books.length ? books.map(bookRow).join('') : '<p class="pad muted">Notion の書誌に、このGAを収めた本はありません。</p>'}`;
+    ${books.length ? books.map(bookRow).join('') : '<p class="pad muted">Notion の書誌に、このGAを収めた本はありません。</p>'}
+    ${(() => { const cs = state.cands.filter(c => c.ga.includes(g.ga)); return cs.length ? `<h3 class="pad-x">未登録候補 <span class="muted">${cs.length}</span></h3>${cs.map(candRow).join('')}` : ''; })()}`;
 }
 
 // ---------- 検索 ----------
@@ -357,8 +441,10 @@ async function doSearch(q) {
     return hay.includes(nq);
   }).sort((a, b) => b.files.length - a.files.length || firstGA(a) - firstGA(b));
   const gaHits = gaq ? [] : state.ga.filter(g => nf(g.ja + ' ' + g.de).includes(nq)).slice(0, 20);
+  const candHits = state.cands.filter(c => gaq ? c.ga.includes(ga3('GA' + gaq[1])) : nf([c.title, c.translators, c.publisher, c.ga.join(' '), c.note].join(' ')).includes(nq));
   res.innerHTML = `
     <h2 class="pad-x">本 <span class="muted">${hits.length}</span></h2>${hits.slice(0, 50).map(bookRow).join('') || '<p class="pad muted">ありません。</p>'}
+    ${candHits.length ? `<h2 class="pad-x">未登録候補 <span class="muted">${candHits.length}</span></h2>${candHits.slice(0, 30).map(candRow).join('')}` : ''}
     ${gaHits.length ? `<h2 class="pad-x">GA <span class="muted">${gaHits.length}</span></h2>${gaHits.map(g => `<a class="row" href="#/ga/${g.ga}"><div class="t"><span class="ga">${g.ga}</span>${esc(g.ja)}</div><div class="sub">${esc(g.de)}</div></a>`).join('')}` : ''}
     <h2 class="pad-x">本文 <span class="muted" id="tcount">探しています…</span></h2><div id="thits"></div>`;
   if (gaq) { $('#tcount').textContent = ''; return; }

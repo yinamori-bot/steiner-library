@@ -74,6 +74,8 @@ form.search { display: flex; gap: 6px; } form.search input { flex: 1; font-size:
 .reader .text p::before { content: ''; position: absolute; left: -12px; top: 0; bottom: 0; width: 4px; border-radius: 2px; }
 .reader .text p.marked::before { background: var(--accent2); }
 .reader .text p.flash { animation: flash 2s ease-out; }
+.reader .text p.ind { padding-left: 2em; text-align: start; }
+.reader.vert .text p.ind { padding-left: 0; padding-top: 2em; }
 @keyframes flash { from { background: var(--mark); } to { background: transparent; } }
 .reader rt { font-size: .5em; }
 .secnav { display: flex; gap: 4px; align-items: center; margin: 6px 0; }

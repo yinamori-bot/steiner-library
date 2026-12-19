@@ -527,15 +527,41 @@ async function renderRead(path, s, p, autoplay) {
   const paras = [];
   // 著者の文章でない章（訳者あとがき・解説・参考文献など）は、段落の評価・疑問メモ・読み上げを出さない
   const na = !!secs[s].na;
+  // 行頭に空白が2つ以上ある行が続くところ（字下げした引用・詩など）は、改行・空行があっても1段落にまとめる（ユーザー指定12-19）。
+  // 段落は最初の行の番号で呼ぶ。中の行に付いていた評価・メモ・しおりは最初の行へ寄せる。
+  // ふつうの段落の字下げが2字以上の本（戯曲・秘教講義など）もあるので、その本でいちばん多い字下げより深い行だけを数える。
+  const IND = { test: L => indW(L) >= indTh };
+  const indW = L => L.length - L.replace(/^[　 ]+/, '').length;
+  const wc = {};
+  for (const L of lines) if (L.trim() && !SEP.test(L)) wc[indW(L)] = (wc[indW(L)] || 0) + 1;
+  const indMode = +Object.keys(wc).reduce((a, k) => wc[k] > (wc[a] || 0) ? k : a, 0);
+  const indTh = Math.max(2, indMode + 1);
+  let notesMoved = false;
   for (let i = from; i < to; i++) {
     const L = lines[i];
     if (!L.trim() || SEP.test(L)) continue;
     const isHead = i === secs[s].line && i > 0;  // 最初の区分でも見出しは見出しとして出す（目次を除いたため）
-    const marked = marks.some(m => m.line === i);
-    if (isHead) paras.push(`<p data-l="${i}" class="h${marked ? ' marked' : ''}">${fmt(L.replace(/^[　 ]+/, ''))}</p>`);
-    else if (na) paras.push(`<p data-l="${i}" class="${marked ? 'marked' : ''}">${fmt(L.replace(/^[　 ]+/, '　'))}</p>`);
-    else paras.push(paraBlock(i, fmt(L.replace(/^[　 ]+/, '　')), notes[i], marked));
+    let html, group = [i];
+    if (!isHead && IND.test(L)) {
+      for (let j = i + 1; j < to; j++) {
+        if (!lines[j].trim()) continue;
+        if (SEP.test(lines[j]) || !IND.test(lines[j])) break;
+        group.push(j);
+      }
+      if (group.length > 1) {
+        html = group.map(j => fmt(lines[j].replace(/^[　 ]+/, ''))).join('<br>');
+        for (const j of group.slice(1)) if (notes[j]) { if (!notes[i]) notes[i] = notes[j]; delete notes[j]; notesMoved = true; }
+        i = group[group.length - 1];
+      }
+    }
+    const marked = marks.some(m => group.includes(m.line));
+    const cls = group.length > 1 ? ' ind' : '';
+    if (!html) html = fmt(L.replace(/^[　 ]+/, isHead ? '' : '　'));
+    if (isHead) paras.push(`<p data-l="${group[0]}" class="h${marked ? ' marked' : ''}">${html}</p>`);
+    else if (na) paras.push(`<p data-l="${group[0]}" class="${(marked ? 'marked' : '') + cls}">${html}</p>`);
+    else paras.push(paraBlock(group[0], html, notes[group[0]], marked, cls));
   }
+  if (notesMoved) saveNotes(notesAll);
   const nav = `<div class="secnav">
       <button class="btn" ${s > 0 ? '' : 'disabled'} data-s="${s - 1}">‹ 前へ</button>
       <select id="secsel">${secs.map((x, i) => `<option value="${i}" ${i === s ? 'selected' : ''}>${esc(x.title.slice(0, 40))}</option>`).join('')}</select>
@@ -582,14 +608,18 @@ async function renderRead(path, s, p, autoplay) {
     const edge = prefs.vert ? e.clientY - r.top < 28 : e.clientX - r.left < 28;
     if (!edge) { const pj = el.closest('.pj'); if (pj && ctx.toggle && !(getSelection() || '').toString()) ctx.toggle(pj); return; }
     const line = +el.dataset.l;
+    // まとめた段落なら、次の段落の手前までの行を同じ段落とみなす
+    const nx = (el.closest('.pj') || el).nextElementSibling, end = nx && nx.dataset.l ? +nx.dataset.l : to;
+    const inPara = m => m.path === path && m.line >= line && m.line < end;
     let all = await getMarks();
-    if (all.some(m => m.path === path && m.line === line)) all = all.filter(m => !(m.path === path && m.line === line));
+    if (all.some(inPara)) all = all.filter(m => !inPara(m));
     else all.push({ path, s, line, p: 'L' + line, snip: lines[line].trim().slice(0, 60), at: Date.now() });
     await DB.put('state', 'marks', all);
     el.classList.toggle('marked');
   };
   // 開いた位置へ
-  const target = p && p.startsWith('L') ? view.querySelector(`.text p[data-l="${p.slice(1)}"]`) : null;
+  // 1段落にまとめた行の途中を指していても、その段落を開く
+  const target = p && p.startsWith('L') ? [...view.querySelectorAll('.text p[data-l]')].filter(x => +x.dataset.l <= +p.slice(1)).pop() || null : null;
   if (target) { target.scrollIntoView({ block: 'center', inline: 'center' }); target.classList.add('flash'); }
   else if (prefs.vert) reader.scrollLeft = reader.scrollWidth;
   // 読んでいる位置を覚える

@@ -36,9 +36,9 @@ function qInfo(n) {
   return `<span class="pqn" title="疑問・質問">？${qs.length}${na ? `<b>答${na}</b>` : ''}</span>`;
 }
 // 段落ひとつ：本文・評価ボタン・開くカード
-function paraBlock(i, html, n, marked) {
+function paraBlock(i, html, n, marked, cls = '') {
   const lv = (n && n.lv) || '';
-  return `<div class="pj${lv ? ' lv-' + lv : ''}" data-l="${i}"><p data-l="${i}" class="${marked ? 'marked' : ''}">${html}</p>
+  return `<div class="pj${lv ? ' lv-' + lv : ''}" data-l="${i}"><p data-l="${i}" class="${(marked ? 'marked' : '') + cls}">${html}</p>
     <div class="ui pfoot">${plvRow(lv)}${qInfo(n)}</div><div class="ui pcard" hidden></div></div>`;
 }
 function cardHtml(n) {

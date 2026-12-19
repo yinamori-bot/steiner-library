@@ -365,7 +365,7 @@ function renderBook(id) {
     const label = (f.translator ? `${f.translator} 訳` : '本文') + (f.bilingual ? '（独日対訳）' : '');
     return `<details class="file" ${b.files.length === 1 ? 'open' : ''}>
       <summary><span class="t">${esc(label)}</span><span class="muted"> ${(f.chars / 10000).toFixed(1)}万字・${secs.length || 1}区分</span></summary>
-      ${(secs.length ? secs : [{ title: '本文' }]).map((s, i) => `<a class="row sec" href="#/read?f=${encodeURIComponent(f.path)}&s=${i}" data-f="${esc(f.path)}" data-s="${i}">${esc(s.title)}${audioFor(f.path, i) ? ' <span class="badge audio">♪ 音声</span>' : ''}<span class="rdn"></span></a>`).join('')}
+      ${(secs.length ? secs : [{ title: '本文' }]).map((s, i) => `<a class="row sec${s.na ? ' na' : ''}" href="#/read?f=${encodeURIComponent(f.path)}&s=${i}" data-f="${esc(f.path)}" data-s="${i}">${esc(s.title)}${s.na ? ' <span class="muted small">（著者以外）</span>' : ''}${audioFor(f.path, i) ? ' <span class="badge audio">♪ 音声</span>' : ''}<span class="rdn"></span></a>`).join('')}
     </details>`;
   }).join('');
   const eds = b.editions.map(e => `<tr><td>${esc(e.title)}</td><td>${esc(e.publisher || '')}</td><td>${e.year || ''}</td><td>${esc(e.owned || '')}</td><td>${e.notion ? `<a href="${esc(e.notion)}" target="_blank" rel="noopener">Notion</a>` : ''}${e.amazon ? ` <a href="${esc(e.amazon)}" target="_blank" rel="noopener">Amazon</a>` : ''}</td></tr>`).join('');
@@ -525,12 +525,15 @@ async function renderRead(path, s, p, autoplay) {
   const { m: notes, moved } = relocateNotes(notesAll, path, lines);
   if (moved) saveNotes(notesAll);
   const paras = [];
+  // 著者の文章でない章（訳者あとがき・解説・参考文献など）は、段落の評価・疑問メモ・読み上げを出さない
+  const na = !!secs[s].na;
   for (let i = from; i < to; i++) {
     const L = lines[i];
     if (!L.trim() || SEP.test(L)) continue;
     const isHead = i === secs[s].line && i > 0;  // 最初の区分でも見出しは見出しとして出す（目次を除いたため）
     const marked = marks.some(m => m.line === i);
     if (isHead) paras.push(`<p data-l="${i}" class="h${marked ? ' marked' : ''}">${fmt(L.replace(/^[　 ]+/, ''))}</p>`);
+    else if (na) paras.push(`<p data-l="${i}" class="${marked ? 'marked' : ''}">${fmt(L.replace(/^[　 ]+/, '　'))}</p>`);
     else paras.push(paraBlock(i, fmt(L.replace(/^[　 ]+/, '　')), notes[i], marked));
   }
   const nav = `<div class="secnav">
@@ -565,8 +568,11 @@ async function renderRead(path, s, p, autoplay) {
     if (on && k >= 0) { markL = pjs[Math.min(k + 1, pjs.length - 1)].dataset.l; ratedL = line; }
     showProg(); remember();
   };
-  const showProg = () => { const c = ctx.count(); $('#rprog').textContent = c.all ? `読んだ段落 ${c.done} / ${c.all}（段落をタップすると疑問メモが開きます）` : ''; };
-  bindParaNotes(textEl, notesAll, ctx);
+  const showProg = () => {
+    if (na) { $('#rprog').textContent = 'この章は著者の文章ではないので、段落の評価・疑問メモ・読み上げはありません。'; return; }
+    const c = ctx.count(); $('#rprog').textContent = c.all ? `読んだ段落 ${c.done} / ${c.all}（段落をタップすると疑問メモが開きます）` : '';
+  };
+  if (!na) bindParaNotes(textEl, notesAll, ctx);
   showProg();
   // 段落をタップ：左端（縦書きでは上端）ならしおり、それ以外は疑問メモのカードを開く・閉じる
   textEl.onclick = async e => {
@@ -574,7 +580,7 @@ async function renderRead(path, s, p, autoplay) {
     const el = e.target.closest('p'); if (!el) return;
     const r = el.getBoundingClientRect();
     const edge = prefs.vert ? e.clientY - r.top < 28 : e.clientX - r.left < 28;
-    if (!edge) { const pj = el.closest('.pj'); if (pj && !(getSelection() || '').toString()) ctx.toggle(pj); return; }
+    if (!edge) { const pj = el.closest('.pj'); if (pj && ctx.toggle && !(getSelection() || '').toString()) ctx.toggle(pj); return; }
     const line = +el.dataset.l;
     let all = await getMarks();
     if (all.some(m => m.path === path && m.line === line)) all = all.filter(m => !(m.path === path && m.line === line));

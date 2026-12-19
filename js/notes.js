@@ -22,6 +22,9 @@ function relocateNotes(all, path, lines) {
   return { m, moved };
 }
 
+// 書いた・貼り付けた文が全部見えるよう、欄の高さを中身に合わせる
+function fitTA(ta) { ta.style.height = 'auto'; ta.style.height = (ta.scrollHeight + 2) + 'px'; }
+const fitAll = el => el.querySelectorAll('textarea').forEach(fitTA);
 function plvRow(lv) {
   return `<div class="ui plv">${PLV.map(([k, l]) => `<button class="plb pl-${k}${lv === k ? ' on' : ''}" data-lv="${k}">${l}</button>`).join('')}</div>`;
 }
@@ -101,9 +104,9 @@ function bindParaNotes(textEl, all, ctx) {
   const close = pj => { const c = pj.querySelector('.pcard'); if (c.hidden) return; c.hidden = true; c.innerHTML = ''; pj.classList.remove('open'); tidy(+pj.dataset.l); save(true); refreshFoot(pj); };
   const open = pj => {
     const line = +pj.dataset.l, c = pj.querySelector('.pcard');
-    c.innerHTML = cardHtml(entry(line)); c.hidden = false; pj.classList.add('open');
+    c.innerHTML = cardHtml(entry(line)); c.hidden = false; pj.classList.add('open'); fitAll(c);
   };
-  const rerender = pj => { const c = pj.querySelector('.pcard'); if (!c.hidden) c.innerHTML = cardHtml(entry(+pj.dataset.l)); };
+  const rerender = pj => { const c = pj.querySelector('.pcard'); if (!c.hidden) { c.innerHTML = cardHtml(entry(+pj.dataset.l)); fitAll(c); } };
   ctx.toggle = pj => { if (pj.querySelector('.pcard').hidden) open(pj); else close(pj); };
   ctx.update = () => textEl.querySelectorAll('.pj').forEach(pj => { if (pj.classList.contains('open')) rerender(pj); else refreshFoot(pj); });
   ctx.count = () => {
@@ -111,6 +114,7 @@ function bindParaNotes(textEl, all, ctx) {
     return { done: ps.filter(pj => m[pj.dataset.l] && m[pj.dataset.l].lv).length, all: ps.length };
   };
   textEl.addEventListener('input', e => {
+    if (e.target.matches('.pcard textarea')) fitTA(e.target);
     const ta = e.target.closest('.pqt'); if (!ta) return;
     const pj = ta.closest('.pj'), n = entry(+pj.dataset.l), q = n.qs.find(x => x.id === ta.closest('.pq').dataset.id);
     if (q) { q.q = ta.value; q.at = Date.now(); save(); }
@@ -157,7 +161,7 @@ function bindParaNotes(textEl, all, ctx) {
       try { text = await navigator.clipboard.readText(); } catch { text = ''; }
       const r = text ? await importAnswers(text, all) : { n: 0, found: 0 };
       if (r.n) { ctx.update(); const p2 = textEl.querySelector(`.pj[data-l="${line}"] .pmsg`); if (p2) p2.textContent = `${r.n} 件の回答を取り込みました。`; return; }
-      const box = pj.querySelector('.pimpbox'); box.hidden = false;
+      const box = pj.querySelector('.pimpbox'); box.hidden = false; fitAll(box);
       msg.textContent = r.found ? 'コピーした回答に合う質問が見つかりませんでした。' : 'コピーした中に回答が見つかりませんでした。Claude の回答を下に貼り付けてください。';
       return;
     }

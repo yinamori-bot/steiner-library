@@ -92,6 +92,7 @@ async function renderDeWork(id) {
   const w = (DE.index.works || []).find(x => x.id === id);
   if (!w) { view.innerHTML = '<p class="pad">この原文は見つかりませんでした。</p>'; return; }
   setTitle(`${w.ga} 原文`);
+  setUp(`#/ga/${encodeURIComponent(ga3(w.ga))}`);
   const g = state.gaById && state.gaById[ga3(w.ga)];
   const num = +String(w.ga).replace(/\D/g, '');
   const kind = num <= 50 ? '著作' : '講演録';
@@ -223,6 +224,7 @@ async function renderDe(id, startP) {
   try { d = await (await fetch(`de/${encodeURIComponent(id)}.json`)).json(); } catch { view.innerHTML = '<p class="pad">この原文データを読み込めませんでした。</p>'; return; }
   DE.cur = d;
   setTitle(`${d.ga} ${d.part_ja}`);
+  { const w = workOf(d.id); if (w) setUp(`#/dework/${encodeURIComponent(w.id)}`); }
   $('#topright').innerHTML = `<a class="icon wbtn" href="#/dewords" aria-label="単語帳">単<span id="wcount"></span></a>`;
   updateWordBadge();
   const bar = `<div class="deshow">${DE_PARTS.map(([k, l]) => `<button data-k="${k}" class="${DE.show[k] ? 'on' : ''}">${l}</button>`).join('')}</div>`;

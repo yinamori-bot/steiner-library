@@ -19,6 +19,9 @@ header#top { position: sticky; top: 0; z-index: 5; display: flex; align-items: c
 header h1 { flex: 1; margin: 0; font-size: 16px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .icon { background: none; border: 0; color: inherit; font-size: 20px; min-width: 36px; min-height: 36px; display: inline-flex; align-items: center; justify-content: center; }
 #back { font-size: 28px; line-height: 1; }
+/* ∧：ひとつ上の階層（本のページ・原文の目次）へ */
+#up::before { content: ''; width: 11px; height: 11px; border-left: 2.5px solid currentColor; border-top: 2.5px solid currentColor; transform: translateY(3px) rotate(45deg); }
+#up[hidden] { display: none; }
 :root { --tabh: calc(env(safe-area-inset-bottom) + 50px); } /* 下のタブメニューの高さ（読む画面でも常に出す） */
 main#view { padding-bottom: calc(env(safe-area-inset-bottom) + 70px); }
 main#view:has(.reader.vert) { padding-bottom: 0; }

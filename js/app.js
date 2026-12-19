@@ -43,6 +43,7 @@ function route() {
   document.querySelectorAll('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.tab === tab));
   $('#back').hidden = parts.length < 2 && !['read', 'settings', 'dewords'].includes(parts[0]);
   $('#topright').innerHTML = '';
+  setUp(null);
   document.body.classList.toggle('reading', parts[0] === 'read');
   if (!state.cat && !['settings', 'de', 'dework', 'dewords'].includes(parts[0])) return renderImport();
   window.scrollTo(0, 0);
@@ -62,6 +63,8 @@ function route() {
 }
 function setTitle(t) { $('#title').textContent = t; document.title = t === 'シュタイナー図書館' ? t : `${t}｜シュタイナー図書館`; }
 function go(h) { location.hash = h; }
+// 上のバーの ∧：ひとつ上の階層へ。null で隠す
+function setUp(href) { const a = $('#up'); a.hidden = !href; if (href) a.href = href; else a.removeAttribute('href'); }
 
 // ---------- 取り込み ----------
 function renderImport(msg) {
@@ -353,6 +356,7 @@ function renderBook(id) {
   const b = state.byId[id];
   if (!b) return go('#/books');
   setTitle(b.title);
+  setUp('#/books');
   const gaChips = b.ga.map(g => `<a class="chip" href="#/ga/${g}">${g}${state.gaById[g] && state.gaById[g].ja ? ` ${esc(state.gaById[g].ja)}` : ''}</a>`).join('');
   const files = b.files.map(f => {
     const secs = state.sections[f.path] || [];
@@ -503,6 +507,7 @@ async function renderRead(path, s, p, autoplay) {
   s = Math.min(Math.max(0, s), secs.length - 1);
   const from = s === 0 ? 0 : secs[s].line, to = s + 1 < secs.length ? secs[s + 1].line : lines.length;
   setTitle(b ? b.title : '本文');
+  if (b) setUp(`#/book/${encodeURIComponent(b.id)}`);
   $('#topright').innerHTML = `<button class="icon" id="aa" aria-label="表示">Aa</button>`;
   const marks = (await getMarks()).filter(m => m.path === path);
   const paras = [];

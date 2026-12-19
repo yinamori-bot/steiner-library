@@ -30,6 +30,15 @@ function setCatalog(cat) {
   state.ga = cat.ga;
   state.gaById = Object.fromEntries(cat.ga.map(g => [g.ga, g]));
   state.sections = cat.sections || {};
+  state.covers = new Set(cat.covers || []);
+}
+// 本の表紙（Notionの各ページに貼られた画像。図書館データに入っている）。表紙のある最初の版を使う
+function coverId(b) {
+  for (const e of b.editions || []) {
+    const id = (e.notion || '').split('/').pop().split('?')[0].replace(/-/g, '');
+    if (id && state.covers.has(id)) return id;
+  }
+  return null;
 }
 
 // ---------- 画面の切り替え ----------
@@ -94,9 +103,11 @@ async function importFile(file) {
     if (!data.books || !data.bodies) throw new Error('図書館データの形ではありません。');
     const sections = {};
     for (const [p, t] of Object.entries(data.texts || {})) sections[p] = t.sections;
-    const cat = { version: data.version, built: data.built, books: data.books, ga: data.ga, sections };
+    const covers = data.covers || {};
+    const cat = { version: data.version, built: data.built, books: data.books, ga: data.ga, sections, covers: Object.keys(covers) };
     await DB.clear('data');
     await DB.putMany('data', Object.entries(data.bodies).map(([p, t]) => ['text:' + p, t]));
+    await DB.putMany('data', Object.entries(covers).map(([id, b64]) => ['cover:' + id, 'data:image/jpeg;base64,' + b64]));
     await DB.put('data', 'catalog', cat);
     state.textCache.clear();
     setCatalog(cat);
@@ -369,8 +380,10 @@ function renderBook(id) {
     </details>`;
   }).join('');
   const eds = b.editions.map(e => `<tr><td>${esc(e.title)}</td><td>${esc(e.publisher || '')}</td><td>${e.year || ''}</td><td>${esc(e.owned || '')}</td><td>${e.notion ? `<a href="${esc(e.notion)}" target="_blank" rel="noopener">Notion</a>` : ''}${e.amazon ? ` <a href="${esc(e.amazon)}" target="_blank" rel="noopener">Amazon</a>` : ''}</td></tr>`).join('');
+  const cid = coverId(b);
   view.innerHTML = `
     <article class="pad book">
+      ${cid ? '<img class="cover" id="cover" alt="表紙">' : ''}
       <h2>${esc(b.title)}</h2>
       <p class="who">${esc(b.authors.join('・'))}${b.translators.length ? ` ／ ${esc(b.translators.join('・'))} 訳` : ''}</p>
       <p>${bookBadges(b)} ${b.ga_from_file ? '<span class="muted">GAはファイル名から補いました</span>' : ''}</p>
@@ -381,6 +394,7 @@ function renderBook(id) {
       ${b.toc ? `<h3>目次（Notion）</h3><p class="toc">${esc(b.toc).replace(/\n/g, '<br>').replace(/；/g, '<br>')}</p>` : ''}
       ${eds ? `<h3>版</h3><div class="tablewrap"><table><tr><th>題</th><th>出版社</th><th>年</th><th>所蔵</th><th></th></tr>${eds}</table></div>` : ''}
     </article>`;
+  if (cid) DB.get('data', 'cover:' + cid).then(u => { const im = $('#cover'); if (im && u) im.src = u; else if (im) im.remove(); });
   // 区分ごとに、評価した（読んだ）段落の数を出す
   getNotes().then(all => view.querySelectorAll('.row.sec[data-f]').forEach(a => {
     const m = all[a.dataset.f]; if (!m) return;

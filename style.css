@@ -53,6 +53,8 @@ h2 { font-size: 17px; margin: 18px 0 8px; } h3 { font-size: 15px; margin: 20px 0
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .chip { font-size: 13px; border: 1px solid var(--line); border-radius: 14px; padding: 3px 10px; background: var(--card); }
 .book .who { color: var(--muted); margin-top: -4px; }
+.book .cover { float: right; width: 96px; max-height: 144px; object-fit: contain; object-position: top right; margin: 4px 0 8px 12px; border-radius: 3px; box-shadow: 0 1px 4px rgba(0,0,0,.25); }
+.book .cover:not([src]) { visibility: hidden; height: 136px; }
 .summary, .toc { font-size: 14px; }
 details > summary { list-style: none; cursor: pointer; }
 details > summary::-webkit-details-marker { display: none; }

@@ -207,3 +207,48 @@ td.cspk { width: 30px; padding-right: 0; }
 .badge.cand { background: #9a7b4f; }
 .ask { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 10px; user-select: text; -webkit-user-select: text; }
 .book table th { text-align: left; white-space: nowrap; padding-right: 12px; }
+
+/* 本の段落ごとの読み進め（5段階の評価・疑問メモ・段落の再生） */
+:root { --pl-hard: #f9d6d6; --pl-shard: #fbe2c6; --pl-mid: #f8efbf; --pl-seasy: #dcefd2; --pl-easy: #d2e6f6; }
+@media (prefers-color-scheme: dark) { :root { --pl-hard: #4d2b2b; --pl-shard: #4d3a24; --pl-mid: #46411f; --pl-seasy: #2b4227; --pl-easy: #253a4d; } }
+.rprog { margin: 2px 0; }
+.reader .pj { margin: 0 -8px .7em; padding: 2px 8px 4px; border-radius: 8px; transition: background .2s; }
+.reader .pj > p { margin: 0; }
+.reader .pj.lv-hard { background: var(--pl-hard); } .reader .pj.lv-shard { background: var(--pl-shard); }
+.reader .pj.lv-mid { background: var(--pl-mid); } .reader .pj.lv-seasy { background: var(--pl-seasy); }
+.reader .pj.lv-easy { background: var(--pl-easy); }
+.reader .pj.open { box-shadow: 0 1px 6px rgba(0,0,0,.12); }
+.ui { font-family: -apple-system, "Hiragino Sans", sans-serif; }
+.pfoot { display: flex; align-items: center; flex-wrap: wrap; gap: 4px; margin-top: 2px; }
+.plv { display: flex; flex-wrap: wrap; gap: 3px; }
+.plb { border: 1px solid var(--line); border-radius: 11px; padding: 1px 7px; font-size: 11px; line-height: 18px; color: var(--ink); opacity: .75; }
+.plb.on { opacity: 1; border: 2px solid var(--accent2); font-weight: 700; }
+.pl-hard { background: var(--pl-hard); } .pl-shard { background: var(--pl-shard); } .pl-mid { background: var(--pl-mid); }
+.pl-seasy { background: var(--pl-seasy); } .pl-easy { background: var(--pl-easy); }
+.pqn { font-size: 11px; color: var(--accent2); font-weight: 700; margin-left: auto; }
+.pqn b { margin-left: 4px; color: var(--text); }
+.pcard { margin: 8px 0 2px; padding: 10px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; font-size: 15px; line-height: 1.6; }
+.pch { font-size: 12px; color: var(--muted); margin-bottom: 4px; }
+.pq { margin-bottom: 8px; }
+.pqrow { display: flex; gap: 6px; align-items: flex-start; }
+.pqt { flex: 1; font: 16px/1.5 -apple-system, "Hiragino Sans", sans-serif; padding: 6px 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--ink); resize: vertical; min-height: 3.2em; }
+.pqdel { flex: none; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 18px; background: var(--card); color: var(--muted); display: inline-flex; align-items: center; justify-content: center; padding: 0; }
+.pqadd { display: block; width: 36px; height: 36px; border: 1px solid var(--accent2); border-radius: 18px; background: var(--card); color: var(--accent2); font-size: 20px; line-height: 1; padding: 0; margin: 0 0 6px; }
+.pa { margin-top: 6px; padding: 8px 10px; border-left: 3px solid var(--text); background: var(--bg); border-radius: 0 8px 8px 0; font-size: 15px; }
+.pal { font-size: 11px; color: var(--text); font-weight: 700; margin-bottom: 2px; }
+.pwait { font-size: 12px; color: var(--muted); margin-top: 4px; }
+.pcbtns .btn { font-size: 14px; padding: 7px 12px; }
+.pimpbox textarea { width: 100%; font-size: 15px; padding: 6px 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--ink); }
+.pmsg:empty { display: none; }
+.pmsg { margin: 4px 0; }
+.pcard > .plv { margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+.pcard > .plv .plb { font-size: 13px; padding: 3px 10px; line-height: 20px; }
+.pplay { float: left; width: 28px; height: 28px; margin: 4px 6px 0 0; border-radius: 14px; border: 1px solid var(--line); background: var(--card); color: var(--accent2); font-size: 11px; padding: 0; line-height: 1; }
+.pplay.playing { background: var(--accent2); color: #fff; border-color: var(--accent2); }
+.reader.vert .pj { margin: 0 0 0 .7em; padding: 8px 2px; }
+.reader.vert .pplay { float: none; display: block; margin: 0 0 6px; }
+.reader.vert .pcard { writing-mode: horizontal-tb; width: min(22em, 80vw); max-height: 100%; overflow-y: auto; margin: 0 8px; }
+.reader.vert .pfoot { writing-mode: horizontal-tb; flex-direction: column; align-items: flex-start; }
+.reader.vert .pfoot .plv { flex-direction: column; }
+.reader.vert .rprog { position: sticky; left: 0; margin: 0; line-height: 24px; }
+.reader.vert .rprog ~ .text { height: calc(100% - 148px); }

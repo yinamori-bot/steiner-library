@@ -123,7 +123,7 @@ function alignCues(textEl, cues) {
   let stream = '';
   const pos = [];
   const walker = document.createTreeWalker(textEl, NodeFilter.SHOW_TEXT, {
-    acceptNode: n => n.parentElement.closest('rt') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
+    acceptNode: n => n.parentElement.closest('rt, .ui') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
   let inRuby = false;
   for (let n = walker.nextNode(); n; n = walker.nextNode()) {
     const d = n.data;
@@ -235,8 +235,20 @@ function updateBar() {
   $('#prate').textContent = `×${AUDIO.playbackRate.toFixed(1)}`;
 }
 let lastSave = 0;
+// 段落ごとの再生：その段落の終わり（次の段落の最初の文）で止める。連続では再生しない
+let paraTimer = null;
+function checkParaStop() {
+  if (player.stopAt != null && AUDIO.currentTime >= player.stopAt - 0.08) { AUDIO.pause(); endPara(); }
+}
+function endPara() { player.stopAt = null; player.para = null; clearInterval(paraTimer); paraTimer = null; markParaBtns(); }
+function markParaBtns() {
+  document.querySelectorAll('.pplay').forEach(b => { const on = b === player.para && !AUDIO.paused; b.classList.toggle('playing', on); b.textContent = on ? '❚❚' : '▶'; });
+}
+AUDIO.addEventListener('play', markParaBtns);
+AUDIO.addEventListener('pause', markParaBtns);
 AUDIO.addEventListener('timeupdate', () => {
   if (!player.name) return;
+  checkParaStop();
   if ($('#pbar') && player.cues.length) setHighlight(cueAt(AUDIO.currentTime));
   updateBar();
   if (Date.now() - lastSave > 3000) { localStorage['apos:' + player.name] = AUDIO.currentTime; lastSave = Date.now(); }
@@ -244,6 +256,7 @@ AUDIO.addEventListener('timeupdate', () => {
 ['play', 'pause', 'ratechange', 'loadedmetadata'].forEach(ev => AUDIO.addEventListener(ev, updateBar));
 AUDIO.addEventListener('ended', () => {
   if (!player.name) return;
+  if (player.stopAt != null) { endPara(); return; }
   localStorage['apos:' + player.name] = 0;
   const next = audioFor(player.path, player.s + 1);
   if (next && $('#pbar')) go(`#/read?f=${encodeURIComponent(player.path)}&s=${player.s + 1}&play=1`);
@@ -274,7 +287,8 @@ async function attachPlayer(path, s, autoplay) {
   view.appendChild(bar);
   document.body.classList.add('playing');
   const ensure = async () => { await loadAudio(name); };
-  $('#pplay').onclick = async () => { await ensure(); if (AUDIO.paused) AUDIO.play().catch(() => {}); else AUDIO.pause(); };
+  // 全体の再生（段落の再生中に押したら、そこから続けて全体を流す）
+  $('#pplay').onclick = async () => { await ensure(); const wasPara = player.stopAt != null && !AUDIO.paused; endPara(); if (AUDIO.paused || wasPara) AUDIO.play().catch(() => {}); else AUDIO.pause(); };
   $('#pback').onclick = async () => { await ensure(); AUDIO.currentTime = Math.max(0, AUDIO.currentTime - 15); };
   $('#pfwd').onclick = async () => { await ensure(); AUDIO.currentTime = Math.min(AUDIO.duration || 0, AUDIO.currentTime + 15); };
   $('#prate').onclick = async () => {
@@ -283,14 +297,33 @@ async function attachPlayer(path, s, autoplay) {
     AUDIO.playbackRate = SPEEDS[(i + 1) % SPEEDS.length]; localStorage.rate = AUDIO.playbackRate;
   };
   $('#pseek').oninput = async e => { await ensure(); if (AUDIO.duration) AUDIO.currentTime = e.target.value / 1000 * AUDIO.duration; };
-  // 段落をタップすると、その段落の初めから聞く（再生を始めたあとだけ）
-  $('.text').addEventListener('click', e => {
-    if (player.name !== name || (AUDIO.paused && !AUDIO.currentTime)) return;
-    const el = e.target.closest('p'); if (!el) return;
-    const r = el.getBoundingClientRect();
-    if (prefs.vert ? e.clientY - r.top < 28 : e.clientX - r.left < 28) return; // しおりの操作
-    const i = player.ranges.findIndex(x => x && el.contains(x.startContainer));
-    if (i >= 0) { AUDIO.currentTime = cues[i].t; player.holdFollow = 0; if (AUDIO.paused) AUDIO.play().catch(() => {}); }
+  // 段落の左上に再生ボタン：その段落だけを聞く
+  const pmap = new Map();
+  player.ranges.forEach((r, i) => {
+    if (!r) return;
+    const node = r.startContainer.nodeType === 1 ? r.startContainer : r.startContainer.parentElement;
+    const p = node && node.closest('.text p');
+    if (!p || p.classList.contains('h')) return;
+    const m = pmap.get(p); if (m) m[1] = i; else pmap.set(p, [i, i]);
+  });
+  for (const [p, [a, b]] of pmap) {
+    const btn = document.createElement('button');
+    btn.className = 'ui pplay'; btn.dataset.a = a; btn.dataset.b = b; btn.textContent = '▶'; btn.setAttribute('aria-label', 'この段落を聞く');
+    p.prepend(btn);
+  }
+  $('.text').addEventListener('click', async e => {
+    const btn = e.target.closest('.pplay'); if (!btn) return;
+    await ensure();
+    if (player.para === btn && !AUDIO.paused) { AUDIO.pause(); endPara(); return; }
+    const a = +btn.dataset.a, b = +btn.dataset.b;
+    let next = b + 1; while (next < cues.length && !player.ranges[next]) next++;
+    const go = () => {
+      player.para = btn; player.stopAt = next < cues.length ? cues[next].t : Infinity;
+      AUDIO.currentTime = cues[a].t; player.holdFollow = 0;
+      clearInterval(paraTimer); paraTimer = setInterval(checkParaStop, 100);
+      AUDIO.play().catch(() => {}); markParaBtns();
+    };
+    if (AUDIO.readyState >= 1) go(); else AUDIO.addEventListener('loadedmetadata', go, { once: true });
   });
   const redraw = () => { if (player.cur >= 0) drawHighlight(player.ranges[player.cur]); };
   window.addEventListener('resize', redraw);
@@ -312,6 +345,7 @@ async function attachPlayer(path, s, autoplay) {
     window.removeEventListener('resize', redraw);
     if (ro) ro.disconnect();
     document.body.classList.remove('playing');
+    endPara();
   };
 }
 // 読書画面以外へ移ったら止める（次の講へ進むときは止めない）

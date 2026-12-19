@@ -115,9 +115,9 @@ async function renderSettings() {
       <h2>図書館データ</h2>
       <p>${c ? `作成日時 ${esc(c.built)}／本 ${c.books.length} 冊（本文あり ${c.books.filter(b => b.files.length).length} 冊）／GA ${c.ga.length} 巻` : 'まだ取り込んでいません。'}</p>
       <label class="btn primary file">新しいデータを取り込む<input type="file" id="pick" accept=".gz,.json,application/gzip,application/json"></label>
-      <p id="msg" class="muted">しおりと読んだ位置は取り込み直しても消えません。</p>
+      <p id="msg" class="muted">しおり・読んだ位置・段落の評価と疑問メモは、取り込み直しても消えません。</p>
       <h2>しおりの控え</h2>
-      <p>しおりと読んだ位置をファイルに書き出して、iCloud に控えを置けます。</p>
+      <p>しおり・読んだ位置・段落の評価と疑問メモをファイルに書き出して、iCloud に控えを置けます。</p>
       <button class="btn" id="exp">しおりを書き出す</button>
       <label class="btn file">しおりを読み込む<input type="file" id="imp" accept=".json"></label>
       ${c ? await audioSettingsHtml() : ''}
@@ -125,7 +125,7 @@ async function renderSettings() {
   bindAudioSettings();
   $('#pick').onchange = e => importFile(e.target.files[0]);
   $('#exp').onclick = async () => {
-    const st = { marks: await getMarks(), recent: await getRecent(), deLevels: JSON.parse(localStorage.deLevels || '{}'), deWords: JSON.parse(localStorage.deWords || '[]') };
+    const st = { marks: await getMarks(), recent: await getRecent(), paraNotes: await getNotes(), deLevels: JSON.parse(localStorage.deLevels || '{}'), deWords: JSON.parse(localStorage.deWords || '[]') };
     const blob = new Blob([JSON.stringify(st, null, 1)], { type: 'application/json' });
     const f = new File([blob], `図書館しおり_${new Date().toISOString().slice(0, 10)}.json`, { type: 'application/json' });
     if (navigator.canShare && navigator.canShare({ files: [f] })) navigator.share({ files: [f] }).catch(() => {});
@@ -135,6 +135,7 @@ async function renderSettings() {
     const st = JSON.parse(await e.target.files[0].text());
     if (st.marks) await DB.put('state', 'marks', st.marks);
     if (st.recent) await DB.put('state', 'recent', st.recent);
+    if (st.paraNotes) await saveNotes(st.paraNotes);
     if (st.deLevels) { localStorage.deLevels = JSON.stringify(st.deLevels); DE.levels = st.deLevels; }
     if (st.deWords) { localStorage.deWords = JSON.stringify(st.deWords); DE.words = st.deWords; }
     $('#msg').textContent = 'しおりを読み込みました。';
@@ -364,7 +365,7 @@ function renderBook(id) {
     const label = (f.translator ? `${f.translator} 訳` : '本文') + (f.bilingual ? '（独日対訳）' : '');
     return `<details class="file" ${b.files.length === 1 ? 'open' : ''}>
       <summary><span class="t">${esc(label)}</span><span class="muted"> ${(f.chars / 10000).toFixed(1)}万字・${secs.length || 1}区分</span></summary>
-      ${(secs.length ? secs : [{ title: '本文' }]).map((s, i) => `<a class="row sec" href="#/read?f=${encodeURIComponent(f.path)}&s=${i}">${esc(s.title)}${audioFor(f.path, i) ? ' <span class="badge audio">♪ 音声</span>' : ''}</a>`).join('')}
+      ${(secs.length ? secs : [{ title: '本文' }]).map((s, i) => `<a class="row sec" href="#/read?f=${encodeURIComponent(f.path)}&s=${i}" data-f="${esc(f.path)}" data-s="${i}">${esc(s.title)}${audioFor(f.path, i) ? ' <span class="badge audio">♪ 音声</span>' : ''}<span class="rdn"></span></a>`).join('')}
     </details>`;
   }).join('');
   const eds = b.editions.map(e => `<tr><td>${esc(e.title)}</td><td>${esc(e.publisher || '')}</td><td>${e.year || ''}</td><td>${esc(e.owned || '')}</td><td>${e.notion ? `<a href="${esc(e.notion)}" target="_blank" rel="noopener">Notion</a>` : ''}${e.amazon ? ` <a href="${esc(e.amazon)}" target="_blank" rel="noopener">Amazon</a>` : ''}</td></tr>`).join('');
@@ -380,6 +381,14 @@ function renderBook(id) {
       ${b.toc ? `<h3>目次（Notion）</h3><p class="toc">${esc(b.toc).replace(/\n/g, '<br>').replace(/；/g, '<br>')}</p>` : ''}
       ${eds ? `<h3>版</h3><div class="tablewrap"><table><tr><th>題</th><th>出版社</th><th>年</th><th>所蔵</th><th></th></tr>${eds}</table></div>` : ''}
     </article>`;
+  // 区分ごとに、評価した（読んだ）段落の数を出す
+  getNotes().then(all => view.querySelectorAll('.row.sec[data-f]').forEach(a => {
+    const m = all[a.dataset.f]; if (!m) return;
+    const secs = state.sections[a.dataset.f] || [], i = +a.dataset.s;
+    const lo = i === 0 ? 0 : secs[i].line, hi = i + 1 < secs.length ? secs[i + 1].line : Infinity;
+    const n = Object.entries(m).filter(([k, v]) => v.lv && +k >= lo && +k < hi).length;
+    if (n) a.querySelector('.rdn').textContent = ` ・ 読んだ段落 ${n}`;
+  }));
 }
 
 // ---------- GA一覧 ----------
@@ -512,12 +521,17 @@ async function renderRead(path, s, p, autoplay) {
   if (b) setUp(`#/book/${encodeURIComponent(b.id)}`);
   $('#topright').innerHTML = `<button class="icon" id="aa" aria-label="表示">Aa</button>`;
   const marks = (await getMarks()).filter(m => m.path === path);
+  const notesAll = await getNotes();
+  const { m: notes, moved } = relocateNotes(notesAll, path, lines);
+  if (moved) saveNotes(notesAll);
   const paras = [];
   for (let i = from; i < to; i++) {
     const L = lines[i];
     if (!L.trim() || SEP.test(L)) continue;
     const isHead = i === secs[s].line && s > 0;
-    paras.push(`<p data-l="${i}" class="${isHead ? 'h' : ''}${marks.some(m => m.line === i) ? ' marked' : ''}">${fmt(L.replace(/^[　 ]+/, isHead ? '' : '　'))}</p>`);
+    const marked = marks.some(m => m.line === i);
+    if (isHead) paras.push(`<p data-l="${i}" class="h${marked ? ' marked' : ''}">${fmt(L.replace(/^[　 ]+/, ''))}</p>`);
+    else paras.push(paraBlock(i, fmt(L.replace(/^[　 ]+/, '　')), notes[i], marked));
   }
   const nav = `<div class="secnav">
       <button class="btn" ${s > 0 ? '' : 'disabled'} data-s="${s - 1}">‹ 前へ</button>
@@ -527,7 +541,7 @@ async function renderRead(path, s, p, autoplay) {
   const toc = b ? `<a class="link" href="#/book/${encodeURIComponent(b.id)}">目次へ</a>` : '';
   const tocTop = toc ? `<p class="small rtoc">${toc}${secs.length > 1 ? `（${s + 1} / ${secs.length}）` : ''}</p>` : '';
   const tocBottom = toc ? `<p class="small rtoc rtoc-b">${toc}</p>` : '';
-  view.innerHTML = `<div class="reader ${prefs.vert ? 'vert' : ''}" style="--fs:${prefs.size}px">${tocTop}${nav}<div class="text">${paras.join('')}</div>${nav}${tocBottom}</div>
+  view.innerHTML = `<div class="reader ${prefs.vert ? 'vert' : ''}" style="--fs:${prefs.size}px">${tocTop}<p class="small muted rprog" id="rprog"></p>${nav}<div class="text">${paras.join('')}</div>${nav}${tocBottom}</div>
     <div id="aapanel" hidden class="panel">
       <div>文字 <button class="btn" data-fs="-1">小</button><button class="btn" data-fs="1">大</button></div>
       <div><button class="btn" id="vt">${prefs.vert ? '横書きにする' : '縦書きにする'}</button></div>
@@ -542,12 +556,25 @@ async function renderRead(path, s, p, autoplay) {
     if (e.target.dataset.fs) { prefs.size = Math.min(30, Math.max(13, prefs.size + 2 * e.target.dataset.fs)); localStorage.size = prefs.size; reader.style.setProperty('--fs', prefs.size + 'px'); }
     if (e.target.id === 'vt') { prefs.vert = !prefs.vert; localStorage.vert = prefs.vert ? '1' : '0'; route(); }
   };
-  // しおり：段落の左端（縦書きでは上端）をタップ
-  $('.text').onclick = async e => {
+  // 段落ごとの評価と疑問メモ
+  const textEl = $('.text');
+  const ctx = { path, s, lines, book: b ? b.title : '', tr: (b && (b.files.find(f => f.path === path) || {}).translator) || '', sec: secs[s].title };
+  let markL = null, ratedL = null;   // 評価した段落と、その次の段落（続きから読む位置）
+  ctx.onRated = (line, on) => {
+    const pjs = [...textEl.querySelectorAll('.pj')], k = pjs.findIndex(x => +x.dataset.l === line);
+    if (on && k >= 0) { markL = pjs[Math.min(k + 1, pjs.length - 1)].dataset.l; ratedL = line; }
+    showProg(); remember();
+  };
+  const showProg = () => { const c = ctx.count(); $('#rprog').textContent = c.all ? `読んだ段落 ${c.done} / ${c.all}（段落をタップすると疑問メモが開きます）` : ''; };
+  bindParaNotes(textEl, notesAll, ctx);
+  showProg();
+  // 段落をタップ：左端（縦書きでは上端）ならしおり、それ以外は疑問メモのカードを開く・閉じる
+  textEl.onclick = async e => {
+    if (e.target.closest('.ui')) return;
     const el = e.target.closest('p'); if (!el) return;
     const r = el.getBoundingClientRect();
     const edge = prefs.vert ? e.clientY - r.top < 28 : e.clientX - r.left < 28;
-    if (!edge) return;
+    if (!edge) { const pj = el.closest('.pj'); if (pj && !(getSelection() || '').toString()) ctx.toggle(pj); return; }
     const line = +el.dataset.l;
     let all = await getMarks();
     if (all.some(m => m.path === path && m.line === line)) all = all.filter(m => !(m.path === path && m.line === line));
@@ -556,7 +583,7 @@ async function renderRead(path, s, p, autoplay) {
     el.classList.toggle('marked');
   };
   // 開いた位置へ
-  const target = p && p.startsWith('L') ? view.querySelector(`p[data-l="${p.slice(1)}"]`) : null;
+  const target = p && p.startsWith('L') ? view.querySelector(`.text p[data-l="${p.slice(1)}"]`) : null;
   if (target) { target.scrollIntoView({ block: 'center', inline: 'center' }); target.classList.add('flash'); }
   else if (prefs.vert) reader.scrollLeft = reader.scrollWidth;
   // 読んでいる位置を覚える
@@ -567,8 +594,16 @@ async function renderRead(path, s, p, autoplay) {
       const ps = view.querySelectorAll('.text p');
       let cur = ps[0];
       for (const el of ps) { const r = el.getBoundingClientRect(); if (prefs.vert ? r.right <= innerWidth : r.top >= 60) { cur = el; break; } }
+      let L = cur ? +cur.dataset.l : null;
+      // 段落を評価したら、その次の段落を続きの位置にする（ずっと前へ戻って読んでいるときは今の位置）
+      if (markL != null) {
+        const re = textEl.querySelector(`.pj[data-l="${ratedL}"]`), rr = re && re.getBoundingClientRect();
+        // 評価した段落が画面より後ろへ行った（前へ戻って読んでいる）ときは、今の位置を使う
+        if (!rr || (prefs.vert ? rr.right < 0 : rr.top > innerHeight)) markL = null;
+        else if (L == null || +markL > L) L = +markL;
+      }
       const rec = (await getRecent()).filter(r => r.path !== path);
-      rec.unshift({ path, s, p: cur ? 'L' + cur.dataset.l : 0, at: Date.now() });
+      rec.unshift({ path, s, p: L != null ? 'L' + L : 0, at: Date.now() });
       await DB.put('state', 'recent', rec.slice(0, 30));
     }, 600);
   };

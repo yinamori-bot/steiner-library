@@ -322,6 +322,7 @@ function renderCand(id) {
   const c = state.candById[id];
   if (!c) return go('#/books');
   setTitle(c.title);
+  setUp('#/books');
   const gaChips = c.ga.map(g => `<a class="chip" href="#/ga/${g}">${g}${state.gaById[g] && state.gaById[g].ja ? ` ${esc(state.gaById[g].ja)}` : ''}</a>`).join('');
   const same = state.books.filter(b => b.title.replace(/[\s　【［].*$/, '') === c.title.replace(/[\s　【［（].*$/, ''));
   const ask = candAsk(c);
@@ -405,6 +406,7 @@ function renderGA(id) {
   const g = state.gaById[ga3(id)];
   if (!g) return go('#/ga');
   setTitle(g.ga);
+  setUp('#/ga');
   const books = g.books.map(i => state.byId[i]).filter(Boolean).sort((a, b) => b.files.length - a.files.length);
   view.innerHTML = `
     <article class="pad">

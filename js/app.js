@@ -528,7 +528,7 @@ async function renderRead(path, s, p, autoplay) {
   for (let i = from; i < to; i++) {
     const L = lines[i];
     if (!L.trim() || SEP.test(L)) continue;
-    const isHead = i === secs[s].line && s > 0;
+    const isHead = i === secs[s].line && i > 0;  // 最初の区分でも見出しは見出しとして出す（目次を除いたため）
     const marked = marks.some(m => m.line === i);
     if (isHead) paras.push(`<p data-l="${i}" class="h${marked ? ' marked' : ''}">${fmt(L.replace(/^[　 ]+/, ''))}</p>`);
     else paras.push(paraBlock(i, fmt(L.replace(/^[　 ]+/, '　')), notes[i], marked));

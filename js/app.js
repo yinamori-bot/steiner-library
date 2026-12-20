@@ -151,7 +151,7 @@ async function importFile(file) {
     await DB.clear('data');
     await DB.putMany('data', Object.entries(data.bodies).map(([p, t]) => ['text:' + p, t]));
     await DB.putMany('data', Object.entries(covers).map(([id, b64]) => ['cover:' + id, 'data:image/jpeg;base64,' + b64]));
-    await DB.putMany('data', Object.entries(figures).map(([id, b64]) => ['fig:' + id, 'data:image/png;base64,' + b64]));
+    await DB.putMany('data', Object.entries(figures).map(([id, b64]) => ['fig:' + id, `data:image/${b64.startsWith('/9j') ? 'jpeg' : 'png'};base64,` + b64]));
     if (data.dictionary) await DB.put('data', 'dict', data.dictionary);
     await DB.put('data', 'catalog', cat);
     state.textCache.clear();
@@ -425,7 +425,7 @@ function renderBook(id) {
     const label = (f.translator ? `${f.translator} 訳` : '本文') + (f.bilingual ? '（独日対訳）' : '');
     return `<details class="file" ${b.files.length === 1 ? 'open' : ''}>
       <summary><span class="t">${esc(label)}</span><span class="muted"> ${(f.chars / 10000).toFixed(1)}万字・${secs.length || 1}区分</span></summary>
-      ${(secs.length ? secs : [{ title: '本文' }]).map((s, i) => `<a class="row sec${s.na ? ' na' : ''}" href="#/read?f=${encodeURIComponent(f.path)}&s=${i}" data-f="${esc(f.path)}" data-s="${i}">${esc(s.title)}${s.na ? ' <span class="muted small">（著者以外）</span>' : ''}${audioFor(f.path, i) ? ' <span class="badge audio">♪ 音声</span>' : ''}<span class="rdn"></span></a>`).join('')}
+      ${(secs.length ? secs : [{ title: '本文' }]).map((s, i) => `<a class="row sec${s.na === 1 ? ' na' : ''}" href="#/read?f=${encodeURIComponent(f.path)}&s=${i}" data-f="${esc(f.path)}" data-s="${i}">${esc(s.title)}${s.na === 1 ? ' <span class="muted small">（著者以外）</span>' : ''}${audioFor(f.path, i) ? ' <span class="badge audio">♪ 音声</span>' : ''}<span class="rdn"></span></a>`).join('')}
     </details>`;
   }).join('');
   const eds = b.editions.map(e => `<tr><td>${esc(e.title)}</td><td>${esc(e.publisher || '')}</td><td>${e.year || ''}</td><td>${esc(e.owned || '')}</td><td>${e.notion ? `<a href="${esc(e.notion)}" target="_blank" rel="noopener">Notion</a>` : ''}${e.amazon ? ` <a href="${esc(e.amazon)}" target="_blank" rel="noopener">Amazon</a>` : ''}</td></tr>`).join('');
@@ -673,6 +673,7 @@ async function renderRead(path, s, p, autoplay) {
     showProg(); remember();
   };
   const showProg = () => {
+    if (secs[s].na === 2) { $('#rprog').textContent = ''; return; }  // はしがき・年譜など、読み進めの印が要らないと本人が決めた章
     if (na) { $('#rprog').textContent = 'この章は著者の文章ではないので、段落の評価・疑問メモ・読み上げはありません。'; return; }
     const c = ctx.count(); $('#rprog').textContent = c.all ? `読んだ段落 ${c.done} / ${c.all}（段落をタップすると疑問メモが開きます）` : '';
   };

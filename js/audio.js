@@ -62,7 +62,7 @@ async function buildAudioMap() {
   return list;
 }
 // 著者の文章でない章（訳者あとがき・解説など、na）は読み上げない
-const audioFor = (path, s) => { const x = (state.sections[path] || [])[s]; return x && x.na ? undefined : (state.audioMap || {})[path + '#' + s]; };
+const audioFor = (path, s) => { const x = (state.sections[path] || [])[s]; return x && x.na === 1 ? undefined : (state.audioMap || {})[path + '#' + s]; };
 const bookHasAudio = b => state.audioPaths && b.files.some(f => state.audioPaths.has(f.path));
 
 // ---------- 取り込み ----------

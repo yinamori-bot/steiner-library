@@ -71,12 +71,13 @@ function dbody(s) {
 // ---------- 本文から辞典へのリンク ----------
 const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const isK = c => /[一-鿿々〆ヶ]/.test(c || ''), isT = c => /[ァ-ヺー]/.test(c || ''), isH = c => /[ぁ-ん]/.test(c || ''), isA = c => /[A-Za-zÀ-ÿ0-9０-９]/.test(c || '');
+const PLAIN1 = '人手目耳国数角指服影';  // 「この人」「耳にする」など、ふだんの言い回しで多く出る1字は、本文からはリンクしない（辞典の説明の中の＊は別）
 function dictRe() {
   if (DICT.re) return DICT.re;
   const ts = new Set();
   for (const x of DICT.by.values()) ts.add(x.t);
   for (const a of DICT.alias.values()) if (a.t.length > 1) ts.add(a.t);  // 「私」のような1字の別訳は、ふつうの言葉を拾いすぎるので使わない
-  const list = [...ts].filter(t => t.length > 1 || isK(t)).sort((a, b) => b.length - a.length);
+  const list = [...ts].filter(t => t.length > 1 || (isK(t) && !PLAIN1.includes(t))).sort((a, b) => b.length - a.length);
   DICT.re = list.length ? new RegExp(list.map(t => reEsc(t).replace(/[―‐‑–—−-]/g, '[―‐‑–—−ー-]').replace(/[0-9０-９]/g, d => { const n = d.normalize('NFKC'); return `[${n}${String.fromCharCode(n.charCodeAt(0) + 0xFEE0)}]`; })).join('|'), 'g') : /(?!)/g;
   return DICT.re;
 }

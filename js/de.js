@@ -214,9 +214,10 @@ function sentenceHtml(s, pi, si) {
 function deNav(id, top) {
   const w = workOf(id); if (!w) return '';
   const i = w.parts.findIndex(p => p.id === id), pv = w.parts[i - 1], nx = w.parts[i + 1];
-  const toc = `<a class="link" href="#/dework/${encodeURIComponent(w.id)}">目次へ</a>`;
-  if (top) return `<p class="small">${toc}${w.parts.length > 1 ? `（${i + 1} / ${w.parts.length}）` : ''}</p>`;
-  return `<p class="denav small">${pv ? `<a class="link" href="#/de/${encodeURIComponent(pv.id)}">‹ ${esc(pv.ja)}</a>` : ''}${pv || nx ? '<br>' : ''}${nx ? `<a class="link" href="#/de/${encodeURIComponent(nx.id)}">${esc(nx.ja)} ›</a>` : ''}<br>${toc}</p>`;
+  // 目次へは上のバーの ∧ で戻る（「目次へ」のリンクは本人の指示で12-20に外した）
+  if (top) return w.parts.length > 1 ? `<p class="small muted">${i + 1} / ${w.parts.length}</p>` : '';
+  const links = [pv && `<a class="link" href="#/de/${encodeURIComponent(pv.id)}">‹ ${esc(pv.ja)}</a>`, nx && `<a class="link" href="#/de/${encodeURIComponent(nx.id)}">${esc(nx.ja)} ›</a>`].filter(Boolean);
+  return links.length ? `<p class="denav small">${links.join('<br>')}</p>` : '';
 }
 async function renderDe(id, startP) {
   await loadDeIndex();

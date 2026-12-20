@@ -601,6 +601,7 @@ async function renderRead(path, s, p, autoplay) {
   const paras = [];
   // 著者の文章でない章（訳者あとがき・解説・参考文献など）は、段落の評価・疑問メモ・読み上げを出さない
   const na = !!secs[s].na;
+  const flat = /^シュタイナー全集一覧/.test(secs[s].title);  // 番号の並ぶ一覧は、字下げも両端ぞろえもしない（行頭がそろわないため。本人の指示12-20）
   // 行頭に空白が2つ以上ある行が続くところ（字下げした引用・詩など）は、改行・空行があっても1段落にまとめる（ユーザー指定12-19）。
   // 段落は最初の行の番号で呼ぶ。中の行に付いていた評価・メモ・しおりは最初の行へ寄せる。
   // ふつうの段落の字下げが2字以上の本（戯曲・秘教講義など）もあるので、その本でいちばん多い字下げより深い行だけを数える。
@@ -632,7 +633,7 @@ async function renderRead(path, s, p, autoplay) {
     }
     const marked = marks.some(m => group.includes(m.line));
     const cls = group.length > 1 ? ' ind' : '';
-    if (!html) html = fmt(L.replace(/^[　 ]+/, isHead ? '' : '　'));
+    if (!html) html = fmt(L.replace(/^[　 ]+/, isHead || flat ? '' : '　'));
     if (isHead) paras.push(`<p data-l="${group[0]}" class="h${marked ? ' marked' : ''}">${html}</p>`);
     else if (na) paras.push(`<p data-l="${group[0]}" class="${(marked ? 'marked' : '') + cls}">${html}</p>`);
     else paras.push(paraBlock(group[0], html, notes[group[0]], marked, cls));
@@ -644,7 +645,7 @@ async function renderRead(path, s, p, autoplay) {
       <button class="btn" ${s + 1 < secs.length ? '' : 'disabled'} data-s="${s + 1}">次へ ›</button></div>`;
   // 上に「何番目の区分か」だけを出す。目次（本のページ）へは上のバーの ∧ で戻る（「目次へ」のリンクは本人の指示で12-20に外した）
   const secNo = secs.length > 1 ? `<p class="small muted rtoc">${s + 1} / ${secs.length}</p>` : '';
-  view.innerHTML = `<div class="reader ${prefs.vert ? 'vert' : ''}" style="--fs:${prefs.size}px">${secNo}<p class="small muted rprog" id="rprog"></p>${nav}<div class="text">${paras.join('')}</div>${nav}</div>
+  view.innerHTML = `<div class="reader ${prefs.vert ? 'vert' : ''}" style="--fs:${prefs.size}px">${secNo}<p class="small muted rprog" id="rprog"></p>${nav}<div class="text${flat ? ' flat' : ''}">${paras.join('')}</div>${nav}</div>
     <div id="aapanel" hidden class="panel">
       <div>文字 <button class="btn" data-fs="-1">小</button><button class="btn" data-fs="1">大</button></div>
       <div><button class="btn" id="vt">${prefs.vert ? '横書きにする' : '縦書きにする'}</button></div>

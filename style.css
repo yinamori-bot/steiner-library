@@ -83,6 +83,7 @@ form.search { display: flex; gap: 6px; } form.search input { flex: 1; font-size:
 .reader .text p.marked::before { background: var(--accent2); }
 .reader .text p.flash { animation: flash 2s ease-out; }
 .reader .text p.ind { padding-left: 2em; text-align: start; }
+.reader .text.flat p { text-align: start; }
 .reader.vert .text p.ind { padding-left: 0; padding-top: 2em; }
 @keyframes flash { from { background: var(--mark); } to { background: transparent; } }
 .reader rt { font-size: .5em; }

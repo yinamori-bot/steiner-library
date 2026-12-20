@@ -489,7 +489,7 @@ async function doSearch(q) {
       const lines = await getLines(f.path);
       const found = [];
       for (let i = 0; i < lines.length && found.length < 200; i++) {
-        if (lines[i].length > 1 && nf(lines[i]).includes(nq)) found.push(i);
+        if (lines[i].length > 1 && (nf(lines[i]).includes(nq) || (lines[i].includes('《') && nf(noRuby(lines[i])).includes(nq)))) found.push(i);
       }
       if (!found.length) continue;
       total += found.length; shownBooks++;
@@ -503,7 +503,10 @@ async function doSearch(q) {
   }
   if (seq === searchSeq) $('#tcount').textContent = total ? `${shownBooks} 冊・${total} 件` : 'ありません';
 }
+// ふりがなと ｜ を除いた文（検索がふりがなで途切れないように）
+const noRuby = s => s.replace(/[｜|](?=[^《》｜|。]{1,20}《)/g, '').replace(/《[^》]*》/g, '');
 function snippet(line, q) {
+  if (nf(noRuby(line)).includes(nf(q))) line = noRuby(line);
   const L = nf(line), i = Math.max(0, L.indexOf(nf(q)));
   const a = Math.max(0, i - 40), s = line.slice(a, i + q.length + 60);
   const k = nf(s).indexOf(nf(q));
@@ -525,6 +528,7 @@ const FIG = /^[\s　]*［図：([A-Za-z0-9_-]+)[\s　]*([^］]*)］[\s　]*$/;
 function fmt(line) {
   let h = esc(line);
   h = h.replace(/【([^【】]*)】/g, '<strong>$1</strong>');
+  h = h.replace(/[｜|]([^《》｜|。]{1,20})《([^》]+)》/g, '<ruby>$1<rt>$2</rt></ruby>'); // ｜はふりがなの始まりの印
   h = h.replace(/([一-鿿々〆ヶ]+)《([^》]+)》/g, '<ruby>$1<rt>$2</rt></ruby>');
   return h;
 }

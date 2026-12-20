@@ -8,7 +8,7 @@ const getNotes = async () => (await DB.get('state', 'paraNotes')) || {};
 const saveNotes = all => DB.put('state', 'paraNotes', all);
 const paraSnip = line => String(line || '').replace(/^[\s　]+/, '').slice(0, 20);
 const newQid = () => Math.random().toString(36).slice(2, 7);
-const plainLine = line => String(line || '').replace(/^[\s　]+/, '').replace(/《[^》]*》/g, '').replace(/[【】]/g, '');
+const plainLine = line => String(line || '').replace(/^[\s　]+/, '').replace(/[｜|](?=[^《》｜|。]{1,20}《)/g, '').replace(/《[^》]*》/g, '').replace(/[【】]/g, '');
 
 // 本文を取り込み直して行がずれたときは、段落の書き出しで探し直す
 function relocateNotes(all, path, lines) {

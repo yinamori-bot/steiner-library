@@ -267,3 +267,20 @@ td.cspk { width: 30px; padding-right: 0; }
 .reader .text figure.fig img { max-width: 100%; max-height: 60vh; border-radius: 4px; background: #000; }
 .reader.vert .text figure.fig { margin: 0 1em; writing-mode: horizontal-tb; display: flex; align-items: center; }
 .reader.vert .text figure.fig img { max-height: 100%; max-width: 80vw; }
+
+/* 用語辞典（12-20） */
+a.dl { text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--accent2) 60%, transparent); text-decoration-thickness: 1px; text-underline-offset: 4px; }
+a.dl:active { background: var(--mark); }
+a.dl.miss { text-decoration-style: dotted; text-decoration-color: var(--muted); }
+.dict .dtext p { font: 17px/1.9 "Hiragino Mincho ProN", "Yu Mincho", serif; margin: 0 0 .7em; text-align: justify; }
+.dict .dtext a.dl { color: var(--accent2); } .dict .dtext a.dl.miss { color: inherit; }
+.dict h2 { font-size: 21px; margin-top: 8px; }
+.dy { font-size: 13px; font-weight: 400; color: var(--muted); margin-left: 10px; }
+.dde { font-size: 13px; font-weight: 400; font-style: italic; color: var(--muted); margin-left: 8px; }
+.dsn { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.drow { padding: 10px 16px 4px; font-weight: 700; color: var(--accent2); font-size: 14px; }
+#drows .chip { font-size: 15px; min-width: 36px; min-height: 32px; color: var(--ink); } #drows .chip:disabled { opacity: .35; }
+.dbar { display: flex; align-items: center; justify-content: space-between; }
+.dstep { margin: 16px 0 6px; font-size: 15px; } .dstep b { display: inline-block; width: 22px; height: 22px; line-height: 22px; border-radius: 11px; background: var(--accent2); color: #fff; text-align: center; font-size: 13px; margin-right: 4px; }
+.dask { white-space: pre-wrap; max-height: 220px; overflow-y: auto; font-size: 13px; }
+.dict textarea.txt { display: block; width: 100%; box-sizing: border-box; font: inherit; font-size: 16px; padding: 10px; margin-bottom: 10px; color: var(--ink); background: transparent; border: 1px solid var(--muted); border-radius: 8px; }

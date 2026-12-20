@@ -12,6 +12,7 @@ const state = { cat: null, books: [], byId: {}, ga: [], gaById: {}, sections: {}
 async function boot() {
   const cat = await DB.get('data', 'catalog');
   if (cat) { setCatalog(cat); await buildAudioMap().catch(() => {}); }
+  await loadDict();
   await loadDeIndex();
   await loadCands();
   window.addEventListener('hashchange', route);
@@ -88,13 +89,13 @@ function route() {
   const [path, query] = h.split('?');
   const parts = path.split('/').filter(Boolean).map(decodeURIComponent);
   const params = new URLSearchParams(query || '');
-  const tab = { '': 'home', books: 'books', book: 'books', cand: 'books', ga: 'ga', search: 'search', read: 'books', de: 'books', dework: 'books', dewords: 'books' }[parts[0] || ''] || 'home';
+  const tab = { '': 'home', books: 'books', book: 'books', cand: 'books', ga: 'ga', search: 'search', read: 'books', de: 'books', dework: 'books', dewords: 'books', dict: 'dict', dictadd: 'dict' }[parts[0] || ''] || 'home';
   document.querySelectorAll('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.tab === tab));
-  $('#back').hidden = parts.length < 2 && !['read', 'settings', 'dewords'].includes(parts[0]);
+  $('#back').hidden = parts.length < 2 && !['read', 'settings', 'dewords', 'dictadd'].includes(parts[0]);
   $('#topright').innerHTML = '';
   setUp(null);
   document.body.classList.toggle('reading', parts[0] === 'read');
-  if (!state.cat && !['settings', 'de', 'dework', 'dewords'].includes(parts[0])) return renderImport();
+  if (!state.cat && !['settings', 'de', 'dework', 'dewords', 'dict', 'dictadd'].includes(parts[0])) return renderImport();
   window.scrollTo(0, 0);
   switch (parts[0]) {
     case undefined: return renderHome();
@@ -108,6 +109,7 @@ function route() {
     case 'de': return renderDe(parts[1], params.get('p'));
     case 'dework': return renderDeWork(parts[1]);
     case 'dewords': return renderDeWords();
+    case 'dict': case 'dictadd': return renderDictPage(parts, params);
   }
 }
 function setTitle(t) { $('#title').textContent = t; document.title = t === 'シュタイナー図書館' ? t : `${t}｜シュタイナー図書館`; }
@@ -150,9 +152,11 @@ async function importFile(file) {
     await DB.putMany('data', Object.entries(data.bodies).map(([p, t]) => ['text:' + p, t]));
     await DB.putMany('data', Object.entries(covers).map(([id, b64]) => ['cover:' + id, 'data:image/jpeg;base64,' + b64]));
     await DB.putMany('data', Object.entries(figures).map(([id, b64]) => ['fig:' + id, 'data:image/png;base64,' + b64]));
+    if (data.dictionary) await DB.put('data', 'dict', data.dictionary);
     await DB.put('data', 'catalog', cat);
     state.textCache.clear();
     setCatalog(cat);
+    await loadDict();
     await buildAudioMap();
     go('#/');
     route();
@@ -168,9 +172,9 @@ async function renderSettings() {
       <h2>図書館データ</h2>
       <p>${c ? `作成日時 ${esc(c.built)}／本 ${c.books.length} 冊（本文あり ${c.books.filter(b => b.files.length).length} 冊）／GA ${c.ga.length} 巻` : 'まだ取り込んでいません。'}</p>
       <label class="btn primary file">新しいデータを取り込む<input type="file" id="pick" accept=".gz,.json,application/gzip,application/json"></label>
-      <p id="msg" class="muted">しおり・読んだ位置・段落の評価と疑問メモ・選んだ表紙は、取り込み直しても消えません。</p>
+      <p id="msg" class="muted">しおり・読んだ位置・段落の評価と疑問メモ・選んだ表紙・足した辞典の項目は、取り込み直しても消えません。</p>
       <h2>しおりの控え</h2>
-      <p>しおり・読んだ位置・段落の評価と疑問メモ・選んだ表紙をファイルに書き出して、iCloud に控えを置けます。</p>
+      <p>しおり・読んだ位置・段落の評価と疑問メモ・選んだ表紙・足した辞典の項目をファイルに書き出して、iCloud に控えを置けます。</p>
       <button class="btn" id="exp">しおりを書き出す</button>
       <label class="btn file">しおりを読み込む<input type="file" id="imp" accept=".json"></label>
       ${c ? await audioSettingsHtml() : ''}
@@ -178,7 +182,7 @@ async function renderSettings() {
   bindAudioSettings();
   $('#pick').onchange = e => importFile(e.target.files[0]);
   $('#exp').onclick = async () => {
-    const st = { marks: await getMarks(), recent: await getRecent(), paraNotes: await getNotes(), coverPick: await getCoverPick(), deLevels: JSON.parse(localStorage.deLevels || '{}'), deWords: JSON.parse(localStorage.deWords || '[]') };
+    const st = { marks: await getMarks(), recent: await getRecent(), paraNotes: await getNotes(), coverPick: await getCoverPick(), dict: DICT.mine, deLevels: JSON.parse(localStorage.deLevels || '{}'), deWords: JSON.parse(localStorage.deWords || '[]') };
     const blob = new Blob([JSON.stringify(st, null, 1)], { type: 'application/json' });
     const f = new File([blob], `図書館しおり_${new Date().toISOString().slice(0, 10)}.json`, { type: 'application/json' });
     if (navigator.canShare && navigator.canShare({ files: [f] })) navigator.share({ files: [f] }).catch(() => {});
@@ -190,6 +194,7 @@ async function renderSettings() {
     if (st.recent) await DB.put('state', 'recent', st.recent);
     if (st.paraNotes) await saveNotes(st.paraNotes);
     if (st.coverPick) await DB.put('state', 'coverPick', st.coverPick);
+    if (st.dict) { DICT.mine = { ...DICT.mine, ...st.dict }; await saveMine(); indexDict(); }
     if (st.deLevels) { localStorage.deLevels = JSON.stringify(st.deLevels); DE.levels = st.deLevels; }
     if (st.deWords) { localStorage.deWords = JSON.stringify(st.deWords); DE.words = st.deWords; }
     $('#msg').textContent = 'しおりを読み込みました。';
@@ -206,6 +211,7 @@ async function renderHome() {
   $('#topright').innerHTML = `<a class="icon" href="#/settings" aria-label="設定">⚙︎</a>`;
   const ok = r => r.path && bookOfPath(r.path);
   const recent = (await getRecent()).filter(r => r.de || ok(r)), marks = (await getMarks()).filter(ok);
+  if (!/^#?\/?$/.test(location.hash)) return;  // 読み込みを待つ間に別の画面へ移っていたら何もしない
   const item = (r, extra = '') => {
     if (r.de) return `<a class="row" href="#/de/${encodeURIComponent(r.de)}?p=${r.p || 0}">
       <div class="t">${esc(r.title || r.de)} <span class="badge text">原文</span></div>
@@ -493,6 +499,7 @@ function renderGA(id) {
 let searchSeq = 0;
 function renderSearch(q) {
   setTitle('検索');
+  state.q = q;
   view.innerHTML = `
     <form class="pad search" id="sf"><input type="search" id="q" placeholder="題名・訳者・GA番号・本文の言葉" value="${esc(q)}" enterkeyhint="search"><button class="btn primary">探す</button></form>
     <div id="res"></div>`;
@@ -516,7 +523,9 @@ async function doSearch(q) {
   }).sort((a, b) => b.files.length - a.files.length || firstGA(a) - firstGA(b));
   const gaHits = gaq ? [] : state.ga.filter(g => nf(g.ja + ' ' + g.de).includes(nq)).slice(0, 20);
   const candHits = state.cands.filter(c => gaq ? c.ga.includes(ga3('GA' + gaq[1])) : nf([c.title, c.translators, c.publisher, c.ga.join(' '), c.note].join(' ')).includes(nq));
+  const dHits = gaq ? [] : dictList().map(a => a.x).filter(x => dnorm(x.t).includes(dnorm(q)) || [x.book, x.mine].some(e => e && (nf(e.de) === nq || (e.al || []).some(a => dnorm(a).includes(dnorm(q)))))).slice(0, 10);
   res.innerHTML = `
+    ${dHits.length ? `<h2 class="pad-x">辞典 <span class="muted">${dHits.length}</span></h2><div class="chips pad-x">${dHits.map(x => `<a class="chip" href="${dhref(x.t)}">${esc(x.t)}</a>`).join('')}</div>` : ''}
     <h2 class="pad-x">本 <span class="muted">${hits.length}</span></h2>${hits.slice(0, 50).map(bookRow).join('') || '<p class="pad muted">ありません。</p>'}
     ${candHits.length ? `<h2 class="pad-x">未登録候補 <span class="muted">${candHits.length}</span></h2>${candHits.slice(0, 30).map(candRow).join('')}` : ''}
     ${gaHits.length ? `<h2 class="pad-x">GA <span class="muted">${gaHits.length}</span></h2>${gaHits.map(g => `<a class="row" href="#/ga/${g.ga}"><div class="t"><span class="ga">${g.ga}</span>${esc(g.ja)}</div><div class="sub">${esc(g.de)}</div></a>`).join('')}` : ''}
@@ -641,6 +650,7 @@ async function renderRead(path, s, p, autoplay) {
       <div><button class="btn" id="vt">${prefs.vert ? '横書きにする' : '縦書きにする'}</button></div>
     </div>`;
   const reader = $('.reader');
+  dictLink([...view.querySelectorAll('.text p:not(.h)')]);  // 用語に辞典へのリンクを張る（音声の位置合わせより前に）
   view.querySelectorAll('img[data-fig]').forEach(im => DB.get('data', 'fig:' + im.dataset.fig).then(u => {
     if (u) im.src = u; else im.replaceWith(Object.assign(document.createElement('span'), { className: 'muted', textContent: '［図：' + im.alt + '］' }));
   }));
@@ -672,6 +682,8 @@ async function renderRead(path, s, p, autoplay) {
   textEl.onclick = async e => {
     if (e.target.closest('.ui')) return;
     const el = e.target.closest('p'); if (!el) return;
+    // 辞典へのリンク：戻ったときに今の段落へ帰れるよう、位置を書いておいてから移る
+    if (e.target.closest('a.dl')) { history.replaceState(null, '', `#/read?f=${encodeURIComponent(path)}&s=${s}&p=L${el.dataset.l}`); return; }
     const r = el.getBoundingClientRect();
     const edge = prefs.vert ? e.clientY - r.top < 28 : e.clientX - r.left < 28;
     if (!edge) { const pj = el.closest('.pj'); if (pj && ctx.toggle && !(getSelection() || '').toString()) ctx.toggle(pj); return; }

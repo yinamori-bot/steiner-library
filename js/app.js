@@ -27,18 +27,58 @@ function setCatalog(cat) {
   state.cat = cat;
   state.books = cat.books;
   state.byId = Object.fromEntries(cat.books.map(b => [b.id, b]));
+  // 版違いを1冊にまとめた本は、まとめる前のIDでも開けるようにする
+  for (const b of cat.books) for (const a of b.aliases || []) if (!state.byId[a]) state.byId[a] = b;
   state.ga = cat.ga;
   state.gaById = Object.fromEntries(cat.ga.map(g => [g.ga, g]));
   state.sections = cat.sections || {};
   state.covers = new Set(cat.covers || []);
 }
-// 本の表紙（Notionの各ページに貼られた画像。図書館データに入っている）。表紙のある最初の版を使う
-function coverId(b) {
+// 本の表紙（Notionの各ページに貼られた画像。図書館データに入っている）。版ごとに1枚、版の順に並べる
+function coverList(b) {
+  const out = [];
   for (const e of b.editions || []) {
     const id = (e.notion || '').split('/').pop().split('?')[0].replace(/-/g, '');
-    if (id && state.covers.has(id)) return id;
+    if (id && state.covers.has(id) && !out.some(c => c.id === id)) out.push({ id, label: [e.year, e.publisher].filter(Boolean).join(' ') });
   }
-  return null;
+  return out;
+}
+// 本ごとに選んだ表紙 { 本のID: 表紙のID }。取り込み直しても消えない
+const getCoverPick = async () => (await DB.get('state', 'coverPick')) || {};
+async function bindCover(b, covers) {
+  const box = $('#coverbox'), im = $('#cover');
+  if (!box) return;
+  const pick = await getCoverPick();
+  // まとめる前のIDで選んでいた表紙も引き継ぐ
+  const saved = [b.id, ...(b.aliases || [])].map(i => pick[i]).find(Boolean);
+  let i = Math.max(0, covers.findIndex(c => c.id === saved)), seq = 0;
+  const show = async () => {
+    const n = ++seq, c = covers[i], u = await DB.get('data', 'cover:' + c.id);
+    if (n !== seq || !im.isConnected) return;
+    if (u) im.src = u; else if (covers.length === 1) return box.remove(); else im.removeAttribute('src');
+    im.alt = `表紙 ${c.label}`;
+    if (covers.length > 1) { $('#covn').textContent = `${i + 1} / ${covers.length}`; $('#covl').textContent = c.label; }
+  };
+  const move = async d => {
+    i = (i + d + covers.length) % covers.length;
+    const id = covers[i].id;
+    show();
+    const p = await getCoverPick();
+    p[b.id] = id;
+    await DB.put('state', 'coverPick', p);
+  };
+  await show();
+  if (covers.length < 2 || !box.isConnected) return;  // 表示を待つ間に別の画面へ移っていたら何もしない
+  $('#covp').onclick = () => move(-1);
+  $('#covq').onclick = () => move(1);
+  // 表紙を左右になでるか、タップしても替わる
+  let x0 = null, swiped = false;
+  im.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; swiped = false; }, { passive: true });
+  im.addEventListener('touchend', e => {
+    const dx = x0 == null ? 0 : e.changedTouches[0].clientX - x0; x0 = null;
+    if (Math.abs(dx) > 30) { swiped = true; move(dx < 0 ? 1 : -1); setTimeout(() => { swiped = false; }, 400); }
+  });
+  im.onclick = () => { if (!swiped) move(1); };
 }
 
 // ---------- 画面の切り替え ----------
@@ -128,9 +168,9 @@ async function renderSettings() {
       <h2>図書館データ</h2>
       <p>${c ? `作成日時 ${esc(c.built)}／本 ${c.books.length} 冊（本文あり ${c.books.filter(b => b.files.length).length} 冊）／GA ${c.ga.length} 巻` : 'まだ取り込んでいません。'}</p>
       <label class="btn primary file">新しいデータを取り込む<input type="file" id="pick" accept=".gz,.json,application/gzip,application/json"></label>
-      <p id="msg" class="muted">しおり・読んだ位置・段落の評価と疑問メモは、取り込み直しても消えません。</p>
+      <p id="msg" class="muted">しおり・読んだ位置・段落の評価と疑問メモ・選んだ表紙は、取り込み直しても消えません。</p>
       <h2>しおりの控え</h2>
-      <p>しおり・読んだ位置・段落の評価と疑問メモをファイルに書き出して、iCloud に控えを置けます。</p>
+      <p>しおり・読んだ位置・段落の評価と疑問メモ・選んだ表紙をファイルに書き出して、iCloud に控えを置けます。</p>
       <button class="btn" id="exp">しおりを書き出す</button>
       <label class="btn file">しおりを読み込む<input type="file" id="imp" accept=".json"></label>
       ${c ? await audioSettingsHtml() : ''}
@@ -138,7 +178,7 @@ async function renderSettings() {
   bindAudioSettings();
   $('#pick').onchange = e => importFile(e.target.files[0]);
   $('#exp').onclick = async () => {
-    const st = { marks: await getMarks(), recent: await getRecent(), paraNotes: await getNotes(), deLevels: JSON.parse(localStorage.deLevels || '{}'), deWords: JSON.parse(localStorage.deWords || '[]') };
+    const st = { marks: await getMarks(), recent: await getRecent(), paraNotes: await getNotes(), coverPick: await getCoverPick(), deLevels: JSON.parse(localStorage.deLevels || '{}'), deWords: JSON.parse(localStorage.deWords || '[]') };
     const blob = new Blob([JSON.stringify(st, null, 1)], { type: 'application/json' });
     const f = new File([blob], `図書館しおり_${new Date().toISOString().slice(0, 10)}.json`, { type: 'application/json' });
     if (navigator.canShare && navigator.canShare({ files: [f] })) navigator.share({ files: [f] }).catch(() => {});
@@ -149,6 +189,7 @@ async function renderSettings() {
     if (st.marks) await DB.put('state', 'marks', st.marks);
     if (st.recent) await DB.put('state', 'recent', st.recent);
     if (st.paraNotes) await saveNotes(st.paraNotes);
+    if (st.coverPick) await DB.put('state', 'coverPick', st.coverPick);
     if (st.deLevels) { localStorage.deLevels = JSON.stringify(st.deLevels); DE.levels = st.deLevels; }
     if (st.deWords) { localStorage.deWords = JSON.stringify(st.deWords); DE.words = st.deWords; }
     $('#msg').textContent = 'しおりを読み込みました。';
@@ -382,10 +423,12 @@ function renderBook(id) {
     </details>`;
   }).join('');
   const eds = b.editions.map(e => `<tr><td>${esc(e.title)}</td><td>${esc(e.publisher || '')}</td><td>${e.year || ''}</td><td>${esc(e.owned || '')}</td><td>${e.notion ? `<a href="${esc(e.notion)}" target="_blank" rel="noopener">Notion</a>` : ''}${e.amazon ? ` <a href="${esc(e.amazon)}" target="_blank" rel="noopener">Amazon</a>` : ''}</td></tr>`).join('');
-  const cid = coverId(b);
+  const covers = coverList(b), multi = covers.length > 1;
   view.innerHTML = `
     <article class="pad book">
-      ${cid ? '<img class="cover" id="cover" alt="表紙">' : ''}
+      ${covers.length ? `<div class="coverbox${multi ? ' multi' : ''}" id="coverbox"><img class="cover" id="cover" alt="表紙">${multi ? `
+        <div class="covnav"><button id="covp" aria-label="前の版の表紙">‹</button><span id="covn"></span><button id="covq" aria-label="次の版の表紙">›</button></div>
+        <div class="covl" id="covl" aria-live="polite"></div>` : ''}</div>` : ''}
       <h2>${esc(b.title)}</h2>
       <p class="who">${esc(b.authors.join('・'))}${b.translators.length ? ` ／ ${esc(b.translators.join('・'))} 訳` : ''}</p>
       <p>${bookBadges(b)} ${b.ga_from_file ? '<span class="muted">GAはファイル名から補いました</span>' : ''}</p>
@@ -396,7 +439,7 @@ function renderBook(id) {
       ${b.toc ? `<h3>目次（Notion）</h3><p class="toc">${esc(b.toc).replace(/\n/g, '<br>').replace(/；/g, '<br>')}</p>` : ''}
       ${eds ? `<h3>版</h3><div class="tablewrap"><table><tr><th>題</th><th>出版社</th><th>年</th><th>所蔵</th><th></th></tr>${eds}</table></div>` : ''}
     </article>`;
-  if (cid) DB.get('data', 'cover:' + cid).then(u => { const im = $('#cover'); if (im && u) im.src = u; else if (im) im.remove(); });
+  if (covers.length) bindCover(b, covers);
   // 区分ごとに、評価した（読んだ）段落の数を出す
   getNotes().then(all => view.querySelectorAll('.row.sec[data-f]').forEach(a => {
     const m = all[a.dataset.f]; if (!m) return;

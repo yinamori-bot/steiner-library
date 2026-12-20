@@ -53,8 +53,14 @@ h2 { font-size: 17px; margin: 18px 0 8px; } h3 { font-size: 15px; margin: 20px 0
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .chip { font-size: 13px; border: 1px solid var(--line); border-radius: 14px; padding: 3px 10px; background: var(--card); }
 .book .who { color: var(--muted); margin-top: -4px; }
-.book .cover { float: right; width: 144px; max-height: 216px; object-fit: contain; object-position: top right; margin: 4px 0 8px 12px; border-radius: 3px; box-shadow: 0 1px 4px rgba(0,0,0,.25); }
+.book .coverbox { float: right; width: 144px; margin: 4px 0 8px 12px; }
+.book .cover { display: block; width: 144px; max-height: 216px; object-fit: contain; object-position: top right; border-radius: 3px; box-shadow: 0 1px 4px rgba(0,0,0,.25); }
 .book .cover:not([src]) { visibility: hidden; height: 204px; }
+/* 版ごとの表紙を切り替える本：枠の高さをそろえて、ボタンの位置が動かないようにする */
+.book .multi .cover { height: 216px; object-position: center; box-shadow: none; cursor: pointer; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; touch-action: pan-y; }
+.book .covnav { display: flex; align-items: center; justify-content: space-between; margin-top: 4px; font-size: 14px; }
+.book .covnav button { width: 44px; height: 36px; border: 0; background: none; color: inherit; font-size: 26px; line-height: 1; cursor: pointer; }
+.book .covl { text-align: center; font-size: 12px; opacity: .75; min-height: 1.5em; }
 .summary, .toc { font-size: 14px; }
 details > summary { list-style: none; cursor: pointer; }
 details > summary::-webkit-details-marker { display: none; }

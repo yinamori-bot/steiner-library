@@ -104,10 +104,12 @@ async function importFile(file) {
     const sections = {};
     for (const [p, t] of Object.entries(data.texts || {})) sections[p] = t.sections;
     const covers = data.covers || {};
-    const cat = { version: data.version, built: data.built, books: data.books, ga: data.ga, sections, covers: Object.keys(covers) };
+    const figures = data.figures || {};
+    const cat = { version: data.version, built: data.built, books: data.books, ga: data.ga, sections, covers: Object.keys(covers), figures: Object.keys(figures) };
     await DB.clear('data');
     await DB.putMany('data', Object.entries(data.bodies).map(([p, t]) => ['text:' + p, t]));
     await DB.putMany('data', Object.entries(covers).map(([id, b64]) => ['cover:' + id, 'data:image/jpeg;base64,' + b64]));
+    await DB.putMany('data', Object.entries(figures).map(([id, b64]) => ['fig:' + id, 'data:image/png;base64,' + b64]));
     await DB.put('data', 'catalog', cat);
     state.textCache.clear();
     setCatalog(cat);
@@ -518,6 +520,8 @@ async function getLines(path) {
   return lines;
 }
 const SEP = /^[\s　]*│{2,}・│{2,}[\s　]*$/;
+// 本文中の図（12-20）: 「［図：GA294-01 説明］」の行は、図書館データの figures の画像（黒板絵は黒地に白線）を出す
+const FIG = /^[\s　]*［図：([A-Za-z0-9_-]+)[\s　]*([^］]*)］[\s　]*$/;
 function fmt(line) {
   let h = esc(line);
   h = h.replace(/【([^【】]*)】/g, '<strong>$1</strong>');
@@ -554,6 +558,8 @@ async function renderRead(path, s, p, autoplay) {
   for (let i = from; i < to; i++) {
     const L = lines[i];
     if (!L.trim() || SEP.test(L)) continue;
+    const fm = L.match(FIG);
+    if (fm) { paras.push(`<figure class="fig" data-l="${i}"><img data-fig="${esc(fm[1])}" alt="${esc(fm[2] || '図')}"></figure>`); continue; }
     const isHead = i === secs[s].line && i > 0;  // 最初の区分でも見出しは見出しとして出す（目次を除いたため）
     let html, group = [i];
     if (!isHead && IND.test(L)) {
@@ -590,6 +596,9 @@ async function renderRead(path, s, p, autoplay) {
       <div><button class="btn" id="vt">${prefs.vert ? '横書きにする' : '縦書きにする'}</button></div>
     </div>`;
   const reader = $('.reader');
+  view.querySelectorAll('img[data-fig]').forEach(im => DB.get('data', 'fig:' + im.dataset.fig).then(u => {
+    if (u) im.src = u; else im.replaceWith(Object.assign(document.createElement('span'), { className: 'muted', textContent: '［図：' + im.alt + '］' }));
+  }));
   view.querySelectorAll('.secnav').forEach(n => {
     n.onclick = e => { if (e.target.dataset.s) go(`#/read?f=${encodeURIComponent(path)}&s=${e.target.dataset.s}`); };
     n.querySelector('select').onchange = e => go(`#/read?f=${encodeURIComponent(path)}&s=${e.target.value}`);

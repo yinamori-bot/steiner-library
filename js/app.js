@@ -633,11 +633,9 @@ async function renderRead(path, s, p, autoplay) {
       <button class="btn" ${s > 0 ? '' : 'disabled'} data-s="${s - 1}">‹ 前へ</button>
       <select id="secsel">${secs.map((x, i) => `<option value="${i}" ${i === s ? 'selected' : ''}>${esc(x.title.slice(0, 40))}</option>`).join('')}</select>
       <button class="btn" ${s + 1 < secs.length ? '' : 'disabled'} data-s="${s + 1}">次へ ›</button></div>`;
-  // 原文の読む画面と同じく、上と下に本のページ（目次）へのリンクを置く
-  const toc = b ? `<a class="link" href="#/book/${encodeURIComponent(b.id)}">目次へ</a>` : '';
-  const tocTop = toc ? `<p class="small rtoc">${toc}${secs.length > 1 ? `（${s + 1} / ${secs.length}）` : ''}</p>` : '';
-  const tocBottom = toc ? `<p class="small rtoc rtoc-b">${toc}</p>` : '';
-  view.innerHTML = `<div class="reader ${prefs.vert ? 'vert' : ''}" style="--fs:${prefs.size}px">${tocTop}<p class="small muted rprog" id="rprog"></p>${nav}<div class="text">${paras.join('')}</div>${nav}${tocBottom}</div>
+  // 上に「何番目の区分か」だけを出す。目次（本のページ）へは上のバーの ∧ で戻る（「目次へ」のリンクは本人の指示で12-20に外した）
+  const secNo = secs.length > 1 ? `<p class="small muted rtoc">${s + 1} / ${secs.length}</p>` : '';
+  view.innerHTML = `<div class="reader ${prefs.vert ? 'vert' : ''}" style="--fs:${prefs.size}px">${secNo}<p class="small muted rprog" id="rprog"></p>${nav}<div class="text">${paras.join('')}</div>${nav}</div>
     <div id="aapanel" hidden class="panel">
       <div>文字 <button class="btn" data-fs="-1">小</button><button class="btn" data-fs="1">大</button></div>
       <div><button class="btn" id="vt">${prefs.vert ? '横書きにする' : '縦書きにする'}</button></div>

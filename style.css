@@ -97,7 +97,6 @@ form.search { display: flex; gap: 6px; } form.search input { flex: 1; font-size:
 .reader.vert .secnav { position: sticky; left: 0; }
 .reader .rtoc { margin: 4px 0; }
 .reader.vert .rtoc { position: sticky; left: 0; margin: 0; line-height: 24px; }
-.reader.vert .rtoc-b { display: none; }
 .reader.vert .rtoc ~ .text { height: calc(100% - 124px); }
 .panel { position: fixed; top: calc(env(safe-area-inset-top) + 52px); right: 8px; z-index: 6; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px; box-shadow: 0 4px 16px rgba(0,0,0,.15); }
 /* 聞く */

@@ -34,6 +34,13 @@
      ],
      "words": [
       {
+       "w": "Erlebnisse",
+       "lemma": "das Erlebnis",
+       "pos": "名 中 -se",
+       "ja": "体験",
+       "aid": "w_aca7e843dd"
+      },
+      {
        "w": "Erheben",
        "lemma": "erheben",
        "pos": "動 再帰",
@@ -42,11 +49,11 @@
        "aid": "w_ce0f081f0d"
       },
       {
-       "w": "Schwelle",
-       "lemma": "Schwelle, die",
+       "w": "Begegnungen",
+       "lemma": "Begegnung, die",
        "pos": "名詞(女)",
-       "ja": "敷居、境（境閾）",
-       "aid": "w_f8062a9215"
+       "ja": "出会い",
+       "aid": "w_f72e16c5a9"
       },
       {
        "w": "Hüter",
@@ -54,6 +61,13 @@
        "pos": "名詞(男)",
        "ja": "番人、守護霊",
        "aid": "w_0840bb495a"
+      },
+      {
+       "w": "Schwelle",
+       "lemma": "Schwelle, die",
+       "pos": "名詞(女)",
+       "ja": "敷居、境（境閾）",
+       "aid": "w_f8062a9215"
       }
      ]
     },
@@ -76,7 +90,36 @@
      "struct": [
       "主文 | 主 Es | 定 gibt | 4 nicht nur einen, sondern im wesentlichen zwei | : es gibt＋4格「〜がある」。"
      ],
-     "words": []
+     "words": [
+      {
+       "w": "sondern",
+       "lemma": "sondern",
+       "pos": "接",
+       "ja": "（nicht … sondern）〜ではなく…",
+       "aid": "w_06d1ca327b"
+      },
+      {
+       "w": "wesentlichen",
+       "lemma": "wesentlich",
+       "pos": "形",
+       "ja": "本質的な",
+       "aid": "w_593d866327"
+      },
+      {
+       "w": "Hüter",
+       "lemma": "der Hüter",
+       "pos": "名 男 -",
+       "ja": "番人、守護者",
+       "aid": "w_285439e211"
+      },
+      {
+       "w": "Schwelle",
+       "lemma": "die Schwelle",
+       "pos": "名 女",
+       "ja": "境閾、敷居",
+       "aid": "w_2711d20cb9"
+      }
+     ]
     },
     {
      "de": "Dem ersteren begegnet der Mensch dann, wenn sich die Verbindungsfäden zwischen Willen, Denken und Fühlen innerhalb der feineren Leiber (des Astral- und Ätherleibes) so zu lösen beginnen, wie das im vorigen Kapitel gekennzeichnet worden ist.",
@@ -109,11 +152,74 @@
      ],
      "words": [
       {
+       "w": "begegnet",
+       "lemma": "begegnen",
+       "pos": "動 自",
+       "ja": "（3格に）出会う",
+       "aid": "w_55c22073af"
+      },
+      {
        "w": "Verbindungsfäden",
        "lemma": "der Verbindungsfaden",
        "pos": "名 男 -fäden",
        "ja": "結びつきの糸",
        "aid": "w_38e67df152"
+      },
+      {
+       "w": "innerhalb",
+       "lemma": "innerhalb",
+       "pos": "前",
+       "ja": "〜の内部で（2格）",
+       "aid": "w_7fa2dadc72"
+      },
+      {
+       "w": "feineren",
+       "lemma": "fein",
+       "pos": "形",
+       "ja": "細かい、繊細な",
+       "aid": "w_8a4efb0ef4"
+      },
+      {
+       "w": "Leiber",
+       "lemma": "der Leib",
+       "pos": "名 男 -er",
+       "ja": "体、身体",
+       "aid": "w_112495fd93"
+      },
+      {
+       "w": "Ätherleibes",
+       "lemma": "der Ätherleib",
+       "pos": "名 男",
+       "ja": "エーテル体",
+       "aid": "w_e3403b7402"
+      },
+      {
+       "w": "lösen",
+       "lemma": "lösen",
+       "pos": "動 他",
+       "ja": "解く（過去分詞）",
+       "aid": "w_a3161c150e"
+      },
+      {
+       "w": "vorigen",
+       "lemma": "vorig",
+       "pos": "形",
+       "ja": "前の",
+       "aid": "w_d636ba1cf4"
+      },
+      {
+       "w": "Kapitel",
+       "lemma": "das Kapitel",
+       "pos": "名 中 -",
+       "ja": "章",
+       "aid": "w_ff5071d7fb"
+      },
+      {
+       "w": "gekennzeichnet",
+       "lemma": "kennzeichnen",
+       "pos": "動 他",
+       "ja": "特徴づける、示す",
+       "aid": "w_b5737fc895"
       }
      ]
     },
@@ -143,6 +249,27 @@
      ],
      "words": [
       {
+       "w": "Hüter",
+       "lemma": "der Hüter",
+       "pos": "名 男 -",
+       "ja": "番人、守護者",
+       "aid": "w_285439e211"
+      },
+      {
+       "w": "Schwelle",
+       "lemma": "die Schwelle",
+       "pos": "名 女",
+       "ja": "境閾、敷居",
+       "aid": "w_2711d20cb9"
+      },
+      {
+       "w": "tritt",
+       "lemma": "gegenübertreten",
+       "pos": "動 分離",
+       "ja": "（3格に）向き合う",
+       "aid": "w_9f103de08f"
+      },
+      {
        "w": "Auflösung",
        "lemma": "Auflösung, die",
        "pos": "名詞(女)",
@@ -150,11 +277,60 @@
        "aid": "w_c0ed070b36"
       },
       {
+       "w": "Verbindungen",
+       "lemma": "die Verbindung",
+       "pos": "名 女 -en",
+       "ja": "つながり",
+       "aid": "w_658ccd1dbc"
+      },
+      {
+       "w": "physischen",
+       "lemma": "physisch",
+       "pos": "形",
+       "ja": "物質的な、肉体の",
+       "aid": "w_280c51aa4a"
+      },
+      {
+       "w": "Teile",
+       "lemma": "der Teil",
+       "pos": "名 男 -e",
+       "ja": "部分",
+       "aid": "w_1e4db83f3b"
+      },
+      {
+       "w": "Leibes",
+       "lemma": "der Leib",
+       "pos": "名 男 -er",
+       "ja": "体、身体",
+       "aid": "w_112495fd93"
+      },
+      {
        "w": "namentlich",
        "lemma": "namentlich",
        "pos": "副",
        "ja": "とくに",
        "aid": "w_c64a0437ab"
+      },
+      {
+       "w": "zunächst",
+       "lemma": "zunächst",
+       "pos": "副",
+       "ja": "まず、さしあたり",
+       "aid": "w_6057103041"
+      },
+      {
+       "w": "Gehirn",
+       "lemma": "das Gehirn",
+       "pos": "名 中",
+       "ja": "脳",
+       "aid": "w_0857dd691b"
+      },
+      {
+       "w": "erstreckt",
+       "lemma": "erstrecken",
+       "pos": "動 再帰",
+       "ja": "（再帰）及ぶ、広がる",
+       "aid": "w_c131a05c16"
       }
      ]
     }
@@ -179,7 +355,36 @@
      "struct": [
       "主文 | 主 Der «kleinere Hüter der Schwelle» | 定 ist | 述 ein selbständiges Wesen"
      ],
-     "words": []
+     "words": [
+      {
+       "w": "Hüter",
+       "lemma": "der Hüter",
+       "pos": "名 男 -",
+       "ja": "番人、守護者",
+       "aid": "w_285439e211"
+      },
+      {
+       "w": "Schwelle",
+       "lemma": "die Schwelle",
+       "pos": "名 女",
+       "ja": "境閾、敷居",
+       "aid": "w_2711d20cb9"
+      },
+      {
+       "w": "selbständiges",
+       "lemma": "selbstständig",
+       "pos": "形",
+       "ja": "自立した",
+       "aid": "w_79539a4f18"
+      },
+      {
+       "w": "Wesen",
+       "lemma": "das Wesen",
+       "pos": "名 中 -",
+       "ja": "本質、存在者",
+       "aid": "w_c09963da99"
+      }
+     ]
     },
     {
      "de": "Dieses ist für den Menschen nicht vorhanden, bevor die entsprechende Entwickelungsstufe von ihm erreicht ist.",
@@ -201,7 +406,36 @@
       "主文 | 主 Dieses | 定 ist | 述 nicht vorhanden | : für den Menschen。",
       "副文（bevor） → ist | 接 bevor | 主 die entsprechende Entwickelungsstufe | 末 erreicht | 定 ist#2 | : 状態受動。von ihm。"
      ],
-     "words": []
+     "words": [
+      {
+       "w": "vorhanden",
+       "lemma": "vorhanden",
+       "pos": "形",
+       "ja": "存在している、手元にある",
+       "aid": "w_7a78bb47e2"
+      },
+      {
+       "w": "bevor",
+       "lemma": "bevor",
+       "pos": "接 従属",
+       "ja": "〜する前に",
+       "aid": "w_3d004821aa"
+      },
+      {
+       "w": "entsprechende",
+       "lemma": "entsprechend",
+       "pos": "形",
+       "ja": "それにふさわしい、対応する",
+       "aid": "w_08863fe26c"
+      },
+      {
+       "w": "Entwickelungsstufe",
+       "lemma": "die Entwicklungsstufe",
+       "pos": "名 女",
+       "ja": "発達段階",
+       "aid": "w_fa327805a1"
+      }
+     ]
     },
     {
      "de": "Nur einige der wesentlichsten Eigentümlichkeiten desselben können hier verzeichnet werden.",
@@ -224,11 +458,32 @@
      ],
      "words": [
       {
+       "w": "wesentlichsten",
+       "lemma": "wesentlich",
+       "pos": "形",
+       "ja": "本質的な",
+       "aid": "w_593d866327"
+      },
+      {
        "w": "Eigentümlichkeiten",
        "lemma": "Eigentümlichkeit, die",
        "pos": "名詞(女)",
        "ja": "特徴、特性",
        "aid": "w_b2ed727f35"
+      },
+      {
+       "w": "desselben",
+       "lemma": "derselbe",
+       "pos": "代",
+       "ja": "同じ（もの・人）",
+       "aid": "w_46ee2253d4"
+      },
+      {
+       "w": "verzeichnet",
+       "lemma": "verzeichnen",
+       "pos": "動 他 非分離",
+       "ja": "書きこむ（過去分詞）",
+       "aid": "w_d5dcba91f4"
       }
      ]
     }
@@ -260,11 +515,60 @@
      ],
      "words": [
       {
+       "w": "zunächst",
+       "lemma": "zunächst",
+       "pos": "副",
+       "ja": "まず、さしあたり",
+       "aid": "w_6057103041"
+      },
+      {
        "w": "erzählender",
        "lemma": "erzählend",
        "pos": "形",
        "ja": "物語の",
        "aid": "w_2574df5555"
+      },
+      {
+       "w": "Form",
+       "lemma": "Form, die",
+       "pos": "名詞(女)",
+       "ja": "形",
+       "aid": "w_4d7f49d392"
+      },
+      {
+       "w": "Begegnung",
+       "lemma": "Begegnung, die",
+       "pos": "名詞(女)",
+       "ja": "出会い",
+       "aid": "w_f72e16c5a9"
+      },
+      {
+       "w": "Geheimschülers",
+       "lemma": "der Geheimschüler",
+       "pos": "名 男 -",
+       "ja": "神秘学徒、神秘修行者",
+       "aid": "w_c0ea2e57eb"
+      },
+      {
+       "w": "Hüter",
+       "lemma": "der Hüter",
+       "pos": "名 男 -",
+       "ja": "番人、守護者",
+       "aid": "w_285439e211"
+      },
+      {
+       "w": "Schwelle",
+       "lemma": "die Schwelle",
+       "pos": "名 女",
+       "ja": "境閾、敷居",
+       "aid": "w_2711d20cb9"
+      },
+      {
+       "w": "darzustellen",
+       "lemma": "darstellen",
+       "pos": "動 分離",
+       "ja": "表す、〜である",
+       "aid": "w_e58afaba86"
       }
      ]
     },
@@ -288,7 +592,43 @@
       "主文 | 前 Erst durch diese Begegnung | 定 wird | 主 der Schüler | 末 gewahr | : gewahr werden「気づく」。",
       "副文（daß） → gewahr | 接 daß | 主 Denken, Fühlen und Wollen | 4 sich | 末 gelöst | 定 haben | : bei ihm。aus ihrer ihnen eingepflanzten Verbindung。"
      ],
-     "words": []
+     "words": [
+      {
+       "w": "Begegnung",
+       "lemma": "Begegnung, die",
+       "pos": "名詞(女)",
+       "ja": "出会い",
+       "aid": "w_f72e16c5a9"
+      },
+      {
+       "w": "gewahr",
+       "lemma": "gewahr",
+       "pos": "形",
+       "ja": "気づいている",
+       "aid": "w_8c389ff0af"
+      },
+      {
+       "w": "eingepflanzten",
+       "lemma": "einpflanzen",
+       "pos": "動 分離",
+       "ja": "植えこむ（過去分詞）",
+       "aid": "w_2657946751"
+      },
+      {
+       "w": "Verbindung",
+       "lemma": "die Verbindung",
+       "pos": "名 女 -en",
+       "ja": "つながり",
+       "aid": "w_658ccd1dbc"
+      },
+      {
+       "w": "gelöst",
+       "lemma": "lösen",
+       "pos": "動 他",
+       "ja": "解く（過去分詞）",
+       "aid": "w_a3161c150e"
+      }
+     ]
     }
    ],
    "n": 3,
@@ -313,11 +653,11 @@
      ],
      "words": [
       {
-       "w": "schreckliches",
-       "lemma": "schrecklich",
-       "pos": "形",
-       "ja": "恐ろしい",
-       "aid": "w_db7b31bca1"
+       "w": "allerdings",
+       "lemma": "allerdings",
+       "pos": "副",
+       "ja": "もっとも、ただし",
+       "aid": "w_0a9a4bb2de"
       },
       {
        "w": "gespenstisches",
@@ -325,6 +665,13 @@
        "pos": "形容詞",
        "ja": "幽霊のような",
        "aid": "w_f0157a16cf"
+      },
+      {
+       "w": "Wesen",
+       "lemma": "das Wesen",
+       "pos": "名 中 -",
+       "ja": "本質、存在者",
+       "aid": "w_c09963da99"
       }
      ]
     },
@@ -350,6 +697,27 @@
      ],
      "words": [
       {
+       "w": "Geistesgegenwart",
+       "lemma": "die Geistesgegenwart",
+       "pos": "名 女",
+       "ja": "沈着な機転",
+       "aid": "w_3f8e5bf985"
+      },
+      {
+       "w": "Vertrauen",
+       "lemma": "das Vertrauen",
+       "pos": "名 中",
+       "ja": "信頼",
+       "aid": "w_5ecdfc2067"
+      },
+      {
+       "w": "Sicherheit",
+       "lemma": "die Sicherheit",
+       "pos": "名 女",
+       "ja": "確かさ、安全",
+       "aid": "w_1984c02137"
+      },
+      {
        "w": "Erkenntnisweges",
        "lemma": "der Erkenntnisweg",
        "pos": "名 男",
@@ -357,11 +725,39 @@
        "aid": "w_3d96b1fce6"
       },
       {
+       "w": "während",
+       "lemma": "während",
+       "pos": "前・接",
+       "ja": "〜の間（に）；〜する一方で",
+       "aid": "w_e39cfd183c"
+      },
+      {
+       "w": "bisherigen",
+       "lemma": "bisherig",
+       "pos": "形",
+       "ja": "これまでの",
+       "aid": "w_034d5d11fe"
+      },
+      {
+       "w": "Geheimschülerschaft",
+       "lemma": "die Geheimschülerschaft",
+       "pos": "名 女",
+       "ja": "神秘学徒であること",
+       "aid": "w_c28f78a152"
+      },
+      {
        "w": "hinlänglich",
        "lemma": "hinlänglich",
        "pos": "副詞",
        "ja": "十分に",
        "aid": "w_b229eb1d49"
+      },
+      {
+       "w": "aneignen",
+       "lemma": "aneignen",
+       "pos": "動 分離 再帰",
+       "ja": "（再帰 sich³）自分のものにする",
+       "aid": "w_dfb8232a39"
       }
      ]
     }
@@ -387,6 +783,41 @@
       "主文 | 主 Der «Hüter» | 定 gibt | 4 seine Bedeutung | 末 kund | : kundgeben「告げる」。etwa in folgenden Worten。"
      ],
      "words": [
+      {
+       "w": "Hüter",
+       "lemma": "der Hüter",
+       "pos": "名 男 -",
+       "ja": "番人、守護者",
+       "aid": "w_285439e211"
+      },
+      {
+       "w": "gibt",
+       "lemma": "kundgeben",
+       "pos": "動 分離",
+       "ja": "告げる、知らせる",
+       "aid": "w_b5c5f2cf1f"
+      },
+      {
+       "w": "Bedeutung",
+       "lemma": "die Bedeutung",
+       "pos": "名 女 -en",
+       "ja": "意味",
+       "aid": "w_d176359c6b"
+      },
+      {
+       "w": "etwa",
+       "lemma": "etwa",
+       "pos": "副",
+       "ja": "およそ、たとえば；（疑問で）もしや",
+       "aid": "w_fa00074f7a"
+      },
+      {
+       "w": "folgenden",
+       "lemma": "folgend",
+       "pos": "形",
+       "ja": "次の",
+       "aid": "w_25d95b3978"
+      },
       {
        "w": "kund",
        "lemma": "kundgeben",
@@ -419,6 +850,27 @@
        "pos": "動詞",
        "ja": "支配する、はたらく",
        "aid": "w_30b3616bca"
+      },
+      {
+       "w": "bisher",
+       "lemma": "bisher",
+       "pos": "副",
+       "ja": "これまで",
+       "aid": "w_792a7b72fa"
+      },
+      {
+       "w": "Mächte",
+       "lemma": "die Macht",
+       "pos": "名 女 Mächte",
+       "ja": "力、権力",
+       "aid": "w_e31f2b5146"
+      },
+      {
+       "w": "unsichtbar",
+       "lemma": "unsichtbar",
+       "pos": "形",
+       "ja": "見えない",
+       "aid": "w_fd8df0b982"
       }
      ]
     },
@@ -449,11 +901,39 @@
      ],
      "words": [
       {
+       "w": "bewirkten",
+       "lemma": "bewirken",
+       "pos": "動",
+       "ja": "引き起こす",
+       "aid": "w_4d3abd6d9a"
+      },
+      {
+       "w": "während",
+       "lemma": "während",
+       "pos": "前・接",
+       "ja": "〜の間（に）；〜する一方で",
+       "aid": "w_e39cfd183c"
+      },
+      {
+       "w": "bisherigen",
+       "lemma": "bisherig",
+       "pos": "形",
+       "ja": "これまでの",
+       "aid": "w_034d5d11fe"
+      },
+      {
        "w": "Lebensläufe",
        "lemma": "der Lebenslauf",
        "pos": "名 男 -läufe",
        "ja": "人生の歩み",
        "aid": "w_2982ee65f1"
+      },
+      {
+       "w": "Taten",
+       "lemma": "die Tat",
+       "pos": "名 女 -en",
+       "ja": "行い",
+       "aid": "w_bda8a5f60d"
       },
       {
        "w": "Lohn",
@@ -468,6 +948,20 @@
        "pos": "形",
        "ja": "悪い",
        "aid": "w_e00b182a77"
+      },
+      {
+       "w": "Handlungen",
+       "lemma": "die Handlung",
+       "pos": "名 女 -en",
+       "ja": "行為",
+       "aid": "w_6f138e499d"
+      },
+      {
+       "w": "Folgen",
+       "lemma": "die Folge",
+       "pos": "名 女 -n",
+       "ja": "帰結、結果",
+       "aid": "w_dc97b2da0b"
       }
      ]
     },
@@ -492,11 +986,39 @@
      ],
      "words": [
       {
+       "w": "Einfluß",
+       "lemma": "der Einfluß",
+       "pos": "名 男",
+       "ja": "影響",
+       "aid": "w_ecc14d5b2b"
+      },
+      {
+       "w": "baute",
+       "lemma": "aufbauen",
+       "pos": "動 分離 再帰",
+       "ja": "組み立てる",
+       "aid": "w_7b732c2fd2"
+      },
+      {
+       "w": "Charakter",
+       "lemma": "der Charakter",
+       "pos": "名 男 -e",
+       "ja": "字形、文字",
+       "aid": "w_363cea34e3"
+      },
+      {
        "w": "Lebenserfahrungen",
        "lemma": "die Lebenserfahrung",
        "pos": "名 女 -en",
        "ja": "人生の経験",
        "aid": "w_576489e18c"
+      },
+      {
+       "w": "Gedanken",
+       "lemma": "der Gedanke",
+       "pos": "名 男 -n",
+       "ja": "思考、考え",
+       "aid": "w_a91ed32fab"
       }
      ]
     },
@@ -515,7 +1037,22 @@
      "struct": [
       "主文 | 主 Sie | 定 verursachten | 4 dein Schicksal"
      ],
-     "words": []
+     "words": [
+      {
+       "w": "verursachten",
+       "lemma": "verursachen",
+       "pos": "動 他",
+       "ja": "引き起こす（過去分詞）",
+       "aid": "w_f823084585"
+      },
+      {
+       "w": "Schicksal",
+       "lemma": "das Schicksal",
+       "pos": "名 中 -e",
+       "ja": "運命",
+       "aid": "w_81bb6b5c82"
+      }
+     ]
     },
     {
      "de": "Sie bestimmten das Maß von Lust und Schmerz, das dir in einer deiner Verkörperungen zugemessen war, nach deinem Verhalten in früheren Verkörperungen.",
@@ -543,6 +1080,20 @@
      ],
      "words": [
       {
+       "w": "bestimmten",
+       "lemma": "bestimmen",
+       "pos": "動 他",
+       "ja": "決める、（jn. zu …）〜する気にさせる",
+       "aid": "w_884645ae2d"
+      },
+      {
+       "w": "Maß",
+       "lemma": "das Maß",
+       "pos": "名 中 -e",
+       "ja": "程度",
+       "aid": "w_9bd45c9f6e"
+      },
+      {
        "w": "Verkörperungen",
        "lemma": "die Verkörperung",
        "pos": "名 女 -en",
@@ -555,6 +1106,13 @@
        "pos": "動詞",
        "ja": "割り当てる",
        "aid": "w_092a2422f3"
+      },
+      {
+       "w": "Verhalten",
+       "lemma": "verhalten",
+       "pos": "動 再帰",
+       "ja": "抑える；（sich ～）ふるまう",
+       "aid": "w_417a7c0e48"
       }
      ]
     },
@@ -574,6 +1132,20 @@
       "主文 | 主 Sie | 定 herrschten | : über dir。in Form des allumfassenden Karmagesetzes。"
      ],
      "words": [
+      {
+       "w": "herrschten",
+       "lemma": "herrschen",
+       "pos": "動 自",
+       "ja": "支配する",
+       "aid": "w_f7feec64cc"
+      },
+      {
+       "w": "Form",
+       "lemma": "Form, die",
+       "pos": "名詞(女)",
+       "ja": "形",
+       "aid": "w_4d7f49d392"
+      },
       {
        "w": "allumfassenden",
        "lemma": "allumfassend",
@@ -606,6 +1178,27 @@
       "主文 | 主 Diese Mächte | 定 werden | 4 einen Teil ihrer Zügel | 末 loslösen | : nun。von dir。"
      ],
      "words": [
+      {
+       "w": "Mächte",
+       "lemma": "die Macht",
+       "pos": "名 女 Mächte",
+       "ja": "力、権力",
+       "aid": "w_e31f2b5146"
+      },
+      {
+       "w": "Teil",
+       "lemma": "der Teil",
+       "pos": "名 男 -e",
+       "ja": "部分",
+       "aid": "w_1e4db83f3b"
+      },
+      {
+       "w": "Zügel",
+       "lemma": "Zügel, der",
+       "pos": "名詞(男)",
+       "ja": "手綱",
+       "aid": "w_a402a6398a"
+      },
       {
        "w": "loslösen",
        "lemma": "loslösen",
@@ -654,6 +1247,13 @@
      ],
      "words": [
       {
+       "w": "bisher",
+       "lemma": "bisher",
+       "pos": "副",
+       "ja": "これまで",
+       "aid": "w_792a7b72fa"
+      },
+      {
        "w": "Schicksalsschlag",
        "lemma": "Schicksalsschlag, der",
        "pos": "名詞(男)",
@@ -694,7 +1294,36 @@
      "struct": [
       "主文 | 主 Es | 定 war | 述 die Folge einer schädlichen Tat | : in einem deiner vorhergehenden Lebensläufe。"
      ],
-     "words": []
+     "words": [
+      {
+       "w": "Folge",
+       "lemma": "die Folge",
+       "pos": "名 女 -n",
+       "ja": "帰結、結果",
+       "aid": "w_dc97b2da0b"
+      },
+      {
+       "w": "Tat",
+       "lemma": "die Tat",
+       "pos": "名 女 -en",
+       "ja": "行い",
+       "aid": "w_bda8a5f60d"
+      },
+      {
+       "w": "vorhergehenden",
+       "lemma": "vorhergehend",
+       "pos": "形",
+       "ja": "前の",
+       "aid": "w_4c975ab27c"
+      },
+      {
+       "w": "Lebensläufe",
+       "lemma": "der Lebenslauf",
+       "pos": "名 男 -läufe",
+       "ja": "人生の歩み",
+       "aid": "w_2982ee65f1"
+      }
+     ]
     },
     {
      "de": "Du fandest Glück und Freude und nahmest sie hin.",
@@ -713,6 +1342,20 @@
       "並列 → fandest | 定 nahmest | 4 sie | 末 hin | : hinnehmen「受け入れる」。"
      ],
      "words": [
+      {
+       "w": "fandest",
+       "lemma": "hinfinden",
+       "pos": "動",
+       "ja": "行き着く、道を見出す",
+       "aid": "w_dc202be80b"
+      },
+      {
+       "w": "Freude",
+       "lemma": "die Freude",
+       "pos": "名 女 -n",
+       "ja": "喜び",
+       "aid": "w_c45f6b756f"
+      },
       {
        "w": "nahmest",
        "lemma": "hinnehmen",
@@ -737,7 +1380,22 @@
      "struct": [
       "主文 | 主 Auch sie | 定 waren | 述 die Wirkung früherer Taten"
      ],
-     "words": []
+     "words": [
+      {
+       "w": "Wirkung",
+       "lemma": "die Wirkung",
+       "pos": "名 女 -en",
+       "ja": "作用、効果",
+       "aid": "w_823ad12f61"
+      },
+      {
+       "w": "Taten",
+       "lemma": "die Tat",
+       "pos": "名 女 -en",
+       "ja": "行い",
+       "aid": "w_bda8a5f60d"
+      }
+     ]
     },
     {
      "de": "Du hast in deinem Charakter manche schöne Seiten, manche häßliche Flecken.",
@@ -755,6 +1413,13 @@
       "主文 | 主 Du | 定 hast | 4 manche schöne Seiten, manche häßliche Flecken | : in deinem Charakter。"
      ],
      "words": [
+      {
+       "w": "Charakter",
+       "lemma": "der Charakter",
+       "pos": "名 男 -e",
+       "ja": "字形、文字",
+       "aid": "w_363cea34e3"
+      },
       {
        "w": "Flecken",
        "lemma": "Fleck, der",
@@ -779,7 +1444,36 @@
      "struct": [
       "主文 | 主 Du | 定 hast | 4 beides | 末 verursacht | : selbst。durch vorhergehende Erlebnisse und Gedanken。"
      ],
-     "words": []
+     "words": [
+      {
+       "w": "verursacht",
+       "lemma": "verursachen",
+       "pos": "動 他",
+       "ja": "引き起こす（過去分詞）",
+       "aid": "w_f823084585"
+      },
+      {
+       "w": "vorhergehende",
+       "lemma": "vorhergehend",
+       "pos": "形",
+       "ja": "前の",
+       "aid": "w_4c975ab27c"
+      },
+      {
+       "w": "Erlebnisse",
+       "lemma": "das Erlebnis",
+       "pos": "名 中 -se",
+       "ja": "体験",
+       "aid": "w_aca7e843dd"
+      },
+      {
+       "w": "Gedanken",
+       "lemma": "der Gedanke",
+       "pos": "名 男 -n",
+       "ja": "思考、考え",
+       "aid": "w_a91ed32fab"
+      }
+     ]
     },
     {
      "de": "Du hast bisher die letzteren nicht gekannt; nur die Wirkungen waren dir offenbar.",
@@ -802,6 +1496,27 @@
       "主文（セミコロンの後） | 主 nur die Wirkungen | 定 waren | 3 dir | 述 offenbar"
      ],
      "words": [
+      {
+       "w": "bisher",
+       "lemma": "bisher",
+       "pos": "副",
+       "ja": "これまで",
+       "aid": "w_792a7b72fa"
+      },
+      {
+       "w": "letzteren",
+       "lemma": "letzter",
+       "pos": "形",
+       "ja": "後者の",
+       "aid": "w_42fc08721b"
+      },
+      {
+       "w": "Wirkungen",
+       "lemma": "die Wirkung",
+       "pos": "名 女 -en",
+       "ja": "作用、効果",
+       "aid": "w_823ad12f61"
+      },
       {
        "w": "offenbar",
        "lemma": "offenbar",
@@ -839,6 +1554,13 @@
        "aid": "w_c0869279c0"
       },
       {
+       "w": "Mächte",
+       "lemma": "die Macht",
+       "pos": "名 女 Mächte",
+       "ja": "力、権力",
+       "aid": "w_e31f2b5146"
+      },
+      {
        "w": "vormaligen",
        "lemma": "vormalig",
        "pos": "形容詞",
@@ -851,6 +1573,27 @@
        "pos": "名 女 -en",
        "ja": "人生の行い",
        "aid": "w_b5130174c7"
+      },
+      {
+       "w": "verborgensten",
+       "lemma": "verborgen",
+       "pos": "形",
+       "ja": "隠れた",
+       "aid": "w_407d01f214"
+      },
+      {
+       "w": "Gedanken",
+       "lemma": "der Gedanke",
+       "pos": "名 男 -n",
+       "ja": "思考、考え",
+       "aid": "w_a91ed32fab"
+      },
+      {
+       "w": "Gefühle",
+       "lemma": "das Gefühl",
+       "pos": "名 中 -e",
+       "ja": "感情",
+       "aid": "w_9445a44d98"
       }
      ]
     },
@@ -875,7 +1618,22 @@
       "間接疑問文 → bestimmt | 接 wie | 主 du | 定 bist | : jetzt。",
       "間接疑問文（並列） → bestimmt | 接 wie#2 | 主 du#2 | 定 lebst | : jetzt。"
      ],
-     "words": []
+     "words": [
+      {
+       "w": "danach",
+       "lemma": "danach",
+       "pos": "副",
+       "ja": "その後で、それに従って",
+       "aid": "w_b8965c7220"
+      },
+      {
+       "w": "bestimmt",
+       "lemma": "bestimmen",
+       "pos": "動 他",
+       "ja": "決める、（jn. zu …）〜する気にさせる",
+       "aid": "w_884645ae2d"
+      }
+     ]
     }
    ],
    "n": 5,
@@ -902,7 +1660,29 @@
      "struct": [
       "主文 | 定 sollen | 3 dir | 述 offenbar | 末 werden | 主 alle die guten und alle die schlimmen Seiten deiner vergangenen Lebensläufe | : Nun aber。selbst。主語を最後に置いて強める。"
      ],
-     "words": []
+     "words": [
+      {
+       "w": "offenbar",
+       "lemma": "offenbar",
+       "pos": "形",
+       "ja": "明らかな",
+       "aid": "w_078c578c65"
+      },
+      {
+       "w": "vergangenen",
+       "lemma": "vergangen",
+       "pos": "形",
+       "ja": "過ぎ去った",
+       "aid": "w_3810c7ebb3"
+      },
+      {
+       "w": "Lebensläufe",
+       "lemma": "der Lebenslauf",
+       "pos": "名 男 -läufe",
+       "ja": "人生の歩み",
+       "aid": "w_2982ee65f1"
+      }
+     ]
     },
     {
      "de": "Sie waren bis jetzt in deine eigene Wesenheit hineinverwoben, sie waren in dir, und du konntest sie nicht sehen, wie du physisch dein eigenes Gehirn nicht sehen kannst.",
@@ -932,11 +1712,39 @@
      ],
      "words": [
       {
+       "w": "eigene",
+       "lemma": "eigen",
+       "pos": "形",
+       "ja": "自分自身の",
+       "aid": "w_dabf3521a6"
+      },
+      {
+       "w": "Wesenheit",
+       "lemma": "die Wesenheit",
+       "pos": "名 女 -en",
+       "ja": "存在者、本質存在",
+       "aid": "w_35e92ba1a2"
+      },
+      {
        "w": "hineinverwoben",
        "lemma": "hineinverweben",
        "pos": "動詞",
        "ja": "織りこむ",
        "aid": "w_e17e85a208"
+      },
+      {
+       "w": "physisch",
+       "lemma": "physisch",
+       "pos": "形",
+       "ja": "物質的な、肉体の",
+       "aid": "w_280c51aa4a"
+      },
+      {
+       "w": "Gehirn",
+       "lemma": "das Gehirn",
+       "pos": "名 中",
+       "ja": "脳",
+       "aid": "w_0857dd691b"
       }
      ]
     },
@@ -960,7 +1768,29 @@
       "主文 | 定 lösen | 4 sich | 主 sie | 末 los | : Jetzt aber。von dir。",
       "主文（並列） | 主 sie#2 | 定 treten | 末 heraus | : aus deiner Persönlichkeit。"
      ],
-     "words": []
+     "words": [
+      {
+       "w": "lösen",
+       "lemma": "loslösen",
+       "pos": "動 分離",
+       "ja": "外す",
+       "aid": "w_33c4c450b0"
+      },
+      {
+       "w": "treten",
+       "lemma": "heraustreten",
+       "pos": "動 分離",
+       "ja": "出てくる",
+       "aid": "w_55aff86a6b"
+      },
+      {
+       "w": "Persönlichkeit",
+       "lemma": "die Persönlichkeit",
+       "pos": "名 女",
+       "ja": "人格",
+       "aid": "w_9d81bb3e46"
+      }
+     ]
     },
     {
      "de": "Sie nehmen eine selbständige Gestalt an, die du sehen kannst, wie du die Steine und Pflanzen der Außenwelt siehst.",
@@ -983,7 +1813,36 @@
       "関係文 → Gestalt | 接 die | 4 die | 主 du | 末 sehen | 定 kannst",
       "副文（wie） → sehen | 接 wie | 主 du#2 | 4 die Steine und Pflanzen der Außenwelt | 定 siehst"
      ],
-     "words": []
+     "words": [
+      {
+       "w": "selbständige",
+       "lemma": "selbstständig",
+       "pos": "形",
+       "ja": "自立した",
+       "aid": "w_79539a4f18"
+      },
+      {
+       "w": "Gestalt",
+       "lemma": "die Gestalt",
+       "pos": "名 女 -en",
+       "ja": "姿、形",
+       "aid": "w_761a63dadd"
+      },
+      {
+       "w": "Steine",
+       "lemma": "der Stein",
+       "pos": "名 男 -e",
+       "ja": "石",
+       "aid": "w_16a0212bd4"
+      },
+      {
+       "w": "Außenwelt",
+       "lemma": "die Außenwelt",
+       "pos": "名 女",
+       "ja": "外界",
+       "aid": "w_4505867bee"
+      }
+     ]
     },
     {
      "de": "Und – ich bin es selbst, die Wesenheit, die sich einen Leib gebildet hat aus deinen edlen und deinen üblen Verrichtungen.",
@@ -1006,6 +1865,34 @@
       "関係文 → Wesenheit | 接 die#2 | 主 die#2 | 3 sich | 4 einen Leib | 末 gebildet | 定 hat | : aus deinen edlen und deinen üblen Verrichtungen（後置）。"
      ],
      "words": [
+      {
+       "w": "Wesenheit",
+       "lemma": "die Wesenheit",
+       "pos": "名 女 -en",
+       "ja": "存在者、本質存在",
+       "aid": "w_35e92ba1a2"
+      },
+      {
+       "w": "Leib",
+       "lemma": "der Leib",
+       "pos": "名 男 -er",
+       "ja": "体、身体",
+       "aid": "w_112495fd93"
+      },
+      {
+       "w": "edlen",
+       "lemma": "edel",
+       "pos": "形",
+       "ja": "気高い",
+       "aid": "w_1038def622"
+      },
+      {
+       "w": "üblen",
+       "lemma": "übel",
+       "pos": "形",
+       "ja": "悪い",
+       "aid": "w_e00b182a77"
+      },
       {
        "w": "Verrichtungen",
        "lemma": "Verrichtung, die",
@@ -1039,11 +1926,25 @@
        "aid": "w_c47fa7e423"
       },
       {
+       "w": "Gestalt",
+       "lemma": "die Gestalt",
+       "pos": "名 女 -en",
+       "ja": "姿、形",
+       "aid": "w_761a63dadd"
+      },
+      {
        "w": "Kontobuche",
        "lemma": "Kontobuch, das",
        "pos": "名詞(中)",
        "ja": "帳簿",
        "aid": "w_4b34ad628b"
+      },
+      {
+       "w": "eigenen",
+       "lemma": "eigen",
+       "pos": "形",
+       "ja": "自分自身の",
+       "aid": "w_dabf3521a6"
       },
       {
        "w": "gewoben",
@@ -1069,7 +1970,22 @@
      "struct": [
       "主文 | 述 Unsichtbar | 定 hast | 主 du | 4 mich | 末 getragen | : bisher。in dir selbst。"
      ],
-     "words": []
+     "words": [
+      {
+       "w": "Unsichtbar",
+       "lemma": "unsichtbar",
+       "pos": "形",
+       "ja": "見えない",
+       "aid": "w_fd8df0b982"
+      },
+      {
+       "w": "bisher",
+       "lemma": "bisher",
+       "pos": "副",
+       "ja": "これまで",
+       "aid": "w_792a7b72fa"
+      }
+     ]
     },
     {
      "de": "Aber es war wohltätig für dich, daß es so war.",
@@ -1118,6 +2034,20 @@
      ],
      "words": [
       {
+       "w": "Weisheit",
+       "lemma": "die Weisheit",
+       "pos": "名 女",
+       "ja": "知恵",
+       "aid": "w_56cdae10db"
+      },
+      {
+       "w": "verborgenen",
+       "lemma": "verborgen",
+       "pos": "形",
+       "ja": "隠れた",
+       "aid": "w_407d01f214"
+      },
+      {
        "w": "Geschickes",
        "lemma": "Geschick, das",
        "pos": "名詞(中)",
@@ -1125,11 +2055,32 @@
        "aid": "w_991105f95d"
       },
       {
+       "w": "bisher",
+       "lemma": "bisher",
+       "pos": "副",
+       "ja": "これまで",
+       "aid": "w_792a7b72fa"
+      },
+      {
        "w": "Auslöschung",
        "lemma": "die Auslöschung",
        "pos": "名 女",
        "ja": "消すこと",
        "aid": "w_b8032b3647"
+      },
+      {
+       "w": "Flecken",
+       "lemma": "Fleck, der",
+       "pos": "名詞(男)",
+       "ja": "しみ、汚点",
+       "aid": "w_7ff01ac1f2"
+      },
+      {
+       "w": "Gestalt",
+       "lemma": "die Gestalt",
+       "pos": "名 女 -en",
+       "ja": "姿、形",
+       "aid": "w_761a63dadd"
       }
      ]
     },
@@ -1155,11 +2106,25 @@
      ],
      "words": [
       {
-       "w": "gewichen",
-       "lemma": "weichen",
-       "pos": "動 自",
-       "ja": "去る、退く（過去分詞）",
-       "aid": "w_827e14bd59"
+       "w": "herausgetreten",
+       "lemma": "heraustreten",
+       "pos": "動",
+       "ja": "外へ出る",
+       "aid": "w_55aff86a6b"
+      },
+      {
+       "w": "verborgene",
+       "lemma": "verborgen",
+       "pos": "形",
+       "ja": "隠れた",
+       "aid": "w_407d01f214"
+      },
+      {
+       "w": "Weisheit",
+       "lemma": "die Weisheit",
+       "pos": "名 女",
+       "ja": "知恵",
+       "aid": "w_56cdae10db"
       }
      ]
     },
@@ -1185,14 +2150,6 @@
        "pos": "副",
        "ja": "これからは",
        "aid": "w_601af3248d"
-      },
-      {
-       "w": "kümmern",
-       "lemma": "kümmern",
-       "pos": "動 再帰",
-       "ja": "気にかけさせる、かまう",
-       "note": "sich um jn. kümmern 〜を気にかける",
-       "aid": "w_9de392e300"
       }
      ]
     },
@@ -1211,7 +2168,15 @@
      "struct": [
       "主文 | 主 Sie | 定 wird | 4 die Arbeit | 末 legen | : dann。nur in deine eigenen Hände。"
      ],
-     "words": []
+     "words": [
+      {
+       "w": "eigenen",
+       "lemma": "eigen",
+       "pos": "形",
+       "ja": "自分自身の",
+       "aid": "w_dabf3521a6"
+      }
+     ]
     },
     {
      "de": "Ich muß zu einer in sich vollkommenen, herrlichen Wesenheit werden, wenn ich nicht dem Verderben anheimfallen soll.",
@@ -1235,6 +2200,13 @@
      ],
      "words": [
       {
+       "w": "vollkommenen",
+       "lemma": "vollkommen",
+       "pos": "形",
+       "ja": "完全な",
+       "aid": "w_5b9d3313c2"
+      },
+      {
        "w": "herrlichen",
        "lemma": "herrlich",
        "pos": "形",
@@ -1242,11 +2214,25 @@
        "aid": "w_ee231770d5"
       },
       {
+       "w": "Wesenheit",
+       "lemma": "die Wesenheit",
+       "pos": "名 女 -en",
+       "ja": "存在者、本質存在",
+       "aid": "w_35e92ba1a2"
+      },
+      {
        "w": "Verderben",
        "lemma": "Verderben, das",
        "pos": "名詞(中)",
        "ja": "滅び、破滅",
        "aid": "w_94fffc6feb"
+      },
+      {
+       "w": "anheimfallen",
+       "lemma": "anheimfallen",
+       "pos": "動詞",
+       "ja": "(+3格)陥る、委ねられる",
+       "aid": "w_8ab7e2fb7e"
       }
      ]
     },
@@ -1271,6 +2257,20 @@
       "主文 | 定 würde | 主 ich | 4 dich | 末 hinabziehen | : 接続法II式。so。auch。selbst。mit mir。in eine dunkle, verderbte Welt。"
      ],
      "words": [
+      {
+       "w": "geschähe",
+       "lemma": "geschehen",
+       "pos": "動",
+       "ja": "起こる",
+       "aid": "w_599646c134"
+      },
+      {
+       "w": "letztere",
+       "lemma": "letzter",
+       "pos": "形",
+       "ja": "後者の",
+       "aid": "w_42fc08721b"
+      },
       {
        "w": "hinabziehen",
        "lemma": "hinabziehen",
@@ -1308,7 +2308,57 @@
       "副文（wenn） → muß | 接 wenn | 主 das letztere | 末 verhindert werden | 定 soll",
       "副文（daß） → so groß | 接 daß | 主 sie | 4 die Aufgabe jener von dir gewichenen verborgenen Weisheit | 末 übernehmen | 定 kann"
      ],
-     "words": []
+     "words": [
+      {
+       "w": "eigene",
+       "lemma": "eigen",
+       "pos": "形",
+       "ja": "自分自身の",
+       "aid": "w_dabf3521a6"
+      },
+      {
+       "w": "Weisheit",
+       "lemma": "die Weisheit",
+       "pos": "名 女",
+       "ja": "知恵",
+       "aid": "w_56cdae10db"
+      },
+      {
+       "w": "letztere",
+       "lemma": "letzter",
+       "pos": "形",
+       "ja": "後者の",
+       "aid": "w_42fc08721b"
+      },
+      {
+       "w": "verhindert",
+       "lemma": "verhindern",
+       "pos": "動 非分離",
+       "ja": "妨げる",
+       "aid": "w_ad0d78d4a1"
+      },
+      {
+       "w": "Aufgabe",
+       "lemma": "die Aufgabe",
+       "pos": "名 女 -n",
+       "ja": "課題",
+       "aid": "w_b01168143b"
+      },
+      {
+       "w": "verborgenen",
+       "lemma": "verborgen",
+       "pos": "形",
+       "ja": "隠れた",
+       "aid": "w_407d01f214"
+      },
+      {
+       "w": "übernehmen",
+       "lemma": "übernehmen",
+       "pos": "動",
+       "ja": "引き受ける、受け継ぐ",
+       "aid": "w_f391a68188"
+      }
+     ]
     },
     {
      "de": "– Ich werde, wenn du meine Schwelle überschritten hast, keinen Augenblick mehr als dir sichtbare Gestalt von deiner Seite weichen.",
@@ -1332,11 +2382,39 @@
      ],
      "words": [
       {
+       "w": "Schwelle",
+       "lemma": "die Schwelle",
+       "pos": "名 女",
+       "ja": "境閾、敷居",
+       "aid": "w_2711d20cb9"
+      },
+      {
        "w": "überschritten",
        "lemma": "überschreiten",
        "pos": "動 非分離",
        "ja": "越える（過去分詞）",
        "aid": "w_91f9a813d9"
+      },
+      {
+       "w": "Augenblick",
+       "lemma": "der Augenblick",
+       "pos": "名 男 -e",
+       "ja": "瞬間",
+       "aid": "w_b2b57ab6c0"
+      },
+      {
+       "w": "sichtbare",
+       "lemma": "sichtbar",
+       "pos": "形",
+       "ja": "目に見える",
+       "aid": "w_e6f21aa2ad"
+      },
+      {
+       "w": "Gestalt",
+       "lemma": "die Gestalt",
+       "pos": "名 女 -en",
+       "ja": "姿、形",
+       "aid": "w_761a63dadd"
       }
      ]
     },
@@ -1366,6 +2444,27 @@
      ],
      "words": [
       {
+       "w": "fortan",
+       "lemma": "fortan",
+       "pos": "副",
+       "ja": "以後",
+       "aid": "w_e8909f8671"
+      },
+      {
+       "w": "Unrichtiges",
+       "lemma": "unrichtig",
+       "pos": "形",
+       "ja": "正しくない",
+       "aid": "w_2888bfd07d"
+      },
+      {
+       "w": "sogleich",
+       "lemma": "sogleich",
+       "pos": "副",
+       "ja": "すぐに",
+       "aid": "w_fd5a996db3"
+      },
+      {
        "w": "Schuld",
        "lemma": "die Schuld",
        "pos": "名 女",
@@ -1385,6 +2484,20 @@
        "pos": "名詞(女)",
        "ja": "ゆがみ",
        "aid": "w_4b38db7429"
+      },
+      {
+       "w": "Gestalt",
+       "lemma": "die Gestalt",
+       "pos": "名 女 -en",
+       "ja": "姿、形",
+       "aid": "w_761a63dadd"
+      },
+      {
+       "w": "wahrnehmen",
+       "lemma": "wahrnehmen",
+       "pos": "動 分離",
+       "ja": "知覚する、認める",
+       "aid": "w_77c121d625"
       }
      ]
     },
@@ -1416,6 +2529,20 @@
      ],
      "words": [
       {
+       "w": "vergangenes",
+       "lemma": "vergangen",
+       "pos": "形",
+       "ja": "過ぎ去った",
+       "aid": "w_3810c7ebb3"
+      },
+      {
+       "w": "Unrichtiges",
+       "lemma": "unrichtig",
+       "pos": "形",
+       "ja": "正しくない",
+       "aid": "w_2888bfd07d"
+      },
+      {
        "w": "gutgemacht",
        "lemma": "gutmachen",
        "pos": "動 分離",
@@ -1428,6 +2555,48 @@
        "pos": "動詞",
        "ja": "浄める",
        "aid": "w_7f60d7098d"
+      },
+      {
+       "w": "Übles",
+       "lemma": "übel",
+       "pos": "形",
+       "ja": "悪い（das Üble 悪いこと）",
+       "aid": "w_e00b182a77"
+      },
+      {
+       "w": "unmöglich",
+       "lemma": "unmöglich",
+       "pos": "形",
+       "ja": "ありえない",
+       "aid": "w_e593da9789"
+      },
+      {
+       "w": "Wesen",
+       "lemma": "das Wesen",
+       "pos": "名 中 -",
+       "ja": "本質、存在者",
+       "aid": "w_c09963da99"
+      },
+      {
+       "w": "leuchtende",
+       "lemma": "leuchtend",
+       "pos": "形",
+       "ja": "輝く",
+       "aid": "w_01921a6bb1"
+      },
+      {
+       "w": "Schönheit",
+       "lemma": "die Schönheit",
+       "pos": "名 女 -en",
+       "ja": "美しさ",
+       "aid": "w_6c622e0404"
+      },
+      {
+       "w": "verwandelt",
+       "lemma": "verwandeln",
+       "pos": "動 他",
+       "ja": "変える",
+       "aid": "w_126b5f5ec1"
       }
      ]
     },
@@ -1464,6 +2633,27 @@
        "pos": "形",
        "ja": "これからの",
        "aid": "w_d4fb78a25b"
+      },
+      {
+       "w": "Wirksamkeit",
+       "lemma": "die Wirksamkeit",
+       "pos": "名 女",
+       "ja": "働き、効力",
+       "aid": "w_79209ca296"
+      },
+      {
+       "w": "Wesen",
+       "lemma": "das Wesen",
+       "pos": "名 中 -",
+       "ja": "本質、存在者",
+       "aid": "w_c09963da99"
+      },
+      {
+       "w": "vereinigen",
+       "lemma": "vereinigen",
+       "pos": "動 再帰",
+       "ja": "一つにする",
+       "aid": "w_5df3d811b6"
       }
      ]
     }
@@ -1500,11 +2690,18 @@
      ],
      "words": [
       {
-       "w": "gezimmert",
-       "lemma": "zimmern",
-       "pos": "動詞",
-       "ja": "(木で)組み立てる",
-       "aid": "w_14b6cb7d75"
+       "w": "Schwelle",
+       "lemma": "die Schwelle",
+       "pos": "名 女",
+       "ja": "境閾、敷居",
+       "aid": "w_2711d20cb9"
+      },
+      {
+       "w": "jeglichen",
+       "lemma": "jeglich",
+       "pos": "代",
+       "ja": "どんな〜も",
+       "aid": "w_db8441afef"
       },
       {
        "w": "Furchtgefühl",
@@ -1519,6 +2716,27 @@
        "pos": "名詞(女)",
        "ja": "ためらい、おじけ",
        "aid": "w_c73d4cd3c2"
+      },
+      {
+       "w": "Kraft",
+       "lemma": "die Kraft",
+       "pos": "名 女 Kräfte",
+       "ja": "力",
+       "aid": "w_17b3bfe560"
+      },
+      {
+       "w": "Verantwortung",
+       "lemma": "die Verantwortung",
+       "pos": "名 女",
+       "ja": "責任",
+       "aid": "w_28d7953f4f"
+      },
+      {
+       "w": "übernehmen",
+       "lemma": "übernehmen",
+       "pos": "動",
+       "ja": "引き受ける、受け継ぐ",
+       "aid": "w_f391a68188"
       }
      ]
     },
@@ -1545,6 +2763,27 @@
      ],
      "words": [
       {
+       "w": "Solange",
+       "lemma": "solange",
+       "pos": "接 従属",
+       "ja": "〜するあいだは",
+       "aid": "w_358c811ef6"
+      },
+      {
+       "w": "irgendeine",
+       "lemma": "irgendein",
+       "pos": "代",
+       "ja": "何らかの、なにかひとつの",
+       "aid": "w_3cd1d63a77"
+      },
+      {
+       "w": "Furcht",
+       "lemma": "die Furcht",
+       "pos": "名 女",
+       "ja": "恐れ",
+       "aid": "w_8ebf6d2eb5"
+      },
+      {
        "w": "selbsteigenen",
        "lemma": "selbsteigen",
        "pos": "形",
@@ -1559,11 +2798,32 @@
        "aid": "w_ebb78704f4"
       },
       {
+       "w": "Geschickes",
+       "lemma": "Geschick, das",
+       "pos": "名詞(中)",
+       "ja": "運命",
+       "aid": "w_991105f95d"
+      },
+      {
+       "w": "Schwelle",
+       "lemma": "die Schwelle",
+       "pos": "名 女",
+       "ja": "境閾、敷居",
+       "aid": "w_2711d20cb9"
+      },
+      {
        "w": "hineingebaut",
        "lemma": "hineinbauen",
        "pos": "動 分離",
        "ja": "組みこむ（過去分詞）",
        "aid": "w_2511a19934"
+      },
+      {
+       "w": "erhalten",
+       "lemma": "erhalten",
+       "pos": "動 他",
+       "ja": "受け取る、得る",
+       "aid": "w_15b40acc9b"
       }
      ]
     },
@@ -1589,6 +2849,20 @@
      ],
      "words": [
       {
+       "w": "solange",
+       "lemma": "solange",
+       "pos": "接 従属",
+       "ja": "〜するあいだは",
+       "aid": "w_358c811ef6"
+      },
+      {
+       "w": "einziger",
+       "lemma": "einzig",
+       "pos": "形",
+       "ja": "唯一の",
+       "aid": "w_e584e4843d"
+      },
+      {
        "w": "Baustein",
        "lemma": "der Baustein",
        "pos": "名 男",
@@ -1601,6 +2875,20 @@
        "pos": "形",
        "ja": "呪縛された",
        "aid": "w_7c65b32521"
+      },
+      {
+       "w": "Schwelle",
+       "lemma": "die Schwelle",
+       "pos": "名 女",
+       "ja": "境閾、敷居",
+       "aid": "w_2711d20cb9"
+      },
+      {
+       "w": "stehenbleiben",
+       "lemma": "stehenbleiben",
+       "pos": "動 分離",
+       "ja": "立ち止まる",
+       "aid": "w_56035b6453"
       },
       {
        "w": "stolpern",
@@ -1632,7 +2920,50 @@
       "zu不定詞句 → Versuche | 4 diese Schwelle | 末 zu überschreiten",
       "副文（bis） → früher | 接 bis | 主 du | 4 dich | 定 fühlst | : ganz frei von Furcht und bereit zu höchster Verantwortlichkeit。"
      ],
-     "words": []
+     "words": [
+      {
+       "w": "Versuche",
+       "lemma": "der Versuch",
+       "pos": "名 男 -e",
+       "ja": "試み",
+       "aid": "w_1fcc454dad"
+      },
+      {
+       "w": "Schwelle",
+       "lemma": "die Schwelle",
+       "pos": "名 女",
+       "ja": "境閾、敷居",
+       "aid": "w_2711d20cb9"
+      },
+      {
+       "w": "überschreiten",
+       "lemma": "überschreiten",
+       "pos": "動 非分離",
+       "ja": "越える",
+       "aid": "w_91f9a813d9"
+      },
+      {
+       "w": "Furcht",
+       "lemma": "die Furcht",
+       "pos": "名 女",
+       "ja": "恐れ",
+       "aid": "w_8ebf6d2eb5"
+      },
+      {
+       "w": "bereit",
+       "lemma": "bereit",
+       "pos": "形",
+       "ja": "用意のできた",
+       "aid": "w_2a3432b6cb"
+      },
+      {
+       "w": "Verantwortlichkeit",
+       "lemma": "die Verantwortlichkeit",
+       "pos": "名 女",
+       "ja": "責任",
+       "aid": "w_a6f059fd11"
+      }
+     ]
     }
    ],
    "n": 7,
@@ -1662,11 +2993,53 @@
      ],
      "words": [
       {
+       "w": "Bisher",
+       "lemma": "bisher",
+       "pos": "副",
+       "ja": "これまで",
+       "aid": "w_792a7b72fa"
+      },
+      {
+       "w": "trat",
+       "lemma": "heraustreten",
+       "pos": "動 分離",
+       "ja": "出てくる",
+       "aid": "w_55aff86a6b"
+      },
+      {
+       "w": "eigenen",
+       "lemma": "eigen",
+       "pos": "形",
+       "ja": "自分自身の",
+       "aid": "w_dabf3521a6"
+      },
+      {
+       "w": "Persönlichkeit",
+       "lemma": "die Persönlichkeit",
+       "pos": "名 女",
+       "ja": "人格",
+       "aid": "w_9d81bb3e46"
+      },
+      {
+       "w": "Tod",
+       "lemma": "der Tod",
+       "pos": "名 男",
+       "ja": "死",
+       "aid": "w_1064479c15"
+      },
+      {
        "w": "irdischen",
        "lemma": "irdisch",
        "pos": "形",
        "ja": "地上の",
        "aid": "w_ed02421061"
+      },
+      {
+       "w": "Lebenslauf",
+       "lemma": "der Lebenslauf",
+       "pos": "名 男 -läufe",
+       "ja": "人生の歩み",
+       "aid": "w_2982ee65f1"
       },
       {
        "w": "abberief",
@@ -1693,6 +3066,13 @@
       "主文 | 定 war | 主 meine Gestalt | 3 dir | 述 verschleiert | : Aber auch da。"
      ],
      "words": [
+      {
+       "w": "Gestalt",
+       "lemma": "die Gestalt",
+       "pos": "名 女 -en",
+       "ja": "姿、形",
+       "aid": "w_761a63dadd"
+      },
       {
        "w": "verschleiert",
        "lemma": "verschleiern",
@@ -1749,11 +3129,60 @@
        "aid": "w_02c047a3bc"
       },
       {
+       "w": "walteten",
+       "lemma": "walten",
+       "pos": "動詞",
+       "ja": "支配する、はたらく",
+       "aid": "w_30b3616bca"
+      },
+      {
        "w": "Zwischenpausen",
        "lemma": "Zwischenpause, die",
        "pos": "名詞(女)",
        "ja": "合間、休止期間",
        "aid": "w_00cda84c56"
+      },
+      {
+       "w": "Tode",
+       "lemma": "der Tod",
+       "pos": "名 男",
+       "ja": "死",
+       "aid": "w_1064479c15"
+      },
+      {
+       "w": "Geburt",
+       "lemma": "die Geburt",
+       "pos": "名 女 -en",
+       "ja": "誕生",
+       "aid": "w_ce38f8458e"
+      },
+      {
+       "w": "Kraft",
+       "lemma": "die Kraft",
+       "pos": "名 女 Kräfte",
+       "ja": "力",
+       "aid": "w_17b3bfe560"
+      },
+      {
+       "w": "Fähigkeit",
+       "lemma": "die Fähigkeit",
+       "pos": "名 女 -en",
+       "ja": "能力",
+       "aid": "w_2d3270b136"
+      },
+      {
+       "w": "ausbilden",
+       "lemma": "ausbilden",
+       "pos": "動 分離",
+       "ja": "形成する、育成する",
+       "aid": "w_313a5301f0"
+      },
+      {
+       "w": "damit",
+       "lemma": "damit",
+       "pos": "接 従属",
+       "ja": "〜するように",
+       "aid": "w_2c10fd1535"
       },
       {
        "w": "Erdenleben",
@@ -1768,6 +3197,20 @@
        "pos": "名 女",
        "ja": "美しくすること",
        "aid": "w_3533248acf"
+      },
+      {
+       "w": "Gestalt",
+       "lemma": "die Gestalt",
+       "pos": "名 女 -en",
+       "ja": "姿、形",
+       "aid": "w_761a63dadd"
+      },
+      {
+       "w": "Heile",
+       "lemma": "das Heil",
+       "pos": "名 中",
+       "ja": "救い、幸い",
+       "aid": "w_d077abde59"
       },
       {
        "w": "Fortkommens",
@@ -1808,6 +3251,41 @@
        "aid": "w_fecd8d58d3"
       },
       {
+       "w": "Schicksalsmächte",
+       "lemma": "die Schicksalsmacht",
+       "pos": "名 女 -mächte",
+       "ja": "運命の力",
+       "aid": "w_02c047a3bc"
+      },
+      {
+       "w": "dazu",
+       "lemma": "dazu",
+       "pos": "副",
+       "ja": "そのために、それに",
+       "aid": "w_6ae329b382"
+      },
+      {
+       "w": "zwang",
+       "lemma": "zwingen",
+       "pos": "動 他",
+       "ja": "強いる",
+       "aid": "w_234adbd2ad"
+      },
+      {
+       "w": "Verkörperung",
+       "lemma": "die Verkörperung",
+       "pos": "名 女 -en",
+       "ja": "形体化、具現",
+       "aid": "w_a20ea5709c"
+      },
+      {
+       "w": "Erde",
+       "lemma": "die Erde",
+       "pos": "名 女",
+       "ja": "地球、大地",
+       "aid": "w_d73a1a1377"
+      },
+      {
        "w": "zurückzuführen",
        "lemma": "zurückführen",
        "pos": "動 分離",
@@ -1839,13 +3317,6 @@
      ],
      "words": [
       {
-       "w": "Starbest",
-       "lemma": "sterben",
-       "pos": "動 自",
-       "ja": "死ぬ（過去形、古い形）",
-       "aid": "w_26e63c3c20"
-      },
-      {
        "w": "meinetwegen",
        "lemma": "meinetwegen",
        "pos": "副",
@@ -1853,11 +3324,25 @@
        "aid": "w_ca4476242d"
       },
       {
+       "w": "bestimmten",
+       "lemma": "bestimmen",
+       "pos": "動 他",
+       "ja": "決める、（jn. zu …）〜する気にさせる",
+       "aid": "w_884645ae2d"
+      },
+      {
        "w": "Lenker",
        "lemma": "der Lenker",
        "pos": "名 男",
        "ja": "導き手",
        "aid": "w_4196b0a0ed"
+      },
+      {
+       "w": "Karma",
+       "lemma": "das Karma",
+       "pos": "名 中",
+       "ja": "カルマ",
+       "aid": "w_0ca69e95ce"
       },
       {
        "w": "Wiedergeburt",
@@ -1904,6 +3389,34 @@
      ],
      "words": [
       {
+       "w": "erneuerte",
+       "lemma": "erneuern",
+       "pos": "動",
+       "ja": "新たにする",
+       "aid": "w_412eec5ab6"
+      },
+      {
+       "w": "Art",
+       "lemma": "die Art",
+       "pos": "名 女 -en",
+       "ja": "仕方、種類",
+       "aid": "w_b9f3d05fc2"
+      },
+      {
+       "w": "unbewußt",
+       "lemma": "unbewußt",
+       "pos": "形",
+       "ja": "無意識の",
+       "aid": "w_6fdaae2a78"
+      },
+      {
+       "w": "Vollkommenheit",
+       "lemma": "die Vollkommenheit",
+       "pos": "名 女",
+       "ja": "完全さ",
+       "aid": "w_8d34bb4d7c"
+      },
+      {
        "w": "umgeschaffen",
        "lemma": "umschaffen",
        "pos": "動 分離",
@@ -1916,6 +3429,27 @@
        "pos": "名 女 -mächte",
        "ja": "死の力",
        "aid": "w_260afd0d9a"
+      },
+      {
+       "w": "verfallen",
+       "lemma": "verfallen",
+       "pos": "動 自",
+       "ja": "陥る、衰える",
+       "aid": "w_387ddb24e7"
+      },
+      {
+       "w": "sondern",
+       "lemma": "sondern",
+       "pos": "接",
+       "ja": "（nicht … sondern）〜ではなく…",
+       "aid": "w_06d1ca327b"
+      },
+      {
+       "w": "Einheit",
+       "lemma": "die Einheit",
+       "pos": "名 女",
+       "ja": "一体",
+       "aid": "w_58704b4af8"
       },
       {
        "w": "Unsterblichkeit",
@@ -1961,6 +3495,34 @@
      ],
      "words": [
       {
+       "w": "stehe",
+       "lemma": "vorstehen",
+       "pos": "動",
+       "ja": "（3格の）長である、つかさどる",
+       "aid": "w_9d9cff9778"
+      },
+      {
+       "w": "sichtbar",
+       "lemma": "sichtbar",
+       "pos": "形",
+       "ja": "目に見える",
+       "aid": "w_e6f21aa2ad"
+      },
+      {
+       "w": "stets",
+       "lemma": "stets",
+       "pos": "副",
+       "ja": "いつも、常に",
+       "aid": "w_610c0346ac"
+      },
+      {
+       "w": "unsichtbar",
+       "lemma": "unsichtbar",
+       "pos": "形",
+       "ja": "見えない",
+       "aid": "w_fd8df0b982"
+      },
+      {
        "w": "Sterbestunde",
        "lemma": "Sterbestunde, die",
        "pos": "名詞(女)",
@@ -1992,11 +3554,46 @@
      ],
      "words": [
       {
-       "w": "Reiche",
-       "lemma": "das Reich",
-       "pos": "名 中 -e",
-       "ja": "国",
-       "aid": "w_c2ec633018"
+       "w": "Schwelle",
+       "lemma": "die Schwelle",
+       "pos": "名 女",
+       "ja": "境閾、敷居",
+       "aid": "w_2711d20cb9"
+      },
+      {
+       "w": "überschritten",
+       "lemma": "überschreiten",
+       "pos": "動 非分離",
+       "ja": "越える",
+       "aid": "w_91f9a813d9"
+      },
+      {
+       "w": "betrittst",
+       "lemma": "betreten",
+       "pos": "動",
+       "ja": "足を踏み入れる",
+       "aid": "w_b314d4e4f8"
+      },
+      {
+       "w": "physischen",
+       "lemma": "physisch",
+       "pos": "形",
+       "ja": "物質的な、肉体の",
+       "aid": "w_280c51aa4a"
+      },
+      {
+       "w": "Tode",
+       "lemma": "der Tod",
+       "pos": "名 男",
+       "ja": "死",
+       "aid": "w_1064479c15"
+      },
+      {
+       "w": "betreten",
+       "lemma": "das Betreten",
+       "pos": "名 中",
+       "ja": "足を踏み入れること",
+       "aid": "w_d63cd107bd"
       }
      ]
     },
@@ -2028,6 +3625,69 @@
      ],
      "words": [
       {
+       "w": "betrittst",
+       "lemma": "betreten",
+       "pos": "動",
+       "ja": "足を踏み入れる",
+       "aid": "w_b314d4e4f8"
+      },
+      {
+       "w": "fortan",
+       "lemma": "fortan",
+       "pos": "副",
+       "ja": "以後",
+       "aid": "w_e8909f8671"
+      },
+      {
+       "w": "indem",
+       "lemma": "indem",
+       "pos": "接 従属",
+       "ja": "〜することによって",
+       "aid": "w_4fa3f036f5"
+      },
+      {
+       "w": "äußerlich",
+       "lemma": "äußerlich",
+       "pos": "形",
+       "ja": "外的な、外から",
+       "aid": "w_d14d780a17"
+      },
+      {
+       "w": "sichtbar",
+       "lemma": "sichtbar",
+       "pos": "形",
+       "ja": "目に見える",
+       "aid": "w_e6f21aa2ad"
+      },
+      {
+       "w": "Erden",
+       "lemma": "die Erde",
+       "pos": "名 女",
+       "ja": "地球、大地",
+       "aid": "w_d73a1a1377"
+      },
+      {
+       "w": "wandelst",
+       "lemma": "wandeln",
+       "pos": "動詞",
+       "ja": "歩む、さまよう",
+       "aid": "w_7135889107"
+      },
+      {
+       "w": "zugleich",
+       "lemma": "zugleich",
+       "pos": "副",
+       "ja": "同時に",
+       "aid": "w_b960683f02"
+      },
+      {
+       "w": "Todes",
+       "lemma": "der Tod",
+       "pos": "名 男",
+       "ja": "死",
+       "aid": "w_1064479c15"
+      },
+      {
        "w": "ewigen",
        "lemma": "ewig",
        "pos": "形",
@@ -2035,10 +3695,10 @@
        "aid": "w_1a12abda46"
       },
       {
-       "w": "wandelst",
+       "w": "wandeln",
        "lemma": "wandeln",
-       "pos": "動詞",
-       "ja": "歩む、さまよう",
+       "pos": "動 自",
+       "ja": "歩む",
        "aid": "w_7135889107"
       }
      ]
@@ -2070,6 +3730,13 @@
        "pos": "名 男",
        "ja": "死の天使",
        "aid": "w_316ffde0a9"
+      },
+      {
+       "w": "zugleich",
+       "lemma": "zugleich",
+       "pos": "副",
+       "ja": "同時に",
+       "aid": "w_b960683f02"
       },
       {
        "w": "Bringer",
@@ -2109,11 +3776,46 @@
      ],
      "words": [
       {
+       "w": "lebendigen",
+       "lemma": "lebendig",
+       "pos": "形",
+       "ja": "生きている",
+       "aid": "w_cade98227d"
+      },
+      {
+       "w": "Leibe",
+       "lemma": "der Leib",
+       "pos": "名 男 -er",
+       "ja": "体、身体",
+       "aid": "w_112495fd93"
+      },
+      {
+       "w": "Wiedergeburt",
+       "lemma": "Wiedergeburt, die",
+       "pos": "名詞(女)",
+       "ja": "再生、生まれ変わり",
+       "aid": "w_99b6e992f5"
+      },
+      {
        "w": "unzerstörbaren",
        "lemma": "unzerstörbar",
        "pos": "形容詞",
        "ja": "滅びることのない",
        "aid": "w_e9b80fca84"
+      },
+      {
+       "w": "Dasein",
+       "lemma": "das Dasein",
+       "pos": "名 中",
+       "ja": "存在、生存",
+       "aid": "w_0fb2f4ca4f"
+      },
+      {
+       "w": "erleben",
+       "lemma": "erleben",
+       "pos": "動 他",
+       "ja": "体験する（過去分詞の名詞化）",
+       "aid": "w_3c212dfc04"
       }
      ]
     }
@@ -2143,7 +3845,43 @@
       "主文 | 主 Das Reich | 定 wird | 4 dich | 末 bekannt machen | : jn. mit et.³ bekannt machen「〜に引き合わせる」。nunmehr。mit Wesen übersinnlicher Art（後置）。",
       "関係文 → Reich | 接 das#2 | 4 das#2 | 主 du | 定 betrittst"
      ],
-     "words": []
+     "words": [
+      {
+       "w": "nunmehr",
+       "lemma": "nunmehr",
+       "pos": "副",
+       "ja": "今や、これから",
+       "aid": "w_ab36a95807"
+      },
+      {
+       "w": "betrittst",
+       "lemma": "betreten",
+       "pos": "動",
+       "ja": "足を踏み入れる",
+       "aid": "w_b314d4e4f8"
+      },
+      {
+       "w": "Wesen",
+       "lemma": "das Wesen",
+       "pos": "名 中 -",
+       "ja": "本質、存在者",
+       "aid": "w_c09963da99"
+      },
+      {
+       "w": "übersinnlicher",
+       "lemma": "übersinnlich",
+       "pos": "形",
+       "ja": "超感覚的な",
+       "aid": "w_44db38bbf1"
+      },
+      {
+       "w": "Art",
+       "lemma": "die Art",
+       "pos": "名 女 -en",
+       "ja": "仕方、種類",
+       "aid": "w_b9f3d05fc2"
+      }
+     ]
     },
     {
      "de": "Die Seligkeit wird dein Anteil in diesem Reiche sein.",
@@ -2162,18 +3900,18 @@
      ],
      "words": [
       {
-       "w": "Anteil",
-       "lemma": "der Anteil",
-       "pos": "名 男",
-       "ja": "分け前",
-       "aid": "w_081c405d24"
-      },
-      {
        "w": "Seligkeit",
        "lemma": "Seligkeit, die",
        "pos": "名詞(女)",
        "ja": "至福",
        "aid": "w_782e2a85d7"
+      },
+      {
+       "w": "Anteil",
+       "lemma": "der Anteil",
+       "pos": "名 男",
+       "ja": "分け前",
+       "aid": "w_081c405d24"
       }
      ]
     },
@@ -2245,6 +3983,34 @@
      ],
      "words": [
       {
+       "w": "eigenen",
+       "lemma": "eigen",
+       "pos": "形",
+       "ja": "自分自身の",
+       "aid": "w_dabf3521a6"
+      },
+      {
+       "w": "Dasein",
+       "lemma": "das Dasein",
+       "pos": "名 中",
+       "ja": "存在、生存",
+       "aid": "w_0fb2f4ca4f"
+      },
+      {
+       "w": "erwacht",
+       "lemma": "erwachen",
+       "pos": "動 自",
+       "ja": "目覚める",
+       "aid": "w_b323b0ec5a"
+      },
+      {
+       "w": "sichtbares",
+       "lemma": "sichtbar",
+       "pos": "形",
+       "ja": "目に見える",
+       "aid": "w_e6f21aa2ad"
+      },
+      {
        "w": "Richtmaß",
        "lemma": "Richtmaß, das",
        "pos": "名詞(中)",
@@ -2257,6 +4023,20 @@
        "pos": "形",
        "ja": "これからの",
        "aid": "w_721da7484c"
+      },
+      {
+       "w": "Taten",
+       "lemma": "die Tat",
+       "pos": "名 女 -en",
+       "ja": "行い",
+       "aid": "w_bda8a5f60d"
+      },
+      {
+       "w": "immerwährender",
+       "lemma": "immerwährend",
+       "pos": "副",
+       "ja": "たえず",
+       "aid": "w_bf312f9f89"
       },
       {
        "w": "Vorwurf",
@@ -2288,7 +4068,43 @@
       "主文（セミコロンの後） | 主 du#2 | 定 hast | 4 die Pflicht | 末 übernommen | : aber。damit auch zugleich。",
       "zu不定詞句 → Pflicht | 4 mich#2 | 末 umzuschaffen"
      ],
-     "words": []
+     "words": [
+      {
+       "w": "damit",
+       "lemma": "damit",
+       "pos": "接 従属",
+       "ja": "〜するように",
+       "aid": "w_2c10fd1535"
+      },
+      {
+       "w": "zugleich",
+       "lemma": "zugleich",
+       "pos": "副",
+       "ja": "同時に",
+       "aid": "w_b960683f02"
+      },
+      {
+       "w": "Pflicht",
+       "lemma": "die Pflicht",
+       "pos": "名 女 -en",
+       "ja": "義務",
+       "aid": "w_cc28646161"
+      },
+      {
+       "w": "übernommen",
+       "lemma": "übernehmen",
+       "pos": "動",
+       "ja": "引き受ける、受け継ぐ",
+       "aid": "w_f391a68188"
+      },
+      {
+       "w": "umzuschaffen",
+       "lemma": "umschaffen",
+       "pos": "動",
+       "ja": "作り変える",
+       "aid": "w_f519df6745"
+      }
+     ]
     }
    ],
    "n": 10,
@@ -2329,11 +4145,53 @@
        "aid": "w_1281f0033b"
       },
       {
-       "w": "gekleidet",
-       "lemma": "kleiden",
-       "pos": "動 他",
-       "ja": "包む、形にする（過去分詞）",
-       "aid": "w_8894cb3ef0"
+       "w": "angedeutet",
+       "lemma": "andeuten",
+       "pos": "動 分離",
+       "ja": "ほのめかす、示す",
+       "aid": "w_a6b7353cef"
+      },
+      {
+       "w": "etwa",
+       "lemma": "etwa",
+       "pos": "副",
+       "ja": "およそ、たとえば；（疑問で）もしや",
+       "aid": "w_fa00074f7a"
+      },
+      {
+       "w": "Sinnbildliches",
+       "lemma": "sinnbildlich",
+       "pos": "形",
+       "ja": "象徴的な",
+       "aid": "w_89687d45c4"
+      },
+      {
+       "w": "sondern",
+       "lemma": "sondern",
+       "pos": "接",
+       "ja": "（nicht … sondern）〜ではなく…",
+       "aid": "w_06d1ca327b"
+      },
+      {
+       "w": "Grade",
+       "lemma": "der Grad",
+       "pos": "名 男 -e",
+       "ja": "程度、度",
+       "aid": "w_4035ea6da3"
+      },
+      {
+       "w": "Erlebnis",
+       "lemma": "das Erlebnis",
+       "pos": "名 中 -se",
+       "ja": "体験",
+       "aid": "w_aca7e843dd"
+      },
+      {
+       "w": "Geheimschülers",
+       "lemma": "der Geheimschüler",
+       "pos": "名 男 -",
+       "ja": "神秘学徒、神秘修行者",
+       "aid": "w_c0ea2e57eb"
       }
      ]
     },
@@ -2364,11 +4222,81 @@
      ],
      "words": [
       {
+       "w": "obigem",
+       "lemma": "obig",
+       "pos": "形",
+       "ja": "上の、前述の",
+       "aid": "w_f515f09c27"
+      },
+      {
+       "w": "geschilderte",
+       "lemma": "schildern",
+       "pos": "動",
+       "ja": "描写する、述べる",
+       "aid": "w_716c894768"
+      },
+      {
+       "w": "Hüter",
+       "lemma": "der Hüter",
+       "pos": "名 男 -",
+       "ja": "番人、守護者",
+       "aid": "w_285439e211"
+      },
+      {
+       "w": "Schwelle",
+       "lemma": "die Schwelle",
+       "pos": "名 女",
+       "ja": "境閾、敷居",
+       "aid": "w_2711d20cb9"
+      },
+      {
+       "w": "solche",
+       "lemma": "solch",
+       "pos": "代",
+       "ja": "そのような",
+       "aid": "w_494a5ccc71"
+      },
+      {
+       "w": "astrale",
+       "lemma": "astral",
+       "pos": "形",
+       "ja": "アストラルの、星の",
+       "aid": "w_aae93c994b"
+      },
+      {
+       "w": "Gestalt",
+       "lemma": "die Gestalt",
+       "pos": "名 女 -en",
+       "ja": "姿、形",
+       "aid": "w_761a63dadd"
+      },
+      {
        "w": "erwachenden",
        "lemma": "erwachend",
        "pos": "形",
        "ja": "目覚めつつある",
        "aid": "w_fd21f7eeca"
+      },
+      {
+       "w": "Schauen",
+       "lemma": "schauen",
+       "pos": "動",
+       "ja": "観る、見る",
+       "aid": "w_8fa0db2d58"
+      },
+      {
+       "w": "Geheimschülers",
+       "lemma": "der Geheimschüler",
+       "pos": "名 男 -",
+       "ja": "神秘学徒、神秘修行者",
+       "aid": "w_c0ea2e57eb"
+      },
+      {
+       "w": "offenbart",
+       "lemma": "offenbaren",
+       "pos": "動 他",
+       "ja": "明かす、啓示する",
+       "aid": "w_9445b5b79d"
       }
      ]
     },
@@ -2387,7 +4315,36 @@
      "struct": [
       "主文 | 前 zu dieser übersinnlichen Begegnung | 定 führt | 主 die Geheimwissenschaft"
      ],
-     "words": []
+     "words": [
+      {
+       "w": "übersinnlichen",
+       "lemma": "übersinnlich",
+       "pos": "形",
+       "ja": "超感覚的な",
+       "aid": "w_44db38bbf1"
+      },
+      {
+       "w": "Begegnung",
+       "lemma": "Begegnung, die",
+       "pos": "名詞(女)",
+       "ja": "出会い",
+       "aid": "w_f72e16c5a9"
+      },
+      {
+       "w": "führt",
+       "lemma": "führen",
+       "pos": "動 他",
+       "ja": "導く",
+       "aid": "w_a30e1319e2"
+      },
+      {
+       "w": "Geheimwissenschaft",
+       "lemma": "die Geheimwissenschaft",
+       "pos": "名 女",
+       "ja": "神秘学",
+       "aid": "w_6b51c2339e"
+      }
+     ]
     },
     {
      "de": "Es ist eine Verrichtung niederer Magie, den «Hüter der Schwelle» auch sinnlich sichtbar zu machen.",
@@ -2411,11 +4368,53 @@
      ],
      "words": [
       {
+       "w": "Verrichtung",
+       "lemma": "die Verrichtung",
+       "pos": "名 女 -en",
+       "ja": "仕事、務め",
+       "aid": "w_a17a28a7fe"
+      },
+      {
+       "w": "niederer",
+       "lemma": "nieder",
+       "pos": "形",
+       "ja": "低い",
+       "aid": "w_1813cb4a84"
+      },
+      {
        "w": "Magie",
        "lemma": "Magie, die",
        "pos": "名詞(女)",
        "ja": "魔術",
        "aid": "w_050e9f8763"
+      },
+      {
+       "w": "Hüter",
+       "lemma": "der Hüter",
+       "pos": "名 男 -",
+       "ja": "番人、守護者",
+       "aid": "w_285439e211"
+      },
+      {
+       "w": "Schwelle",
+       "lemma": "die Schwelle",
+       "pos": "名 女",
+       "ja": "境閾、敷居",
+       "aid": "w_2711d20cb9"
+      },
+      {
+       "w": "sinnlich",
+       "lemma": "sinnlich",
+       "pos": "形",
+       "ja": "感覚の、感覚的な",
+       "aid": "w_4f5027d0a2"
+      },
+      {
+       "w": "sichtbar",
+       "lemma": "sichtbar",
+       "pos": "形",
+       "ja": "目に見える",
+       "aid": "w_e6f21aa2ad"
       }
      ]
     },
@@ -2441,6 +4440,20 @@
      ],
      "words": [
       {
+       "w": "Dabei",
+       "lemma": "dabei",
+       "pos": "副",
+       "ja": "その際に、そのそばに",
+       "aid": "w_47a16a23e8"
+      },
+      {
+       "w": "handelte",
+       "lemma": "handeln",
+       "pos": "動",
+       "ja": "行動する、扱う、商う",
+       "aid": "w_71e697f4a2"
+      },
+      {
        "w": "Herstellung",
        "lemma": "die Herstellung",
        "pos": "名 女",
@@ -2448,11 +4461,39 @@
        "aid": "w_5d8a6f05fa"
       },
       {
+       "w": "feinen",
+       "lemma": "fein",
+       "pos": "形",
+       "ja": "細かい、繊細な",
+       "aid": "w_8a4efb0ef4"
+      },
+      {
+       "w": "Stoffes",
+       "lemma": "der Stoff",
+       "pos": "名 男 -e",
+       "ja": "布、物質",
+       "aid": "w_f49d868b6b"
+      },
+      {
        "w": "Räucherwerkes",
        "lemma": "Räucherwerk, das",
        "pos": "名詞(中)",
        "ja": "香、薫香",
        "aid": "w_83cf068c08"
+      },
+      {
+       "w": "Stoffen",
+       "lemma": "der Stoff",
+       "pos": "名 男 -e",
+       "ja": "布、物質",
+       "aid": "w_f49d868b6b"
+      },
+      {
+       "w": "bestimmter",
+       "lemma": "bestimmt",
+       "pos": "形",
+       "ja": "定められた、特定の",
+       "aid": "w_827e0bad2a"
       },
       {
        "w": "Mischung",
@@ -2490,6 +4531,20 @@
      ],
      "words": [
       {
+       "w": "entwickelte",
+       "lemma": "entwickeln",
+       "pos": "動",
+       "ja": "発達させる、育てる",
+       "aid": "w_2b2324bca2"
+      },
+      {
+       "w": "Kraft",
+       "lemma": "die Kraft",
+       "pos": "名 女 Kräfte",
+       "ja": "力",
+       "aid": "w_17b3bfe560"
+      },
+      {
        "w": "Magiers",
        "lemma": "der Magier",
        "pos": "名 男",
@@ -2497,11 +4552,53 @@
        "aid": "w_850d99d125"
       },
       {
+       "w": "imstande",
+       "lemma": "imstande",
+       "pos": "副",
+       "ja": "〜できる状態で",
+       "aid": "w_e0fd7dda57"
+      },
+      {
+       "w": "gestaltend",
+       "lemma": "gestalten",
+       "pos": "動",
+       "ja": "形づくる",
+       "aid": "w_b5a592a05f"
+      },
+      {
+       "w": "Räucherwerk",
+       "lemma": "Räucherwerk, das",
+       "pos": "名詞(中)",
+       "ja": "香、薫香",
+       "aid": "w_83cf068c08"
+      },
+      {
+       "w": "wirken",
+       "lemma": "wirken",
+       "pos": "動",
+       "ja": "（auf ～に）作用する、働きかける",
+       "aid": "w_3a45d43dc8"
+      },
+      {
+       "w": "Substanz",
+       "lemma": "die Substanz",
+       "pos": "名 女",
+       "ja": "実体、物質",
+       "aid": "w_caa9dc452f"
+      },
+      {
        "w": "unausgeglichenen",
        "lemma": "unausgeglichen",
        "pos": "形容詞",
        "ja": "清算されていない、釣り合っていない",
        "aid": "w_2b8f2b05e7"
+      },
+      {
+       "w": "Karma",
+       "lemma": "das Karma",
+       "pos": "名 中",
+       "ja": "カルマ",
+       "aid": "w_0ca69e95ce"
       },
       {
        "w": "beleben",
@@ -2549,11 +4646,116 @@
      ],
      "words": [
       {
+       "w": "genügend",
+       "lemma": "genügend",
+       "pos": "形",
+       "ja": "十分な",
+       "aid": "w_ddd82454d4"
+      },
+      {
+       "w": "Schauen",
+       "lemma": "schauen",
+       "pos": "動",
+       "ja": "観る、見る",
+       "aid": "w_8fa0db2d58"
+      },
+      {
        "w": "dergleichen",
        "lemma": "dergleichen",
        "pos": "代",
        "ja": "そうした",
        "aid": "w_dc02928ad4"
+      },
+      {
+       "w": "sinnliche",
+       "lemma": "sinnlich",
+       "pos": "形",
+       "ja": "感覚の、感覚的な",
+       "aid": "w_4f5027d0a2"
+      },
+      {
+       "w": "Anschauung",
+       "lemma": "die Anschauung",
+       "pos": "名 女",
+       "ja": "観照、直観",
+       "aid": "w_2a8f699fd1"
+      },
+      {
+       "w": "unausgeglichenes",
+       "lemma": "unausgeglichen",
+       "pos": "形容詞",
+       "ja": "清算されていない、釣り合っていない",
+       "aid": "w_2b8f2b05e7"
+      },
+      {
+       "w": "Karma",
+       "lemma": "das Karma",
+       "pos": "名 中",
+       "ja": "カルマ",
+       "aid": "w_0ca69e95ce"
+      },
+      {
+       "w": "genügende",
+       "lemma": "genügend",
+       "pos": "形",
+       "ja": "十分な",
+       "aid": "w_ddd82454d4"
+      },
+      {
+       "w": "Vorbereitung",
+       "lemma": "die Vorbereitung",
+       "pos": "名 女 -en",
+       "ja": "準備",
+       "aid": "w_a374592128"
+      },
+      {
+       "w": "sinnlich",
+       "lemma": "sinnlich",
+       "pos": "形",
+       "ja": "感覚の、感覚的な",
+       "aid": "w_4f5027d0a2"
+      },
+      {
+       "w": "lebendiges",
+       "lemma": "lebendig",
+       "pos": "形",
+       "ja": "生きている",
+       "aid": "w_cade98227d"
+      },
+      {
+       "w": "Wesen",
+       "lemma": "das Wesen",
+       "pos": "名 中 -",
+       "ja": "本質、存在者",
+       "aid": "w_c09963da99"
+      },
+      {
+       "w": "träte",
+       "lemma": "treten",
+       "pos": "動",
+       "ja": "歩む、踏む、（ある状態に）入る",
+       "aid": "w_646cd5d597"
+      },
+      {
+       "w": "Gefahr",
+       "lemma": "die Gefahr",
+       "pos": "名 女 -en",
+       "ja": "危険",
+       "aid": "w_120fae482c"
+      },
+      {
+       "w": "Abwege",
+       "lemma": "Abweg, der",
+       "pos": "名詞(男)",
+       "ja": "脇道、踏み外し",
+       "aid": "w_c88754dbdf"
+      },
+      {
+       "w": "geraten",
+       "lemma": "geraten",
+       "pos": "動 自",
+       "ja": "（ある状態に）陥る、なる",
+       "aid": "w_53a4c2bd2a"
       }
      ]
     },
@@ -2572,7 +4774,22 @@
      "struct": [
       "主文 | 主 Er | 定 sollte | 末 streben | : nicht。danach。"
      ],
-     "words": []
+     "words": [
+      {
+       "w": "danach",
+       "lemma": "danach",
+       "pos": "副",
+       "ja": "その後で、それに従って",
+       "aid": "w_b8965c7220"
+      },
+      {
+       "w": "streben",
+       "lemma": "das Streben",
+       "pos": "名 中",
+       "ja": "努力、志向",
+       "aid": "w_58bd96c240"
+      }
+     ]
     },
     {
      "de": "In Bulwers «Zanoni» wird romanhaft eine Darstellung dieses «Hüters der Schwelle» gegeben.",
@@ -2600,6 +4817,27 @@
        "pos": "副",
        "ja": "小説の形で",
        "aid": "w_e82afc3100"
+      },
+      {
+       "w": "Darstellung",
+       "lemma": "die Darstellung",
+       "pos": "名 女 -en",
+       "ja": "叙述",
+       "aid": "w_969babe7e2"
+      },
+      {
+       "w": "Hüters",
+       "lemma": "der Hüter",
+       "pos": "名 男 -",
+       "ja": "番人、守護者",
+       "aid": "w_285439e211"
+      },
+      {
+       "w": "Schwelle",
+       "lemma": "die Schwelle",
+       "pos": "名 女",
+       "ja": "境閾、敷居",
+       "aid": "w_2711d20cb9"
       }
      ]
     }
@@ -2638,11 +4876,25 @@
      ],
      "words": [
       {
+       "w": "Hüter",
+       "lemma": "der Hüter",
+       "pos": "名 男 -",
+       "ja": "番人、守護者",
+       "aid": "w_285439e211"
+      },
+      {
        "w": "warnen",
        "lemma": "warnen",
        "pos": "動 他",
        "ja": "警告する",
        "aid": "w_1f16809892"
+      },
+      {
+       "w": "Kraft",
+       "lemma": "die Kraft",
+       "pos": "名 女 Kräfte",
+       "ja": "力",
+       "aid": "w_17b3bfe560"
       },
       {
        "w": "Forderungen",
@@ -2652,11 +4904,32 @@
        "aid": "w_9393947fc9"
       },
       {
+       "w": "entsprechen",
+       "lemma": "entsprechen",
+       "pos": "動 自",
+       "ja": "（3格に）対応する、かなう",
+       "aid": "w_1f7c1eff79"
+      },
+      {
+       "w": "obigen",
+       "lemma": "obig",
+       "pos": "形",
+       "ja": "上の、前述の",
+       "aid": "w_f515f09c27"
+      },
+      {
        "w": "Anrede",
        "lemma": "Anrede, die",
        "pos": "名詞(女)",
        "ja": "語りかけ、呼びかけ",
        "aid": "w_808b9060ac"
+      },
+      {
+       "w": "enthalten",
+       "lemma": "enthalten",
+       "pos": "動 他",
+       "ja": "含む（過去分詞も同形）",
+       "aid": "w_4c140d9215"
       }
      ]
     },
@@ -2685,7 +4958,71 @@
       "主文 | 主 sie | 定 ist#2 | 述 doch nur die Wirkung des eigenen vergangenen Lebens des Schülers",
       "並列 → ist#2 | 定 ist#3 | 述 nur sein eigener Charakter | : zu selbständigem Leben außer ihm erweckt（分詞句）。"
      ],
-     "words": []
+     "words": [
+      {
+       "w": "Gestalt",
+       "lemma": "die Gestalt",
+       "pos": "名 女 -en",
+       "ja": "姿、形",
+       "aid": "w_761a63dadd"
+      },
+      {
+       "w": "Hüters",
+       "lemma": "der Hüter",
+       "pos": "名 男 -",
+       "ja": "番人、守護者",
+       "aid": "w_285439e211"
+      },
+      {
+       "w": "Wirkung",
+       "lemma": "die Wirkung",
+       "pos": "名 女 -en",
+       "ja": "作用、効果",
+       "aid": "w_823ad12f61"
+      },
+      {
+       "w": "eigenen",
+       "lemma": "eigen",
+       "pos": "形",
+       "ja": "自分自身の",
+       "aid": "w_dabf3521a6"
+      },
+      {
+       "w": "vergangenen",
+       "lemma": "vergangen",
+       "pos": "形",
+       "ja": "過ぎ去った",
+       "aid": "w_3810c7ebb3"
+      },
+      {
+       "w": "eigener",
+       "lemma": "eigen",
+       "pos": "形",
+       "ja": "自分自身の",
+       "aid": "w_dabf3521a6"
+      },
+      {
+       "w": "Charakter",
+       "lemma": "der Charakter",
+       "pos": "名 男 -e",
+       "ja": "字形、文字",
+       "aid": "w_363cea34e3"
+      },
+      {
+       "w": "selbständigem",
+       "lemma": "selbstständig",
+       "pos": "形",
+       "ja": "自立した",
+       "aid": "w_79539a4f18"
+      },
+      {
+       "w": "erweckt",
+       "lemma": "erwecken",
+       "pos": "動 他",
+       "ja": "呼び起こす、目覚めさせる",
+       "aid": "w_49e9dd70cd"
+      }
+     ]
     },
     {
      "de": "Und diese Erweckung geschieht durch die Auseinanderlösung von Wille, Denken und Gefühl.",
@@ -2711,11 +5048,25 @@
        "aid": "w_74cb87acb1"
       },
       {
+       "w": "geschieht",
+       "lemma": "geschehen",
+       "pos": "動 自",
+       "ja": "起こる、行われる",
+       "aid": "w_599646c134"
+      },
+      {
        "w": "Auseinanderlösung",
        "lemma": "die Auseinanderlösung",
        "pos": "名 女",
        "ja": "分離",
        "aid": "w_02cf8dd91a"
+      },
+      {
+       "w": "Gefühl",
+       "lemma": "das Gefühl",
+       "pos": "名 中 -e",
+       "ja": "感情",
+       "aid": "w_9445a44d98"
       }
      ]
     },
@@ -2744,7 +5095,50 @@
       "副文（daß） → das | 接 daß | 主 man | 定 fühlt | : zum ersten Male。",
       "間接話法（接続法I式） → fühlt | 主 man#2 | 3 einem geistigen Wesen | 4 den Ursprung | 末 gegeben | 定 habe | : selbst。"
      ],
-     "words": []
+     "words": [
+      {
+       "w": "Erlebnis",
+       "lemma": "das Erlebnis",
+       "pos": "名 中 -se",
+       "ja": "体験",
+       "aid": "w_aca7e843dd"
+      },
+      {
+       "w": "bedeutungsvoller",
+       "lemma": "bedeutungsvoll",
+       "pos": "形",
+       "ja": "意味深い",
+       "aid": "w_b59d836065"
+      },
+      {
+       "w": "Art",
+       "lemma": "die Art",
+       "pos": "名 女 -en",
+       "ja": "仕方、種類",
+       "aid": "w_b9f3d05fc2"
+      },
+      {
+       "w": "geistigen",
+       "lemma": "geistig",
+       "pos": "形",
+       "ja": "霊的な、精神的な",
+       "aid": "w_03c281ed89"
+      },
+      {
+       "w": "Wesen",
+       "lemma": "das Wesen",
+       "pos": "名 中 -",
+       "ja": "本質、存在者",
+       "aid": "w_c09963da99"
+      },
+      {
+       "w": "Ursprung",
+       "lemma": "der Ursprung",
+       "pos": "名 男",
+       "ja": "起源",
+       "aid": "w_032cd4536d"
+      }
+     ]
     },
     {
      "de": "– Es muß nun die Vorbereitung des Geheimschülers dahin zielen, daß er ohne eine jegliche Scheu den schrecklichen Anblick aushält und daß er im Augenblicke der Begegnung seine Kraft wirklich so gewachsen fühlt, daß er es auf sich nehmen kann, die Verschönung des «Hüters» mit vollem Wissen auf sich zu laden.",
@@ -2783,11 +5177,46 @@
      ],
      "words": [
       {
-       "w": "zielen",
-       "lemma": "zielen",
-       "pos": "動 自",
-       "ja": "目指す",
-       "aid": "w_98acfef680"
+       "w": "Vorbereitung",
+       "lemma": "die Vorbereitung",
+       "pos": "名 女 -en",
+       "ja": "準備",
+       "aid": "w_a374592128"
+      },
+      {
+       "w": "Geheimschülers",
+       "lemma": "der Geheimschüler",
+       "pos": "名 男 -",
+       "ja": "神秘学徒、神秘修行者",
+       "aid": "w_c0ea2e57eb"
+      },
+      {
+       "w": "dahin",
+       "lemma": "dahin",
+       "pos": "副",
+       "ja": "そこへ、そこまで",
+       "aid": "w_d10b1ac723"
+      },
+      {
+       "w": "jegliche",
+       "lemma": "jeglich",
+       "pos": "代",
+       "ja": "どんな〜も",
+       "aid": "w_db8441afef"
+      },
+      {
+       "w": "Scheu",
+       "lemma": "die Scheu",
+       "pos": "名 女",
+       "ja": "おそれ、畏れ、はにかみ",
+       "aid": "w_8e0523abfc"
+      },
+      {
+       "w": "Anblick",
+       "lemma": "der Anblick",
+       "pos": "名 男",
+       "ja": "眺め、見ること",
+       "aid": "w_df5f3cb596"
       },
       {
        "w": "aushält",
@@ -2797,6 +5226,34 @@
        "aid": "w_74efa77221"
       },
       {
+       "w": "Augenblicke",
+       "lemma": "der Augenblick",
+       "pos": "名 男 -e",
+       "ja": "瞬間",
+       "aid": "w_b2b57ab6c0"
+      },
+      {
+       "w": "Begegnung",
+       "lemma": "Begegnung, die",
+       "pos": "名詞(女)",
+       "ja": "出会い",
+       "aid": "w_f72e16c5a9"
+      },
+      {
+       "w": "Kraft",
+       "lemma": "die Kraft",
+       "pos": "名 女 Kräfte",
+       "ja": "力",
+       "aid": "w_17b3bfe560"
+      },
+      {
+       "w": "gewachsen",
+       "lemma": "gewachsen",
+       "pos": "形",
+       "ja": "（3格に）及ぶ、太刀打ちできる",
+       "aid": "w_93da83b9ff"
+      },
+      {
        "w": "Verschönung",
        "lemma": "die Verschönung",
        "pos": "名 女",
@@ -2804,12 +5261,11 @@
        "aid": "w_f1fe5a823e"
       },
       {
-       "w": "laden",
-       "lemma": "laden",
-       "pos": "動 他",
-       "ja": "積む、負わせる",
-       "note": "auf sich laden 背負う",
-       "aid": "w_6566acabef"
+       "w": "Hüters",
+       "lemma": "der Hüter",
+       "pos": "名 男 -",
+       "ja": "番人、守護者",
+       "aid": "w_285439e211"
       }
      ]
     }
@@ -2846,6 +5302,13 @@
      ],
      "words": [
       {
+       "w": "Folge",
+       "lemma": "die Folge",
+       "pos": "名 女 -n",
+       "ja": "帰結、結果",
+       "aid": "w_dc97b2da0b"
+      },
+      {
        "w": "überstandenen",
        "lemma": "überstehen",
        "pos": "動詞",
@@ -2853,11 +5316,60 @@
        "aid": "w_9efd1d064d"
       },
       {
+       "w": "Begegnung",
+       "lemma": "Begegnung, die",
+       "pos": "名詞(女)",
+       "ja": "出会い",
+       "aid": "w_f72e16c5a9"
+      },
+      {
+       "w": "Hüter",
+       "lemma": "der Hüter",
+       "pos": "名 男 -",
+       "ja": "番人、守護者",
+       "aid": "w_285439e211"
+      },
+      {
+       "w": "Schwelle",
+       "lemma": "die Schwelle",
+       "pos": "名 女",
+       "ja": "境閾、敷居",
+       "aid": "w_2711d20cb9"
+      },
+      {
+       "w": "physische",
+       "lemma": "physisch",
+       "pos": "形",
+       "ja": "物質的な、肉体の",
+       "aid": "w_280c51aa4a"
+      },
+      {
+       "w": "Tod",
+       "lemma": "der Tod",
+       "pos": "名 男",
+       "ja": "死",
+       "aid": "w_1064479c15"
+      },
+      {
+       "w": "Geheimschüler",
+       "lemma": "der Geheimschüler",
+       "pos": "名 男 -",
+       "ja": "神秘学徒、神秘修行者",
+       "aid": "w_c0ea2e57eb"
+      },
+      {
        "w": "Ereignis",
        "lemma": "das Ereignis",
        "pos": "名 中 -se",
        "ja": "出来事",
        "aid": "w_fe113e565f"
+      },
+      {
+       "w": "Tode",
+       "lemma": "der Tod",
+       "pos": "名 男",
+       "ja": "死",
+       "aid": "w_1064479c15"
       }
      ]
     },
@@ -2892,6 +5404,34 @@
       "関係文 → Kleid | 接 das#2 | 主 das#2 | 述 abgenutzt oder unbrauchbar | 末 geworden | 定 ist | : vielleicht auch。durch einen plötzlichen Riß。"
      ],
      "words": [
+      {
+       "w": "erlebt",
+       "lemma": "erleben",
+       "pos": "動 他",
+       "ja": "体験する（過去分詞の名詞化）",
+       "aid": "w_3c212dfc04"
+      },
+      {
+       "w": "bewußt",
+       "lemma": "bewusst",
+       "pos": "形",
+       "ja": "意識的な、自覚した",
+       "aid": "w_2bb59969b4"
+      },
+      {
+       "w": "indem",
+       "lemma": "indem",
+       "pos": "接 従属",
+       "ja": "〜することによって",
+       "aid": "w_4fa3f036f5"
+      },
+      {
+       "w": "physischen",
+       "lemma": "physisch",
+       "pos": "形",
+       "ja": "物質的な、肉体の",
+       "aid": "w_280c51aa4a"
+      },
       {
        "w": "ablegt",
        "lemma": "ablegen",
@@ -2949,11 +5489,53 @@
      ],
      "words": [
       {
+       "w": "physischer",
+       "lemma": "physisch",
+       "pos": "形",
+       "ja": "物質的な、肉体の",
+       "aid": "w_280c51aa4a"
+      },
+      {
+       "w": "Tod",
+       "lemma": "der Tod",
+       "pos": "名 男",
+       "ja": "死",
+       "aid": "w_1064479c15"
+      },
+      {
+       "w": "sozusagen",
+       "lemma": "sozusagen",
+       "pos": "副",
+       "ja": "いわば",
+       "aid": "w_eef3f5957d"
+      },
+      {
        "w": "erhebliche",
        "lemma": "erheblich",
        "pos": "形容詞",
        "ja": "重大な、かなりの",
        "aid": "w_729f717bfc"
+      },
+      {
+       "w": "Tatsache",
+       "lemma": "die Tatsache",
+       "pos": "名 女 -n",
+       "ja": "事実",
+       "aid": "w_152d3b4d37"
+      },
+      {
+       "w": "Wahrnehmungen",
+       "lemma": "die Wahrnehmung",
+       "pos": "名 女 -en",
+       "ja": "知覚",
+       "aid": "w_8fd287ee96"
+      },
+      {
+       "w": "Sinnenwelt",
+       "lemma": "die Sinnenwelt",
+       "pos": "名 女",
+       "ja": "感覚世界",
+       "aid": "w_2b769fd32b"
       },
       {
        "w": "beschränkt",
@@ -2979,7 +5561,15 @@
      "struct": [
       "主文 | 前 Für sie | 定 «stirbt» | 主 der Geheimschüler"
      ],
-     "words": []
+     "words": [
+      {
+       "w": "Geheimschüler",
+       "lemma": "der Geheimschüler",
+       "pos": "名 男 -",
+       "ja": "神秘学徒、神秘修行者",
+       "aid": "w_c0ea2e57eb"
+      }
+     ]
     },
     {
      "de": "Für ihn ändert sich nichts von Bedeutung in seiner ganzen Umgebung.",
@@ -2997,6 +5587,13 @@
       "主文 | 前 Für ihn | 定 ändert | 4 sich | 主 nichts von Bedeutung | : in seiner ganzen Umgebung。"
      ],
      "words": [
+      {
+       "w": "Bedeutung",
+       "lemma": "die Bedeutung",
+       "pos": "名 女 -en",
+       "ja": "意味",
+       "aid": "w_d176359c6b"
+      },
       {
        "w": "Umgebung",
        "lemma": "die Umgebung",
@@ -3031,7 +5628,50 @@
       "関係文 → Welt | 接 in die | 主 er | 末 eingetreten | 定 ist",
       "主文（並列） | 主 dieselbe Welt | 定 wird | 末 stehen | : auch nach dem Tode。vor ihm。"
      ],
-     "words": []
+     "words": [
+      {
+       "w": "übersinnliche",
+       "lemma": "übersinnlich",
+       "pos": "形",
+       "ja": "超感覚的な",
+       "aid": "w_44db38bbf1"
+      },
+      {
+       "w": "eingetreten",
+       "lemma": "eintreten",
+       "pos": "動 分離",
+       "ja": "生じる、入る",
+       "aid": "w_d8d74664f0"
+      },
+      {
+       "w": "Tode",
+       "lemma": "der Tod",
+       "pos": "名 男",
+       "ja": "死",
+       "aid": "w_1064479c15"
+      },
+      {
+       "w": "entsprechender",
+       "lemma": "entsprechend",
+       "pos": "形",
+       "ja": "それにふさわしい、対応する",
+       "aid": "w_08863fe26c"
+      },
+      {
+       "w": "Art",
+       "lemma": "die Art",
+       "pos": "名 女 -en",
+       "ja": "仕方、種類",
+       "aid": "w_b9f3d05fc2"
+      },
+      {
+       "w": "dieselbe",
+       "lemma": "derselbe",
+       "pos": "代",
+       "ja": "同じ（もの・人）",
+       "aid": "w_46ee2253d4"
+      }
+     ]
     },
     {
      "de": "Nun hängt der «Hüter der Schwelle» aber noch mit anderem zusammen.",
@@ -3055,6 +5695,20 @@
        "pos": "動 分離",
        "ja": "結びついている",
        "aid": "w_ad3591d8f8"
+      },
+      {
+       "w": "Hüter",
+       "lemma": "der Hüter",
+       "pos": "名 男 -",
+       "ja": "番人、守護者",
+       "aid": "w_285439e211"
+      },
+      {
+       "w": "Schwelle",
+       "lemma": "die Schwelle",
+       "pos": "名 女",
+       "ja": "境閾、敷居",
+       "aid": "w_2711d20cb9"
       }
      ]
     },
@@ -3087,18 +5741,25 @@
        "aid": "w_b86346a9c8"
       },
       {
-       "w": "Zugehörigkeit",
-       "lemma": "Zugehörigkeit, die",
-       "pos": "名詞(女)",
-       "ja": "所属",
-       "aid": "w_46a1ab8e80"
+       "w": "Volke",
+       "lemma": "das Volk",
+       "pos": "名 中 Völker",
+       "ja": "民族",
+       "aid": "w_e204cf1609"
       },
       {
-       "w": "Gesamtheit",
-       "lemma": "Gesamtheit, die",
-       "pos": "名詞(女)",
-       "ja": "全体、総体",
-       "aid": "w_43fa8a2b54"
+       "w": "Rasse",
+       "lemma": "die Rasse",
+       "pos": "名 女 -n",
+       "ja": "人種",
+       "aid": "w_299414052c"
+      },
+      {
+       "w": "Wirken",
+       "lemma": "wirken",
+       "pos": "動",
+       "ja": "（auf ～に）作用する、働きかける",
+       "aid": "w_3a45d43dc8"
       },
       {
        "w": "hängt",
@@ -3106,6 +5767,27 @@
        "pos": "動 分離",
        "ja": "～に左右される（von）",
        "aid": "w_1d98f877dc"
+      },
+      {
+       "w": "Zugehörigkeit",
+       "lemma": "Zugehörigkeit, die",
+       "pos": "名詞(女)",
+       "ja": "所属",
+       "aid": "w_46a1ab8e80"
+      },
+      {
+       "w": "solchen",
+       "lemma": "solch",
+       "pos": "代",
+       "ja": "そのような",
+       "aid": "w_494a5ccc71"
+      },
+      {
+       "w": "Gesamtheit",
+       "lemma": "Gesamtheit, die",
+       "pos": "名詞(女)",
+       "ja": "全体、総体",
+       "aid": "w_43fa8a2b54"
       }
      ]
     },
@@ -3124,7 +5806,36 @@
      "struct": [
       "主文 | 主 Auch sein besonderer Charakter | 定 steht | : damit im Zusammenhange。"
      ],
-     "words": []
+     "words": [
+      {
+       "w": "besonderer",
+       "lemma": "besonder",
+       "pos": "形",
+       "ja": "特別な",
+       "aid": "w_9786312582"
+      },
+      {
+       "w": "Charakter",
+       "lemma": "der Charakter",
+       "pos": "名 男 -e",
+       "ja": "字形、文字",
+       "aid": "w_363cea34e3"
+      },
+      {
+       "w": "damit",
+       "lemma": "damit",
+       "pos": "接 従属",
+       "ja": "〜するように",
+       "aid": "w_2c10fd1535"
+      },
+      {
+       "w": "Zusammenhange",
+       "lemma": "der Zusammenhang",
+       "pos": "名 男 -hänge",
+       "ja": "関連、つながり",
+       "aid": "w_287bc8783a"
+      }
+     ]
     },
     {
      "de": "Und das bewußte Wirken der einzelnen Menschen ist keineswegs alles, womit man bei einer Familie, einem Stamme, Volke, einer Rasse zu rechnen hat.",
@@ -3148,6 +5859,34 @@
      ],
      "words": [
       {
+       "w": "bewußte",
+       "lemma": "bewusst",
+       "pos": "形",
+       "ja": "意識的な、自覚した",
+       "aid": "w_2bb59969b4"
+      },
+      {
+       "w": "Wirken",
+       "lemma": "wirken",
+       "pos": "動",
+       "ja": "（auf ～に）作用する、働きかける",
+       "aid": "w_3a45d43dc8"
+      },
+      {
+       "w": "keineswegs",
+       "lemma": "keineswegs",
+       "pos": "副",
+       "ja": "決して〜ない",
+       "aid": "w_ee57f859b6"
+      },
+      {
+       "w": "womit",
+       "lemma": "womit",
+       "pos": "副",
+       "ja": "何で；（関係）それで",
+       "aid": "w_d216a0faff"
+      },
+      {
        "w": "Stamme",
        "lemma": "Stamm, der",
        "pos": "名詞(男)",
@@ -3155,12 +5894,18 @@
        "aid": "w_ee1aa4bf3a"
       },
       {
-       "w": "rechnen",
-       "lemma": "rechnen",
-       "pos": "動 自",
-       "ja": "計算する、数える",
-       "note": "mit … rechnen 考えに入れる",
-       "aid": "w_bb176c9728"
+       "w": "Volke",
+       "lemma": "das Volk",
+       "pos": "名 中 Völker",
+       "ja": "民族",
+       "aid": "w_e204cf1609"
+      },
+      {
+       "w": "Rasse",
+       "lemma": "die Rasse",
+       "pos": "名 女 -n",
+       "ja": "人種",
+       "aid": "w_299414052c"
       }
      ]
     },
@@ -3184,7 +5929,22 @@
       "主文 | 主 Es | 定 gibt | 4 ein Familien-, Volks- (und so weiter) Schicksal",
       "副文（wie） → gibt | 接 wie | 主 es#2 | 4 einen Familien-, Rassen- (und so weiter) Charakter | 定 gibt#2"
      ],
-     "words": []
+     "words": [
+      {
+       "w": "Schicksal",
+       "lemma": "das Schicksal",
+       "pos": "名 中 -e",
+       "ja": "運命",
+       "aid": "w_81bb6b5c82"
+      },
+      {
+       "w": "Charakter",
+       "lemma": "der Charakter",
+       "pos": "名 男 -e",
+       "ja": "字形、文字",
+       "aid": "w_363cea34e3"
+      }
+     ]
     },
     {
      "de": "Für den Menschen, der auf seine Sinne beschränkt ist, bleiben diese Dinge allgemeine Begriffe, und der materialistische Denker in seinem Vorurteil wird verächtlich auf den Geheimwissenschafter herabsehen, wenn er hört, daß für diesen letzteren der Familien- oder der Volkscharakter, das Stammes- oder Rassenschicksal ebenso wirklichen Wesen zukommen, wie der Charakter und das Schicksal des einzelnen Menschen einer wirklichen Persönlichkeit zukommen.",
@@ -3240,11 +6000,46 @@
      ],
      "words": [
       {
+       "w": "Sinne",
+       "lemma": "der Sinn",
+       "pos": "名 男 -e",
+       "ja": "感覚",
+       "aid": "w_dc91e53377"
+      },
+      {
+       "w": "beschränkt",
+       "lemma": "beschränken",
+       "pos": "動 他",
+       "ja": "限る（過去分詞）",
+       "aid": "w_f990c64d06"
+      },
+      {
+       "w": "allgemeine",
+       "lemma": "allgemein",
+       "pos": "形",
+       "ja": "一般的な、普遍的な",
+       "aid": "w_0735b837e4"
+      },
+      {
+       "w": "Begriffe",
+       "lemma": "der Begriff",
+       "pos": "名 男 -e",
+       "ja": "概念",
+       "aid": "w_b2c141e8c4"
+      },
+      {
        "w": "materialistische",
        "lemma": "materialistisch",
        "pos": "形",
        "ja": "唯物論的な",
        "aid": "w_8d927b5efc"
+      },
+      {
+       "w": "Denker",
+       "lemma": "der Denker",
+       "pos": "名 男",
+       "ja": "考える人",
+       "aid": "w_63635e7147"
       },
       {
        "w": "Vorurteil",
@@ -3261,6 +6056,13 @@
        "aid": "w_5d2e62d9b4"
       },
       {
+       "w": "Geheimwissenschafter",
+       "lemma": "der Geheimwissenschafter",
+       "pos": "名 男",
+       "ja": "神秘学に携わる人",
+       "aid": "w_1e6d0e9d53"
+      },
+      {
        "w": "herabsehen",
        "lemma": "herabsehen",
        "pos": "動 分離",
@@ -3268,11 +6070,67 @@
        "aid": "w_9b97917da9"
       },
       {
+       "w": "letzteren",
+       "lemma": "letzter",
+       "pos": "形",
+       "ja": "後者の",
+       "aid": "w_42fc08721b"
+      },
+      {
+       "w": "Volkscharakter",
+       "lemma": "der Volkscharakter",
+       "pos": "名 男",
+       "ja": "国民性",
+       "aid": "w_1210daa809"
+      },
+      {
+       "w": "Rassenschicksal",
+       "lemma": "das Rassenschicksal",
+       "pos": "名 中",
+       "ja": "人種の運命",
+       "aid": "w_69022d0526"
+      },
+      {
+       "w": "ebenso",
+       "lemma": "ebenso",
+       "pos": "副",
+       "ja": "同じように",
+       "aid": "w_bb45c2498a"
+      },
+      {
+       "w": "Wesen",
+       "lemma": "das Wesen",
+       "pos": "名 中 -",
+       "ja": "本質、存在者",
+       "aid": "w_c09963da99"
+      },
+      {
        "w": "zukommen",
        "lemma": "zukommen",
        "pos": "動 分離",
        "ja": "～に属する（3格）",
        "aid": "w_8dfcca93d3"
+      },
+      {
+       "w": "Charakter",
+       "lemma": "der Charakter",
+       "pos": "名 男 -e",
+       "ja": "字形、文字",
+       "aid": "w_363cea34e3"
+      },
+      {
+       "w": "Schicksal",
+       "lemma": "das Schicksal",
+       "pos": "名 中 -e",
+       "ja": "運命",
+       "aid": "w_81bb6b5c82"
+      },
+      {
+       "w": "Persönlichkeit",
+       "lemma": "die Persönlichkeit",
+       "pos": "名 女",
+       "ja": "人格",
+       "aid": "w_9d81bb3e46"
       }
      ]
     },
@@ -3302,6 +6160,34 @@
       "副文（wie） → ebenso | 接 wie | 主 Arme, Beine und Kopf | 述 Glieder des Menschen | 定 sind#2"
      ],
      "words": [
+      {
+       "w": "Geheimwissenschafter",
+       "lemma": "der Geheimwissenschafter",
+       "pos": "名 男",
+       "ja": "神秘学に携わる人",
+       "aid": "w_1e6d0e9d53"
+      },
+      {
+       "w": "eben",
+       "lemma": "eben",
+       "pos": "副",
+       "ja": "まさに、ちょうど",
+       "aid": "w_d998c7e40d"
+      },
+      {
+       "w": "Persönlichkeiten",
+       "lemma": "die Persönlichkeit",
+       "pos": "名 女",
+       "ja": "人格",
+       "aid": "w_9d81bb3e46"
+      },
+      {
+       "w": "ebenso",
+       "lemma": "ebenso",
+       "pos": "副",
+       "ja": "同じように",
+       "aid": "w_bb45c2498a"
+      },
       {
        "w": "Glieder",
        "lemma": "Glied, das",
@@ -3335,6 +6221,34 @@
       "主文 | 前 in dem Leben einer Familie, eines Volkes, einer Rasse | 定 wirken | 主 die ganz wirklichen Familienseelen, Volksseelen, Rassengeister | : außer den einzelnen Menschen auch。"
      ],
      "words": [
+      {
+       "w": "Volkes",
+       "lemma": "das Volk",
+       "pos": "名 中 Völker",
+       "ja": "民族",
+       "aid": "w_e204cf1609"
+      },
+      {
+       "w": "Rasse",
+       "lemma": "die Rasse",
+       "pos": "名 女 -n",
+       "ja": "人種",
+       "aid": "w_299414052c"
+      },
+      {
+       "w": "wirken",
+       "lemma": "wirken",
+       "pos": "動",
+       "ja": "（auf ～に）作用する、働きかける",
+       "aid": "w_3a45d43dc8"
+      },
+      {
+       "w": "Familienseelen",
+       "lemma": "die Familienseele",
+       "pos": "名 女",
+       "ja": "家族の魂",
+       "aid": "w_a8ef443627"
+      },
       {
        "w": "Volksseelen",
        "lemma": "Volksseele, die",
@@ -3372,11 +6286,46 @@
      ],
      "words": [
       {
+       "w": "gewissen",
+       "lemma": "gewiss",
+       "pos": "形",
+       "ja": "ある種の、一定の",
+       "aid": "w_c188723519"
+      },
+      {
+       "w": "Sinne",
+       "lemma": "der Sinn",
+       "pos": "名 男 -e",
+       "ja": "感覚",
+       "aid": "w_dc91e53377"
+      },
+      {
        "w": "ausführenden",
        "lemma": "ausführend",
        "pos": "形",
        "ja": "実行する",
        "aid": "w_ed1182492d"
+      },
+      {
+       "w": "Organe",
+       "lemma": "das Organ",
+       "pos": "名 中 -e",
+       "ja": "器官",
+       "aid": "w_98a3199ae3"
+      },
+      {
+       "w": "Familienseelen",
+       "lemma": "die Familienseele",
+       "pos": "名 女",
+       "ja": "家族の魂",
+       "aid": "w_a8ef443627"
+      },
+      {
+       "w": "Rassengeister",
+       "lemma": "der Rassengeist",
+       "pos": "名 男 -er",
+       "ja": "人種の霊",
+       "aid": "w_0965760dce"
       }
      ]
     },
@@ -3407,11 +6356,39 @@
      ],
      "words": [
       {
-       "w": "bedient",
-       "lemma": "bedienen (sich)",
-       "pos": "動 再帰",
-       "ja": "～を使う（2格）",
-       "aid": "w_e19fac6f68"
+       "w": "Wahrheit",
+       "lemma": "die Wahrheit",
+       "pos": "名 女 -en",
+       "ja": "真理",
+       "aid": "w_4639a71b06"
+      },
+      {
+       "w": "davon",
+       "lemma": "davon",
+       "pos": "副",
+       "ja": "そこから、それについて",
+       "aid": "w_465e84eb39"
+      },
+      {
+       "w": "Beispiel",
+       "lemma": "das Beispiel",
+       "pos": "名 中 -e",
+       "ja": "例",
+       "aid": "w_04a94af88c"
+      },
+      {
+       "w": "Volksseele",
+       "lemma": "Volksseele, die",
+       "pos": "名詞(女)",
+       "ja": "民族魂",
+       "aid": "w_a4ef037464"
+      },
+      {
+       "w": "Volke",
+       "lemma": "das Volk",
+       "pos": "名 中 Völker",
+       "ja": "民族",
+       "aid": "w_e204cf1609"
       },
       {
        "w": "gehörigen",
@@ -3419,6 +6396,27 @@
        "pos": "形",
        "ja": "属する",
        "aid": "w_650ed6b18b"
+      },
+      {
+       "w": "bedient",
+       "lemma": "bedienen (sich)",
+       "pos": "動 再帰",
+       "ja": "～を使う（2格）",
+       "aid": "w_e19fac6f68"
+      },
+      {
+       "w": "gewisse",
+       "lemma": "gewiss",
+       "pos": "形",
+       "ja": "ある種の、一定の",
+       "aid": "w_c188723519"
+      },
+      {
+       "w": "auszuführen",
+       "lemma": "ausführen",
+       "pos": "動 分離",
+       "ja": "行う、実行する",
+       "aid": "w_28ca0c7079"
       }
      ]
     },
@@ -3439,11 +6437,39 @@
      ],
      "words": [
       {
+       "w": "Volksseele",
+       "lemma": "Volksseele, die",
+       "pos": "名詞(女)",
+       "ja": "民族魂",
+       "aid": "w_a4ef037464"
+      },
+      {
        "w": "steigt",
        "lemma": "herabsteigen",
        "pos": "動 分離",
        "ja": "降りる",
        "aid": "w_f914d95529"
+      },
+      {
+       "w": "sinnlichen",
+       "lemma": "sinnlich",
+       "pos": "形",
+       "ja": "感覚の、感覚的な",
+       "aid": "w_4f5027d0a2"
+      },
+      {
+       "w": "Wirklichkeit",
+       "lemma": "die Wirklichkeit",
+       "pos": "名 女",
+       "ja": "現実",
+       "aid": "w_5cae85bdb7"
+      },
+      {
+       "w": "herab",
+       "lemma": "herab",
+       "pos": "副",
+       "ja": "下へ",
+       "aid": "w_0031abe927"
       }
      ]
     },
@@ -3492,7 +6518,36 @@
       "zu不定詞句（um … zu） → bedient | 接 um | 末 zu wirken | : in der physisch-sinnlichen Welt。",
       "主文 | 定 bedient | 4 sich | 主 sie | 2 der physischen Organe des einzelnen Menschen"
      ],
-     "words": []
+     "words": [
+      {
+       "w": "wirken",
+       "lemma": "wirken",
+       "pos": "動",
+       "ja": "（auf ～に）作用する、働きかける",
+       "aid": "w_3a45d43dc8"
+      },
+      {
+       "w": "bedient",
+       "lemma": "bedienen",
+       "pos": "動 再帰",
+       "ja": "仕える、給仕する",
+       "aid": "w_22f03f4257"
+      },
+      {
+       "w": "physischen",
+       "lemma": "physisch",
+       "pos": "形",
+       "ja": "物質的な、肉体の",
+       "aid": "w_280c51aa4a"
+      },
+      {
+       "w": "Organe",
+       "lemma": "das Organ",
+       "pos": "名 中 -e",
+       "ja": "器官",
+       "aid": "w_98a3199ae3"
+      }
+     ]
     },
     {
      "de": "Es ist in einem höheren Sinne gerade so, wie wenn sich ein Bautechniker zur Ausführung der Einzelheiten des Baues der Arbeiter bedient.",
@@ -3516,6 +6571,13 @@
      ],
      "words": [
       {
+       "w": "Sinne",
+       "lemma": "der Sinn",
+       "pos": "名 男 -e",
+       "ja": "感覚",
+       "aid": "w_dc91e53377"
+      },
+      {
        "w": "Bautechniker",
        "lemma": "Bautechniker, der",
        "pos": "名詞(男)",
@@ -3523,11 +6585,32 @@
        "aid": "w_3ec9101484"
       },
       {
+       "w": "Ausführung",
+       "lemma": "die Ausführung",
+       "pos": "名 女 -en",
+       "ja": "論述",
+       "aid": "w_eff1368a21"
+      },
+      {
        "w": "Einzelheiten",
        "lemma": "die Einzelheit",
        "pos": "名 女 -en",
        "ja": "細部",
        "aid": "w_147ae30c6e"
+      },
+      {
+       "w": "Baues",
+       "lemma": "der Bau",
+       "pos": "名 男",
+       "ja": "構造",
+       "aid": "w_2ff47dbcc9"
+      },
+      {
+       "w": "bedient",
+       "lemma": "bedienen",
+       "pos": "動 再帰",
+       "ja": "仕える、給仕する",
+       "aid": "w_22f03f4257"
       }
      ]
     },
@@ -3551,6 +6634,27 @@
       "主文 | 主 Jeder Mensch | 定 erhält | 4 seine Arbeit | 末 zugeteilt | : et.⁴ zugeteilt erhalten「割り当てられる」。im wahrsten Sinne des Wortes。von der Familien-, Volks- oder Rassenseele。"
      ],
      "words": [
+      {
+       "w": "erhält",
+       "lemma": "erhalten",
+       "pos": "動 他",
+       "ja": "受け取る、得る",
+       "aid": "w_15b40acc9b"
+      },
+      {
+       "w": "Sinne",
+       "lemma": "der Sinn",
+       "pos": "名 男 -e",
+       "ja": "感覚",
+       "aid": "w_dc91e53377"
+      },
+      {
+       "w": "Rassenseele",
+       "lemma": "die Rassenseele",
+       "pos": "名 女",
+       "ja": "人種の魂",
+       "aid": "w_e2299bee1d"
+      },
       {
        "w": "zugeteilt",
        "lemma": "zuteilen",
@@ -3576,6 +6680,27 @@
       "主文 | 定 wird | 主 der Sinnesmensch | 末 eingeweiht | : 受動。Nun。jedoch keineswegs。in den höheren Plan seiner Arbeit。"
      ],
      "words": [
+      {
+       "w": "Sinnesmensch",
+       "lemma": "der Sinnesmensch",
+       "pos": "名 男",
+       "ja": "感覚の人",
+       "aid": "w_8a7ded641f"
+      },
+      {
+       "w": "jedoch",
+       "lemma": "jedoch",
+       "pos": "副",
+       "ja": "しかし",
+       "aid": "w_4bb756fa2c"
+      },
+      {
+       "w": "keineswegs",
+       "lemma": "keineswegs",
+       "pos": "副",
+       "ja": "決して〜ない",
+       "aid": "w_ee57f859b6"
+      },
       {
        "w": "eingeweiht",
        "lemma": "einweihen",
@@ -3607,6 +6732,20 @@
        "pos": "動 分離",
        "ja": "協力する（an）",
        "aid": "w_36cf7061b1"
+      },
+      {
+       "w": "unbewußt",
+       "lemma": "unbewußt",
+       "pos": "形",
+       "ja": "無意識の",
+       "aid": "w_6fdaae2a78"
+      },
+      {
+       "w": "Rassenseelen",
+       "lemma": "die Rassenseele",
+       "pos": "名 女",
+       "ja": "人種の魂",
+       "aid": "w_e2299bee1d"
       }
      ]
     },
@@ -3637,11 +6776,102 @@
      ],
      "words": [
       {
+       "w": "Zeitpunkte",
+       "lemma": "der Zeitpunkt",
+       "pos": "名 男 -e",
+       "ja": "時点",
+       "aid": "w_72d1702eaf"
+      },
+      {
+       "w": "Geheimschüler",
+       "lemma": "der Geheimschüler",
+       "pos": "名 男 -",
+       "ja": "神秘学徒、神秘修行者",
+       "aid": "w_c0ea2e57eb"
+      },
+      {
+       "w": "Hüter",
+       "lemma": "der Hüter",
+       "pos": "名 男 -",
+       "ja": "番人、守護者",
+       "aid": "w_285439e211"
+      },
+      {
+       "w": "Schwelle",
+       "lemma": "die Schwelle",
+       "pos": "名 女",
+       "ja": "境閾、敷居",
+       "aid": "w_2711d20cb9"
+      },
+      {
+       "w": "begegnet",
+       "lemma": "begegnen",
+       "pos": "動 自",
+       "ja": "（3格に）出会う",
+       "aid": "w_55c22073af"
+      },
+      {
+       "w": "bloß",
+       "lemma": "bloß",
+       "pos": "形",
+       "ja": "単なる",
+       "aid": "w_c98fe38ee3"
+      },
+      {
+       "w": "eigenen",
+       "lemma": "eigen",
+       "pos": "形",
+       "ja": "自分自身の",
+       "aid": "w_dabf3521a6"
+      },
+      {
+       "w": "Aufgaben",
+       "lemma": "die Aufgabe",
+       "pos": "名 女 -n",
+       "ja": "課題",
+       "aid": "w_b01168143b"
+      },
+      {
+       "w": "Persönlichkeit",
+       "lemma": "die Persönlichkeit",
+       "pos": "名 女",
+       "ja": "人格",
+       "aid": "w_9d81bb3e46"
+      },
+      {
+       "w": "sondern",
+       "lemma": "sondern",
+       "pos": "接",
+       "ja": "（nicht … sondern）〜ではなく…",
+       "aid": "w_06d1ca327b"
+      },
+      {
        "w": "wissentlich",
        "lemma": "wissentlich",
        "pos": "副詞",
        "ja": "知りながら、意識して",
        "aid": "w_5d9f3c2bdb"
+      },
+      {
+       "w": "mitarbeiten",
+       "lemma": "mitarbeiten",
+       "pos": "動 分離",
+       "ja": "協力する",
+       "aid": "w_36cf7061b1"
+      },
+      {
+       "w": "Volkes",
+       "lemma": "das Volk",
+       "pos": "名 中 Völker",
+       "ja": "民族",
+       "aid": "w_e204cf1609"
+      },
+      {
+       "w": "Rasse",
+       "lemma": "die Rasse",
+       "pos": "名 女 -n",
+       "ja": "人種",
+       "aid": "w_299414052c"
       }
      ]
     },
@@ -3681,6 +6911,20 @@
        "pos": "動 分離",
        "ja": "課す（legt … auf）",
        "aid": "w_79c1671376"
+      },
+      {
+       "w": "erweiterte",
+       "lemma": "erweitern",
+       "pos": "動",
+       "ja": "広げる",
+       "aid": "w_edb368523f"
+      },
+      {
+       "w": "Pflichten",
+       "lemma": "die Pflicht",
+       "pos": "名 女 -en",
+       "ja": "義務",
+       "aid": "w_cc28646161"
       }
      ]
     },
@@ -3706,6 +6950,41 @@
      ],
      "words": [
       {
+       "w": "Vorgang",
+       "lemma": "der Vorgang",
+       "pos": "名 男 -gänge",
+       "ja": "出来事、過程",
+       "aid": "w_4b80a40ddc"
+      },
+      {
+       "w": "dabei",
+       "lemma": "dabei",
+       "pos": "副",
+       "ja": "その際に、そのそばに",
+       "aid": "w_47a16a23e8"
+      },
+      {
+       "w": "Geheimschüler",
+       "lemma": "der Geheimschüler",
+       "pos": "名 男 -",
+       "ja": "神秘学徒、神秘修行者",
+       "aid": "w_c0ea2e57eb"
+      },
+      {
+       "w": "feineren",
+       "lemma": "fein",
+       "pos": "形",
+       "ja": "細かい、繊細な",
+       "aid": "w_8a4efb0ef4"
+      },
+      {
+       "w": "Seelenkörper",
+       "lemma": "der Seelenkörper",
+       "pos": "名 男",
+       "ja": "魂体",
+       "aid": "w_7976580e03"
+      },
+      {
        "w": "hinzufügt",
        "lemma": "hinzufügen",
        "pos": "動 分離",
@@ -3729,15 +7008,7 @@
      "struct": [
       "主文 | 主 Er | 定 zieht | 4 ein Kleid | 末 an | : mehr「もう一枚」。"
      ],
-     "words": [
-      {
-       "w": "zieht",
-       "lemma": "anziehen",
-       "pos": "動 分離",
-       "ja": "着る",
-       "aid": "w_6f7e3417d5"
-      }
-     ]
+     "words": []
     },
     {
      "de": "Bisher schritt er durch die Welt mit den Hüllen, welche seine Persönlichkeit einkleiden.",
@@ -3761,6 +7032,13 @@
      ],
      "words": [
       {
+       "w": "Bisher",
+       "lemma": "bisher",
+       "pos": "副",
+       "ja": "これまで",
+       "aid": "w_792a7b72fa"
+      },
+      {
        "w": "schritt",
        "lemma": "schreiten",
        "pos": "動 自",
@@ -3768,18 +7046,25 @@
        "aid": "w_6390fa1b5c"
       },
       {
-       "w": "einkleiden",
-       "lemma": "einkleiden",
-       "pos": "動 分離",
-       "ja": "包む、着せる",
-       "aid": "w_152835768b"
-      },
-      {
        "w": "Hüllen",
        "lemma": "Hülle, die",
        "pos": "名詞(女)",
        "ja": "覆い、外皮",
        "aid": "w_56ed1fe007"
+      },
+      {
+       "w": "Persönlichkeit",
+       "lemma": "die Persönlichkeit",
+       "pos": "名 女",
+       "ja": "人格",
+       "aid": "w_9d81bb3e46"
+      },
+      {
+       "w": "einkleiden",
+       "lemma": "einkleiden",
+       "pos": "動 分離",
+       "ja": "包む、着せる",
+       "aid": "w_152835768b"
       }
      ]
     },
@@ -3811,6 +7096,55 @@
        "pos": "名 女",
        "ja": "共同体、共同性",
        "aid": "w_a7cb66bb3d"
+      },
+      {
+       "w": "Volk",
+       "lemma": "das Volk",
+       "pos": "名 中 Völker",
+       "ja": "民族",
+       "aid": "w_e204cf1609"
+      },
+      {
+       "w": "Rasse",
+       "lemma": "die Rasse",
+       "pos": "名 女 -n",
+       "ja": "人種",
+       "aid": "w_299414052c"
+      },
+      {
+       "w": "dafür",
+       "lemma": "dafür",
+       "pos": "副",
+       "ja": "そのために、それに対して",
+       "aid": "w_d577599390"
+      },
+      {
+       "w": "sorgten",
+       "lemma": "sorgen",
+       "pos": "動 自",
+       "ja": "世話をする、気を配る",
+       "aid": "w_50755a7f3c"
+      },
+      {
+       "w": "Geister",
+       "lemma": "der Geist",
+       "pos": "名 男 -er",
+       "ja": "霊、精神",
+       "aid": "w_4b88a6f34a"
+      },
+      {
+       "w": "Persönlichkeit",
+       "lemma": "die Persönlichkeit",
+       "pos": "名 女",
+       "ja": "人格",
+       "aid": "w_9d81bb3e46"
+      },
+      {
+       "w": "bedienten",
+       "lemma": "bedienen",
+       "pos": "動 再帰",
+       "ja": "仕える、給仕する",
+       "aid": "w_22f03f4257"
       }
      ]
     },
@@ -3844,11 +7178,32 @@
        "aid": "w_4335520671"
       },
       {
+       "w": "Hüter",
+       "lemma": "der Hüter",
+       "pos": "名 男 -",
+       "ja": "番人、守護者",
+       "aid": "w_285439e211"
+      },
+      {
+       "w": "Schwelle",
+       "lemma": "die Schwelle",
+       "pos": "名 女",
+       "ja": "境閾、敷居",
+       "aid": "w_2711d20cb9"
+      },
+      {
        "w": "fernerhin",
        "lemma": "fernerhin",
        "pos": "副",
        "ja": "これから先",
        "aid": "w_601af3248d"
+      },
+      {
+       "w": "Geister",
+       "lemma": "der Geist",
+       "pos": "名 男 -er",
+       "ja": "霊、精神",
+       "aid": "w_4b88a6f34a"
       },
       {
        "w": "abziehen",
@@ -3875,6 +7230,13 @@
       "主文 | 主 Er | 定 muß | 末 heraustreten | : aus der Gemeinsamkeit。ganz。"
      ],
      "words": [
+      {
+       "w": "Gemeinsamkeit",
+       "lemma": "die Gemeinsamkeit",
+       "pos": "名 女",
+       "ja": "共同体、共同性",
+       "aid": "w_a7cb66bb3d"
+      },
       {
        "w": "heraustreten",
        "lemma": "heraustreten",
@@ -3916,6 +7278,13 @@
      ],
      "words": [
       {
+       "w": "vollständig",
+       "lemma": "vollständig",
+       "pos": "形",
+       "ja": "完全な",
+       "aid": "w_a8ef51b8e2"
+      },
+      {
        "w": "verhärten",
        "lemma": "verhärten (sich)",
        "pos": "動 再帰",
@@ -3937,11 +7306,32 @@
        "aid": "w_3e8a78ff5a"
       },
       {
+       "w": "Kräfte",
+       "lemma": "die Kraft",
+       "pos": "名 女 Kräfte",
+       "ja": "力",
+       "aid": "w_17b3bfe560"
+      },
+      {
        "w": "erwürbe",
        "lemma": "erwerben",
        "pos": "動 他",
        "ja": "身につける（接続法2式）",
        "aid": "w_7deb19808d"
+      },
+      {
+       "w": "Rassengeistern",
+       "lemma": "der Rassengeist",
+       "pos": "名 男 -er",
+       "ja": "人種の霊",
+       "aid": "w_0965760dce"
+      },
+      {
+       "w": "eigen",
+       "lemma": "eigen",
+       "pos": "形",
+       "ja": "自分自身の",
+       "aid": "w_dabf3521a6"
       }
      ]
     },
@@ -3972,6 +7362,13 @@
      ],
      "words": [
       {
+       "w": "Zwar",
+       "lemma": "zwar",
+       "pos": "副",
+       "ja": "確かに",
+       "aid": "w_892e049b0f"
+      },
+      {
        "w": "Rassenzusammenhängen",
        "lemma": "der Rassenzusammenhang",
        "pos": "名 男 -e",
@@ -4000,7 +7397,15 @@
       "主文 | 3 Ihnen | 定 muß | 主 man | 末 sagen | : aber。コロンの後が言う内容。",
       "疑問文 | 主 Wer | 定 hat | 4 dich | 末 gebracht | : zu dieser Freiheit。"
      ],
-     "words": []
+     "words": [
+      {
+       "w": "Freiheit",
+       "lemma": "die Freiheit",
+       "pos": "名 女",
+       "ja": "自由",
+       "aid": "w_7a935be451"
+      }
+     ]
     },
     {
      "de": "Hat dich nicht deine Familie so hineingestellt in die Welt, wie du jetzt darinnen stehst?",
@@ -4029,6 +7434,13 @@
        "pos": "動 分離",
        "ja": "中に置く（過去分詞）",
        "aid": "w_1685ad7da9"
+      },
+      {
+       "w": "darinnen",
+       "lemma": "darinnen",
+       "pos": "副",
+       "ja": "その中に",
+       "aid": "w_610d0b20a0"
       }
      ]
     },
@@ -4048,7 +7460,29 @@
       "疑問文 | 定 Hat | 4 dich | 主 dein Stamm, dein Volk, deine Rasse | 末 gemacht | : nicht。zu dem。",
       "関係文 → dem | 接 was | 述 was | 主 du | 定 bist"
      ],
-     "words": []
+     "words": [
+      {
+       "w": "Stamm",
+       "lemma": "Stamm, der",
+       "pos": "名詞(男)",
+       "ja": "部族、種族",
+       "aid": "w_ee1aa4bf3a"
+      },
+      {
+       "w": "Volk",
+       "lemma": "das Volk",
+       "pos": "名 中 Völker",
+       "ja": "民族",
+       "aid": "w_e204cf1609"
+      },
+      {
+       "w": "Rasse",
+       "lemma": "die Rasse",
+       "pos": "名 女 -n",
+       "ja": "人種",
+       "aid": "w_299414052c"
+      }
+     ]
     },
     {
      "de": "Sie haben dich erzogen; und wenn du über alle Vorurteile erhaben, einer der Lichtbringer und Wohltäter deines Stammes oder selbst deiner Rasse bist, du verdankst das ihrer Erziehung.",
@@ -4088,6 +7522,13 @@
        "aid": "w_89bd2cf8b6"
       },
       {
+       "w": "Vorurteile",
+       "lemma": "das Vorurteil",
+       "pos": "名 中 -e",
+       "ja": "先入観、偏見",
+       "aid": "w_2a21fccb3d"
+      },
+      {
        "w": "erhaben",
        "lemma": "erhaben",
        "pos": "形",
@@ -4109,11 +7550,32 @@
        "aid": "w_d64cb4d2ca"
       },
       {
+       "w": "Stammes",
+       "lemma": "Stamm, der",
+       "pos": "名詞(男)",
+       "ja": "部族、種族",
+       "aid": "w_ee1aa4bf3a"
+      },
+      {
+       "w": "Rasse",
+       "lemma": "die Rasse",
+       "pos": "名 女 -n",
+       "ja": "人種",
+       "aid": "w_299414052c"
+      },
+      {
        "w": "verdankst",
        "lemma": "verdanken",
        "pos": "動詞",
        "ja": "(+3格)〜のおかげである",
        "aid": "w_d578dfe167"
+      },
+      {
+       "w": "Erziehung",
+       "lemma": "die Erziehung",
+       "pos": "名 女",
+       "ja": "教育、しつけ",
+       "aid": "w_1330a9d50f"
       }
      ]
     },
@@ -4145,11 +7607,25 @@
      ],
      "words": [
       {
-       "w": "seiest",
-       "lemma": "sein",
-       "pos": "動 自",
-       "ja": "～である（接続法1式）",
-       "aid": "w_af1f8d9839"
+       "w": "verdankst",
+       "lemma": "verdanken",
+       "pos": "動詞",
+       "ja": "(+3格)〜のおかげである",
+       "aid": "w_d578dfe167"
+      },
+      {
+       "w": "Geistern",
+       "lemma": "der Geist",
+       "pos": "名 男 -er",
+       "ja": "霊、精神",
+       "aid": "w_4b88a6f34a"
+      },
+      {
+       "w": "Gemeinschaften",
+       "lemma": "die Gemeinschaft",
+       "pos": "名 女",
+       "ja": "共同体",
+       "aid": "w_b21fc253e5"
       }
      ]
     },
@@ -4176,11 +7652,32 @@
      ],
      "words": [
       {
+       "w": "Geheimschüler",
+       "lemma": "der Geheimschüler",
+       "pos": "名 男 -",
+       "ja": "神秘学徒、神秘修行者",
+       "aid": "w_c0ea2e57eb"
+      },
+      {
+       "w": "erkennen",
+       "lemma": "erkennen",
+       "pos": "動",
+       "ja": "認識する",
+       "aid": "w_856cfe2772"
+      },
+      {
        "w": "verlassen",
        "lemma": "verlassen",
        "pos": "動 非分離",
        "ja": "見捨てる（過去分詞）",
        "aid": "w_b5fbd02d2d"
+      },
+      {
+       "w": "Rassengeistern",
+       "lemma": "der Rassengeist",
+       "pos": "名 男 -er",
+       "ja": "人種の霊",
+       "aid": "w_0965760dce"
       }
      ]
     },
@@ -4206,11 +7703,32 @@
      ],
      "words": [
       {
+       "w": "erfährt",
+       "lemma": "erfahren",
+       "pos": "動 他",
+       "ja": "経験する、知る",
+       "aid": "w_02edcc0ee8"
+      },
+      {
        "w": "Bedeutungslosigkeit",
        "lemma": "Bedeutungslosigkeit, die",
        "pos": "名詞(女)",
        "ja": "無意味さ",
        "aid": "w_f819d78a86"
+      },
+      {
+       "w": "solcher",
+       "lemma": "solch",
+       "pos": "代",
+       "ja": "そのような",
+       "aid": "w_494a5ccc71"
+      },
+      {
+       "w": "Erziehung",
+       "lemma": "die Erziehung",
+       "pos": "名 女",
+       "ja": "教育、しつけ",
+       "aid": "w_1330a9d50f"
       },
       {
        "w": "bevorsteht",
@@ -4257,6 +7775,13 @@
        "aid": "w_6933044201"
       },
       {
+       "w": "vollständig",
+       "lemma": "vollständig",
+       "pos": "形",
+       "ja": "完全な",
+       "aid": "w_a8ef51b8e2"
+      },
+      {
        "w": "Zerreißen",
        "lemma": "das Zerreißen",
        "pos": "名 中",
@@ -4269,6 +7794,13 @@
        "pos": "名 男 Fäden",
        "ja": "糸",
        "aid": "w_ebdecc100d"
+      },
+      {
+       "w": "Gefühl",
+       "lemma": "das Gefühl",
+       "pos": "名 中 -e",
+       "ja": "感情",
+       "aid": "w_9445a44d98"
       }
      ]
     },
@@ -4304,6 +7836,41 @@
      ],
      "words": [
       {
+       "w": "blickt",
+       "lemma": "zurückblicken",
+       "pos": "動 分離",
+       "ja": "振り返る",
+       "aid": "w_38b5b34865"
+      },
+      {
+       "w": "Ergebnisse",
+       "lemma": "das Ergebnis",
+       "pos": "名 中 -se",
+       "ja": "結果",
+       "aid": "w_2cd2f20b55"
+      },
+      {
+       "w": "bisherigen",
+       "lemma": "bisherig",
+       "pos": "形",
+       "ja": "これまでの",
+       "aid": "w_034d5d11fe"
+      },
+      {
+       "w": "Erziehung",
+       "lemma": "die Erziehung",
+       "pos": "名 女",
+       "ja": "教育、しつけ",
+       "aid": "w_1330a9d50f"
+      },
+      {
+       "w": "blicken",
+       "lemma": "der Blick",
+       "pos": "名 男 -e",
+       "ja": "まなざし",
+       "aid": "w_f241e56e66"
+      },
+      {
        "w": "Ziegelsteinen",
        "lemma": "der Ziegelstein",
        "pos": "名 男 -e",
@@ -4316,6 +7883,20 @@
        "pos": "動詞",
        "ja": "ぼろぼろにくずれる",
        "aid": "w_0ae852d0c3"
+      },
+      {
+       "w": "Form",
+       "lemma": "Form, die",
+       "pos": "名詞(女)",
+       "ja": "形",
+       "aid": "w_4d7f49d392"
+      },
+      {
+       "w": "aufbauen",
+       "lemma": "aufbauen",
+       "pos": "動 分離 再帰",
+       "ja": "組み立てる",
+       "aid": "w_7b732c2fd2"
       }
      ]
     },
@@ -4358,11 +7939,53 @@
      ],
      "words": [
       {
-       "w": "ausgesprochen",
-       "lemma": "aussprechen (sich)",
-       "pos": "動 再帰",
-       "ja": "語り尽くす（過去分詞）",
-       "aid": "w_283b9f9fcc"
+       "w": "bloßes",
+       "lemma": "bloß",
+       "pos": "形",
+       "ja": "単なる",
+       "aid": "w_c98fe38ee3"
+      },
+      {
+       "w": "Sinnbild",
+       "lemma": "das Sinnbild",
+       "pos": "名 中",
+       "ja": "象徴",
+       "aid": "w_a1cda1a46b"
+      },
+      {
+       "w": "Nachdem",
+       "lemma": "nachdem",
+       "pos": "接 従属",
+       "ja": "〜したあとで",
+       "aid": "w_24b866ce84"
+      },
+      {
+       "w": "Hüter",
+       "lemma": "der Hüter",
+       "pos": "名 男 -",
+       "ja": "番人、守護者",
+       "aid": "w_285439e211"
+      },
+      {
+       "w": "Schwelle",
+       "lemma": "die Schwelle",
+       "pos": "名 女",
+       "ja": "境閾、敷居",
+       "aid": "w_2711d20cb9"
+      },
+      {
+       "w": "Forderungen",
+       "lemma": "die Forderung",
+       "pos": "名 女",
+       "ja": "要求",
+       "aid": "w_9393947fc9"
+      },
+      {
+       "w": "erhebt",
+       "lemma": "herausheben",
+       "pos": "動",
+       "ja": "際立たせる、取り出す",
+       "aid": "w_4dbb4b0fce"
       },
       {
        "w": "Wirbelwind",
@@ -4370,6 +7993,13 @@
        "pos": "名詞(男)",
        "ja": "つむじ風",
        "aid": "w_f807ad9bb1"
+      },
+      {
+       "w": "geistigen",
+       "lemma": "geistig",
+       "pos": "形",
+       "ja": "霊的な、精神的な",
+       "aid": "w_03c281ed89"
       },
       {
        "w": "Leuchten",
@@ -4384,6 +8014,20 @@
        "pos": "名 中",
        "ja": "消えること",
        "aid": "w_f7a5bdce6c"
+      },
+      {
+       "w": "bisher",
+       "lemma": "bisher",
+       "pos": "副",
+       "ja": "これまで",
+       "aid": "w_792a7b72fa"
+      },
+      {
+       "w": "Lebensweg",
+       "lemma": "der Lebensweg",
+       "pos": "名 男",
+       "ja": "人生の道",
+       "aid": "w_668f4d11ef"
       },
       {
        "w": "erhellt",
@@ -4411,6 +8055,13 @@
      ],
      "words": [
       {
+       "w": "völlige",
+       "lemma": "völlig",
+       "pos": "副",
+       "ja": "まったく",
+       "aid": "w_b70313829b"
+      },
+      {
        "w": "Finsternis",
        "lemma": "die Finsternis",
        "pos": "名 女",
@@ -4423,6 +8074,13 @@
        "pos": "動 再帰",
        "ja": "広がる",
        "aid": "w_cfbc296e6c"
+      },
+      {
+       "w": "Geheimschüler",
+       "lemma": "der Geheimschüler",
+       "pos": "名 男 -",
+       "ja": "神秘学徒、神秘修行者",
+       "aid": "w_c0ea2e57eb"
       }
      ]
     },
@@ -4455,6 +8113,27 @@
        "aid": "w_02723808cd"
       },
       {
+       "w": "Schein",
+       "lemma": "der Schein",
+       "pos": "名 男",
+       "ja": "輝き、見かけ",
+       "aid": "w_6d88457f93"
+      },
+      {
+       "w": "Hüter",
+       "lemma": "der Hüter",
+       "pos": "名 男 -",
+       "ja": "番人、守護者",
+       "aid": "w_285439e211"
+      },
+      {
+       "w": "Schwelle",
+       "lemma": "die Schwelle",
+       "pos": "名 女",
+       "ja": "境閾、敷居",
+       "aid": "w_2711d20cb9"
+      },
+      {
        "w": "ausstrahlt",
        "lemma": "ausstrahlen",
        "pos": "動詞",
@@ -4479,6 +8158,13 @@
       "主文 | 前 aus der Dunkelheit heraus | 定 ertönen | 主 seine weiteren Ermahnungen"
      ],
      "words": [
+      {
+       "w": "Dunkelheit",
+       "lemma": "die Dunkelheit",
+       "pos": "名 女",
+       "ja": "闇",
+       "aid": "w_b7fe4e6fd7"
+      },
       {
        "w": "ertönen",
        "lemma": "ertönen",
@@ -4544,11 +8230,53 @@
        "aid": "w_91f9a813d9"
       },
       {
+       "w": "Schwelle",
+       "lemma": "die Schwelle",
+       "pos": "名 女",
+       "ja": "境閾、敷居",
+       "aid": "w_2711d20cb9"
+      },
+      {
+       "w": "bevor",
+       "lemma": "bevor",
+       "pos": "接 従属",
+       "ja": "〜する前に",
+       "aid": "w_3d004821aa"
+      },
+      {
+       "w": "Finsternis",
+       "lemma": "die Finsternis",
+       "pos": "名 女",
+       "ja": "暗闇",
+       "aid": "w_b03c2a1501"
+      },
+      {
        "w": "durchleuchten",
        "lemma": "durchleuchten",
        "pos": "動 非分離",
        "ja": "照らしとおす",
        "aid": "w_c242223edf"
+      },
+      {
+       "w": "tue",
+       "lemma": "vorwärtstun",
+       "pos": "動",
+       "ja": "前進する（一歩を踏み出す）",
+       "aid": "w_b6051b07e4"
+      },
+      {
+       "w": "einzigen",
+       "lemma": "einzig",
+       "pos": "形",
+       "ja": "唯一の",
+       "aid": "w_e584e4843d"
+      },
+      {
+       "w": "Schritt",
+       "lemma": "der Schritt",
+       "pos": "名 男 -e",
+       "ja": "一歩",
+       "aid": "w_208d1a3bce"
       },
       {
        "w": "Gewißheit",
@@ -4563,6 +8291,13 @@
        "pos": "名詞(男)",
        "ja": "燃料",
        "aid": "w_dccaddfde7"
+      },
+      {
+       "w": "eigenen",
+       "lemma": "eigen",
+       "pos": "形",
+       "ja": "自分自身の",
+       "aid": "w_dabf3521a6"
       }
      ]
     },
@@ -4593,6 +8328,20 @@
        "pos": "名 男",
        "ja": "導き手",
        "aid": "w_eea7bcb62c"
+      },
+      {
+       "w": "bisher",
+       "lemma": "bisher",
+       "pos": "副",
+       "ja": "これまで",
+       "aid": "w_792a7b72fa"
+      },
+      {
+       "w": "Zukunft",
+       "lemma": "die Zukunft",
+       "pos": "名 女",
+       "ja": "未来",
+       "aid": "w_ff29108d2b"
       }
      ]
     },
@@ -4623,6 +8372,20 @@
        "pos": "動 再帰",
        "ja": "向きを変える",
        "aid": "w_c18de2b977"
+      },
+      {
+       "w": "Blick",
+       "lemma": "der Blick",
+       "pos": "名 男 -e",
+       "ja": "まなざし",
+       "aid": "w_f241e56e66"
+      },
+      {
+       "w": "wenden",
+       "lemma": "wenden",
+       "pos": "動 他",
+       "ja": "向ける",
+       "aid": "w_f3960e2690"
       }
      ]
     },
@@ -4648,11 +8411,18 @@
      ],
      "words": [
       {
-       "w": "Vorhang",
-       "lemma": "Vorhang, der",
-       "pos": "名詞(男)",
-       "ja": "幕、カーテン",
-       "aid": "w_a18d9bf138"
+       "w": "Hüter",
+       "lemma": "der Hüter",
+       "pos": "名 男 -",
+       "ja": "番人、守護者",
+       "aid": "w_285439e211"
+      },
+      {
+       "w": "Schwelle",
+       "lemma": "die Schwelle",
+       "pos": "名 女",
+       "ja": "境閾、敷居",
+       "aid": "w_2711d20cb9"
       },
       {
        "w": "zieht",
@@ -4660,6 +8430,34 @@
        "pos": "動 分離",
        "ja": "取り払う",
        "aid": "w_feecd2302d"
+      },
+      {
+       "w": "nunmehr",
+       "lemma": "nunmehr",
+       "pos": "副",
+       "ja": "今や、これから",
+       "aid": "w_ab36a95807"
+      },
+      {
+       "w": "Vorhang",
+       "lemma": "Vorhang, der",
+       "pos": "名詞(男)",
+       "ja": "幕、カーテン",
+       "aid": "w_a18d9bf138"
+      },
+      {
+       "w": "bisher",
+       "lemma": "bisher",
+       "pos": "副",
+       "ja": "これまで",
+       "aid": "w_792a7b72fa"
+      },
+      {
+       "w": "Lebensgeheimnisse",
+       "lemma": "das Lebensgeheimnis",
+       "pos": "名 中",
+       "ja": "生命の秘密",
+       "aid": "w_369629884f"
       },
       {
        "w": "verhüllt",
@@ -4703,11 +8501,60 @@
      ],
      "words": [
       {
+       "w": "Rassengeister",
+       "lemma": "der Rassengeist",
+       "pos": "名 男 -er",
+       "ja": "人種の霊",
+       "aid": "w_0965760dce"
+      },
+      {
        "w": "Wirksamkeit",
        "lemma": "die Wirksamkeit",
        "pos": "名 女",
        "ja": "働き",
        "aid": "w_79209ca296"
+      },
+      {
+       "w": "offenbar",
+       "lemma": "offenbar",
+       "pos": "形",
+       "ja": "明らかな",
+       "aid": "w_078c578c65"
+      },
+      {
+       "w": "ebenso",
+       "lemma": "ebenso",
+       "pos": "副",
+       "ja": "同じように",
+       "aid": "w_bb45c2498a"
+      },
+      {
+       "w": "bisher",
+       "lemma": "bisher",
+       "pos": "副",
+       "ja": "これまで",
+       "aid": "w_792a7b72fa"
+      },
+      {
+       "w": "geführt",
+       "lemma": "führen",
+       "pos": "動 他",
+       "ja": "導く",
+       "aid": "w_a30e1319e2"
+      },
+      {
+       "w": "anderseits",
+       "lemma": "anderseits",
+       "pos": "副",
+       "ja": "他方で",
+       "aid": "w_73dc538568"
+      },
+      {
+       "w": "nunmehr",
+       "lemma": "nunmehr",
+       "pos": "副",
+       "ja": "今や、これから",
+       "aid": "w_ab36a95807"
       },
       {
        "w": "Führerschaft",
@@ -4745,6 +8592,27 @@
        "pos": "名 女",
        "ja": "警告",
        "aid": "w_e41dcc8b25"
+      },
+      {
+       "w": "Schwelle",
+       "lemma": "die Schwelle",
+       "pos": "名 女",
+       "ja": "境閾、敷居",
+       "aid": "w_2711d20cb9"
+      },
+      {
+       "w": "Hüter",
+       "lemma": "der Hüter",
+       "pos": "名 男 -",
+       "ja": "番人、守護者",
+       "aid": "w_285439e211"
+      },
+      {
+       "w": "erlebt",
+       "lemma": "erleben",
+       "pos": "動 他",
+       "ja": "体験する（過去分詞の名詞化）",
+       "aid": "w_3c212dfc04"
       }
      ]
     }
@@ -4798,11 +8666,95 @@
        "aid": "w_c7ba804192"
       },
       {
+       "w": "angedeuteten",
+       "lemma": "andeuten",
+       "pos": "動",
+       "ja": "ほのめかす、示唆する",
+       "aid": "w_a6b7353cef"
+      },
+      {
+       "w": "Anblick",
+       "lemma": "der Anblick",
+       "pos": "名 男",
+       "ja": "眺め、見ること",
+       "aid": "w_df5f3cb596"
+      },
+      {
+       "w": "allerdings",
+       "lemma": "allerdings",
+       "pos": "副",
+       "ja": "もっとも、ただし",
+       "aid": "w_0a9a4bb2de"
+      },
+      {
+       "w": "ertragen",
+       "lemma": "ertragen",
+       "pos": "動 他",
+       "ja": "耐える",
+       "aid": "w_bb77f1d7ab"
+      },
+      {
+       "w": "Schulung",
+       "lemma": "die Schulung",
+       "pos": "名 女 -en",
+       "ja": "修行、訓練",
+       "aid": "w_54bd19d226"
+      },
+      {
+       "w": "überhaupt",
+       "lemma": "überhaupt",
+       "pos": "副",
+       "ja": "そもそも、（否定で）まったく",
+       "aid": "w_36118a7d40"
+      },
+      {
+       "w": "Schwelle",
+       "lemma": "die Schwelle",
+       "pos": "名 女",
+       "ja": "境閾、敷居",
+       "aid": "w_2711d20cb9"
+      },
+      {
        "w": "vorzudringen",
        "lemma": "vordringen",
        "pos": "動詞",
        "ja": "進み入る、突き進む",
        "aid": "w_d29d1c3e55"
+      },
+      {
+       "w": "zugleich",
+       "lemma": "zugleich",
+       "pos": "副",
+       "ja": "同時に",
+       "aid": "w_b960683f02"
+      },
+      {
+       "w": "Lage",
+       "lemma": "die Lage",
+       "pos": "名 女 -n",
+       "ja": "状況、立場",
+       "aid": "w_8bb499a2d2"
+      },
+      {
+       "w": "entsprechenden",
+       "lemma": "entsprechend",
+       "pos": "形",
+       "ja": "それにふさわしい、対応する",
+       "aid": "w_08863fe26c"
+      },
+      {
+       "w": "Augenblicke",
+       "lemma": "der Augenblick",
+       "pos": "名 男 -e",
+       "ja": "瞬間",
+       "aid": "w_b2b57ab6c0"
+      },
+      {
+       "w": "Kraft",
+       "lemma": "die Kraft",
+       "pos": "名 女 Kräfte",
+       "ja": "力",
+       "aid": "w_17b3bfe560"
       }
      ]
     },
@@ -4832,6 +8784,20 @@
      ],
      "words": [
       {
+       "w": "Schulung",
+       "lemma": "die Schulung",
+       "pos": "名 女 -en",
+       "ja": "修行、訓練",
+       "aid": "w_54bd19d226"
+      },
+      {
+       "w": "harmonische",
+       "lemma": "harmonisch",
+       "pos": "副",
+       "ja": "調和して",
+       "aid": "w_353f0b6e6b"
+      },
+      {
        "w": "erregende",
        "lemma": "erregend",
        "pos": "形",
@@ -4844,6 +8810,13 @@
        "pos": "形容詞",
        "ja": "騒然とした",
        "aid": "w_f7b2dcc6a8"
+      },
+      {
+       "w": "Charakter",
+       "lemma": "der Charakter",
+       "pos": "名 男 -e",
+       "ja": "字形、文字",
+       "aid": "w_363cea34e3"
       }
      ]
     },
@@ -4873,6 +8846,27 @@
      ],
      "words": [
       {
+       "w": "Geheimschüler",
+       "lemma": "der Geheimschüler",
+       "pos": "名 男 -",
+       "ja": "神秘学徒、神秘修行者",
+       "aid": "w_c0ea2e57eb"
+      },
+      {
+       "w": "Erlebnis",
+       "lemma": "das Erlebnis",
+       "pos": "名 中 -se",
+       "ja": "体験",
+       "aid": "w_aca7e843dd"
+      },
+      {
+       "w": "Schwelle",
+       "lemma": "die Schwelle",
+       "pos": "名 女",
+       "ja": "境閾、敷居",
+       "aid": "w_2711d20cb9"
+      },
+      {
        "w": "Vorgefühl",
        "lemma": "Vorgefühl, das",
        "pos": "名詞(中)",
@@ -4880,11 +8874,32 @@
        "aid": "w_2adbeb705e"
       },
       {
+       "w": "Seligkeit",
+       "lemma": "die Seligkeit",
+       "pos": "名 女",
+       "ja": "至福",
+       "aid": "w_454fa63b00"
+      },
+      {
+       "w": "begleitet",
+       "lemma": "begleiten",
+       "pos": "動 他",
+       "ja": "ともなう（過去分詞）",
+       "aid": "w_0a4b20cb04"
+      },
+      {
        "w": "Grundton",
        "lemma": "der Grundton",
        "pos": "名 男",
        "ja": "基調",
        "aid": "w_b82860a128"
+      },
+      {
+       "w": "erwachten",
+       "lemma": "erwachen",
+       "pos": "動",
+       "ja": "目覚める",
+       "aid": "w_b323b0ec5a"
       }
      ]
     },
@@ -4915,11 +8930,67 @@
      ],
      "words": [
       {
+       "w": "Empfindung",
+       "lemma": "die Empfindung",
+       "pos": "名 女 -en",
+       "ja": "感じ方、感覚、感情",
+       "aid": "w_30b52904e5"
+      },
+      {
+       "w": "Freiheit",
+       "lemma": "die Freiheit",
+       "pos": "名 女",
+       "ja": "自由",
+       "aid": "w_7a935be451"
+      },
+      {
+       "w": "Gefühle",
+       "lemma": "das Gefühl",
+       "pos": "名 中 -e",
+       "ja": "感情",
+       "aid": "w_9445a44d98"
+      },
+      {
        "w": "überwiegen",
        "lemma": "überwiegen",
        "pos": "動 非分離",
        "ja": "まさる",
        "aid": "w_66bf140993"
+      },
+      {
+       "w": "Pflichten",
+       "lemma": "die Pflicht",
+       "pos": "名 女 -en",
+       "ja": "義務",
+       "aid": "w_cc28646161"
+      },
+      {
+       "w": "Verantwortung",
+       "lemma": "die Verantwortung",
+       "pos": "名 女",
+       "ja": "責任",
+       "aid": "w_28d7953f4f"
+      },
+      {
+       "w": "erscheinen",
+       "lemma": "erscheinen",
+       "pos": "動 自",
+       "ja": "現れる、〜に見える",
+       "aid": "w_78d6129a49"
+      },
+      {
+       "w": "Stufe",
+       "lemma": "die Stufe",
+       "pos": "名 女 -n",
+       "ja": "段階、段",
+       "aid": "w_e3d3fb3367"
+      },
+      {
+       "w": "übernehmen",
+       "lemma": "übernehmen",
+       "pos": "動",
+       "ja": "引き受ける、受け継ぐ",
+       "aid": "w_f391a68188"
       }
      ]
     }

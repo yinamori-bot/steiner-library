@@ -273,34 +273,24 @@ async function renderDe(id, startP) {
   // 段落番号 [n] が上のバーに隠れないよう、バーの高さぶん下げて表示する
   const goPara = el => { const h = ($('header#top') || { offsetHeight: 0 }).offsetHeight; window.scrollTo(0, el.getBoundingClientRect().top + window.scrollY - h - 4); };
   if (startP != null && paras[+startP]) { goPara(paras[+startP]); requestAnimationFrame(() => goPara(paras[+startP])); }
-  let rtimer;
-  const remember = () => {
-    clearTimeout(rtimer);
-    rtimer = setTimeout(async () => {
-      let pi = paras.findIndex(el => el.getBoundingClientRect().bottom > 80);
-      if (pi < 0) pi = paras.length - 1;
-      // 段落を読み終えた印（意訳を開いて閉じた・次の段落の文を開いた）があれば、そちらを優先
-      if (markP != null) { if (pi < markP - 1) markP = null; else if (markP > pi) pi = Math.min(markP, paras.length - 1); }
-      const rec = (await getRecent()).filter(r => r.de !== d.id);
-      rec.unshift({ de: d.id, title: `${d.ga} ${d.title_ja}`, part: d.part_ja, p: pi, n: d.paragraphs[pi] ? d.paragraphs[pi].n : '', at: Date.now() });
-      await DB.put('state', 'recent', rec.slice(0, 30));
-    }, 600);
+  // 「続きから」の位置：進んだとみなすのは、理解度を選んだ文と、意訳を開いて閉じた段落だけ（スクロールでは動かさない）
+  let progP = null;
+  const save = async () => {
+    const rec = await getRecent(); const old = rec.find(r => r.de === d.id);
+    if (progP == null) progP = old && old.p != null ? +old.p : (startP != null ? +startP : 0);
+    const pi = Math.min(progP, paras.length - 1);
+    await DB.put('state', 'recent', [{ de: d.id, title: `${d.ga} ${d.title_ja}`, part: d.part_ja, p: pi, n: d.paragraphs[pi] ? d.paragraphs[pi].n : '', at: Date.now() }, ...rec.filter(r => r.de !== d.id)].slice(0, 30));
   };
-  let markP = null;
-  // 段落の意訳を開いて閉じたら、その段落は読み終えたとみなし、次の段落の先頭を続きの位置にする
+  const advance = pi => { if (progP == null || pi > progP) progP = pi; save(); };
   art.addEventListener('toggle', e => {
     const det = e.target; if (!det.matches || !det.matches('details.free')) return;
     const pi = paras.indexOf(det.closest('section.para'));
-    if (det.open) det.dataset.seen = '1'; else if (det.dataset.seen && pi >= 0) { markP = pi + 1; remember(); }
+    if (det.open) det.dataset.seen = '1'; else if (det.dataset.seen && pi >= 0) advance(pi + 1);
   }, true);
-  // 文を開いたら、その文の段落を今いる段落とみなす
-  art.addEventListener('click', e => {
-    const sent = e.target.closest('.sent'); if (!sent || !e.target.closest('.dex')) return;
-    setTimeout(() => { if (!sent.classList.contains('open')) return; const pi = +sent.dataset.id.split('-')[0]; if (markP == null || pi >= markP - 1) { markP = pi; remember(); } }, 0);
-  });
-  remember();
-  window.addEventListener('scroll', remember, { passive: true });
-  state.cleanup = () => { window.removeEventListener('scroll', remember); if ('speechSynthesis' in window) speechSynthesis.cancel(); if (deAudio) { deAudio.pause(); deAudio = null; } };
+  // 理解度を選んだ文：その次の文がある段落まで進んだとみなす
+  DE.onLevel = sid => { const [pi, si] = sid.split('-').map(Number); advance(si + 1 >= d.paragraphs[pi].sentences.length ? pi + 1 : pi); };
+  save();
+  state.cleanup = () => { DE.onLevel = null; if ('speechSynthesis' in window) speechSynthesis.cancel(); if (deAudio) { deAudio.pause(); deAudio = null; } };
   const showVoice = () => { const el = $('#devoice'); if (!el) return; if (d.audio) { el.textContent = '音声：Qwen3-TTS で作ったドイツ語の音声です。'; return; } if (!('speechSynthesis' in window)) { el.textContent = 'この端末では読み上げが使えません。'; return; } const v = deVoice(); el.textContent = v ? `読み上げの声：${v.name}（${v.lang}）。音が出ないときは、消音スイッチと音量を確かめてください。` : 'ドイツ語の声が見つかりません（設定→アクセシビリティ→読み上げコンテンツ→声→ドイツ語）。'; };
   showVoice(); if ('speechSynthesis' in window) speechSynthesis.onvoiceschanged = showVoice;
   art.onclick = e => {
@@ -310,6 +300,7 @@ async function renderDe(id, startP) {
     if (lvb) {
       const sent = lvb.closest('.sent');
       const v = setLevel(d.id, sent.dataset.id, lvb.dataset.lv);
+      if (v && DE.onLevel) DE.onLevel(sent.dataset.id);
       DE_LEVELS.forEach(([k]) => sent.classList.toggle('lv-' + k, v === k));
       sent.querySelectorAll('.lvb').forEach(b => b.classList.toggle('on', b.dataset.lv === v));
       $('#lvcount').textContent = levelCount(d);

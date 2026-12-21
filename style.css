@@ -201,7 +201,8 @@ td.cspk { width: 30px; padding-right: 0; }
 .stroles { display: flex; flex-wrap: wrap; gap: 2px 10px; margin-top: 2px; }
 .str small { font-size: 11px; opacity: .8; font-weight: 400; }
 .str { border-bottom: none !important; text-decoration: none !important; }
-.stnote { font-size: 13px; margin-top: 2px; }
+.stnote { font-size: 13px; margin: 2px 0 0; padding-left: 1.2em; list-style: disc; }
+.stnote li { margin: 1px 0; }
 .stleg { display: flex; flex-wrap: wrap; gap: 2px 10px; font-size: 11px; margin-top: 6px; }
 
 /* 最近読んだ本：左スライドで削除 */

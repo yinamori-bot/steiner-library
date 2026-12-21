@@ -56,6 +56,17 @@ function setLevel(tid, sid, lv) {
   return m[sid] || '';
 }
 function levelCount(d) { const m = DE.levels[d.id] || {}; const n = d.paragraphs.reduce((a, p) => a + p.sentences.length, 0); return `既読 ${Object.keys(m).length} / ${n} 文`; }
+// 解説を「。」ごとの項目に分ける（「」や（）の中の「。」では切らない）
+function splitNotes(t) {
+  const out = []; let cur = '', depth = 0;
+  for (const ch of String(t)) {
+    cur += ch;
+    if ('「（('.includes(ch)) depth++; else if ('」）)'.includes(ch)) depth = Math.max(0, depth - 1);
+    else if (ch === '。' && depth === 0) { if (cur.trim()) out.push(cur.trim()); cur = ''; }
+  }
+  if (cur.trim()) out.push(cur.trim());
+  return out;
+}
 const DE_PARTS = [['ja', '文の意訳'], ['chunks', '前から読む'], ['grammar', '係り受け'], ['words', '単語']];
 const saveDeWords = () => { localStorage.deWords = JSON.stringify(DE.words); updateWordBadge(); };
 
@@ -192,7 +203,7 @@ function structHtml(s) {
   let html = '', i = 0;
   while (i < de.length) { let j = i; while (j < de.length && mark[j] === mark[i]) j++; const t = esc(de.slice(i, j)); html += mark[i] ? `<span class="st-${mark[i]}">${t}</span>` : t; i = j; }
   const rows = cl.map(c => `<li><span class="stk${c.kind.startsWith('主文') ? ' main' : ''}">${esc(c.kind)}</span>${c.to ? `<span class="stto">→「${esc(stShow(c.to))}」にかかる</span>` : ''}
-    <div class="stroles">${c.roles.map(([k, v]) => `<span class="str st-${ST_ROLE[k][0]}"><small>${ST_ROLE[k][1]}</small> ${esc(stShow(v))}</span>`).join('')}</div>${c.note ? `<div class="stnote">${esc(c.note)}</div>` : ''}</li>`).join('');
+    <div class="stroles">${c.roles.map(([k, v]) => `<span class="str st-${ST_ROLE[k][0]}"><small>${ST_ROLE[k][1]}</small> ${esc(stShow(v))}</span>`).join('')}</div>${c.note ? `<ul class="stnote">${splitNotes(c.note).map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}</li>`).join('');
   return `<div class="struct"><div class="sthead">文の組み立て</div><p class="stde">${html}</p><ol class="stcl">${rows}</ol>
     <div class="stleg"><span class="st-fin">定動詞</span><span class="st-end">文末の動詞</span><span class="st-sb">主語</span><span class="st-obj">目的語</span><span class="st-pd">述語</span><span class="st-cp">接続詞・関係詞</span></div></div>`;
 }
@@ -206,7 +217,7 @@ function sentenceHtml(s, pi, si) {
       <div class="lvbar">${DE_LEVELS.map(([k, l]) => `<button class="lvb lb-${k}${lv === k ? ' on' : ''}" data-lv="${k}">${l}</button>`).join('')}</div>
       <div class="part ja"><p class="sja">${esc(s.ja)}</p></div>
       <div class="part chunks"><table class="fw">${s.chunks.map((c, ci) => `<tr><td class="cspk"><button class="spk sm" data-aid="c${pi}-${si}-${ci}" data-say="${esc(c[0])}" aria-label="句を読み上げ">▶</button></td><td class="cde">${esc(c[0])}</td><td class="cja">${esc(c[1])}</td></tr>`).join('')}</table></div>
-      <div class="part grammar">${structHtml(s)}<ul>${(s.grammar || []).map(g => `<li>${esc(g)}</li>`).join('')}</ul></div>
+      <div class="part grammar">${structHtml(s)}<ul>${(s.grammar || []).flatMap(splitNotes).map(g => `<li>${esc(g)}</li>`).join('')}</ul></div>
       <div class="part words">${(s.words || []).map(wordRow).join('')}</div>
     </div></div>`;
 }

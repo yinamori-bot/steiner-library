@@ -25,6 +25,13 @@ function relocateNotes(all, path, lines) {
 // 書いた・貼り付けた文が全部見えるよう、欄の高さを中身に合わせる
 function fitTA(ta) { ta.style.height = 'auto'; ta.style.height = (ta.scrollHeight + 2) + 'px'; }
 const fitAll = el => el.querySelectorAll('textarea').forEach(fitTA);
+// 文章と言えない行（章・講の題、日付、場所、署名、図の注記など）には評価もカードも付けない。
+// 句点などで終わる文を含む行か、長い行だけを段落として扱う
+function isProse(text) {
+  const t = String(text || '').replace(/《[^》]*》/g, '').trim();
+  if (/^[［\[〔].*[］\]〕]$/.test(t)) return false;
+  return /[。！？!?]/.test(t) || t.length >= 60;
+}
 function plvRow(lv) {
   return `<div class="ui plv">${PLV.map(([k, l]) => `<button class="plb pl-${k}${lv === k ? ' on' : ''}" data-lv="${k}">${l}</button>`).join('')}</div>`;
 }
@@ -39,12 +46,12 @@ function qInfo(n) {
 function paraBlock(i, html, n, marked, cls = '') {
   const lv = (n && n.lv) || '';
   return `<div class="pj${lv ? ' lv-' + lv : ''}" data-l="${i}"><p data-l="${i}" class="${(marked ? 'marked' : '') + cls}">${html}</p>
-    <div class="ui pfoot">${plvRow(lv)}${qInfo(n)}</div><div class="ui pcard" hidden></div></div>`;
+    <div class="ui pfoot">${qInfo(n)}</div><div class="ui pcard" hidden></div></div>`;
 }
 function cardHtml(n) {
   const qs = n.qs && n.qs.length ? n.qs : [{ id: newQid(), q: '' }];
   n.qs = qs;
-  return `<div class="pch">疑問・質問</div>
+  return `${plvRow(n.lv || '')}<div class="pch">疑問・質問</div>
     ${qs.map(q => `<div class="pq" data-id="${q.id}">
       <div class="pqrow"><textarea class="pqt" rows="2" placeholder="疑問・質問をメモ">${esc(q.q)}</textarea><button class="pqdel" aria-label="この質問を消す">${TRASH}</button></div>
       ${q.a ? `<div class="pa"><div class="pal">Claude の回答</div>${esc(q.a).replace(/\n/g, '<br>')}</div>` : q.sent ? '<div class="pwait">送りました。回答を取り込むとここに出ます。</div>' : ''}
@@ -52,8 +59,7 @@ function cardHtml(n) {
     <button class="pqadd" aria-label="質問を足す">＋</button>
     <div class="pcbtns"><button class="btn primary psend">Claude に送る</button><button class="btn pimp">回答を取り込む</button></div>
     <div class="pimpbox" hidden><textarea class="pimpt" rows="4" placeholder="Claude の回答をここに貼り付けて「取り込む」"></textarea><button class="btn pimpgo">取り込む</button></div>
-    <div class="pmsg small muted"></div>
-    ${plvRow(n.lv || '')}`;
+    <div class="pmsg small muted"></div>`;
 }
 
 // Claude に送る文。どのチャットに貼っても答えられるよう、頼み方と答えの形も入れる
@@ -100,7 +106,7 @@ function bindParaNotes(textEl, all, ctx) {
   const save = (now) => { clearTimeout(t); const go = () => saveNotes(all); if (now) return go(); t = setTimeout(go, 400); };
   const entry = line => m[line] || (m[line] = { snip: paraSnip(ctx.lines[line]), qs: [] });
   const tidy = line => { const n = m[line]; if (!n) return; n.qs = (n.qs || []).filter(q => q.q.trim() || q.a); if (!n.lv && !n.qs.length) delete m[line]; };
-  const refreshFoot = pj => { const line = +pj.dataset.l; const f = pj.querySelector('.pfoot'); f.innerHTML = plvRow((m[line] && m[line].lv) || '') + qInfo(m[line]); };
+  const refreshFoot = pj => { const line = +pj.dataset.l; const f = pj.querySelector('.pfoot'); f.innerHTML = qInfo(m[line]); };
   const close = pj => { const c = pj.querySelector('.pcard'); if (c.hidden) return; c.hidden = true; c.innerHTML = ''; pj.classList.remove('open'); tidy(+pj.dataset.l); save(true); refreshFoot(pj); };
   const open = pj => {
     const line = +pj.dataset.l, c = pj.querySelector('.pcard');

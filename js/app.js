@@ -636,6 +636,7 @@ async function renderRead(path, s, p, autoplay) {
     if (!html) html = fmt(L.replace(/^[　 ]+/, isHead || flat ? '' : '　'));
     if (isHead) paras.push(`<p data-l="${group[0]}" class="h${marked ? ' marked' : ''}">${html}</p>`);
     else if (na) paras.push(`<p data-l="${group[0]}" class="${(marked ? 'marked' : '') + cls}">${html}</p>`);
+    else if (!isProse(group.map(j => lines[j]).join(''))) paras.push(`<p data-l="${group[0]}" class="np${(marked ? ' marked' : '') + cls}">${html}</p>`);  // 題・日付・場所・署名などは評価もカードも付けない（本人の指示12-26）
     else paras.push(paraBlock(group[0], html, notes[group[0]], marked, cls));
   }
   if (notesMoved) saveNotes(notesAll);

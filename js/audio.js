@@ -304,7 +304,7 @@ async function attachPlayer(path, s, autoplay) {
     if (!r) return;
     const node = r.startContainer.nodeType === 1 ? r.startContainer : r.startContainer.parentElement;
     const p = node && node.closest('.text p');
-    if (!p || p.classList.contains('h')) return;
+    if (!p || !p.closest('.pj')) return;
     const m = pmap.get(p); if (m) m[1] = i; else pmap.set(p, [i, i]);
   });
   for (const [p, [a, b]] of pmap) {

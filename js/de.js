@@ -216,7 +216,7 @@ function sentenceHtml(s, pi, si) {
     <div class="ann" hidden>
       <div class="lvbar">${DE_LEVELS.map(([k, l]) => `<button class="lvb lb-${k}${lv === k ? ' on' : ''}" data-lv="${k}">${l}</button>`).join('')}</div>
       <div class="part ja"><p class="sja">${esc(s.ja)}</p></div>
-      <div class="part chunks"><table class="fw">${s.chunks.map((c, ci) => `<tr><td class="cspk"><button class="spk sm" data-aid="c${pi}-${si}-${ci}" data-say="${esc(c[0])}" aria-label="句を読み上げ">▶</button></td><td class="cde">${esc(c[0])}</td><td class="cja">${esc(c[1])}</td></tr>`).join('')}</table></div>
+      <div class="part chunks"><table class="fw">${s.chunks.map((c, ci) => `<tr><td class="cspk"><button class="spk sm" data-aid="c${pi}-${si}-${ci}" data-say="${esc(c[0])}" aria-label="句を読み上げ">▶</button></td><td class="cde">${markWords(c[0], s.words || [])}</td><td class="cja">${esc(c[1])}</td></tr>`).join('')}</table></div>
       <div class="part grammar">${structHtml(s)}<ul>${(s.grammar || []).flatMap(splitNotes).map(g => `<li>${esc(g)}</li>`).join('')}</ul></div>
       <div class="part words">${(s.words || []).map(wordRow).join('')}</div>
     </div></div>`;

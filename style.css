@@ -93,6 +93,7 @@ form.search { display: flex; gap: 6px; } form.search input { flex: 1; font-size:
 .reader.vert { height: calc(100vh - 60px - var(--tabh) - env(safe-area-inset-top)); overflow-x: auto; overflow-y: hidden; }
 .reader.vert .text { writing-mode: vertical-rl; height: calc(100% - 100px); font-feature-settings: "vpal"; }
 .reader.vert .text p { margin: 0 0 0 .7em; text-align: start; }
+.reader.vert .text .up { text-orientation: upright; }
 .reader { font-family: "Hiragino Mincho ProN", "Yu Mincho", serif; }
 .reader.vert .text p::before { left: 0; right: 0; top: -12px; bottom: auto; height: 4px; width: auto; }
 .reader.vert .secnav { position: sticky; left: 0; }

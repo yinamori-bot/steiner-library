@@ -580,6 +580,7 @@ const FIG = /^[\s　]*［図：([A-Za-z0-9_-]+)[\s　]*([^］]*)］[\s　]*$/;
 function fmt(line) {
   let h = esc(line);
   h = h.replace(/【([^【】]*)】/g, '<strong>$1</strong>');
+  h = h.replace(/[À-ɏ]+/g, '<span class="up">$&</span>');  // 全角のない ä・ß などは縦書きで立てる（12-28）
   h = h.replace(/[｜|]([^《》｜|。]{1,20})《([^》]+)》/g, '<ruby>$1<rt>$2</rt></ruby>'); // ｜はふりがなの始まりの印
   h = h.replace(/([一-鿿々〆ヶ]+)《([^》]+)》/g, '<ruby>$1<rt>$2</rt></ruby>');
   return h;

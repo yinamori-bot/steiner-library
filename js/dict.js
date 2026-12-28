@@ -70,7 +70,7 @@ function dbody(s) {
 
 // ---------- 本文から辞典へのリンク ----------
 const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-const isK = c => /[一-鿿々〆ヶ]/.test(c || ''), isT = c => /[ァ-ヺー]/.test(c || ''), isH = c => /[ぁ-ん]/.test(c || ''), isA = c => /[A-Za-zÀ-ÿ0-9０-９]/.test(c || '');
+const isK = c => /[一-鿿々〆ヶ]/.test(c || ''), isT = c => /[ァ-ヺー]/.test(c || ''), isH = c => /[ぁ-ん]/.test(c || ''), isA = c => /[A-Za-zＡ-Ｚａ-ｚÀ-ÿ0-9０-９]/.test(c || '');
 const PLAIN1 = '人手目耳国数角指服影';  // 「この人」「耳にする」など、ふだんの言い回しで多く出る1字は、本文からはリンクしない（辞典の説明の中の＊は別）
 function dictRe() {
   if (DICT.re) return DICT.re;

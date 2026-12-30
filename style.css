@@ -288,3 +288,5 @@ a.dl.miss { text-decoration-style: dotted; text-decoration-color: var(--muted); 
 .dask { white-space: pre-wrap; max-height: 220px; overflow-y: auto; font-size: 13px; }
 .dict textarea.txt { display: block; width: 100%; box-sizing: border-box; font: inherit; font-size: 16px; padding: 10px; margin-bottom: 10px; color: var(--ink); background: transparent; border: 1px solid var(--muted); border-radius: 8px; }
 .pfoot:empty { display: none; }
+.pa .pah { font-weight: 700; color: var(--accent2); font-size: 13px; margin-top: 6px; }
+.pa .pah:first-of-type { margin-top: 0; }

@@ -54,7 +54,7 @@ function cardHtml(n) {
   return `${plvRow(n.lv || '')}<div class="pch">疑問・質問</div>
     ${qs.map(q => `<div class="pq" data-id="${q.id}">
       <div class="pqrow"><textarea class="pqt" rows="2" placeholder="疑問・質問をメモ">${esc(q.q)}</textarea><button class="pqdel" aria-label="この質問を消す">${TRASH}</button></div>
-      ${q.a ? `<div class="pa"><div class="pal">Claude の回答</div>${esc(q.a).replace(/\n/g, '<br>')}</div>` : q.sent ? '<div class="pwait">送りました。回答を取り込むとここに出ます。</div>' : ''}
+      ${q.a ? `<div class="pa"><div class="pal">Claude の回答</div>${ansHtml(q.a)}</div>` : q.sent ? '<div class="pwait">送りました。回答を取り込むとここに出ます。</div>' : ''}
     </div>`).join('')}
     <button class="pqadd" aria-label="質問を足す">＋</button>
     <div class="pcbtns"><button class="btn primary psend">Claude に送る</button><button class="btn pimp">回答を取り込む</button></div>
@@ -73,11 +73,16 @@ function askText(ctx, line, qs) {
 
 ${qs.map(q => `【質問 ${q.id}】${q.q.trim()}`).join('\n')}
 
-お願い：シュタイナーの最高の専門家として、この段落の文脈と著作・講演全体を踏まえて答えてください。専門的になりすぎず、疑問に対して納得できることを大切にしてください。1問につき長くても500字程度まで。シュタイナー独自の用語は高橋巖訳に合わせてください。
+お願い：シュタイナーの最高の専門家として答えてください。専門的になりすぎず、疑問に対して納得できることを大切にしてください。回答は次の二つに分けてください。
+■この本の範囲で：この段落と、この本（講義・著作）の中で語られていることから答える。
+■シュタイナーの見解（ほかの講演や著作も踏まえて）：この本の外も含め、シュタイナーがほかの講演・著作で述べていることを踏まえて答える（どの講演・著作かも分かれば添える）。
+それぞれ長くても300字程度まで。シュタイナー独自の用語は高橋巖訳に合わせてください。
 図書館アプリに取り込むので、質問ごとに次の形で書き、最後に【おわり】の行を付けてください（【回答 番号】の行のあとに回答の本文）：
-${qs.map(q => `【回答 ${q.id}】\n（回答）`).join('\n')}
+${qs.map(q => `【回答 ${q.id}】\n■この本の範囲で\n（回答）\n■シュタイナーの見解（ほかの講演や著作も踏まえて）\n（回答）`).join('\n')}
 【おわり】`;
 }
+// 回答の「■見出し」の行は見出しとして太く出す
+const ansHtml = a => String(a).split('\n').map(l => /^\s*■/.test(l) ? `<div class="pah">${esc(l.trim().replace(/^■\s*/, ''))}</div>` : esc(l)).join('<br>').replace(/<\/div><br>/g, '</div>');
 function parseAnswers(text) {
   const out = {}, re = /【回答\s*([a-z0-9]{3,8})】/gi;
   const hits = [...String(text || '').matchAll(re)];
@@ -85,7 +90,9 @@ function parseAnswers(text) {
     let end = k + 1 < hits.length ? hits[k + 1].index : text.length;
     const stop = text.indexOf('【おわり】', h.index); if (stop >= 0 && stop < end) end = stop;
     const a = text.slice(h.index + h[0].length, end).replace(/```/g, '').trim();
-    if (a && a !== '（回答）') out[h[1].toLowerCase()] = a;
+    // 頼んだ文の「（回答）」の雛形をそのまま貼ったときは取り込まない
+    const body = a.replace(/^\s*■.*$/gm, '').replace(/（回答）/g, '').trim();
+    if (body) out[h[1].toLowerCase()] = a.replace(/\*\*/g, '');
   });
   return out;
 }

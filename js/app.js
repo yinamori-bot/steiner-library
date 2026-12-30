@@ -104,7 +104,7 @@ function route() {
     case 'cand': return renderCand(parts[1]);
     case 'ga': return parts[1] ? renderGA(parts[1]) : renderGAList();
     case 'search': return renderSearch(params.get('q') || state.q);
-    case 'read': return renderRead(params.get('f'), +params.get('s') || 0, params.get('p'), params.get('play') === '1');
+    case 'read': return renderRead(params.get('f'), +params.get('s') || 0, params.get('p'), params.get('play') === '1', params.get('open') === '1');
     case 'settings': return renderSettings();
     case 'de': return renderDe(parts[1], params.get('p'));
     case 'dework': return renderDeWork(parts[1]);
@@ -444,6 +444,7 @@ function renderBook(id) {
       ${b.summary ? `<h3>内容</h3><p class="summary">${esc(b.summary)}</p>` : ''}
       ${b.toc ? `<h3>目次（Notion）</h3><p class="toc">${esc(b.toc).replace(/\n/g, '<br>').replace(/；/g, '<br>')}</p>` : ''}
       ${eds ? `<h3>版</h3><div class="tablewrap"><table><tr><th>題</th><th>出版社</th><th>年</th><th>所蔵</th><th></th></tr>${eds}</table></div>` : ''}
+      <div id="qlist"></div>
     </article>`;
   if (covers.length) bindCover(b, covers);
   // 区分ごとに、評価した（読んだ）段落の数を出す
@@ -454,6 +455,23 @@ function renderBook(id) {
     const n = Object.entries(m).filter(([k, v]) => v.lv && +k >= lo && +k < hi).length;
     if (n) a.querySelector('.rdn').textContent = ` ・ 読んだ段落 ${n}`;
   }));
+  // いちばん下に、この本の疑問・質問の一覧。押すとその段落のカードを開いて読む画面へ
+  getNotes().then(all => {
+    const rows = [];
+    for (const f of b.files) {
+      const m = all[f.path]; if (!m) continue;
+      const secs = state.sections[f.path] || [];
+      for (const k of Object.keys(m).map(Number).sort((x, y) => x - y)) {
+        let si = 0; for (let j = 0; j < secs.length; j++) if (secs[j].line <= k) si = j;
+        for (const q of m[k].qs || []) if (q.q && q.q.trim())
+          rows.push(`<a class="row qrow" href="#/read?f=${encodeURIComponent(f.path)}&s=${si}&p=L${k}&open=1">
+            <div class="qline">${esc(q.q.trim().replace(/\s+/g, ' '))}</div>
+            <div class="sub">${esc(secs[si] ? secs[si].title : '')}${q.a ? ' <span class="badge text">回答あり</span>' : q.sent ? ' <span class="muted">回答待ち</span>' : ''}</div></a>`);
+      }
+    }
+    const el = $('#qlist');
+    if (el && rows.length) el.innerHTML = `<h3>疑問・質問 <span class="muted">${rows.length}</span></h3><div class="qlist">${rows.join('')}</div>`;
+  });
 }
 
 // ---------- GA一覧 ----------
@@ -586,7 +604,7 @@ function fmt(line) {
   return h;
 }
 const prefs = { size: +(localStorage.size || 18), vert: localStorage.vert === '1' };
-async function renderRead(path, s, p, autoplay) {
+async function renderRead(path, s, p, autoplay, openCard) {
   const b = bookOfPath(path);
   const lines = await getLines(path);
   const secs = state.sections[path] && state.sections[path].length ? state.sections[path] : [{ title: '本文', line: 0 }];
@@ -704,7 +722,14 @@ async function renderRead(path, s, p, autoplay) {
   // 開いた位置へ
   // 1段落にまとめた行の途中を指していても、その段落を開く
   const target = p && p.startsWith('L') ? [...view.querySelectorAll('.text p[data-l]')].filter(x => +x.dataset.l <= +p.slice(1)).pop() || null : null;
-  if (target) { target.scrollIntoView({ block: 'center', inline: 'center' }); target.classList.add('flash'); }
+  // 本のページの質問リストから来たときは、その段落のカードを開いて回答を見せる
+  const tpj = openCard && target && target.closest('.pj');
+  if (tpj && ctx.toggle) {
+    if (tpj.querySelector('.pcard').hidden) ctx.toggle(tpj);
+    const h = ($('header#top') || { offsetHeight: 0 }).offsetHeight;
+    if (prefs.vert) tpj.scrollIntoView({ inline: 'center' });
+    else window.scrollTo(0, tpj.getBoundingClientRect().top + window.scrollY - h - 8);
+  } else if (target) { target.scrollIntoView({ block: 'center', inline: 'center' }); target.classList.add('flash'); }
   else if (prefs.vert) reader.scrollLeft = reader.scrollWidth;
   // 読んでいる位置を覚える
   let timer;

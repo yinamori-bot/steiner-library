@@ -290,3 +290,6 @@ a.dl.miss { text-decoration-style: dotted; text-decoration-color: var(--muted); 
 .pfoot:empty { display: none; }
 .pa .pah { font-weight: 700; color: var(--accent2); font-size: 13px; margin-top: 6px; }
 .pa .pah:first-of-type { margin-top: 0; }
+/* 本のページの疑問・質問の一覧（1行だけ見せる） */
+.qlist { margin: 0 -16px; }
+.qrow .qline { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }

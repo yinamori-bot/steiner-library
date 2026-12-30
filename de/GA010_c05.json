@@ -15,7 +15,7 @@
    "sentences": [
     {
      "de": "Die Bedingungen zum Antritt der Geheimschulung sind nicht solche, die von irgend jemand durch Willkür festgesetzt werden.",
-     "ja": "神秘修行を始めるための条件は、だれかが勝手に定めたものではない。",
+     "ja": "神秘修行を始めるための条件は、だれかが思いつきで決めたものではない。",
      "chunks": [
       [
        "Die Bedingungen zum Antritt der Geheimschulung",
@@ -87,7 +87,7 @@
     },
     {
      "de": "Sie ergeben sich aus dem Wesen des Geheimwissens.",
-     "ja": "それは神秘学の知の本質から生じてくる。",
+     "ja": "それは、神秘学の知そのものの性質から出てくるのである。",
      "chunks": [
       [
        "Sie ergeben sich aus dem Wesen des Geheimwissens.",
@@ -126,7 +126,7 @@
     },
     {
      "de": "Wie ein Mensch nicht Maler werden kann, der keinen Pinsel in die Hand nehmen will, so kann niemand eine Geheimschulung empfangen, der nicht erfüllen will, was die Geheimlehrer als notwendige Forderung angeben.",
-     "ja": "絵筆を手に取ろうとしない人が画家になれないように、神秘学の師が必要な要求として示すことを果たそうとしない人は、だれも神秘修行を受けることができない。",
+     "ja": "絵筆を手にとろうとしない人が画家になれないのと同じで、神秘学の師がどうしても必要だと言うことを果たそうとしない人は、だれも神秘修行を受けられない。",
      "chunks": [
       [
        "Wie ein Mensch nicht Maler werden kann,",
@@ -213,7 +213,7 @@
     },
     {
      "de": "Im Grunde kann der Geheimlehrer nichts geben als Ratschläge.",
-     "ja": "根本的に、神秘学の師は助言しか与えることができない。",
+     "ja": "もともと神秘学の師にできるのは、助言を与えることだけである。",
      "chunks": [
       [
        "Im Grunde kann der Geheimlehrer nichts geben als Ratschläge.",
@@ -252,7 +252,7 @@
     },
     {
      "de": "Und in diesem Sinne ist auch alles aufzunehmen, was er sagt.",
-     "ja": "そして師の言うことはすべて、その意味で受け取るべきである。",
+     "ja": "だから、師の言うことはすべて、そういうものとして受けとるべきである。",
      "chunks": [
       [
        "Und in diesem Sinne ist auch alles aufzunehmen, was er sagt.",
@@ -285,7 +285,7 @@
     },
     {
      "de": "Er hat die vorbereitenden Wege zum Erkennen der höheren Welten durchgemacht.",
-     "ja": "師は、高次の世界を認識するための準備の道をくぐり抜けてきた。",
+     "ja": "師は、高次の世界を知るための準備の道を、自分で歩みとおしてきた。",
      "chunks": [
       [
        "Er hat die vorbereitenden Wege zum Erkennen der höheren Welten durchgemacht.",
@@ -324,7 +324,7 @@
     },
     {
      "de": "Er weiß aus Erfahrung, was notwendig ist.",
-     "ja": "何が必要かを経験から知っている。",
+     "ja": "何が必要かを、身をもって知っている。",
      "chunks": [
       [
        "Er weiß aus Erfahrung, was notwendig ist.",
@@ -340,7 +340,7 @@
     },
     {
      "de": "Es hängt ganz von dem freien Willen des einzelnen ab, ob er die gleichen Wege wandeln will oder nicht.",
-     "ja": "同じ道を歩もうとするかどうかは、まったく一人ひとりの自由な意志にかかっている。",
+     "ja": "同じ道を歩もうとするかどうかは、ひとえに一人ひとりの自由な意志にまかされている。",
      "chunks": [
       [
        "Es hängt ganz von dem freien Willen des einzelnen ab,",
@@ -377,7 +377,7 @@
     },
     {
      "de": "Wenn jemand verlangen wollte, daß ihm ein Lehrer eine Geheimschulung zukommen ließe, ohne die Bedingungen erfüllen zu wollen, so gliche eine solche Forderung eben durchaus der: lehre mich malen, aber befreie mich davon, einen Pinsel zu berühren.",
-     "ja": "条件を果たそうとせずに、師に神秘修行を授けてもらおうと求める人がいたら、その要求は「絵の描き方を教えてくれ。ただし絵筆に触れることは免除してくれ」というのとまったく同じだろう。",
+     "ja": "条件を果たす気もないのに、師に神秘修行を授けてほしいと求める人がいたら、それはまさに「絵を教えてほしい。ただし絵筆には触らないですむようにしてくれ」と言うのと同じことだろう。",
      "chunks": [
       [
        "Wenn jemand verlangen wollte,",
@@ -524,7 +524,7 @@
     },
     {
      "de": "– Der Geheimlehrer kann auch niemals etwas bieten, wenn ihm nicht der freie Wille des Aufnehmenden entgegenkommt.",
-     "ja": "神秘学の師はまた、受け取る人の自由な意志がそれに応えなければ、決して何も差し出すことができない。",
+     "ja": "そしてまた、受けとる側の自由な意志が歩み寄ってこなければ、神秘学の師は何ひとつ差し出すことができない。",
      "chunks": [
       [
        "– Der Geheimlehrer kann auch niemals etwas bieten,",
@@ -582,7 +582,7 @@
     },
     {
      "de": "Aber es muß betont werden, daß der allgemeine Wunsch nach höherem Wissen nicht genügt.",
-     "ja": "けれども強調しておかなければならないのは、高次の知を求める一般的な願いだけでは足りない、ということである。",
+     "ja": "けれども言っておかなければならないのは、高い知を得たいというばくぜんとした願いだけでは足りない、ということである。",
      "chunks": [
       [
        "Aber es muß betont werden,",
@@ -633,7 +633,7 @@
     },
     {
      "de": "Diesen Wunsch werden natürlich viele haben.",
-     "ja": "この願いはもちろん多くの人がもつだろう。",
+     "ja": "そう願う人は、もちろん大勢いるだろう。",
      "chunks": [
       [
        "Diesen Wunsch werden natürlich viele haben.",
@@ -648,7 +648,7 @@
     },
     {
      "de": "Wer nur diesen Wunsch hat, ohne auf die besonderen Bedingungen der Geheimschulung eingehen zu wollen, von dem kann zunächst nichts erreicht werden.",
-     "ja": "この願いだけをもち、神秘修行の特別な条件に取り組もうとしない人は、さしあたり何も得られない。",
+     "ja": "その願いをもつだけで、神秘修行の特別な条件に取り組もうとしない人は、さしあたり何も手に入れられない。",
      "chunks": [
       [
        "Wer nur diesen Wunsch hat,",
@@ -712,7 +712,7 @@
     },
     {
      "de": "Das sollen diejenigen bedenken, die sich darüber beklagen, daß die Geheimschulung ihnen nicht leicht wird.",
-     "ja": "神秘修行がやさしくないと不平を言う人は、このことをよく考えるべきである。",
+     "ja": "神秘修行がなかなか思うようにいかないとこぼす人は、このことをよく考えてほしい。",
      "chunks": [
       [
        "Das sollen diejenigen bedenken,",
@@ -769,7 +769,7 @@
     },
     {
      "de": "Wer die strengen Bedingungen nicht erfüllen kann oder will, der muß eben vorläufig auf Geheimschulung verzichten.",
-     "ja": "厳しい条件を果たせない人、果たそうとしない人は、さしあたり神秘修行をあきらめるしかない。",
+     "ja": "きびしい条件を果たせない人、果たす気のない人は、いまのところ神秘修行をあきらめるほかない。",
      "chunks": [
       [
        "Wer die strengen Bedingungen nicht erfüllen kann oder will,",
@@ -834,7 +834,7 @@
     },
     {
      "de": "Zwar sind die Bedingungen streng, aber nicht hart, da ihre Erfüllung nicht nur eine freie Tat sein soll, sondern sogar sein muß.",
-     "ja": "条件はたしかに厳しいが、過酷ではない。それを果たすことは自由な行為であるべきなだけでなく、そうでなければならないからである。",
+     "ja": "たしかに条件はきびしいが、むごいものではない。それを果たすことは、自由な行いであるべきなだけでなく、そうでなければならないからである。",
      "chunks": [
       [
        "Zwar sind die Bedingungen streng, aber nicht hart,",
@@ -902,7 +902,7 @@
    "sentences": [
     {
      "de": "Wer das nicht bedenkt, für den können die Forderungen der Geheimschulung leicht als Seelen- oder Gewissenszwang erscheinen.",
-     "ja": "このことを考えない人には、神秘修行の要求は、魂や良心への強制のように見えやすい。",
+     "ja": "このことを考えに入れない人には、神秘修行の求めることが、心や良心を無理やりしばるもののように見えやすい。",
      "chunks": [
       [
        "Wer das nicht bedenkt,",
@@ -964,7 +964,7 @@
     },
     {
      "de": "Denn die Schulung beruht ja auf einer Ausbildung des inneren Lebens; der Geheimlehrer muß also Ratschläge erteilen, die sich auf dieses innere Leben beziehen.",
-     "ja": "なぜなら修行は内的な生活の育成にもとづいているので、神秘学の師はこの内的な生活に関わる助言を与えなければならないからである。",
+     "ja": "というのは、修行は内面の暮らしを育てることにもとづいているので、神秘学の師は、その内面の暮らしにかかわる助言をしなければならないからである。",
      "chunks": [
       [
        "Denn die Schulung beruht ja auf einer Ausbildung des inneren Lebens;",
@@ -1049,7 +1049,7 @@
     },
     {
      "de": "Aber nichts kann als Zwang aufgefaßt werden, was als Ausfluß eines freien Entschlusses gefordert wird.",
-     "ja": "けれども、自由な決断から流れ出るものとして求められることは、何ひとつ強制とは受け取れない。",
+     "ja": "けれども、自分の自由な決心から出てくるものとして求められることは、どれも、無理じいとは受けとれない。",
      "chunks": [
       [
        "Aber nichts kann als Zwang aufgefaßt werden,",
@@ -1107,7 +1107,7 @@
     },
     {
      "de": "– Wenn jemand von dem Lehrer forderte: teile mir deine Geheimnisse mit, aber lasse mich bei meinen gewohnten Empfindungen, Gefühlen und Vorstellungen, so verlangt er eben etwas ganz Unmögliches.",
-     "ja": "もしだれかが師に「あなたの秘密を教えてくれ。ただし私はふだんの感覚、感情、考えのままでいさせてくれ」と求めるなら、それはまったく不可能なことを求めているのである。",
+     "ja": "もしだれかが師に「あなたの秘密を教えてくれ。ただし私のふだんの感じ方や気持ちや考えは、そのままにしておいてくれ」と求めるなら、それはまったくできない相談である。",
      "chunks": [
       [
        "– Wenn jemand von dem Lehrer forderte:",
@@ -1217,7 +1217,7 @@
     },
     {
      "de": "Er will dann nichts weiter als die Neugierde, den Wissenstrieb befriedigen.",
-     "ja": "その人は、好奇心、知識欲を満たすこと以外に何も望んでいない。",
+     "ja": "その人は、好奇心や知りたい気持ちを満たしたいだけなのである。",
      "chunks": [
       [
        "Er will dann nichts weiter als die Neugierde,",
@@ -1260,7 +1260,7 @@
     },
     {
      "de": "Bei einer solchen Gesinnung kann aber Geheimwissen nie erlangt werden.",
-     "ja": "そうした心構えでは、神秘学の知は決して得られない。",
+     "ja": "そんな心構えでは、神秘学の知は決して手に入らない。",
      "chunks": [
       [
        "Bei einer solchen Gesinnung kann aber Geheimwissen nie erlangt werden.",
@@ -1310,7 +1310,7 @@
    "sentences": [
     {
      "de": "Es sollen nun der Reihe nach die Bedingungen für den Geheimschüler entwickelt werden.",
-     "ja": "これから、神秘学徒のための条件を順に展開していこう。",
+     "ja": "では、神秘学徒のための条件を、順に述べていこう。",
      "chunks": [
       [
        "Es sollen nun der Reihe nach",
@@ -1353,7 +1353,7 @@
     },
     {
      "de": "Es muß betont werden, daß bei keiner dieser Bedingungen eine vollständige Erfüllung verlangt wird, sondern lediglich das Streben nach einer solchen Erfüllung.",
-     "ja": "強調しておかなければならないのは、どの条件についても、完全に果たすことが求められているのではなく、ただそれを果たそうと努めることだけが求められている、ということである。",
+     "ja": "言っておかなければならないのは、どの条件も、すっかり果たすことが求められているのではなく、ただそれを果たそうと努めることだけが求められている、ということである。",
      "chunks": [
       [
        "Es muß betont werden,",
@@ -1443,7 +1443,7 @@
     },
     {
      "de": "Ganz erfüllen kann die Bedingungen niemand; aber sich auf den Weg zu ihrer Erfüllung begeben kann jeder.",
-     "ja": "条件をすっかり果たせる人はいない。けれども、それを果たす道に踏み出すことは、だれにでもできる。",
+     "ja": "条件をすっかり果たせる人などいない。けれども、それを果たす道へ踏み出すことは、だれにでもできる。",
      "chunks": [
       [
        "Ganz erfüllen kann die Bedingungen niemand;",
@@ -1495,7 +1495,7 @@
     },
     {
      "de": "Nur auf den Willen, auf die Gesinnung, sich auf diesen Weg zu begeben, kommt es an.",
-     "ja": "大切なのは、この道に踏み出そうとする意志、心構えだけである。",
+     "ja": "大切なのは、この道へ踏み出そうという意志、その心構えだけである。",
      "chunks": [
       [
        "Nur auf den Willen, auf die Gesinnung,",
@@ -1538,7 +1538,7 @@
    "sentences": [
     {
      "de": "Die erste Bedingung ist: man richte sein Augenmerk darauf, die körperliche und geistige Gesundheit zu fördern.",
-     "ja": "第一の条件はこうである。身体と霊の健康を促進することに注意を向けなさい。",
+     "ja": "第一の条件は、こうである。体と霊の健康を育てることに、気を配りなさい。",
      "chunks": [
       [
        "Die erste Bedingung ist:",
@@ -1608,7 +1608,7 @@
     },
     {
      "de": "Wie gesund ein Mensch ist, das hängt zunächst natürlich nicht von ihm ab.",
-     "ja": "人間がどれほど健康かは、もちろんさしあたり本人しだいではない。",
+     "ja": "人がどれほど健康かは、もちろん、さしあたり本人にはどうにもならないことである。",
      "chunks": [
       [
        "Wie gesund ein Mensch ist,",
@@ -1645,7 +1645,7 @@
     },
     {
      "de": "Danach trachten, sich nach dieser Richtung zu fördern, das kann ein jeder.",
-     "ja": "この方向で自分を伸ばそうと努めること、それはだれにでもできる。",
+     "ja": "けれども、その方向で自分をよくしようと努めることは、だれにでもできる。",
      "chunks": [
       [
        "Danach trachten, sich nach dieser Richtung zu fördern,",
@@ -1698,7 +1698,7 @@
     },
     {
      "de": "Nur aus einem gesunden Menschen kann gesunde Erkenntnis kommen.",
-     "ja": "健康な人間からだけ、健康な認識が生まれうる。",
+     "ja": "健やかな知は、健やかな人からしか生まれない。",
      "chunks": [
       [
        "Nur aus einem gesunden Menschen kann gesunde Erkenntnis kommen.",
@@ -1721,7 +1721,7 @@
     },
     {
      "de": "Die Geheimschulung weist einen nicht gesunden Menschen nicht zurück; aber sie muß verlangen, daß der Schüler den Willen habe, gesund zu leben.",
-     "ja": "神秘修行は、健康でない人を拒みはしない。けれども、学徒が健康に生きようとする意志をもつことは求めなければならない。",
+     "ja": "神秘修行は、健康でない人をしめ出しはしない。けれども、健やかに生きようとする意志をもつことは、学ぶ人に求めなければならない。",
      "chunks": [
       [
        "Die Geheimschulung weist einen nicht gesunden Menschen nicht zurück;",
@@ -1771,7 +1771,7 @@
     },
     {
      "de": "– Darinnen muß der Mensch die möglichste Selbständigkeit erlangen.",
-     "ja": "その点で、人間はできるかぎりの自立を得なければならない。",
+     "ja": "その点で、人はできるかぎり自分の足で立てるようにならなければならない。",
      "chunks": [
       [
        "– Darinnen muß der Mensch die möglichste Selbständigkeit erlangen.",
@@ -1810,7 +1810,7 @@
     },
     {
      "de": "Die guten Ratschläge anderer, die – zumeist ungefragt – jedem zukommen, sind in der Regel ganz überflüssig.",
-     "ja": "たいてい頼みもしないのにだれにでも寄せられる他人のよい助言は、ふつうまったく余計なものである。",
+     "ja": "たいてい頼みもしないのにだれのところにも舞いこんでくる、他人の親切な助言は、ふつうまったく余計なものである。",
      "chunks": [
       [
        "Die guten Ratschläge anderer,",
@@ -1906,7 +1906,7 @@
     },
     {
      "de": "– Vielmehr wird es sich in physischer Beziehung darum handeln, schädliche Einflüsse abzuhalten, als um anderes.",
-     "ja": "身体の面では、ほかのことよりも、むしろ有害な影響を遠ざけることが問題になるだろう。",
+     "ja": "体の面では、何かを足すより、むしろ害になるものを遠ざけることのほうが問題になるだろう。",
      "chunks": [
       [
        "– Vielmehr wird es sich in physischer Beziehung darum handeln,",
@@ -1978,7 +1978,7 @@
     },
     {
      "de": "Um unsere Pflichten zu erfüllen, müssen wir uns ja oft Dinge auferlegen, die unserer Gesundheit nicht förderlich sind.",
-     "ja": "義務を果たすために、私たちは健康のためにならないことを自分に課さなければならないことがよくある。",
+     "ja": "務めを果たすために、私たちは健康によくないことを自分に課さなければならないことが、よくある。",
      "chunks": [
       [
        "Um unsere Pflichten zu erfüllen,",
@@ -2034,7 +2034,7 @@
     },
     {
      "de": "Der Mensch muß verstehen, im rechten Falle die Pflicht höher zu stellen als die Sorge um die Gesundheit.",
-     "ja": "人間は、しかるべき場合には、義務を健康への配慮より上に置くすべを心得ていなければならない。",
+     "ja": "しかるべきときには、務めを健康への気づかいより重んじることができなければならない。",
      "chunks": [
       [
        "Der Mensch muß verstehen, im rechten Falle",
@@ -2085,7 +2085,7 @@
     },
     {
      "de": "Aber was kann nicht alles unterlassen werden bei einigem guten Willen!",
-     "ja": "けれども、少しの善意があれば、やめられることがどれほどたくさんあることだろう。",
+     "ja": "けれども、少し心がけるだけで、やめられることがどれほどたくさんあることだろう。",
      "chunks": [
       [
        "Aber was kann nicht alles unterlassen werden",
@@ -2114,7 +2114,7 @@
     },
     {
      "de": "Die Pflicht muß in vielen Fällen höher stehen als die Gesundheit, ja oft höher als das Leben; der Genuß darf es bei dem Geheimschüler nie.",
-     "ja": "義務は多くの場合、健康より、いやしばしば命より上に立たなければならない。しかし快楽は、神秘学徒においては決してそうであってはならない。",
+     "ja": "務めは、多くの場合、健康よりも、いやしばしば命よりも重くなければならない。けれども楽しみが、神秘学徒の中でそれほど重くなることは、決してあってはならない。",
      "chunks": [
       [
        "Die Pflicht muß in vielen Fällen höher stehen als die Gesundheit,",
@@ -2169,7 +2169,7 @@
     },
     {
      "de": "Bei ihm kann der Genuß nur ein Mittel für Gesundheit und Leben sein.",
-     "ja": "神秘学徒にとって、快楽は健康と生命のための手段でしかありえない。",
+     "ja": "神秘学徒にとって楽しみは、健康と命のための手だてでしかありえない。",
      "chunks": [
       [
        "Bei ihm kann der Genuß nur ein Mittel für Gesundheit und Leben sein.",
@@ -2192,7 +2192,7 @@
     },
     {
      "de": "Und es ist in dieser Richtung durchaus notwendig, daß man ganz ehrlich und wahrhaftig gegen sich selbst sei.",
-     "ja": "そしてこの方向では、自分自身に対してまったく正直で誠実であることが、ぜひとも必要である。",
+     "ja": "そしてこの点では、自分にまったく正直で、うそのない態度でいることが、どうしても必要である。",
      "chunks": [
       [
        "Und es ist in dieser Richtung durchaus notwendig,",
@@ -2243,7 +2243,7 @@
     },
     {
      "de": "Nichts nützt es, ein asketisches Leben zu führen, wenn dieses aus ähnlichen Beweggründen entspringt wie andere Genüsse.",
-     "ja": "禁欲的な生活を送っても、それがほかの快楽と似た動機から出ているなら、何の役にも立たない。",
+     "ja": "禁欲的な暮らしをしても、それがほかの楽しみと似たような動機から出ているなら、何の役にも立たない。",
      "chunks": [
       [
        "Nichts nützt es, ein asketisches Leben zu führen,",
@@ -2316,7 +2316,7 @@
     },
     {
      "de": "Es kann jemand an dem Asketismus ein Wohlgefallen haben wie ein anderer am Weintrinken.",
-     "ja": "ほかの人がワインを飲むことに喜びを感じるように、禁欲主義に喜びを感じる人もいる。",
+     "ja": "ワインを飲むのが好きな人がいるように、禁欲そのものを楽しんでいる人もいる。",
      "chunks": [
       [
        "Es kann jemand an dem Asketismus ein Wohlgefallen haben",
@@ -2359,7 +2359,7 @@
     },
     {
      "de": "Er kann aber nicht hoffen, daß ihm dieser Asketismus etwas zu höherer Erkenntnis nütze.",
-     "ja": "けれども、その人は、そうした禁欲主義が高次の認識に何か役立つと期待することはできない。",
+     "ja": "けれどもその人は、そんな禁欲が高い知を得るのに少しでも役立つとは、期待できない。",
      "chunks": [
       [
        "Er kann aber nicht hoffen,",
@@ -2403,7 +2403,7 @@
     },
     {
      "de": "– Viele schieben alles, was sie scheinbar hindert, sich nach dieser Richtung zu fördern, auf ihre Lebenslage.",
-     "ja": "多くの人が、この方向で自分を伸ばすのを一見妨げているものを、すべて自分の生活の境遇のせいにする。",
+     "ja": "この方向で自分を伸ばすのをさまたげているように見えるものを、何もかも自分の境遇のせいにする人が多い。",
      "chunks": [
       [
        "– Viele schieben alles,",
@@ -2474,7 +2474,7 @@
     },
     {
      "de": "Sie sagen: «Bei meinen Lebensverhältnissen kann ich mich nicht entwickeln.»",
-     "ja": "彼らは言う。「私の生活状況では、自分を成長させることができない。」",
+     "ja": "そういう人は言う。「こんな暮らしでは、自分を育てることなどできない。」",
      "chunks": [
       [
        "Sie sagen: «Bei meinen Lebensverhältnissen kann ich mich nicht entwickeln.»",
@@ -2505,7 +2505,7 @@
     },
     {
      "de": "Es mag für viele in anderer Beziehung wünschenswert sein, ihre Lebenslage zu ändern; zum Zwecke der Geheimschulung braucht dies kein Mensch zu tun.",
-     "ja": "多くの人にとって、ほかの点では境遇を変えるのが望ましいこともあるだろう。けれども神秘修行のためには、だれもそうする必要はない。",
+     "ja": "多くの人にとって、ほかの点では境遇を変えたほうがよいこともあるだろう。けれども神秘修行のためなら、だれもそうする必要はない。",
      "chunks": [
       [
        "Es mag für viele in anderer Beziehung wünschenswert sein,",
@@ -2568,7 +2568,7 @@
     },
     {
      "de": "Zu diesem Ziele braucht man nur gerade in der Lage, in der man ist, so viel für seine leibliche und seelische Gesundheit zu tun, als möglich ist.",
-     "ja": "この目的のためには、まさに今いる境遇の中で、身体と魂の健康のためにできるかぎりのことをすればよい。",
+     "ja": "そのためには、ちょうどいまいる境遇の中で、体と心の健康のためにできるかぎりのことをすれば、それでよい。",
      "chunks": [
       [
        "Zu diesem Ziele braucht man nur gerade in der Lage, in der man ist,",
@@ -2617,7 +2617,7 @@
     },
     {
      "de": "Eine jegliche Arbeit kann dem Ganzen der Menschheit dienen; und es ist viel größer von der Menschenseele, sich klarzumachen, wie notwendig eine kleinliche, vielleicht häßliche Arbeit für dieses Ganze ist, als zu glauben: «Diese Arbeit ist für mich zu schlecht, ich bin zu anderem berufen.»",
-     "ja": "どんな仕事も人類全体に仕えることができる。そして「この仕事は私には粗末すぎる。私はもっと別のことのために召されている」と思うより、つまらない、もしかするとみっともない仕事がこの全体にとってどれほど必要かをはっきりさせるほうが、人間の魂としてずっと偉大である。",
+     "ja": "どんな仕事も、人類全体の役に立つことができる。「こんな仕事は私にはつまらなすぎる。私はもっと別のことのために生まれてきたのだ」と思うより、ささいな、もしかするとみっともない仕事が、その全体にとってどれほど必要かをしっかり分かっていることのほうが、人の魂としてずっと大きいのである。",
      "chunks": [
       [
        "Eine jegliche Arbeit kann dem Ganzen der Menschheit dienen;",
@@ -2699,7 +2699,7 @@
     },
     {
      "de": "– Besonders wichtig für den Geheimschüler ist das Streben nach völliger geistiger Gesundheit.",
-     "ja": "神秘学徒にとってとりわけ大切なのは、完全な霊的健康を目指すことである。",
+     "ja": "神秘学徒にとってとりわけ大切なのは、霊がすっかり健やかであるよう努めることである。",
      "chunks": [
       [
        "– Besonders wichtig für den Geheimschüler ist",
@@ -2747,7 +2747,7 @@
     },
     {
      "de": "Ungesundes Gemüts- und Denkleben bringt auf alle Fälle von den Wegen zu höheren Erkenntnissen ab.",
-     "ja": "不健全な心情と思考の生活は、どんな場合にも高次の認識への道からそれさせる。",
+     "ja": "心や考えが不健全だと、どんな場合にも、高い知への道からそれてしまう。",
      "chunks": [
       [
        "Ungesundes Gemüts- und Denkleben",
@@ -2812,7 +2812,7 @@
     },
     {
      "de": "Klares, ruhiges Denken, sicheres Empfinden und Fühlen sind hier die Grundlage.",
-     "ja": "明晰で落ち着いた思考、確かな感覚と感情が、ここでの基礎である。",
+     "ja": "ここで土台になるのは、澄んだ落ち着いた考え、確かな感じ方と気持ちである。",
      "chunks": [
       [
        "Klares, ruhiges Denken, sicheres Empfinden und Fühlen",
@@ -2846,7 +2846,7 @@
     },
     {
      "de": "Nichts soll ja dem Geheimschüler ferner liegen als die Neigung zum Phantastischen, zum aufgeregten Wesen, zur Nervosität, zur Exaltation, zum Fanatismus.",
-     "ja": "空想的なものへの傾向、興奮しやすい性質、神経質、熱狂、狂信ほど、神秘学徒から遠くあるべきものはない。",
+     "ja": "空想に流れやすいこと、興奮しやすいこと、神経質、のぼせあがり、狂信ほど、神秘学徒から遠くあるべきものはない。",
      "chunks": [
       [
        "Nichts soll ja dem Geheimschüler ferner liegen",
@@ -2935,7 +2935,7 @@
     },
     {
      "de": "Einen gesunden Blick für alle Verhältnisse des Lebens soll er sich aneignen; sicher soll er sich im Leben zurechtfinden; ruhig soll er die Dinge zu sich sprechen und auf sich wirken lassen.",
-     "ja": "生活のあらゆる状況に対する健全なまなざしを身につけ、人生の中で確かに道を見出し、物事が自分に語りかけ作用するのを落ち着いて受けとめるべきである。",
+     "ja": "暮らしのどんな事情も健やかな目で見られるようになり、人生の中で迷わず道を見つけ、物事が自分に語りかけ、働きかけてくるのを、落ち着いて受けとめるべきである。",
      "chunks": [
       [
        "Einen gesunden Blick für alle Verhältnisse des Lebens soll er sich aneignen;",
@@ -2999,7 +2999,7 @@
     },
     {
      "de": "Er soll sich bemühen, überall, wo es nötig ist, dem Leben gerecht zu werden.",
-     "ja": "必要などこでも、人生に正しく応えるよう努めるべきである。",
+     "ja": "必要なところではどこでも、人生にきちんと向き合うよう努めるべきである。",
      "chunks": [
       [
        "Er soll sich bemühen, überall, wo es nötig ist,",
@@ -3045,7 +3045,7 @@
     },
     {
      "de": "Alles Überspannte, Einseitige soll in seinem Urteilen und Empfinden vermieden werden.",
-     "ja": "判断と感覚においては、度を越したもの、一面的なものはすべて避けるべきである。",
+     "ja": "判断でも感じ方でも、行きすぎたもの、かたよったものは、すべて避けるべきである。",
      "chunks": [
       [
        "Alles Überspannte, Einseitige",
@@ -3102,7 +3102,7 @@
     },
     {
      "de": "Würde diese Bedingung nicht erfüllt, so käme der Geheimschüler statt in höhere Welten in diejenige seiner eigenen Einbildungskraft; statt der Wahrheit machten sich Lieblingsmeinungen bei ihm geltend.",
-     "ja": "この条件が果たされなければ、神秘学徒は高次の世界の代わりに自分自身の想像力の世界に入り込み、真理の代わりにお気に入りの意見が幅をきかせることになるだろう。",
+     "ja": "この条件が満たされないと、神秘学徒は高次の世界ではなく、自分の思いこみがつくりだした世界に入りこんでしまい、真理の代わりに、お気に入りの意見がのさばることになる。",
      "chunks": [
       [
        "Würde diese Bedingung nicht erfüllt,",
@@ -3205,7 +3205,7 @@
     },
     {
      "de": "Besser ist es für den Geheimschüler, «nüchtern» zu sein als exaltiert und phantastisch.",
-     "ja": "神秘学徒にとっては、熱狂的で空想的であるよりも「しらふ」であるほうがよい。",
+     "ja": "神秘学徒にとっては、のぼせあがって空想にふけるより、「冷めて」いるほうがよい。",
      "chunks": [
       [
        "Besser ist es für den Geheimschüler, «nüchtern» zu sein",
@@ -3260,7 +3260,7 @@
    "sentences": [
     {
      "de": "Die zweite Bedingung ist, sich als ein Glied des ganzen Lebens zu fühlen.",
-     "ja": "第二の条件は、自分を生命全体の一員として感じることである。",
+     "ja": "第二の条件は、自分を、命の大きな全体の一部として感じることである。",
      "chunks": [
       [
        "Die zweite Bedingung ist, sich als ein Glied des ganzen Lebens zu fühlen.",
@@ -3293,7 +3293,7 @@
     },
     {
      "de": "In der Erfüllung dieser Bedingung ist viel eingeschlossen.",
-     "ja": "この条件を果たすことには、多くのことが含まれている。",
+     "ja": "この条件を果たすことには、たくさんのことが含まれている。",
      "chunks": [
       [
        "In der Erfüllung dieser Bedingung ist viel eingeschlossen.",
@@ -3332,7 +3332,7 @@
     },
     {
      "de": "Aber ein jeder kann sie nur auf seine eigene Art erfüllen.",
-     "ja": "けれども、だれもがそれを自分なりの仕方でしか果たせない。",
+     "ja": "けれども、だれもがそれを、自分なりのやり方でしか果たせない。",
      "chunks": [
       [
        "Aber ein jeder kann sie nur auf seine eigene Art erfüllen.",
@@ -3369,7 +3369,7 @@
     },
     {
      "de": "Bin ich Erzieher und mein Zögling entspricht nicht dem, was ich wünsche, so soll ich mein Gefühl zunächst nicht gegen den Zögling richten, sondern gegen mich selbst.",
-     "ja": "私が教育者で、教え子が私の願うようでないなら、まず自分の感情を教え子にではなく、自分自身に向けるべきである。",
+     "ja": "私が教師で、教え子が思うように育たないとき、私はまず、自分の気持ちを教え子にではなく、自分自身に向けるべきである。",
      "chunks": [
       [
        "Bin ich Erzieher und mein Zögling entspricht nicht dem, was ich wünsche,",
@@ -3447,7 +3447,7 @@
     },
     {
      "de": "Ich soll mich so weit als eins mit meinem Zögling fühlen, daß ich mich frage: «Ist das, was beim Zögling nicht genügt, nicht die Folge meiner eigenen Tat?»",
-     "ja": "教え子と一体であると感じるほどになって、「教え子に足りないところは、私自身の行いの結果ではないか」と自問すべきである。",
+     "ja": "教え子と自分が一つだと感じられるほどになって、「この子に足りないところは、私自身のしたことの結果ではないか」と自分に問うべきである。",
      "chunks": [
       [
        "Ich soll mich so weit als eins mit meinem Zögling fühlen,",
@@ -3515,7 +3515,7 @@
     },
     {
      "de": "Statt mein Gefühl gegen ihn zu richten, werde ich dann vielmehr darüber nachdenken, wie ich mich selbst verhalten soll, damit in Zukunft der Zögling meinen Forderungen besser entsprechen könne.",
-     "ja": "そうすれば、感情を教え子に向ける代わりに、むしろ、教え子が今後私の求めによりよく応えられるよう、自分自身がどうふるまうべきかを考えるだろう。",
+     "ja": "そうすれば、教え子に不満をぶつける代わりに、これから教え子が私の求めにもっと応えられるようになるには、自分がどうふるまえばよいかを考えるようになるだろう。",
      "chunks": [
       [
        "Statt mein Gefühl gegen ihn zu richten,",
@@ -3626,7 +3626,7 @@
     },
     {
      "de": "Aus solcher Gesinnungsart heraus ändert sich allmählich die ganze Denkungsart des Menschen.",
-     "ja": "そうした心構えから、人間の考え方全体が少しずつ変わっていく。",
+     "ja": "そうした心のもち方から、その人のものの考え方全体が、少しずつ変わっていく。",
      "chunks": [
       [
        "Aus solcher Gesinnungsart heraus",
@@ -3676,7 +3676,7 @@
     },
     {
      "de": "Das gilt für das Kleinste wie für das Größte.",
-     "ja": "それは最も小さなことにも最も大きなことにも当てはまる。",
+     "ja": "それは、どんな小さなことにも、どんな大きなことにも当てはまる。",
      "chunks": [
       [
        "Das gilt für das Kleinste wie für das Größte.",
@@ -3701,7 +3701,7 @@
     },
     {
      "de": "Ich sehe aus solcher Gesinnung heraus zum Beispiel einen Verbrecher anders an als ohne dieselbe.",
-     "ja": "たとえば、そうした心構えから、私は犯罪者を、それがない場合とは違ったふうに見る。",
+     "ja": "たとえば、そうした心のもち方をしていれば、私は罪を犯した人を、そうでない場合とは違った目で見る。",
      "chunks": [
       [
        "Ich sehe aus solcher Gesinnung heraus zum Beispiel einen Verbrecher anders an",
@@ -3758,7 +3758,7 @@
     },
     {
      "de": "Ich halte zurück mit meinem Urteile und sage mir: «Ich bin nur ein Mensch wie dieser. Die Erziehung, die durch die Verhältnisse mir geworden ist, hat mich vielleicht allein vor seinem Schicksale bewahrt.»",
-     "ja": "判断を控えて、こう自分に言う。「私もこの人と同じ一人の人間にすぎない。境遇によって私に与えられた教育が、もしかするとただそれだけが、私をこの人の運命から守ってくれたのだ。」",
+     "ja": "判断をひかえて、こう自分に言いきかせる。「私も、この人と同じただの人間にすぎない。めぐり合わせで受けられた教育が、もしかするとそれだけが、私をこの人のような運命から守ってくれたのかもしれない。」",
      "chunks": [
       [
        "Ich halte zurück mit meinem Urteile und sage mir:",
@@ -3834,7 +3834,7 @@
     },
     {
      "de": "Ich komme dann wohl auch zu dem Gedanken, daß dieser Menschenbruder ein anderer geworden wäre, wenn die Lehrer, die ihre Mühe auf mich verwendet haben, sie hätten ihm angedeihen lassen.",
-     "ja": "そうすると、私のために骨を折ってくれた教師たちがこの人に同じ恵みを与えていたら、この人間の兄弟は別の人間になっていただろう、という考えにも至るだろう。",
+     "ja": "そうすると、私のために骨を折ってくれた先生たちが、同じ手間をこの人にもかけていたら、この人間の兄弟は違う人になっていただろう、という考えにもたどりつくだろう。",
      "chunks": [
       [
        "Ich komme dann wohl auch zu dem Gedanken,",
@@ -3917,7 +3917,7 @@
     },
     {
      "de": "Ich werde bedenken, daß mir etwas zuteil geworden ist, was ihm entzogen war, daß ich mein Gutes gerade dem Umstand verdanke, daß es ihm entzogen worden ist.",
-     "ja": "私には、この人から奪われていたものが与えられたのだということ、私の善いところは、まさにそれがこの人から奪われていたという事情のおかげであるということを、よく考えるだろう。",
+     "ja": "この人には与えられなかったものが、私には与えられたのだということ、私の中のよいところは、まさにそれがこの人には与えられなかったという事情のおかげなのだということを、私は考えるだろう。",
      "chunks": [
       [
        "Ich werde bedenken, daß mir etwas zuteil geworden ist,",
@@ -3986,7 +3986,7 @@
     },
     {
      "de": "Und dann wird mir die Vorstellung auch nicht mehr ferne liegen, daß ich nur ein Glied in der ganzen Menschheit bin und mitverantwortlich für alles, was geschieht.",
-     "ja": "そうすると、自分は人類全体の一員にすぎず、起こるすべてのことに共に責任がある、という考えも、もう遠いものではなくなる。",
+     "ja": "そうなれば、自分は人類全体の一部にすぎず、起こるすべてのことに自分も責任を分かちもっている、という思いも、もう遠いものではなくなる。",
      "chunks": [
       [
        "Und dann wird mir die Vorstellung auch nicht mehr ferne liegen,",
@@ -4056,7 +4056,7 @@
     },
     {
      "de": "Es soll hier nicht gesagt werden, daß ein solcher Gedanke sich sofort in äußere agitatorische Taten umsetzen soll.",
-     "ja": "そうした考えがすぐに外的な扇動的な行為に移されるべきだ、と言っているのではない。",
+     "ja": "そうした考えをすぐに、外に向かって人を駆りたてる行動に移せ、と言っているのではない。",
      "chunks": [
       [
        "Es soll hier nicht gesagt werden,",
@@ -4122,7 +4122,7 @@
     },
     {
      "de": "Aber still in der Seele soll er gepflegt werden.",
-     "ja": "そうではなく、静かに魂の中で育てるべきなのである。",
+     "ja": "そうではなく、魂の中で静かに育てていくべきなのである。",
      "chunks": [
       [
        "Aber still in der Seele soll er gepflegt werden.",
@@ -4161,7 +4161,7 @@
     },
     {
      "de": "Dann wird er sich ganz allmählich in dem äußeren Verhalten eines Menschen ausprägen.",
-     "ja": "そうすれば、それはごく少しずつ人間の外的なふるまいに表れてくる。",
+     "ja": "そうすれば、それはごく少しずつ、その人の外のふるまいに表れてくる。",
      "chunks": [
       [
        "Dann wird er sich ganz allmählich in dem äußeren Verhalten eines Menschen ausprägen.",
@@ -4207,7 +4207,7 @@
     },
     {
      "de": "Und in solchen Dingen kann doch jeder nur bei sich selbst zu reformieren anfangen.",
-     "ja": "そしてこうした事柄では、だれもが自分自身のところから改革を始めるほかない。",
+     "ja": "そしてこうしたことでは、だれもが、まず自分自身を変えるところから始めるほかない。",
      "chunks": [
       [
        "Und in solchen Dingen kann doch jeder nur bei sich selbst zu reformieren anfangen.",
@@ -4240,7 +4240,7 @@
     },
     {
      "de": "Nichts fruchtet es, im Sinne solcher Gedanken allgemeine Forderungen an die Menschheit zu stellen.",
-     "ja": "こうした考えに沿って、人類に一般的な要求を突きつけても、何の実りもない。",
+     "ja": "こうした考えにもとづいて、人類に向かって大ざっぱな要求を突きつけても、何の実りもない。",
      "chunks": [
       [
        "Nichts fruchtet es, im Sinne solcher Gedanken",
@@ -4312,7 +4312,7 @@
     },
     {
      "de": "Wie die Menschen sein sollen: darüber ist leicht ein Urteil gebildet; der Geheimschüler aber arbeitet in der Tiefe, nicht an der Oberfläche.",
-     "ja": "人間がどうあるべきかについては、たやすく判断を下せる。けれども神秘学徒は、表面ではなく深みで働く。",
+     "ja": "人はどうあるべきかについては、たやすく意見が言える。けれども神秘学徒は、表面ではなく、深いところで働くのである。",
      "chunks": [
       [
        "Wie die Menschen sein sollen:",
@@ -4361,7 +4361,7 @@
     },
     {
      "de": "Es wäre daher ganz unrichtig, wenn man die hier angedeutete Forderung der Geheimlehrer mit irgendeiner äußerlichen, etwa gar einer politischen Forderung in Verbindung brächte, mit der die Geistesschulung nichts zu tun haben kann.",
-     "ja": "ですから、ここでほのめかした神秘学の師の要求を、何か外的な、ましてや政治的な要求と結びつけるのは、まったく正しくないだろう。霊の修行は、そうしたものと何の関係もありえない。",
+     "ja": "だから、ここで述べた神秘学の師の求めを、何か外向きの要求、ましてや政治的な要求と結びつけるのは、まったくの見当違いだろう。霊の修行は、そうしたものと何のかかわりもありえない。",
      "chunks": [
       [
        "Es wäre daher ganz unrichtig,",
@@ -4477,7 +4477,7 @@
     },
     {
      "de": "Politische Agitatoren «wissen» in der Regel, was von anderen Menschen zu «fordern» ist; von Forderungen an sich selbst ist bei ihnen weniger die Rede.",
-     "ja": "政治的な扇動家はふつう、他人に何を「要求」すべきかを「知って」いる。自分自身への要求は、彼らにはあまり話題にならない。",
+     "ja": "政治的な扇動家はたいてい、他人に何を「求める」べきかを「心得て」いる。けれども、自分自身に何を求めるかは、あまり話題にならない。",
      "chunks": [
       [
        "Politische Agitatoren «wissen» in der Regel,",
@@ -4553,7 +4553,7 @@
    "sentences": [
     {
      "de": "Und damit hängt die dritte Bedingung für die Geheimschulung unmittelbar zusammen.",
-     "ja": "そしてこれと、神秘修行の第三の条件がじかにつながっている。",
+     "ja": "そしてこのことと、神秘修行の第三の条件がじかに結びついている。",
      "chunks": [
       [
        "Und damit hängt die dritte Bedingung für die Geheimschulung unmittelbar zusammen.",
@@ -4606,7 +4606,7 @@
     },
     {
      "de": "Der Zögling muß sich zu der Anschauung emporringen können, daß seine Gedanken und Gefühle ebenso Bedeutung für die Welt haben wie seine Handlungen.",
-     "ja": "学徒は、自分の思考と感情が、自分の行為と同じように世界にとって意味をもつ、という見方にまで奮闘して昇れなければならない。",
+     "ja": "学ぶ人は、自分の考えや気持ちも、自分の行いと同じように世界にとって意味をもつのだ、という見方にまで、自分を引き上げられなければならない。",
      "chunks": [
       [
        "Der Zögling muß sich zu der Anschauung emporringen können,",
@@ -4689,7 +4689,7 @@
     },
     {
      "de": "Es muß erkannt werden, daß es ebenso verderblich ist, wenn ich meinen Mitmenschen hasse, wie wenn ich ihn schlage.",
-     "ja": "仲間の人間を憎むことは、その人をなぐるのと同じように害をもたらす、と認識しなければならない。",
+     "ja": "だれかを憎むことは、その人をなぐるのと同じくらい害をもたらすのだと、分からなければならない。",
      "chunks": [
       [
        "Es muß erkannt werden,",
@@ -4760,7 +4760,7 @@
     },
     {
      "de": "Dann komme ich auch zu der Erkenntnis, daß ich nicht nur für mich etwas tue, wenn ich mich selbst vervollkommene, sondern auch für die Welt.",
-     "ja": "そうすると、自分自身を完成させるとき、自分のためにだけでなく、世界のためにも何かをしているのだ、という認識にも至る。",
+     "ja": "そうすると、自分を磨くとき、自分のためだけでなく、世界のためにも何かをしているのだと分かってくる。",
      "chunks": [
       [
        "Dann komme ich auch zu der Erkenntnis,",
@@ -4809,7 +4809,7 @@
     },
     {
      "de": "Aus meinen reinen Gefühlen und Gedanken zieht die Welt ebensolchen Nutzen wie aus meinem Wohlverhalten.",
-     "ja": "世界は、私の清らかな感情と思考から、私のよいふるまいからと同じだけの益を引き出す。",
+     "ja": "私の清らかな気持ちや考えからも、私のよいふるまいからと同じだけ、世界は恵みを受けとるのである。",
      "chunks": [
       [
        "Aus meinen reinen Gefühlen und Gedanken",
@@ -4880,7 +4880,7 @@
     },
     {
      "de": "Solange ich nicht glauben kann an diese Weltbedeutung meines Innern, so lange tauge ich nicht zum Geheimschüler.",
-     "ja": "自分の内面のこの世界的な意味を信じられないうちは、私は神秘学徒に向いていない。",
+     "ja": "自分の内面がこのように世界にとって意味をもつと信じられないうちは、私は神秘学徒に向いていない。",
      "chunks": [
       [
        "Solange ich nicht glauben kann an diese Weltbedeutung meines Innern,",
@@ -4938,7 +4938,7 @@
     },
     {
      "de": "Erst dann bin ich von dem rechten Glauben an die Bedeutung meines Inneren, meiner Seele erfüllt, wenn ich an diesem Seelischen in der Art arbeite, als wenn es zum mindesten ebenso wirklich wäre wie alles Äußere.",
-     "ja": "この魂的なものを、少なくともあらゆる外的なものと同じくらい現実的であるかのように扱って取り組むとき、初めて私は、自分の内面、自分の魂の意味についての正しい信念に満たされている。",
+     "ja": "自分の心の中のことを、少なくとも外のどんなものとも同じくらい確かな現実であるかのように扱って、それに取り組むようになったとき、はじめて私は、自分の内面、自分の魂には意味があるのだと、正しく信じているのである。",
      "chunks": [
       [
        "Erst dann bin ich von dem rechten Glauben",
@@ -5048,7 +5048,7 @@
     },
     {
      "de": "Ich muß zugeben, daß mein Gefühl ebenso eine Wirkung hat wie eine Verrichtung meiner Hand.",
-     "ja": "私の感情も、私の手の働きと同じように作用をもつことを、認めなければならない。",
+     "ja": "私の気持ちも、私の手がすることと同じように、何かを引き起こすのだと、認めなければならない。",
      "chunks": [
       [
        "Ich muß zugeben,",
@@ -5112,7 +5112,7 @@
    "sentences": [
     {
      "de": "Damit ist eigentlich schon die vierte Bedingung ausgesprochen: die Aneignung der Ansicht, daß des Menschen eigentliche Wesenheit nicht im Äußerlichen, sondern im Inneren liegt.",
-     "ja": "これで、実はすでに第四の条件が言い表されている。人間の本来の本質は外的なものの中ではなく内面にある、という見方を身につけることである。",
+     "ja": "これで、実はもう第四の条件も言い表されている。人間の本当の姿は外側にあるのではなく内側にある、という見方を身につけることである。",
      "chunks": [
       [
        "Damit ist eigentlich schon die vierte Bedingung ausgesprochen:",
@@ -5206,7 +5206,7 @@
     },
     {
      "de": "Wer sich nur als ein Produkt der Außenwelt ansieht, als ein Ergebnis der physischen Welt, kann es in der Geheimschulung zu nichts bringen.",
-     "ja": "自分を外界の産物、物質世界の結果としてしか見ない人は、神秘修行で何も成し遂げられない。",
+     "ja": "自分を、外の世界から生まれたもの、物の世界のなりゆきの結果としてしか見ない人は、神秘修行で何もなしとげられない。",
      "chunks": [
       [
        "Wer sich nur als ein Produkt der Außenwelt ansieht,",
@@ -5262,7 +5262,7 @@
     },
     {
      "de": "Sich als seelisch-geistiges Wesen fühlen ist eine Grundlage für solche Schulung.",
-     "ja": "自分を魂的・霊的な存在として感じることが、そうした修行の一つの基礎である。",
+     "ja": "自分を魂と霊をもった存在として感じることが、そうした修行の土台の一つである。",
      "chunks": [
       [
        "Sich als seelisch-geistiges Wesen fühlen",
@@ -5312,7 +5312,7 @@
     },
     {
      "de": "Wer zu solchem Gefühle vordringt, der ist dann geeignet zu unterscheiden zwischen innerer Verpflichtung und dem äußeren Erfolge.",
-     "ja": "そうした感情にまで進んだ人は、内的な義務と外的な成功とを見分けるのにふさわしくなる。",
+     "ja": "そう感じられるところまで進んだ人は、心の内なる務めと、外の世界での成功とを、見分けられるようになる。",
      "chunks": [
       [
        "Wer zu solchem Gefühle vordringt,",
@@ -5403,7 +5403,7 @@
     },
     {
      "de": "Er lernt erkennen, daß das eine nicht unmittelbar an dem anderen gemessen werden kann.",
-     "ja": "一方を他方でじかに測ることはできない、と認識することを学ぶ。",
+     "ja": "一方を他方の物差しでそのまま測ることはできない、と分かってくる。",
      "chunks": [
       [
        "Er lernt erkennen,",
@@ -5440,7 +5440,7 @@
     },
     {
      "de": "Der Geheimschüler muß die rechte Mitte finden zwischen dem, was die äußeren Bedingungen vorschreiben, und dem, was er als das Richtige für sein Verhalten erkennt.",
-     "ja": "神秘学徒は、外的な条件が指図することと、自分のふるまいとして正しいと認識することとのあいだに、正しい中庸を見つけなければならない。",
+     "ja": "神秘学徒は、外の事情が求めることと、自分のふるまいとして正しいと分かっていることとのあいだで、ちょうどよい釣り合いを見つけなければならない。",
      "chunks": [
       [
        "Der Geheimschüler muß die rechte Mitte finden",
@@ -5517,7 +5517,7 @@
     },
     {
      "de": "Er soll nicht seiner Umgebung etwas aufdrängen, wofür diese kein Verständnis haben kann; aber er soll auch ganz frei sein von der Sucht, nur das zu tun, was von dieser Umgebung anerkannt werden kann.",
-     "ja": "まわりの人が理解できないことを押しつけるべきではない。けれども、まわりに認められることだけをしたいという欲求からも、まったく自由でなければならない。",
+     "ja": "まわりの人が分かりようのないことを押しつけてはならない。けれども、まわりに認められることだけをしたいという気持ちからも、すっかり自由でなければならない。",
      "chunks": [
       [
        "Er soll nicht seiner Umgebung etwas aufdrängen,",
@@ -5593,7 +5593,7 @@
     },
     {
      "de": "Die Anerkennung für seine Wahrheiten muß er einzig und allein in der Stimme seiner ehrlichen, nach Erkenntnis ringenden Seele suchen.",
-     "ja": "自分の真理に対する承認は、ただひたすら、認識を求めて奮闘する自分の誠実な魂の声の中に求めなければならない。",
+     "ja": "自分の真理が正しいかどうかのお墨つきは、ひたすら、知ろうと懸命に努める自分の正直な魂の声の中に求めなければならない。",
      "chunks": [
       [
        "Die Anerkennung für seine Wahrheiten",
@@ -5668,7 +5668,7 @@
     },
     {
      "de": "Aber lernen soll er von seiner Umgebung, soviel er nur irgend kann, um herauszufinden, was ihr frommt und nützlich ist.",
-     "ja": "けれども、まわりにとって何がためになり役に立つかを見つけ出すために、まわりからはできるかぎり学ぶべきである。",
+     "ja": "けれども、まわりの人たちにとって何がためになり、何が役に立つかを見つけるために、まわりからはできるかぎり学ぶべきである。",
      "chunks": [
       [
        "Aber lernen soll er von seiner Umgebung, soviel er nur irgend kann,",
@@ -5728,7 +5728,7 @@
     },
     {
      "de": "So wird er in sich selbst das entwickeln, was man in der Geheimwissenschaft die «geistige Waage» nennt.",
-     "ja": "そうして自分の中に、神秘学で「霊的な天秤」と呼ばれるものを育てる。",
+     "ja": "そうして自分の中に、神秘学で「霊の天秤」と呼ばれるものを育てていく。",
      "chunks": [
       [
        "So wird er in sich selbst das entwickeln,",
@@ -5779,7 +5779,7 @@
     },
     {
      "de": "Auf einer ihrer Waageschalen liegt ein «offenes Herz» für die Bedürfnisse der Außenwelt, auf der anderen «innere Festigkeit und unerschütterliche Ausdauer».",
-     "ja": "その一方の皿には外界の必要に対する「開かれた心」が、もう一方の皿には「内的な確かさと揺るがない粘り強さ」が載っている。",
+     "ja": "その天秤の一方の皿には、外の世界が必要としているものへの「開かれた心」が、もう一方の皿には、「内なる確かさと、何があってもくじけないねばり強さ」が載っている。",
      "chunks": [
       [
        "Auf einer ihrer Waageschalen liegt ein «offenes Herz»",
@@ -5867,7 +5867,7 @@
    "sentences": [
     {
      "de": "Und damit ist auf die fünfte Bedingung gedeutet: die Standhaftigkeit in der Befolgung eines einmal gefaßten Entschlusses.",
-     "ja": "そしてこれで、第五の条件が示されている。いったん下した決断を守り通す不屈さである。",
+     "ja": "そしてこれで、第五の条件が示されている。いったん決めたことを、ぶれずにやり通すことである。",
      "chunks": [
       [
        "Und damit ist auf die fünfte Bedingung gedeutet:",
@@ -5947,7 +5947,7 @@
     },
     {
      "de": "Nichts darf den Geheimschüler dazu bringen, von einem gefaßten Entschluß abzukommen, als lediglich die Einsicht, daß er im Irrtume befangen ist.",
-     "ja": "自分が誤りにとらわれているという洞察のほかには、何ものも、神秘学徒に下した決断から離れさせてはならない。",
+     "ja": "自分がまちがっていたと気づいたとき以外は、何があっても、神秘学徒が一度決めたことから離れてはならない。",
      "chunks": [
       [
        "Nichts darf den Geheimschüler dazu bringen,",
@@ -6039,7 +6039,7 @@
     },
     {
      "de": "Jeder Entschluß ist eine Kraft, und wenn diese Kraft auch nicht einen unmittelbaren Erfolg da hat, wohin sie zunächst gewandt ist, sie wirkt in ihrer Weise.",
-     "ja": "どんな決断も一つの力であり、その力が、さしあたり向けられたところですぐに成果をもたらさなくても、それはそれなりの仕方で働く。",
+     "ja": "どんな決心も一つの力である。その力が、さしあたり向けた先ですぐに成果を生まなくても、それはそれなりのしかたで働いている。",
      "chunks": [
       [
        "Jeder Entschluß ist eine Kraft,",
@@ -6128,7 +6128,7 @@
     },
     {
      "de": "Der Erfolg ist nur entscheidend, wenn man eine Handlung aus Begierde vollbringt.",
-     "ja": "成果が決定的なのは、欲望から行為をなすときだけである。",
+     "ja": "成果がものを言うのは、欲しいという気持ちから何かをするときだけである。",
      "chunks": [
       [
        "Der Erfolg ist nur entscheidend,",
@@ -6186,7 +6186,7 @@
     },
     {
      "de": "Aber alle Handlungen, die aus Begierde vollbracht werden, sind wertlos gegenüber der höheren Welt.",
-     "ja": "けれども、欲望からなされる行為はすべて、高次の世界に対しては無価値である。",
+     "ja": "けれども、欲から出た行いはどれも、高次の世界から見れば何の値打ちもない。",
      "chunks": [
       [
        "Aber alle Handlungen, die aus Begierde vollbracht werden,",
@@ -6237,7 +6237,7 @@
     },
     {
      "de": "Hier entscheidet allein die Liebe zu einer Handlung.",
-     "ja": "そこで決め手になるのは、ただ行為への愛だけである。",
+     "ja": "そこで決め手になるのは、その行いそのものへの愛だけである。",
      "chunks": [
       [
        "Hier entscheidet allein die Liebe zu einer Handlung.",
@@ -6274,7 +6274,7 @@
     },
     {
      "de": "In dieser Liebe soll sich ausleben alles, was den Geheimschüler zu einer Handlung treibt.",
-     "ja": "神秘学徒を行為へと駆り立てるものはすべて、この愛の中で生き尽くされるべきである。",
+     "ja": "神秘学徒を行いへと駆りたてるものは、すべて、この愛の中で思うぞんぶん生かされるべきである。",
      "chunks": [
       [
        "In dieser Liebe soll sich ausleben alles,",
@@ -6333,7 +6333,7 @@
     },
     {
      "de": "Dann wird er auch nicht erlahmen, einen Entschluß immer wieder in Tat umzusetzen, wie oft er ihm auch mißlungen sein mag.",
-     "ja": "そうすれば、どれほど何度失敗しても、決断をくり返し行いに移すことに疲れることもない。",
+     "ja": "そうすれば、何度うまくいかなくても、決めたことをくり返し行いに移すのに、くたびれてしまうこともない。",
      "chunks": [
       [
        "Dann wird er auch nicht erlahmen,",
@@ -6397,7 +6397,7 @@
     },
     {
      "de": "Und so kommt er dazu, nicht erst die äußeren Wirkungen seiner Taten abzuwarten, sondern sich an den Handlungen selbst zu befriedigen.",
-     "ja": "そうしてその人は、自分の行為の外的な作用をまず待つのではなく、行為そのものに満足するようになる。",
+     "ja": "そうしてその人は、自分のしたことが外にどんな結果を生むかを待ちわびるのではなく、行いそのものに満ち足りるようになる。",
      "chunks": [
       [
        "Und so kommt er dazu,",
@@ -6481,7 +6481,7 @@
     },
     {
      "de": "Er wird lernen, seine Taten, ja sein ganzes Wesen der Welt zu opfern, wie auch immer diese sein Opfer aufnehmen mag.",
-     "ja": "世界がその犠牲をどう受けとめるにせよ、自分の行為を、いや自分の存在全体を世界に捧げることを学ぶだろう。",
+     "ja": "世界がそれをどう受けとめようと、自分の行いを、いや自分のすべてを、世界にささげることを学ぶだろう。",
      "chunks": [
       [
        "Er wird lernen, seine Taten, ja sein ganzes Wesen der Welt zu opfern,",
@@ -6540,7 +6540,7 @@
     },
     {
      "de": "Zu solchem Opferdienst muß sich bereit erklären, wer Geheimschüler werden will.",
-     "ja": "神秘学徒になろうとする人は、そうした犠牲の奉仕への用意があることを表明しなければならない。",
+     "ja": "神秘学徒になろうとする人は、そうしたささげる働きに身を投じる覚悟を、はっきり示さなければならない。",
      "chunks": [
       [
        "Zu solchem Opferdienst muß sich bereit erklären,",
@@ -6597,7 +6597,7 @@
    "sentences": [
     {
      "de": "Eine sechste Bedingung ist die Entwickelung des Gefühles der Dankbarkeit gegenüber allem, was dem Menschen zukommt.",
-     "ja": "第六の条件は、人間に与えられるすべてのものに対する感謝の感情を育てることである。",
+     "ja": "第六の条件は、自分のもとにやってくるすべてのものに、ありがたいと感じる心を育てることである。",
      "chunks": [
       [
        "Eine sechste Bedingung ist die Entwickelung des Gefühles der Dankbarkeit",
@@ -6662,7 +6662,7 @@
     },
     {
      "de": "Man muß wissen, daß das eigene Dasein ein Geschenk des ganzen Weltalls ist.",
-     "ja": "自分の存在が宇宙全体からの贈り物であることを、知らなければならない。",
+     "ja": "自分がここに生きていること自体が、宇宙全体からの贈り物なのだと、知らなければならない。",
      "chunks": [
       [
        "Man muß wissen, daß das eigene Dasein ein Geschenk des ganzen Weltalls ist.",
@@ -6700,7 +6700,7 @@
     },
     {
      "de": "Was ist alles notwendig, damit jeder von uns sein Dasein empfangen und fristen kann!",
-     "ja": "私たち一人ひとりが存在を受け取り、保っていけるためには、どれほど多くのものが必要なことだろう。",
+     "ja": "私たちの一人ひとりがこの世に生を受け、生きながらえていくためには、どれほど多くのものが必要なことだろう。",
      "chunks": [
       [
        "Was ist alles notwendig,",
@@ -6751,7 +6751,7 @@
     },
     {
      "de": "Was verdanken wir der Natur und anderen Menschen!",
-     "ja": "私たちは自然とほかの人々にどれほど多くを負っていることだろう。",
+     "ja": "私たちは、自然やほかの人たちに、どれほど多くを負っていることだろう。",
      "chunks": [
       [
        "Was verdanken wir der Natur und anderen Menschen!",
@@ -6776,7 +6776,7 @@
     },
     {
      "de": "Zu solchen Gedanken müssen diejenigen geneigt sein, die Geheimschulung wollen.",
-     "ja": "神秘修行を望む人は、こうした考えに心を向けていなければならない。",
+     "ja": "神秘修行を望む人は、こうした考えに、すすんで心を向けていなければならない。",
      "chunks": [
       [
        "Zu solchen Gedanken müssen diejenigen geneigt sein,",
@@ -6835,7 +6835,7 @@
     },
     {
      "de": "Wer sich ihnen nicht hingeben kann, der vermag nicht in sich jene Alliebe zu entwickeln, die notwendig ist, um zu höherer Erkenntnis zu kommen.",
-     "ja": "それに身をゆだねられない人は、高次の認識に至るのに必要な、あのすべてへの愛を、自分の中に育てることができない。",
+     "ja": "そうした考えに身をゆだねられない人は、高い知にいたるのに欠かせない、あのすべてを包む愛を、自分の中に育てられない。",
      "chunks": [
       [
        "Wer sich ihnen nicht hingeben kann,",
@@ -6900,7 +6900,7 @@
     },
     {
      "de": "Etwas, das ich nicht liebe, kann sich mir nicht offenbaren.",
-     "ja": "私が愛さないものは、私に姿を現すことができない。",
+     "ja": "私が愛していないものは、私に正体を明かしてはくれない。",
      "chunks": [
       [
        "Etwas, das ich nicht liebe, kann sich mir nicht offenbaren.",
@@ -6926,7 +6926,7 @@
     },
     {
      "de": "Und eine jede Offenbarung muß mich mit Dank erfüllen, denn ich werde durch sie reicher.",
-     "ja": "そしてどんな啓示も、私を感謝で満たさずにはいない。それによって私は豊かになるのだから。",
+     "ja": "そして、何かが明かされるたびに、私は感謝で満たされずにはいられない。それによって私は豊かになるのだから。",
      "chunks": [
       [
        "Und eine jede Offenbarung muß mich mit Dank erfüllen,",
@@ -6969,7 +6969,7 @@
    "sentences": [
     {
      "de": "Alle die genannten Bedingungen müssen sich in einer siebenten vereinigen: das Leben unablässig in dem Sinne aufzufassen, wie es die Bedingungen fordern.",
-     "ja": "述べた条件はすべて、第七の条件の中で一つにならなければならない。条件が求める意味で、絶えず人生をとらえることである。",
+     "ja": "これまで述べた条件は、すべて第七の条件の中で一つにまとまらなければならない。その条件が求める意味で、たえず人生を受けとめることである。",
      "chunks": [
       [
        "Alle die genannten Bedingungen müssen sich in einer siebenten vereinigen:",
@@ -7047,7 +7047,7 @@
     },
     {
      "de": "Dadurch schafft sich der Zögling die Möglichkeit, seinem Leben ein einheitliches Gepräge zu geben.",
-     "ja": "それによって学徒は、自分の人生に統一ある刻印を与える可能性をつくり出す。",
+     "ja": "そうすることで、学ぶ人は自分の人生に、筋の通った一つの形を与えられるようになる。",
      "chunks": [
       [
        "Dadurch schafft sich der Zögling die Möglichkeit,",
@@ -7105,7 +7105,7 @@
     },
     {
      "de": "Seine einzelnen Lebensäußerungen werden miteinander im Einklang, nicht im Widerspruche stehen.",
-     "ja": "人生の個々の表れが、互いに矛盾せず、調和するようになるだろう。",
+     "ja": "その人の暮らしのあれこれの表れが、ぶつかり合わず、互いに響き合うようになる。",
      "chunks": [
       [
        "Seine einzelnen Lebensäußerungen werden miteinander im Einklang,",
@@ -7155,7 +7155,7 @@
     },
     {
      "de": "Er wird zu der Ruhe vorbereitet sein, zu welcher er kommen muß während der ersten Schritte in der Geheimschulung.",
-     "ja": "神秘修行の最初の歩みのあいだに達しなければならない安らぎへの、準備ができているだろう。",
+     "ja": "そして、神秘修行の最初の歩みのあいだにたどりつかなければならない、あの心の静けさを迎える準備ができているだろう。",
      "chunks": [
       [
        "Er wird zu der Ruhe vorbereitet sein,",
@@ -7205,7 +7205,7 @@
    "sentences": [
     {
      "de": "Hat jemand den ernsten und ehrlichen Willen, die angegebenen Bedingungen zu erfüllen, dann mag er sich zur Geistesschulung entschließen.",
-     "ja": "述べた条件を果たそうとする真剣で誠実な意志をもつ人は、霊の修行を決心してよい。",
+     "ja": "ここに挙げた条件を果たそうと、真剣に、正直に思う人は、霊の修行を始める決心をしてよい。",
      "chunks": [
       [
        "Hat jemand den ernsten und ehrlichen Willen,",
@@ -7282,7 +7282,7 @@
     },
     {
      "de": "Er wird sich dann bereitfinden, die angeführten Ratschläge zu befolgen.",
-     "ja": "そうすれば、挙げた助言に従う気になるだろう。",
+     "ja": "そうすれば、ここで述べた助言にすすんで従う気持ちになるだろう。",
      "chunks": [
       [
        "Er wird sich dann bereitfinden,",
@@ -7334,7 +7334,7 @@
     },
     {
      "de": "Es mag gar manchem vieles an diesen Ratschlägen wie etwas Äußerliches erscheinen.",
-     "ja": "こうした助言の多くが、外的なもののように思える人も少なくないかもしれない。",
+     "ja": "こうした助言の多くが、うわべのことのように思える人も、少なくないかもしれない。",
      "chunks": [
       [
        "Es mag gar manchem vieles an diesen Ratschlägen",
@@ -7384,7 +7384,7 @@
     },
     {
      "de": "Ein solcher wird vielleicht sagen, er hätte erwartet, daß die Schulung in weniger strengen Formen verlaufen sollte.",
-     "ja": "そういう人は、修行はもっと厳しくない形で進むものと期待していた、と言うかもしれない。",
+     "ja": "そういう人は、修行はもっとゆるやかな形で進むものと思っていた、と言うかもしれない。",
      "chunks": [
       [
        "Ein solcher wird vielleicht sagen,",
@@ -7443,7 +7443,7 @@
     },
     {
      "de": "Aber alles Innere muß sich in einem Äußeren ausleben.",
-     "ja": "けれども、内的なものはすべて、外的なものの中で生き表されなければならない。",
+     "ja": "けれども、内側にあるものは、どれもみな外側の形をとって表れなければならない。",
      "chunks": [
       [
        "Aber alles Innere muß sich in einem Äußeren ausleben.",
@@ -7482,7 +7482,7 @@
     },
     {
      "de": "Und ebensowenig, wie ein Bild schon da ist, wenn es bloß im Kopf des Malers existiert, ebensowenig kann eine Geheimschulung ohne äußeren Ausdruck sein.",
-     "ja": "絵が画家の頭の中にあるだけでは、まだそこにあるとは言えないのと同じく、神秘修行も外的な表現なしにはありえない。",
+     "ja": "絵が画家の頭の中にあるだけでは、まだ絵とは言えないのと同じで、神秘修行も、外に表れるものなしにはありえない。",
      "chunks": [
       [
        "Und ebensowenig, wie ein Bild schon da ist,",
@@ -7552,7 +7552,7 @@
     },
     {
      "de": "Nur diejenigen achten die strengen Formen gering, welche nicht wissen, daß im Äußeren das Innere zum Ausdruck kommen muß.",
-     "ja": "厳しい形を軽んじるのは、外的なものの中に内的なものが表現されなければならないことを知らない人だけである。",
+     "ja": "きびしい形を軽く見るのは、内にあるものは外に表れなければならない、ということを知らない人だけである。",
      "chunks": [
       [
        "Nur diejenigen achten die strengen Formen gering,",
@@ -7625,7 +7625,7 @@
     },
     {
      "de": "Es ist wahr, daß es auf den Geist einer Sache ankommt und nicht auf die Form.",
-     "ja": "大切なのは事柄の霊であって形ではない、というのは本当である。",
+     "ja": "大切なのは事柄の精神であって形ではない、というのは本当である。",
      "chunks": [
       [
        "Es ist wahr, daß es auf den Geist einer Sache ankommt",
@@ -7662,7 +7662,7 @@
     },
     {
      "de": "Aber so wie die Form ohne den Geist nichtig ist, so wäre der Geist tatenlos, wenn er sich nicht eine Form erschüfe.",
-     "ja": "けれども、霊のない形がむなしいように、霊も、自分に形をつくり出さなければ、何も行わないままだろう。",
+     "ja": "けれども、精神のない形がからっぽであるように、精神も、自分に形を与えなければ、何ひとつ行えないままだろう。",
      "chunks": [
       [
        "Aber so wie die Form ohne den Geist nichtig ist,",
@@ -7731,7 +7731,7 @@
    "sentences": [
     {
      "de": "Die gestellten Bedingungen sind geeignet, den Geheimschüler stark genug zu machen, um auch die weiteren Forderungen zu erfüllen, welche die Geistesschulung an ihn stellen muß.",
-     "ja": "課された条件は、霊の修行が神秘学徒にさらに課さなければならない要求をも果たせるほど、その人を強くするのにふさわしい。",
+     "ja": "ここに挙げた条件は、霊の修行がさらに求めなければならないことも果たせるほど、神秘学徒を強くしてくれる。",
      "chunks": [
       [
        "Die gestellten Bedingungen sind geeignet,",
@@ -7806,7 +7806,7 @@
     },
     {
      "de": "Fehlen ihm diese Bedingungen, dann wird er vor jeder neuen Anforderung mit Bedenken stehen.",
-     "ja": "この条件が欠けていれば、新しい要求のたびに、ためらって立ちすくむだろう。",
+     "ja": "この条件が欠けていると、新しいことを求められるたびに、ためらって立ちすくんでしまうだろう。",
      "chunks": [
       [
        "Fehlen ihm diese Bedingungen,",
@@ -7850,7 +7850,7 @@
     },
     {
      "de": "Er wird ohne sie das Vertrauen nicht zu den Menschen haben können, das für ihn notwendig ist.",
-     "ja": "それがなければ、自分に必要な人々への信頼をもつことができないだろう。",
+     "ja": "それがなければ、自分にどうしても必要な、人への信頼をもてないだろう。",
      "chunks": [
       [
        "Er wird ohne sie das Vertrauen nicht zu den Menschen haben können,",
@@ -7880,7 +7880,7 @@
     },
     {
      "de": "Und auf Vertrauen und wahre Menschenliebe muß alles Wahrheitsstreben gebaut sein.",
-     "ja": "そして真理へのあらゆる努力は、信頼と本当の人間愛の上に築かれていなければならない。",
+     "ja": "そして、真理を求めるあらゆる努力は、信頼と本当の人間愛の上に築かれていなければならない。",
      "chunks": [
       [
        "Und auf Vertrauen und wahre Menschenliebe",
@@ -7923,7 +7923,7 @@
     },
     {
      "de": "Es muß darauf gebaut sein, obgleich es nicht daraus entspringen, sondern nur aus der eigenen Seelenkraft quellen kann.",
-     "ja": "そこから生まれ出ることはできず、ただ自分自身の魂の力から湧き出るしかないのだとしても、その上に築かれていなければならない。",
+     "ja": "真理を求める努力そのものは、そこから生まれるのではなく、自分自身の魂の力からしか湧き出てこない。それでも、その上に築かれていなければならないのである。",
      "chunks": [
       [
        "Es muß darauf gebaut sein,",
@@ -7999,7 +7999,7 @@
     },
     {
      "de": "Und die Menschenliebe muß sich allmählich erweitern zur Liebe zu allen Wesen, ja zu allem Dasein.",
-     "ja": "そして人間愛は、少しずつ、あらゆる存在者への愛、いや存在するものすべてへの愛へと広がっていかなければならない。",
+     "ja": "そして人間愛は、少しずつ広がって、あらゆる生きものへの愛、いや、あるものすべてへの愛にならなければならない。",
      "chunks": [
       [
        "Und die Menschenliebe muß sich allmählich erweitern",
@@ -8064,7 +8064,7 @@
     },
     {
      "de": "Wer die genannten Bedingungen nicht erfüllt, wird auch nicht die volle Liebe zu allem Aufbauen, zu allem Schaffen haben, und die Neigung, alle Zerstörung, alles Vernichten als solche zu unterlassen.",
-     "ja": "述べた条件を果たさない人は、あらゆる築き上げること、あらゆる創造することへの完全な愛も、あらゆる破壊、あらゆる滅ぼすことをそれ自体として控える傾向も、もたないだろう。",
+     "ja": "ここに挙げた条件を果たさない人は、何かを築きあげること、生みだすことを心から愛することもできず、壊すこと、滅ぼすことそのものを避けようとする気持ちももてないだろう。",
      "chunks": [
       [
        "Wer die genannten Bedingungen nicht erfüllt,",
@@ -8155,7 +8155,7 @@
     },
     {
      "de": "Der Geheimschüler muß so werden, daß er nie etwas vernichtet um des Vernichtens willen, nicht in Handlungen, aber auch nicht in Worten, Gefühlen und Gedanken.",
-     "ja": "神秘学徒は、行為においてだけでなく、言葉、感情、思考においても、決して破壊のための破壊をしないようにならなければならない。",
+     "ja": "神秘学徒は、壊すために壊すということを、行いでも、そして言葉や気持ちや考えでも、決してしないようにならなければならない。",
      "chunks": [
       [
        "Der Geheimschüler muß so werden,",
@@ -8217,7 +8217,7 @@
     },
     {
      "de": "Für ihn soll es Freude am Entstehen, am Werden geben; und nur dann darf er die Hand bieten zu einer Vernichtung, wenn er auch imstande ist, aus und durch die Vernichtung neues Leben zu fördern.",
-     "ja": "その人には、生まれること、生成することへの喜びがあるべきである。そして破壊から、破壊を通して新しい生命を育てることができるときにだけ、破壊に手を貸してよい。",
+     "ja": "神秘学徒には、ものが生まれ、育っていくことへの喜びがあるべきである。そして何かを壊すことに手を貸してよいのは、壊すことから、壊すことを通して、新しい命を育てられるときだけである。",
      "chunks": [
       [
        "Für ihn soll es Freude am Entstehen, am Werden geben;",
@@ -8292,7 +8292,7 @@
     },
     {
      "de": "Damit ist nicht gemeint, daß der Geheimschüler zusehen darf, wie das Schlechte überwuchert; aber er soll sogar am Schlechten diejenigen Seiten suchen, durch die er es in ein Gutes wandeln kann.",
-     "ja": "神秘学徒は悪がはびこるのを黙って見ていてよい、という意味ではない。むしろ、悪の中にさえ、それを善に変えられる面を探すべきである。",
+     "ja": "だからといって、悪がはびこるのを黙って見ていてよい、というのではない。むしろ、悪の中にさえ、それを善に変えられるような面を探すべきなのである。",
      "chunks": [
       [
        "Damit ist nicht gemeint,",
@@ -8368,7 +8368,7 @@
     },
     {
      "de": "Er wird sich immer klarer darüber, daß die richtigste Bekämpfung des Schlechten und Unvollkommenen das Schaffen des Guten und Vollkommenen ist.",
-     "ja": "悪と不完全なものと戦う最も正しい方法は、善と完全なものを創り出すことだ、ということが、彼にはますますはっきりしてくる。",
+     "ja": "悪や不完全なものと戦ういちばん正しいやり方は、善いもの、完全なものを生みだすことなのだと、神秘学徒にはますますはっきりしてくる。",
      "chunks": [
       [
        "Er wird sich immer klarer darüber,",
@@ -8416,7 +8416,7 @@
     },
     {
      "de": "Der Geheimschüler weiß, daß aus dem Nichts nicht etwas geschaffen werden kann, daß aber das Unvollkommene in ein Vollkommenes umgewandelt werden kann.",
-     "ja": "神秘学徒は、無から何かをつくることはできないけれども、不完全なものを完全なものに変えることはできる、と知っている。",
+     "ja": "神秘学徒は、何もないところから何かを生みだすことはできないが、不完全なものを完全なものへと変えることはできる、と知っている。",
      "chunks": [
       [
        "Der Geheimschüler weiß, daß aus dem Nichts nicht etwas geschaffen werden kann,",
@@ -8468,7 +8468,7 @@
     },
     {
      "de": "Wer in sich die Neigung zum Schaffen entwickelt, der findet auch bald die Fähigkeit, sich dem Schlechten gegenüber richtig zu verhalten.",
-     "ja": "自分の中に創造への傾向を育てる人は、悪に対して正しくふるまう能力も、まもなく見出す。",
+     "ja": "自分の中に生みだそうとする気持ちを育てる人は、悪に正しく向き合う力も、まもなく見つけるのである。",
      "chunks": [
       [
        "Wer in sich die Neigung zum Schaffen entwickelt,",
@@ -8530,7 +8530,7 @@
    "sentences": [
     {
      "de": "Wer in eine Geheimschulung sich einläßt, muß sich klarmachen, daß durch sie gebaut und nicht zerstört werden soll.",
-     "ja": "神秘修行に関わる人は、それによって築くべきなのであって、壊すべきではないことを、はっきりさせておかなければならない。",
+     "ja": "神秘修行に足を踏み入れる人は、それによって築くのであって壊すのではない、とはっきり心得ておかなければならない。",
      "chunks": [
       [
        "Wer in eine Geheimschulung sich einläßt,",
@@ -8587,7 +8587,7 @@
     },
     {
      "de": "Er soll daher den Willen zur ehrlichen, hingebungsvollen Arbeit, nicht zur Kritik und zum Zerstören mitbringen.",
-     "ja": "ですから、批判や破壊への意志ではなく、誠実で献身的な働きへの意志をたずさえてくるべきである。",
+     "ja": "だから、あら探しをして壊そうとする気持ちではなく、正直に、心をこめて働こうとする気持ちをたずさえてくるべきである。",
      "chunks": [
       [
        "Er soll daher den Willen zur ehrlichen, hingebungsvollen Arbeit,",
@@ -8644,7 +8644,7 @@
     },
     {
      "de": "Er soll der Andacht fähig sein, denn man soll lernen, was man noch nicht weiß.",
-     "ja": "敬虔さをもてなければならない。まだ知らないことを学ぶべきなのだから。",
+     "ja": "敬う心をもてなければならない。まだ知らないことを学ぶのだから。",
      "chunks": [
       [
        "Er soll der Andacht fähig sein,",
@@ -8682,7 +8682,7 @@
     },
     {
      "de": "Man soll andächtig zu dem blicken, was sich erschließt.",
-     "ja": "開かれてくるものを、敬虔に見つめるべきである。",
+     "ja": "目の前に開けてくるものを、敬う心で見つめるべきである。",
      "chunks": [
       [
        "Man soll andächtig zu dem blicken, was sich erschließt.",
@@ -8722,7 +8722,7 @@
     },
     {
      "de": "Arbeit und Andacht: das sind Grundgefühle, die von dem Geheimschüler gefordert werden müssen.",
-     "ja": "働きと敬虔さ、それが神秘学徒に求められなければならない根本の感情である。",
+     "ja": "働くことと敬うこと、これが、神秘学徒に求めなければならない根本の気持ちである。",
      "chunks": [
       [
        "Arbeit und Andacht: das sind Grundgefühle,",
@@ -8773,7 +8773,7 @@
     },
     {
      "de": "Mancher wird erfahren müssen, daß er in der Schulung nicht vorwärtskommt, trotzdem er, nach seiner Ansicht, rastlos tätig ist.",
-     "ja": "自分の見るところでは休みなく活動しているのに、修行で前進しないことを経験しなければならない人もいるだろう。",
+     "ja": "自分では休みなく励んでいるつもりなのに、修行がいっこうに進まない、という目にあう人もいるだろう。",
      "chunks": [
       [
        "Mancher wird erfahren müssen,",
@@ -8850,7 +8850,7 @@
     },
     {
      "de": "Es kommt davon her, daß er die Arbeit und Andacht nicht im rechten Sinne erfaßt hat.",
-     "ja": "それは、働きと敬虔さを正しい意味でつかんでいないことから来ている。",
+     "ja": "それは、働くことと敬うことを、正しい意味でつかんでいないからである。",
      "chunks": [
       [
        "Es kommt davon her,",
@@ -8915,7 +8915,7 @@
     },
     {
      "de": "Diejenige Arbeit wird den geringsten Erfolg haben, die um dieses Erfolges willen unternommen wird, und dasjenige Lernen wird am wenigsten vorwärtsbringen, das ohne Andacht verläuft.",
-     "ja": "成果のために企てられた働きは、最も成果が少なく、敬虔さなしに進む学びは、最も前進させない。",
+     "ja": "成果をねらって取りかかった仕事ほど、成果はあがらない。そして敬う心なしに進めた学びほど、先へは進ませてくれない。",
      "chunks": [
       [
        "Diejenige Arbeit wird den geringsten Erfolg haben,",
@@ -9004,7 +9004,7 @@
     },
     {
      "de": "Die Liebe zur Arbeit, nicht zum Erfolg, bringt allein vorwärts.",
-     "ja": "成果へのではなく、働きへの愛だけが前進させる。",
+     "ja": "成果ではなく、働くことそのものを愛することだけが、人を先へ進ませる。",
      "chunks": [
       [
        "Die Liebe zur Arbeit, nicht zum Erfolg, bringt allein vorwärts.",
@@ -9041,7 +9041,7 @@
     },
     {
      "de": "Und wenn der Lernende gesundes Denken und sicheres Urteilen sucht, so braucht er sich nicht durch Zweifel und Mißtrauen die Andacht zu verkümmern.",
-     "ja": "そして学ぶ人が健全な思考と確かな判断を求めるなら、疑いや不信によって敬虔さをしぼませる必要はない。",
+     "ja": "そして学ぶ人が健やかな考えと確かな判断を求めるなら、疑いや不信で、敬う心をしぼませてしまう必要はない。",
      "chunks": [
       [
        "Und wenn der Lernende gesundes Denken und sicheres Urteilen sucht,",
@@ -9112,7 +9112,7 @@
    "sentences": [
     {
      "de": "Man braucht nicht zu sklavischer Abhängigkeit im Urteilen zu kommen, wenn man einer Mitteilung, die man empfängt, nicht zuerst die eigene Meinung, sondern eine ruhige Andacht und Hingabe entgegenbringt.",
-     "ja": "受け取る知らせに、まず自分の意見ではなく、静かな敬虔さと献身をもって向き合っても、判断において奴隷のように依存するようになる必要はない。",
+     "ja": "受けとった知らせに、まず自分の意見をぶつけるのではなく、静かに敬い、心をゆだねて向き合ったとしても、判断の上で奴隷のように人に頼りきりになるわけではない。",
      "chunks": [
       [
        "Man braucht nicht zu sklavischer Abhängigkeit im Urteilen zu kommen,",
@@ -9214,7 +9214,7 @@
     },
     {
      "de": "Diejenigen, welche in der Erkenntnis einiges erlangt haben, wissen, daß sie nicht dem eigensinnigen persönlichen Urteile, sondern dem ruhigen Hinhorchen und Verarbeiten alles verdanken.",
-     "ja": "認識においていくらかを得た人たちは、それをすべて、我を張った個人的な判断にではなく、静かに耳を傾け消化することに負っていると知っている。",
+     "ja": "知の道でいくらかのものを得た人たちは、それがすべて、我を張った自分勝手な判断のおかげではなく、静かに耳を傾け、それをかみしめてきたおかげだと知っている。",
      "chunks": [
       [
        "Diejenigen, welche in der Erkenntnis einiges erlangt haben,",
@@ -9312,7 +9312,7 @@
     },
     {
      "de": "Man soll stets im Auge behalten, daß man das nicht mehr zu lernen braucht, was man schon beurteilen kann.",
-     "ja": "すでに判断できることは、もう学ぶ必要がない、ということをいつも念頭に置くべきである。",
+     "ja": "すでに判断できることなら、もう学ぶ必要はない、ということをいつも心にとめておくべきである。",
      "chunks": [
       [
        "Man soll stets im Auge behalten,",
@@ -9361,7 +9361,7 @@
     },
     {
      "de": "Will man also nur urteilen, so kann man überhaupt nicht mehr lernen.",
-     "ja": "ですから、判断することだけを望むなら、もはやまったく学ぶことができない。",
+     "ja": "だから、判断することしか望まないなら、もうまったく学ぶことはできない。",
      "chunks": [
       [
        "Will man also nur urteilen,",
@@ -9398,7 +9398,7 @@
     },
     {
      "de": "In der Geheimschulung kommt es aber auf das Lernen an.",
-     "ja": "けれども神秘修行では、学ぶことが大切なのである。",
+     "ja": "けれども神秘修行では、学ぶことこそが大切なのである。",
      "chunks": [
       [
        "In der Geheimschulung kommt es aber auf das Lernen an.",
@@ -9423,7 +9423,7 @@
     },
     {
      "de": "Man soll da ganz und gar den Willen haben, ein Lernender zu sein.",
-     "ja": "そこでは、すっかり学ぶ者であろうとする意志をもつべきである。",
+     "ja": "そこでは、どこまでも学ぶ人であろうとしなければならない。",
      "chunks": [
       [
        "Man soll da ganz und gar den Willen haben, ein Lernender zu sein.",
@@ -9449,7 +9449,7 @@
     },
     {
      "de": "Kann man etwas nicht verstehen, dann urteile man lieber gar nicht, als daß man verurteile.",
-     "ja": "何かが理解できないなら、断罪するよりも、むしろまったく判断しないほうがよい。",
+     "ja": "何かが分からないときは、頭ごなしに決めつけるより、いっそ何も判断しないほうがよい。",
      "chunks": [
       [
        "Kann man etwas nicht verstehen,",
@@ -9494,7 +9494,7 @@
     },
     {
      "de": "Man lasse sich dann das Verständnis für eine spätere Zeit.",
-     "ja": "そのときは、理解を後の時期にとっておこう。",
+     "ja": "分かるのは、あとになってからでよいのである。",
      "chunks": [
       [
        "Man lasse sich dann das Verständnis für eine spätere Zeit.",
@@ -9519,7 +9519,7 @@
     },
     {
      "de": "– Je höher man die Stufen der Erkenntnis hinansteigt, desto mehr hat man dieses ruhige, andächtige Hinhorchen nötig.",
-     "ja": "認識の段階を高く昇れば昇るほど、この静かで敬虔な傾聴がますます必要になる。",
+     "ja": "知の段階を高くのぼっていくほど、この静かで敬虔な耳の傾け方が、ますます必要になる。",
      "chunks": [
       [
        "– Je höher man die Stufen der Erkenntnis hinansteigt,",
@@ -9598,7 +9598,7 @@
     },
     {
      "de": "Alles Erkennen der Wahrheit, alles Leben und Handeln in der Welt des Geistes wird auf höheren Gebieten subtil, zart im Vergleich mit den Verrichtungen des gewöhnlichen Verstandes und des Lebens in der physischen Welt.",
-     "ja": "真理を認識すること、霊界で生き行為することはすべて、高次の領域では、ふつうの悟性の働きや物質世界での生活に比べて、精妙で繊細になる。",
+     "ja": "真理を知ることも、霊の世界で生き、行うことも、高い領域では、ふつうの頭の働きや物の世界での暮らしに比べて、ずっと細やかで、繊細なものになる。",
      "chunks": [
       [
        "Alles Erkennen der Wahrheit,",
@@ -9716,7 +9716,7 @@
     },
     {
      "de": "Je mehr sich die Kreise des Menschen erweitern, desto feiner werden die Verrichtungen, die er vorzunehmen hat.",
-     "ja": "人間の視野が広がるほど、行うべき働きは細やかになる。",
+     "ja": "人の見る世界が広がるほど、しなければならないことも細やかになっていく。",
      "chunks": [
       [
        "Je mehr sich die Kreise des Menschen erweitern,",
@@ -9789,7 +9789,7 @@
     },
     {
      "de": "Weil dies so ist, deshalb kommen die Menschen in bezug auf höhere Gebiete zu so verschiedenen «Ansichten» und «Standpunkten».",
-     "ja": "そうであるからこそ、高次の領域について、人々はこれほどさまざまな「見解」や「立場」に至る。",
+     "ja": "そうであるからこそ、高い領域については、人によってこれほどさまざまな「見解」や「立場」が生まれるのである。",
      "chunks": [
       [
        "Weil dies so ist, deshalb kommen die Menschen",
@@ -9844,7 +9844,7 @@
     },
     {
      "de": "Allein, es gibt auch über höhere Wahrheiten in Wirklichkeit nur eine Meinung.",
-     "ja": "けれども、高次の真理についても、実際には一つの意見しかない。",
+     "ja": "けれども実際には、高い真理についても、意見はただ一つしかない。",
      "chunks": [
       [
        "Allein, es gibt auch über höhere Wahrheiten in Wirklichkeit nur eine Meinung.",
@@ -9876,7 +9876,7 @@
     },
     {
      "de": "Man kann zu dieser einen Meinung kommen, wenn man sich durch Arbeit und Andacht dazu erhoben hat, die Wahrheit wirklich zu schauen.",
-     "ja": "働きと敬虔さによって真理を本当に見るところまで自分を高めたなら、この一つの意見に至ることができる。",
+     "ja": "働くことと敬うことによって、真理を本当に見られるところまで自分を高めたなら、その一つの意見にたどりつける。",
      "chunks": [
       [
        "Man kann zu dieser einen Meinung kommen,",
@@ -9940,7 +9940,7 @@
     },
     {
      "de": "Nur derjenige kann zu einer Ansicht kommen, die von der einen wahren abweicht, der, nicht genügend vorbereitet, nach seinen Lieblingsvorstellungen, seinen gewohnten Gedanken und so weiter urteilt.",
-     "ja": "一つの本当の見解からそれた見解に至るのは、十分な準備がないまま、お気に入りの考えやなじんだ思考などにもとづいて判断する人だけである。",
+     "ja": "その一つの本当の見方からはずれた見方に行きつくのは、準備が足りないまま、お気に入りの思い描きや、なじんだ考えなどで判断する人だけである。",
      "chunks": [
       [
        "Nur derjenige kann zu einer Ansicht kommen,",
@@ -10028,7 +10028,7 @@
     },
     {
      "de": "Wie es nur eine Ansicht über einen mathematischen Lehrsatz gibt, so auch über die Dinge der höheren Welten.",
-     "ja": "数学の定理について見解が一つしかないように、高次の世界の事柄についても見解は一つである。",
+     "ja": "数学の定理について見方が一つしかないように、高次の世界の事柄についても、見方は一つである。",
      "chunks": [
       [
        "Wie es nur eine Ansicht über einen mathematischen Lehrsatz gibt,",
@@ -10072,7 +10072,7 @@
     },
     {
      "de": "Aber man muß sich erst vorbereiten, um zu einer solchen «Ansicht» kommen zu können.",
-     "ja": "けれども、そうした「見解」に至れるためには、まず準備しなければならない。",
+     "ja": "けれども、そうした「見方」にたどりつけるようになるには、まず準備しなければならない。",
      "chunks": [
       [
        "Aber man muß sich erst vorbereiten,",
@@ -10107,7 +10107,7 @@
     },
     {
      "de": "Wenn man das bedenken wollte, so würden für niemand die Bedingungen der Geheimlehrer etwas Überraschendes haben.",
-     "ja": "このことを考えようとするなら、神秘学の師の条件は、だれにとっても意外なものではなくなるだろう。",
+     "ja": "このことを考えてみれば、神秘学の師が示す条件に驚く人はだれもいなくなるだろう。",
      "chunks": [
       [
        "Wenn man das bedenken wollte,",
@@ -10162,7 +10162,7 @@
     },
     {
      "de": "Es ist durchaus richtig, daß die Wahrheit und das höhere Leben in jeder Menschenseele wohnen und daß sie ein jeder selbst finden kann und muß.",
-     "ja": "真理と高次の生命がどの人間の魂にも住んでいて、だれもが自分でそれを見つけることができ、見つけなければならない、というのはまったく正しい。",
+     "ja": "真理と高い命はどの人の魂の中にも宿っていて、だれもが自分でそれを見つけられるし、見つけなければならない、というのはまったく正しい。",
      "chunks": [
       [
        "Es ist durchaus richtig,",
@@ -10211,7 +10211,7 @@
     },
     {
      "de": "Aber sie liegen tief und können nur nach Hinwegräumung von Hindernissen aus ihren tiefen Schächten heraufgeholt werden.",
-     "ja": "けれども、それは深いところにあり、障害を取りのけたあとで初めて、深い坑道から汲み上げることができる。",
+     "ja": "けれども、それは深いところにあって、じゃまになるものを取りのけてはじめて、深い坑道の底からくみ上げることができる。",
      "chunks": [
       [
        "Aber sie liegen tief und können nur nach Hinwegräumung von Hindernissen",
@@ -10262,7 +10262,7 @@
     },
     {
      "de": "Wie man das vollbringt, darüber kann nur raten, wer Erfahrung in der Geheimwissenschaft hat.",
-     "ja": "それをどう成し遂げるかについては、神秘学に経験のある人だけが助言できる。",
+     "ja": "それをどうやりとげるかについて助言できるのは、神秘学に通じた経験のある人だけである。",
      "chunks": [
       [
        "Wie man das vollbringt,",
@@ -10300,7 +10300,7 @@
     },
     {
      "de": "Solchen Rat gibt die Geisteswissenschaft.",
-     "ja": "そうした助言を与えるのが霊学である。",
+     "ja": "そうした助言を与えるのが、霊学である。",
      "chunks": [
       [
        "Solchen Rat gibt die Geisteswissenschaft.",
@@ -10337,7 +10337,7 @@
     },
     {
      "de": "Sie drängt niemand eine Wahrheit auf, sie verkündet kein Dogma; sie zeigt aber einen Weg.",
-     "ja": "霊学はだれにも真理を押しつけず、教義を告げ知らせない。けれども道を示す。",
+     "ja": "霊学は、だれにも真理を押しつけず、教義を説くこともない。けれども、道を示してくれる。",
      "chunks": [
       [
        "Sie drängt niemand eine Wahrheit auf,",
@@ -10393,7 +10393,7 @@
     },
     {
      "de": "Zwar könnte jeder – vielleicht aber erst nach vielen Verkörperungen – diesen Weg auch allein finden; doch ist es eine Verkürzung des Weges, was in der Geheimschulung erreicht wird.",
-     "ja": "だれでも、おそらく何度もの受肉のあとでならだが、ひとりでこの道を見つけることもできるだろう。けれども神秘修行で得られるのは、道の短縮である。",
+     "ja": "たしかに、だれでも、ひとりでこの道を見つけることはできるだろう。ただしそれは、おそらく何度も生まれ変わったあとのことである。神秘修行で得られるのは、その道のりを縮めることなのである。",
      "chunks": [
       [
        "Zwar könnte jeder – vielleicht aber erst nach vielen Verkörperungen –",
@@ -10453,7 +10453,7 @@
     },
     {
      "de": "Der Mensch gelangt dadurch früher zu einem Punkte, auf dem er mitwirken kann in den Welten, wo das Menschenheil und die Menschenentwickelung durch geistige Arbeit gefördert werden.",
-     "ja": "それによって人間は、霊的な働きによって人類の救いと人類の発達が促される世界の中で、共に働くことのできる地点に、より早く到達する。",
+     "ja": "それによって人は、霊の働きによって人類の幸せと成長が進められていく世界で、ともに働けるところに、より早くたどりつく。",
      "chunks": [
       [
        "Der Mensch gelangt dadurch früher zu einem Punkte,",
@@ -10547,7 +10547,7 @@
    "sentences": [
     {
      "de": "Damit sind die Dinge angedeutet, welche zunächst über die Erlangung höherer Welterfahrung mitgeteilt werden sollen.",
-     "ja": "これで、高次の世界経験を得ることについて、さしあたり伝えるべき事柄をほのめかした。",
+     "ja": "これで、高次の世界を体験することについて、まず伝えておくべきことをあらまし示した。",
      "chunks": [
       [
        "Damit sind die Dinge angedeutet,",
@@ -10612,7 +10612,7 @@
     },
     {
      "de": "Im nächsten Kapitel sollen diese Ausführungen dadurch fortgesetzt werden, daß gezeigt wird, was in den höheren Gliedern der Menschennatur (im Seelenorganismus oder Astralleib und im Geiste oder Gedankenleib) vorgeht während dieser Entwickelung.",
-     "ja": "次の章では、この発達のあいだに、人間の本性の高次の構成要素（魂の有機体すなわちアストラル体、そして霊すなわち思考体）の中で何が起こるかを示すことによって、この論述を続けよう。",
+     "ja": "次の章では、この成長のあいだに、人間の本性のより高い部分（魂の有機体、つまりアストラル体と、霊、つまり思考体）の中で何が起こるかを示しながら、この話を続けよう。",
      "chunks": [
       [
        "Im nächsten Kapitel sollen diese Ausführungen dadurch fortgesetzt werden,",
@@ -10742,7 +10742,7 @@
     },
     {
      "de": "Dadurch werden diese Mitteilungen in eine neue Beleuchtung gerückt, und es wird in einem tieferen Sinne in sie eingedrungen werden können.",
-     "ja": "それによって、これらの伝えたことが新しい光のもとに置かれ、より深い意味でそこへ入っていくことができるだろう。",
+     "ja": "そうすることで、ここまで伝えてきたことに新しい光が当たり、もっと深くその中へ入っていけるだろう。",
      "chunks": [
       [
        "Dadurch werden diese Mitteilungen in eine neue Beleuchtung gerückt,",

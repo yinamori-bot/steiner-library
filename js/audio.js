@@ -24,7 +24,11 @@ function parseLrc(text) {
 }
 
 // 見出しの比べ方：番号・「第N講」・記号・空白を除く
-const headKey = s => nfKey(String(s || '').normalize('NFKC').replace(/^\s*第?\s*\d+\s*[講章]?/, ''));
+// 漢数字は「第四講」か、後ろに空白・コロンのある番号「一　題」だけを外す（「三つの…」などの題は残す）
+const KNUM = '[〇零一二三四五六七八九十百]+';
+const HEAD_NO = new RegExp(`^\\s*(?:第?\\s*\\d+\\s*[講章]?|第\\s*${KNUM}\\s*[講章]|${KNUM}(?=[\\s:]))`);
+const CUE_HEAD = new RegExp(`^\\s*第\\s*(?:\\d+|${KNUM})\\s*[講章]`);
+const headKey = s => nfKey(String(s || '').normalize('NFKC').replace(HEAD_NO, ''));
 const DROP = /[\s　、。，．,.!?！？「」『』（）()〔〕［］\[\]【】〈〉《》<>・…‥―—–\-:：;；"'“”‘’｜│|*＊]/;
 const nfKey = s => [...String(s || '').normalize('NFKC').toLowerCase()].filter(c => !DROP.test(c)).join('');
 
@@ -144,7 +148,7 @@ function alignCues(textEl, cues) {
   const WIN = 4000;
   for (const cue of cues) {
     let k = nfKey(cue.text);
-    if (/^\s*第\s*\d+\s*[講章]/.test(cue.text.normalize('NFKC'))) k = headKey(cue.text);
+    if (CUE_HEAD.test(cue.text.normalize('NFKC'))) k = headKey(cue.text);
     let at = -1, len = k.length;
     if (k) {
       at = stream.indexOf(k, ptr);

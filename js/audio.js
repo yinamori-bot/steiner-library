@@ -44,7 +44,14 @@ function resolveAudio(a) {
   const hk = headKey(a.heading);
   for (const path of cands) {
     const secs = state.sections[path] || [];
-    const i = secs.findIndex(x => hk && headKey(x.title) && (headKey(x.title) === hk || hk.startsWith(headKey(x.title)) || headKey(x.title).startsWith(hk)));
+    // 同じ題を先に、なければ頭の重なりが一番長い題（「七つの封印」と「七つの封印の時代と…」を取り違えない）
+    let i = -1, best = 0;
+    if (hk) secs.forEach((x, k) => {
+      const t = headKey(x.title);
+      if (!t || !(hk.startsWith(t) || t.startsWith(hk))) return;
+      const score = t === hk ? Infinity : Math.min(t.length, hk.length);
+      if (score > best) { best = score; i = k; }
+    });
     if (i >= 0) return { path, s: i };
   }
   if (cands.length && a.kind === '講') {

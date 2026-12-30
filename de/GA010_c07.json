@@ -15,7 +15,7 @@
    "sentences": [
     {
      "de": "Eine Ankündigung, daß der Geheimschüler die im vorigen Kapitel beschriebene Stufe der Entwickelung erreicht hat oder doch bald erreichen werde, ist die Veränderung, die mit seinem Traumleben vorgeht.",
-     "ja": "神秘学徒が前の章で述べた発達段階に達したこと、あるいはまもなく達するだろうことは、夢の生活に起こる変化によって告げられる。",
+     "ja": "神秘学徒が前の章で述べた段階にたどりついた、あるいはもうすぐたどりつくということは、夢の見方が変わってくることで分かる。",
      "chunks": [
       [
        "Eine Ankündigung,",
@@ -110,7 +110,7 @@
     },
     {
      "de": "Vorher waren die Träume verworren und willkürlich.",
-     "ja": "以前は夢は混乱して気まぐれだった。",
+     "ja": "それまでの夢は、まとまりがなく、気まぐれだった。",
      "chunks": [
       [
        "Vorher waren die Träume verworren und willkürlich.",
@@ -140,7 +140,7 @@
     },
     {
      "de": "Nun fangen sie an, einen regelmäßigen Charakter anzunehmen.",
-     "ja": "いまやそれが規則正しい性格をとりはじめる。",
+     "ja": "それが、きちんとした筋をもちはじめる。",
      "chunks": [
       [
        "Nun fangen sie an, einen regelmäßigen Charakter anzunehmen.",
@@ -180,7 +180,7 @@
     },
     {
      "de": "Ihre Bilder werden sinnvoll zusammenhängend wie die Vorstellungen des Alltagslebens.",
-     "ja": "その像は、日常生活の表象のように、意味あるつながりをもつようになる。",
+     "ja": "夢の中の像が、ふだんの暮らしの思い描きと同じように、意味をもってつながるようになる。",
      "chunks": [
       [
        "Ihre Bilder werden sinnvoll zusammenhängend",
@@ -230,7 +230,7 @@
     },
     {
      "de": "Man kann in ihnen Gesetz, Ursache und Wirkung erkennen.",
-     "ja": "そこに法則や原因と結果を認めることができる。",
+     "ja": "そこに、決まりや、原因と結果を見てとることができる。",
      "chunks": [
       [
        "Man kann in ihnen Gesetz, Ursache und Wirkung erkennen.",
@@ -297,7 +297,7 @@
     },
     {
      "de": "Während man vorher nur Nachklänge des täglichen Lebens, umgeformte Eindrücke der Umgebung oder der eigenen Körperzustände wahrnimmt, treten jetzt Bilder aus einer Welt auf, mit der man vorher unbekannt war.",
-     "ja": "以前は、日々の生活の余韻や、まわりの印象、自分の体の状態が形を変えたものしか知覚していなかったのに、いまや、それまで知らなかった世界からの像が現れてくる。",
+     "ja": "それまでは、日々の暮らしのなごりや、まわりから受けた印象や自分の体の具合が形を変えたものしか見ていなかったのに、いまや、それまで知らなかった世界からの像が現れてくる。",
      "chunks": [
       [
        "Während man vorher nur Nachklänge des täglichen Lebens,",
@@ -406,7 +406,7 @@
     },
     {
      "de": "Zunächst bleibt allerdings der allgemeine Charakter des Traumlebens bestehen, insofern sich der Traum vom wachen Vorstellen dadurch unterscheidet, daß er sinnbildlich dasjenige gibt, was er ausdrücken will.",
-     "ja": "もっとも、夢の生活の一般的な性格は、さしあたりそのまま残る。夢は、表現したいことを象徴によって示すという点で、目覚めているときの表象と区別されるのである。",
+     "ja": "もっとも、さしあたり夢のおおまかな性格は変わらない。夢は、言い表したいことをたとえの形で示すという点で、目覚めているときの思い描きと違っているのである。",
      "chunks": [
       [
        "Zunächst bleibt allerdings der allgemeine Charakter des Traumlebens bestehen,",
@@ -512,7 +512,7 @@
     },
     {
      "de": "Einem aufmerksamen Beurteiler des Traumlebens kann ja diese Sinnbildlichkeit nicht entgehen.",
-     "ja": "夢の生活を注意深く判断する人には、この象徴性は見逃せない。",
+     "ja": "夢を注意深く見ている人なら、このたとえのような性格に、気づかないはずはない。",
      "chunks": [
       [
        "Einem aufmerksamen Beurteiler des Traumlebens",
@@ -569,7 +569,7 @@
     },
     {
      "de": "Man träumt zum Beispiel davon, daß man ein häßliches Tier gefangen und ein unangenehmes Gefühl in der Hand hat.",
-     "ja": "たとえば、醜い動物をつかまえて、手に不快な感じがする夢を見る。",
+     "ja": "たとえば、気味の悪い動物をつかまえて、手にいやな感じが残っている夢を見る。",
      "chunks": [
       [
        "Man träumt zum Beispiel davon,",
@@ -627,7 +627,7 @@
     },
     {
      "de": "Man wacht auf und merkt, daß man einen Zipfel der Bettdecke mit der Hand umschlossen hält.",
-     "ja": "目を覚ますと、掛け布団の端を手に握っていたことに気づく。",
+     "ja": "目を覚ますと、掛け布団の端を握りしめていたことに気づく。",
      "chunks": [
       [
        "Man wacht auf und merkt,",
@@ -672,7 +672,7 @@
     },
     {
      "de": "Die Wahrnehmung drückt sich also nicht ungeschminkt aus, sondern durch das gekennzeichnete Sinnbild.",
-     "ja": "知覚はありのままではなく、特徴づけたような象徴によって表現されるのである。",
+     "ja": "つまり、感じとったものが、そのままの形ではなく、いま述べたようなたとえに置きかえられて表れるのである。",
      "chunks": [
       [
        "Die Wahrnehmung drückt sich also nicht ungeschminkt aus,",
@@ -734,7 +734,7 @@
     },
     {
      "de": "– Oder man träumt, daß man vor einem Verfolger flieht; man empfindet dabei Angst.",
-     "ja": "あるいは、追っ手から逃げる夢を見て、そのとき不安を感じる。",
+     "ja": "あるいは、だれかに追いかけられて逃げる夢を見て、怖くてたまらない。",
      "chunks": [
       [
        "– Oder man träumt, daß man vor einem Verfolger flieht;",
@@ -786,7 +786,7 @@
     },
     {
      "de": "Beim Aufwachen zeigt sich, daß man von Herzklopfen während des Schlafes befallen war.",
-     "ja": "目を覚ますと、眠っているあいだに動悸に襲われていたことがわかる。",
+     "ja": "目を覚ますと、眠っているあいだに心臓がどきどきしていたことが分かる。",
      "chunks": [
       [
        "Beim Aufwachen zeigt sich,",
@@ -837,7 +837,7 @@
     },
     {
      "de": "Der Magen, welcher mit schwerverdaulichen Speisen erfüllt ist, verursacht beängstigende Traumbilder.",
-     "ja": "消化しにくい食べ物でいっぱいの胃は、不安な夢の像を引き起こす。",
+     "ja": "消化の悪いものを詰めこんだ胃は、怖い夢を見させる。",
      "chunks": [
       [
        "Der Magen, welcher mit schwerverdaulichen Speisen erfüllt ist,",
@@ -900,7 +900,7 @@
     },
     {
      "de": "Auch Vorgänge in der Umgebung des schlafenden Menschen spiegeln sich im Traume als Sinnbilder.",
-     "ja": "眠っている人のまわりの出来事も、夢の中で象徴として映る。",
+     "ja": "眠っている人のまわりで起きることも、夢の中でたとえとなって映しだされる。",
      "chunks": [
       [
        "Auch Vorgänge in der Umgebung des schlafenden Menschen",
@@ -951,7 +951,7 @@
     },
     {
      "de": "Das Schlagen einer Uhr kann das Bild eines Soldatentrupps hervorrufen, der bei Trommelschlag vorbeimarschiert.",
-     "ja": "時計の鐘の音が、太鼓の音とともに行進していく兵士の一隊の像を呼び起こすことがある。",
+     "ja": "時計の鳴る音が、太鼓を鳴らして行進していく兵隊の一団の姿を呼び起こすこともある。",
      "chunks": [
       [
        "Das Schlagen einer Uhr kann das Bild eines Soldatentrupps hervorrufen,",
@@ -1009,7 +1009,7 @@
     },
     {
      "de": "Ein umfallender Stuhl kann die Veranlassung zu einem ganzen Traumdrama sein, in dem der Schlag sich als Schuß widerspiegelt und so weiter.",
-     "ja": "倒れる椅子が、その音が銃声として映る夢のドラマ全体のきっかけになることもある。",
+     "ja": "椅子が倒れたことがきっかけで、その音が銃声となって響く、ひとつながりの夢の芝居が始まることもある。",
      "chunks": [
       [
        "Ein umfallender Stuhl kann die Veranlassung zu einem ganzen Traumdrama sein,",
@@ -1075,7 +1075,7 @@
     },
     {
      "de": "– Diese sinnbildliche Art des Ausdruckes hat nun auch der geregelte Traum des Menschen, dessen Ätherkörper sich zu entwickeln beginnt.",
-     "ja": "エーテル体が発達しはじめた人の整った夢も、この象徴的な表現の仕方をもっている。",
+     "ja": "エーテル体が育ちはじめた人の整った夢も、このたとえによる表し方をしている。",
      "chunks": [
       [
        "– Diese sinnbildliche Art des Ausdruckes",
@@ -1144,7 +1144,7 @@
     },
     {
      "de": "Aber er hört auf, bloße Tatsachen der physischen Umgebung oder des eigenen sinnlichen Leibes widerzuspiegeln.",
-     "ja": "けれどもその夢は、物質的なまわりや自分の感覚的な体の事実だけを映すことをやめる。",
+     "ja": "けれどもその夢は、身のまわりの物の世界や、自分の体のことをただ映すだけではなくなる。",
      "chunks": [
       [
        "Aber er hört auf, bloße Tatsachen der physischen Umgebung",
@@ -1223,7 +1223,7 @@
     },
     {
      "de": "So wie diejenigen Träume regelmäßig werden, welche diesen Dingen ihren Ursprung verdanken, so mischen sich auch solche Traumbilder ein, die Ausdruck von Dingen und Verhältnissen einer anderen Welt sind.",
-     "ja": "こうしたものに由来する夢が規則正しくなるのと同じように、別の世界の事物や関係を表現する夢の像も混じってくる。",
+     "ja": "そうしたことから生まれる夢が整っていくのと同じように、別の世界の物事やありさまを表す夢の像も、まじってくるのである。",
      "chunks": [
       [
        "So wie diejenigen Träume regelmäßig werden,",
@@ -1320,7 +1320,7 @@
     },
     {
      "de": "Hier werden zuerst Erfahrungen gemacht, welche dem gewöhnlichen Tagesbewußtsein unzugänglich sind.",
-     "ja": "ここで初めて、ふつうの昼の意識には近づけない経験がなされる。",
+     "ja": "ここではじめて、ふだんの昼の意識では手の届かない体験をする。",
      "chunks": [
       [
        "Hier werden zuerst Erfahrungen gemacht,",
@@ -1364,7 +1364,7 @@
     },
     {
      "de": "– Nun darf man keineswegs glauben, daß irgendein wahrer Mystiker die Dinge, die er in solcher Art traumhaft erlebt, zur Grundlage irgendwelcher maßgebenden Mitteilungen einer höheren Welt schon macht.",
-     "ja": "とはいえ、真の神秘家が、こうして夢の中で体験したことを、高次の世界について何かを確かなこととして伝えるための基礎にする、などと考えてはならない。",
+     "ja": "けれども、本当の神秘家が、こうして夢の中で体験したことを、高次の世界について確かなことを伝えるための土台にするなどと、思ってはならない。",
      "chunks": [
       [
        "– Nun darf man keineswegs glauben,",
@@ -1469,7 +1469,7 @@
     },
     {
      "de": "Nur als die ersten Anzeichen einer höheren Entwickelung hat man solche Traumerlebnisse zu betrachten.",
-     "ja": "こうした夢の体験は、より高い発達の最初の兆しとみなすべきものにすぎない。",
+     "ja": "こうした夢の体験は、より高い成長が始まった最初のきざしとして見るべきものにすぎない。",
      "chunks": [
       [
        "Nur als die ersten Anzeichen einer höheren Entwickelung",
@@ -1526,7 +1526,7 @@
     },
     {
      "de": "– Bald tritt auch als weitere Folge die Tatsache ein, daß die Bilder des träumenden Geheimschülers nicht mehr wie früher der Leitung des besonnenen Verstandes entzogen sind, sondern von diesem geregelt und ordnungsgemäß überschaut werden wie die Vorstellungen und Empfindungen des Wachbewußtseins.",
-     "ja": "まもなくさらにその結果として、夢を見ている神秘学徒の像が、以前のように思慮深い知性の導きから外れたままではなく、目覚めた意識の表象や感情と同じように、知性によって整えられ、秩序立てて見渡されるようになる。",
+     "ja": "まもなく、さらにその先として、夢を見ている神秘学徒の像が、以前のように落ち着いた頭の働きの手綱から外れたままではなくなる。目覚めているときの思い描きや気持ちと同じように、頭の働きで整えられ、きちんと見渡されるようになるのである。",
      "chunks": [
       [
        "– Bald tritt auch als weitere Folge die Tatsache ein,",
@@ -1667,7 +1667,7 @@
     },
     {
      "de": "Es verschwindet eben immer mehr und mehr der Unterschied zwischen dem Traumbewußtsein und diesem Wachzustand.",
-     "ja": "夢の意識と、この目覚めた状態の違いは、ますます消えていく。",
+     "ja": "夢の中の意識と、目覚めているときの意識の違いが、どんどん消えていく。",
      "chunks": [
       [
        "Es verschwindet eben immer mehr und mehr der Unterschied",
@@ -1717,7 +1717,7 @@
     },
     {
      "de": "Der Träumende ist im vollen Sinne des Wortes während des Traumlebens wach; das heißt, er fühlt sich als Herr und Führer seiner bildhaften Vorstellungen.",
-     "ja": "夢見る人は、言葉の完全な意味で、夢の生活のあいだ目覚めている。つまり、自分の像的な表象の主人であり導き手であると感じる。",
+     "ja": "夢を見ている人は、夢を見ているあいだも、言葉の本当の意味で目覚めている。つまり、自分の中に浮かぶ像を、自分が取りしきり、導いていると感じるのである。",
      "chunks": [
       [
        "Der Träumende ist im vollen Sinne des Wortes während des Traumlebens wach;",
@@ -1789,7 +1789,7 @@
    "sentences": [
     {
      "de": "Während des Träumens befindet sich der Mensch tatsächlich in einer Welt, welche von derjenigen seiner physischen Sinne verschieden ist.",
-     "ja": "夢を見ているあいだ、人は実際に、物質的な感覚世界とは異なる世界にいる。",
+     "ja": "夢を見ているあいだ、人は実際に、肉体の感覚がとらえる世界とは違う世界にいる。",
      "chunks": [
       [
        "Während des Träumens befindet sich der Mensch tatsächlich in einer Welt,",
@@ -1855,7 +1855,7 @@
     },
     {
      "de": "Nur vermag der Mensch mit unentwickelten geistigen Organen sich von dieser Welt keine anderen als die gekennzeichneten verworrenen Vorstellungen zu bilden.",
-     "ja": "ただ、霊的な器官が未発達な人は、この世界について、特徴づけた混乱した表象しか形づくれない。",
+     "ja": "ただ、霊の器官がまだ育っていない人には、この世界について、さきに述べたようなまとまりのない思い描きしか生まれない。",
      "chunks": [
       [
        "Nur vermag der Mensch mit unentwickelten geistigen Organen",
@@ -1927,7 +1927,7 @@
     },
     {
      "de": "Sie ist für ihn nur so vorhanden, wie die sinnliche Welt für ein Wesen da wäre, das höchstens die allerersten Anlagen von Augen hat.",
-     "ja": "この世界は、その人にとっては、せいぜい目のごく最初の芽しかもたない生き物にとって感覚世界があるような、そんな仕方でしか存在しない。",
+     "ja": "その人にとってこの世界は、目のほんの最初の芽しかもたない生きものにとって、感覚の世界があるのと同じくらいの程度でしか、存在しないのである。",
      "chunks": [
       [
        "Sie ist für ihn nur so vorhanden,",
@@ -1997,7 +1997,7 @@
     },
     {
      "de": "Deshalb kann der Mensch auch nichts sehen in dieser Welt als die Nachbilder und Widerspiegelungen des gewöhnlichen Lebens.",
-     "ja": "だから人は、この世界で、ふつうの生活の残像や映ししか見られない。",
+     "ja": "だから、この世界で見えるのは、ふだんの暮らしの残像や照り返しだけである。",
      "chunks": [
       [
        "Deshalb kann der Mensch auch nichts sehen in dieser Welt",
@@ -2040,7 +2040,7 @@
     },
     {
      "de": "Diese kann er aber aus dem Grunde im Traume sehen, weil seine Seele ihre Tageswahrnehmungen selbst als Bilder in den Stoff hineinmalt, aus dem jene andere Welt besteht.",
-     "ja": "けれどもそれが夢の中で見えるのは、魂が昼間の知覚そのものを、あの別の世界をつくっている素材の中に、像として描きこむからである。",
+     "ja": "それが夢で見えるのは、魂が昼間に感じとったものを、あの別の世界をつくっている素材の中に、自分で像として描きこむからである。",
      "chunks": [
       [
        "Diese kann er aber aus dem Grunde im Traume sehen,",
@@ -2104,7 +2104,7 @@
     },
     {
      "de": "Man muß sich nämlich klar darüber sein, daß der Mensch neben seinem gewöhnlichen bewußten Tagesleben noch ein zweites, unbewußtes, in der angedeuteten anderen Welt führt.",
-     "ja": "というのも、人は、ふつうの意識的な昼の生活のほかに、ほのめかしたあの別の世界でもう一つの無意識の生活を送っていることを、はっきりさせておかなければならないからである。",
+     "ja": "というのも、人は、ふだんの意識した昼の暮らしのほかに、いま触れた別の世界で、もう一つの、意識にのぼらない暮らしを送っているからである。",
      "chunks": [
       [
        "Man muß sich nämlich klar darüber sein,",
@@ -2180,7 +2180,7 @@
     },
     {
      "de": "Alles, was er wahrnimmt und denkt, gräbt er in Abdrücken in diese Welt ein.",
-     "ja": "知覚し考えるすべてを、人はこの世界に刻印として刻みこむ。",
+     "ja": "感じとったこと、考えたことのすべてを、人はこの世界に、刻み跡として彫りつけていく。",
      "chunks": [
       [
        "Alles, was er wahrnimmt und denkt,",
@@ -2224,7 +2224,7 @@
     },
     {
      "de": "Man kann diese Abdrucke eben nur sehen, wenn die Lotusblumen entwickelt sind.",
-     "ja": "この刻印は、蓮華が発達しているときにだけ見ることができる。",
+     "ja": "その刻み跡は、蓮華が育っていてはじめて、見ることができる。",
      "chunks": [
       [
        "Man kann diese Abdrucke eben nur sehen,",
@@ -2273,7 +2273,7 @@
     },
     {
      "de": "Nun sind bei jedem Menschen gewisse spärliche Anlagen der Lotusblumen immer vorhanden.",
-     "ja": "さて、どの人にも、蓮華のある種のわずかな素質はいつもある。",
+     "ja": "さて、どの人にも、蓮華のわずかな芽のようなものは、いつもある。",
      "chunks": [
       [
        "Nun sind bei jedem Menschen gewisse spärliche Anlagen der Lotusblumen immer vorhanden.",
@@ -2324,7 +2324,7 @@
     },
     {
      "de": "Während des Tagesbewußtseins kann er damit nichts wahrnehmen, weil die Eindrücke auf ihn ganz schwach sind.",
-     "ja": "昼の意識のあいだは、印象がごく弱いので、それで何も知覚できない。",
+     "ja": "けれども昼の意識のあいだは、その印象がとても弱いので、それで何かを感じとることはできない。",
      "chunks": [
       [
        "Während des Tagesbewußtseins kann er damit nichts wahrnehmen,",
@@ -2380,7 +2380,7 @@
     },
     {
      "de": "Es ist dies aus einem ähnlichen Grunde, warum man während des Tages die Sterne nicht sieht.",
-     "ja": "昼間に星が見えないのと似た理由からである。",
+     "ja": "昼間に星が見えないのと、似た理由からである。",
      "chunks": [
       [
        "Es ist dies aus einem ähnlichen Grunde,",
@@ -2431,7 +2431,7 @@
     },
     {
      "de": "Sie kommen für die Wahrnehmungen gegenüber dem mächtig wirkenden Sonnenlicht nicht auf.",
-     "ja": "強く働く太陽の光に対して、星は知覚にのぼってこない。",
+     "ja": "照りつける太陽の光に負けて、星は目に入ってこない。",
      "chunks": [
       [
        "Sie kommen für die Wahrnehmungen gegenüber dem mächtig wirkenden Sonnenlicht nicht auf.",
@@ -2477,7 +2477,7 @@
     },
     {
      "de": "So kommen die schwachen geistigen Eindrücke gegenüber den machtvollen Eindrücken der physischen Sinne nicht zur Geltung.",
-     "ja": "同じように、弱い霊的な印象は、物質的な感覚の力強い印象に対して効力を発揮しない。",
+     "ja": "それと同じで、弱い霊の印象は、肉体の感覚に入ってくる強い印象に負けて、表に出てこられないのである。",
      "chunks": [
       [
        "So kommen die schwachen geistigen Eindrücke",
@@ -2549,7 +2549,7 @@
     },
     {
      "de": "Wenn nun im Schlaf die Tore der äußeren Sinne geschlossen sind, so leuchten diese Eindrücke verworren auf.",
-     "ja": "眠りの中で外の感覚の門が閉じられると、この印象が混乱しながら光りだす。",
+     "ja": "ところが眠って外の感覚の扉が閉じられると、そうした印象が、まとまりのないまま光りだす。",
      "chunks": [
       [
        "Wenn nun im Schlaf die Tore der äußeren Sinne geschlossen sind,",
@@ -2621,7 +2621,7 @@
     },
     {
      "de": "Und der Träumende wird dann der in einer anderen Welt gemachten Erfahrungen gewahr.",
-     "ja": "そして夢見る人は、別の世界でなされた経験に気づく。",
+     "ja": "そして夢を見ている人は、別の世界でした体験に気づくのである。",
      "chunks": [
       [
        "Und der Träumende wird dann der in einer anderen Welt gemachten Erfahrungen gewahr.",
@@ -2646,7 +2646,7 @@
     },
     {
      "de": "Aber, wie gesagt, zunächst sind diese Erfahrungen nichts weiter als dasjenige, was das an die physischen Sinne gebundene Vorstellen selbst in die geistige Welt eingegraben hat.",
-     "ja": "けれども、すでに述べたように、さしあたりこの経験は、物質的な感覚に結びついた表象そのものが霊界に刻みこんだもの以上ではない。",
+     "ja": "けれども、すでに述べたように、さしあたりこの体験は、肉体の感覚に結びついた思い描きが自分で霊の世界に刻みこんだもの、それ以上のものではない。",
      "chunks": [
       [
        "Aber, wie gesagt, zunächst sind diese Erfahrungen nichts weiter als dasjenige,",
@@ -2722,7 +2722,7 @@
     },
     {
      "de": "– Erst die entwickelten Lotusblumen machen es möglich, daß Kundgebungen, welche nicht der physischen Welt angehören, dort verzeichnet werden.",
-     "ja": "発達した蓮華があって初めて、物質の世界に属さない告知がそこに書きこまれることが可能になる。",
+     "ja": "蓮華が育ってはじめて、物の世界のものではない知らせが、そこに書きこまれるようになる。",
      "chunks": [
       [
        "– Erst die entwickelten Lotusblumen machen es möglich,",
@@ -2792,7 +2792,7 @@
     },
     {
      "de": "Und durch den entwickelten Ätherleib entsteht dann ein volles Wissen von diesen aus anderen Welten herrührenden Einzeichnungen.",
-     "ja": "そして発達したエーテル体によって、別の世界に由来するこの書きこみについての完全な知が生まれる。",
+     "ja": "そして育ったエーテル体によって、別の世界から来たこの書きこみを、はっきり知ることができるようになる。",
      "chunks": [
       [
        "Und durch den entwickelten Ätherleib entsteht dann ein volles Wissen",
@@ -2849,7 +2849,7 @@
     },
     {
      "de": "– Damit hat der Verkehr des Menschen in einer neuen Welt begonnen.",
-     "ja": "これによって、新しい世界での人間の交わりが始まった。",
+     "ja": "こうして、人が新しい世界で交わりはじめたのである。",
      "chunks": [
       [
        "– Damit hat der Verkehr des Menschen in einer neuen Welt begonnen.",
@@ -2872,7 +2872,7 @@
     },
     {
      "de": "Und der Mensch muß jetzt – durch die Anleitungen der Geheimschulung – ein Doppeltes zunächst erreichen.",
-     "ja": "そして人はいま、神秘修行の手引きによって、まず二つのことを達成しなければならない。",
+     "ja": "そこで人はいま、神秘修行の手引きにしたがって、まず二つのことをなしとげなければならない。",
      "chunks": [
       [
        "Und der Mensch muß jetzt – durch die Anleitungen der Geheimschulung –",
@@ -2920,7 +2920,7 @@
     },
     {
      "de": "Zuerst muß es ihm möglich werden, ganz vollständig wie im Wachen die im Traume gemachten Beobachtungen zu gewahren.",
-     "ja": "第一に、夢の中でなされた観察を、目覚めているときとまったく同じように完全に気づけるようにならなければならない。",
+     "ja": "一つは、夢の中で見たことを、目覚めているときとまったく同じように、すみずみまで意識できるようになることである。",
      "chunks": [
       [
        "Zuerst muß es ihm möglich werden,",
@@ -2964,7 +2964,7 @@
     },
     {
      "de": "Hat er dies erreicht, so wird er dazu geführt, dieselben Beobachtungen auch während des gewöhnlichen Wachzustandes zu machen.",
-     "ja": "それを達成すると、同じ観察をふつうの目覚めた状態でもするよう導かれる。",
+     "ja": "それができるようになると、同じものを、ふだんの目覚めているときにも見られるように導かれていく。",
      "chunks": [
       [
        "Hat er dies erreicht,",
@@ -3041,7 +3041,7 @@
     },
     {
      "de": "Seine Aufmerksamkeit auf geistige Eindrücke wird da einfach so geregelt, daß diese Eindrücke gegenüber den physischen nicht mehr zu verschwinden brauchen, sondern daß er sie neben und mit diesen immerfort haben kann.",
-     "ja": "そのとき霊的な印象への注意は、ただ、この印象が物質的な印象に対してもはや消える必要がなく、それと並んで、それとともにいつももっていられるように整えられる。",
+     "ja": "そのときには、霊の印象への注意が、ただこう整えられる。霊の印象が肉体の感覚の印象に負けて消えることがなくなり、それと並んで、それと一緒に、いつも感じとっていられるようになるのである。",
      "chunks": [
       [
        "Seine Aufmerksamkeit auf geistige Eindrücke wird da einfach so geregelt,",
@@ -3131,7 +3131,7 @@
    "sentences": [
     {
      "de": "Hat der Geheimschüler diese Fähigkeit erlangt, dann tritt eben vor seinen geistigen Augen etwas von dem Gemälde auf, das im vorigen Kapitel beschrieben worden ist.",
-     "ja": "神秘学徒がこの能力を得ると、前の章で描いた絵の何かが、その霊の目の前に現れる。",
+     "ja": "神秘学徒がこの力を身につけると、前の章で描いたあの絵の一部が、霊の目の前に現れてくる。",
      "chunks": [
       [
        "Hat der Geheimschüler diese Fähigkeit erlangt,",
@@ -3222,7 +3222,7 @@
     },
     {
      "de": "Er kann nunmehr wahrnehmen, was in der geistigen Welt vorhanden ist als die Ursache für die physische.",
-     "ja": "いまや、物質の世界の原因として霊界にあるものを知覚できる。",
+     "ja": "いまや、物の世界の原因として霊の世界にあるものを、感じとることができる。",
      "chunks": [
       [
        "Er kann nunmehr wahrnehmen,",
@@ -3317,7 +3317,7 @@
     },
     {
      "de": "– Seine nächste Aufgabe ist nun, in dieses höhere Selbst gewissermaßen hineinzuwachsen, das heißt, es wirklich als seine wahre Wesenheit anzusehen und auch sich dementsprechend zu verhalten.",
-     "ja": "次の課題は、いわばこの高い自己の中へ成長していくこと、つまり、それを本当に自分の真の本質とみなし、それにふさわしくふるまうことである。",
+     "ja": "次の課題は、いわばこの高い自己の中へと育っていくこと、つまり、それを本当に自分の本当の姿と見なし、それにふさわしくふるまうことである。",
      "chunks": [
       [
        "– Seine nächste Aufgabe ist nun,",
@@ -3392,7 +3392,7 @@
     },
     {
      "de": "Immer mehr erhält er nun die Vorstellung und das lebendige Gefühl davon, daß sein physischer Leib und was er vorher sein «Ich» genannt hat, nur mehr ein Werkzeug des höheren Ich ist.",
-     "ja": "自分の物質の体や、以前に「自我」と呼んでいたものが、もはや高い自我の道具にすぎないという表象と生き生きした感情を、ますます得ていく。",
+     "ja": "自分の肉体や、以前は「自我」と呼んでいたものが、いまや高い自我の道具にすぎないのだという思い描きと、生き生きした実感を、ますます強くもつようになる。",
      "chunks": [
       [
        "Immer mehr erhält er nun die Vorstellung und das lebendige Gefühl davon,",
@@ -3476,7 +3476,7 @@
     },
     {
      "de": "Er bekommt eine Empfindung gegenüber dem niederen Selbst, wie es der auf die Sinnenwelt beschränkte Mensch gegenüber einem Werkzeug oder Fahrzeug hat, deren er sich bedient.",
-     "ja": "感覚世界に限られた人が、自分の使う道具や乗り物に対してもつような感じを、低い自己に対してもつようになる。",
+     "ja": "感覚の世界のことしか知らない人が、自分の使う道具や乗り物に対してもつような感じを、低い自己に対してもつようになる。",
      "chunks": [
       [
        "Er bekommt eine Empfindung gegenüber dem niederen Selbst,",
@@ -3554,7 +3554,7 @@
     },
     {
      "de": "So wie dieser den Wagen, in dem er fährt, nicht zu seinem «Ich» rechnet, auch wenn er sagt: «Ich fahre» wie «Ich gehe», so hat der entwickelte Mensch, wenn er sagt: «Ich gehe zur Tür hinein», eigentlich die Vorstellung: «Ich trage meinen Leib zur Tür hinein.»",
-     "ja": "そうした人が「私は歩く」と同じように「私は乗っていく」と言っても、乗っている車を自分の「自我」に数えないように、発達した人は「私は戸口から入る」と言うとき、本来は「私は自分の体を戸口から運びこむ」という表象をもっている。",
+     "ja": "そういう人は、「歩いていく」と言うのと同じように「乗っていく」と言っても、乗っている車を自分の「自我」の一部だとは思わない。それと同じように、成長した人は「私は戸口から入る」と言うとき、本当は「私は自分の体を戸口から運びこむ」と思い描いているのである。",
      "chunks": [
       [
        "So wie dieser den Wagen, in dem er fährt, nicht zu seinem «Ich» rechnet,",
@@ -3623,7 +3623,7 @@
     },
     {
      "de": "Nur muß das für ihn ein so selbstverständlicher Begriff sein, daß er nicht einen Augenblick den festen Boden der physischen Welt verliert, daß niemals ein Gefühl von Entfremdung deshalb gegenüber der Sinnenwelt auftritt.",
-     "ja": "ただしそれは、その人にとってまったく当たり前の考えになっていなければならない。一瞬たりとも物質の世界の確かな地面を失わず、そのために感覚世界をよそよそしく感じることなど決してないほどに。",
+     "ja": "ただしそれは、その人にとってごく当たり前の考えになっていなければならない。一瞬たりとも物の世界のしっかりした足場を失わず、そのせいで感覚の世界をよそよそしく感じることなど決してないほどに。",
      "chunks": [
       [
        "Nur muß das für ihn ein so selbstverständlicher Begriff sein,",
@@ -3721,7 +3721,7 @@
     },
     {
      "de": "Soll der Geheimschüler nicht zum Schwärmer oder Phantasten werden, so muß er durch das höhere Bewußtsein sein Leben in der physischen Welt nicht verarmen, sondern bereichern, so wie es derjenige bereichert, der sich statt seiner Beine eines Eisenbahnzuges bedient, um einen Weg zu machen.",
-     "ja": "神秘学徒が夢想家や空想家にならないためには、高い意識によって物質の世界での生活を貧しくするのではなく、豊かにしなければならない。道を行くのに自分の脚の代わりに汽車を使う人が、それで生活を豊かにするのと同じように。",
+     "ja": "神秘学徒が夢見がちな人や空想家にならないためには、高い意識によって物の世界での暮らしを貧しくするのではなく、豊かにしなければならない。どこかへ行くのに、自分の足の代わりに汽車を使う人が、それによって暮らしを豊かにするのと同じように。",
      "chunks": [
       [
        "Soll der Geheimschüler nicht zum Schwärmer oder Phantasten werden,",
@@ -3852,7 +3852,7 @@
    "sentences": [
     {
      "de": "Hat es der Geheimschüler zu einem solchen Leben in seinem höheren Ich gebracht, dann – oder vielmehr schon während der Aneignung des höheren Bewußtseins – wird ihm klar, wie er die geistige Wahrnehmungskraft in dem in der Herzgegend erzeugten Organ zum Dasein erwecken und durch die in den vorigen Kapiteln charakterisierten Strömungen leiten kann.",
-     "ja": "神秘学徒が高い自我の中でのこうした生き方に至ると、あるいはむしろ高い意識を身につけている途中ですでに、心臓のあたりにつくられた器官の中で霊的な知覚の力を目覚めさせ、それを前の章で述べた流れによって導くにはどうすればよいかが、はっきりしてくる。",
+     "ja": "神秘学徒がこうして高い自我の中で生きられるようになると、あるいはむしろ、高い意識を身につけていく途中ですでに、どうすれば心臓のあたりにできた器官の中で霊の知覚の力を呼び覚まし、それを前の章で述べた流れによって導いていけるかが、はっきりしてくる。",
      "chunks": [
       [
        "Hat es der Geheimschüler zu einem solchen Leben in seinem höheren Ich gebracht,",
@@ -4014,7 +4014,7 @@
     },
     {
      "de": "Diese Wahrnehmungskraft ist ein Element von höherer Stofflichkeit, das von dem genannten Organ ausgeht und in leuchtender Schönheit durch die sich bewegenden Lotusblumen und auch durch die anderen Kanäle des ausgebildeten Ätherleibes strömt.",
-     "ja": "この知覚の力は、より高次の素材からなる要素である。それはいま述べた器官から出て、動いている蓮華を通り、また育成されたエーテル体のほかの通路をも通って、輝くような美しさで流れていく。",
+     "ja": "この知覚の力は、もっと高い素材でできたものである。それはいま述べた器官から出て、動いている蓮華や、育ったエーテル体のほかの通り道を、光り輝くように美しく流れていく。",
      "chunks": [
       [
        "Diese Wahrnehmungskraft ist ein Element von höherer Stofflichkeit,",
@@ -4130,7 +4130,7 @@
     },
     {
      "de": "Es strahlt von da nach außen in die umgebende geistige Welt und macht sie geistig sichtbar, wie das von außen auf die Gegenstände fallende Sonnenlicht diese physisch sichtbar macht.",
-     "ja": "そこから外へ、まわりの霊界へと放射され、外から物に当たる太陽の光が物を物質的に見えるようにするように、霊界を霊的に見えるようにする。",
+     "ja": "そしてそこから外へ、まわりの霊の世界へと光を放ち、外から物に当たる日の光が物を目に見えるようにするのと同じように、霊の世界を霊の目に見えるようにするのである。",
      "chunks": [
       [
        "Es strahlt von da nach außen in die umgebende geistige Welt",
@@ -4227,7 +4227,7 @@
    "sentences": [
     {
      "de": "Wie diese Wahrnehmungskraft im Herzorgane erzeugt wird, das kann nur allmählich im Ausbilden selbst verstanden werden.",
-     "ja": "この知覚力が心臓の器官でどのようにつくられるかは、育成そのものの中で少しずつしか理解できない。",
+     "ja": "この知覚の力が心臓の器官でどのようにして生まれるかは、実際に育てていく中で、少しずつしか分からない。",
      "chunks": [
       [
        "Wie diese Wahrnehmungskraft im Herzorgane erzeugt wird,",
@@ -4291,7 +4291,7 @@
    "sentences": [
     {
      "de": "Deutlich als Gegenstände und Wesen wahrnehmbar wird die geistige Welt eigentlich erst für einen Menschen, der in solcher Art das charakterisierte Wahrnehmungsorgan durch seinen Ätherleib und nach der Außenwelt senden kann, um damit die Gegenstände zu beleuchten.",
-     "ja": "霊界が、対象や存在としてはっきり知覚できるものになるのは、本来、ここに述べた知覚器官をこのようにエーテル体を通して外の世界へ送り出し、それで対象を照らすことのできる人にとってだけである。",
+     "ja": "霊の世界が、物や存在としてはっきり見えてくるのは、本来、ここに述べた知覚の器官を、こうしてエーテル体を通して外へ送りだし、それで物を照らしだせる人にとってだけである。",
      "chunks": [
       [
        "Deutlich als Gegenstände und Wesen wahrnehmbar",
@@ -4419,7 +4419,7 @@
     },
     {
      "de": "– Man sieht daraus, daß ein vollkommenes Bewußtsein von einem Gegenstande der geistigen Welt nur unter der Bedingung entstehen kann, daß der Mensch selbst das Geisteslicht auf ihn wirft.",
-     "ja": "このことから、霊界の対象についての完全な意識は、人間自身が霊の光をそれに投げかけるという条件のもとでしか生じないことがわかる。",
+     "ja": "このことから、霊の世界の物をすっかり意識するには、人が自分でそれに霊の光を投げかけなければならない、ということが分かる。",
      "chunks": [
       [
        "– Man sieht daraus,",
@@ -4514,7 +4514,7 @@
     },
     {
      "de": "In Wahrheit wohnt nun das «Ich», welches dieses Wahrnehmungsorgan erzeugt, gar nicht im physischen Menschenkörper, sondern, wie gezeigt worden ist, außerhalb desselben.",
-     "ja": "ところで実際には、この知覚器官をつくり出す「自我」は、物質の人体の中にはまったく住んでおらず、すでに示したように、その外にある。",
+     "ja": "ところで実際には、この知覚の器官を生みだす「自我」は、肉体の中に住んでいるのではまったくなく、すでに示したように、その外にいる。",
      "chunks": [
       [
        "In Wahrheit wohnt nun das «Ich», welches dieses Wahrnehmungsorgan erzeugt,",
@@ -4598,7 +4598,7 @@
     },
     {
      "de": "Das Herzorgan ist nur der Ort, wo der Mensch von außen her dieses geistige Lichtorgan entfacht.",
-     "ja": "心臓の器官は、人間が外からこの霊的な光の器官に火をともす場所にすぎない。",
+     "ja": "心臓の器官は、人が外から、この霊の光の器官に火をともす場所にすぎない。",
      "chunks": [
       [
        "Das Herzorgan ist nur der Ort,",
@@ -4663,7 +4663,7 @@
     },
     {
      "de": "Würde er es nicht hier, sondern an einem anderen Orte entzünden, so hätten die durch dasselbe zustande gebrachten geistigen Wahrnehmungen keinen Zusammenhang mit der physischen Welt.",
-     "ja": "もしここではなく別の場所でそれに火をともしたなら、それによって生じる霊的な知覚は、物質の世界とつながりをもたないだろう。",
+     "ja": "もしここではなく、どこか別の場所で火をともしたなら、それで生まれる霊の知覚は、物の世界と何のつながりももたないだろう。",
      "chunks": [
       [
        "Würde er es nicht hier, sondern an einem anderen Orte entzünden,",
@@ -4746,7 +4746,7 @@
     },
     {
      "de": "Aber der Mensch soll ja alles höhere Geistige eben auf die physische Welt beziehen und durch sich in die letztere hereinwirken lassen.",
-     "ja": "けれども人間は、高い霊的なものすべてをまさに物質の世界に関係づけ、自分を通して物質の世界に働きこませるべきなのである。",
+     "ja": "けれども人は、高い霊のものをすべて、まさに物の世界と結びつけ、自分を通してその世界に働きかけさせるべきなのである。",
      "chunks": [
       [
        "Aber der Mensch soll ja alles höhere Geistige eben auf die physische Welt beziehen",
@@ -4811,7 +4811,7 @@
     },
     {
      "de": "Das Herzorgan ist gerade dasjenige, durch welches das höhere Ich das sinnliche Selbst zu seinem Werkzeug macht und von dem aus dies letztere gehandhabt wird.",
-     "ja": "心臓の器官こそ、高い自我が感覚的な自己を自分の道具とし、そこからこの感覚的な自己を動かすための器官なのである。",
+     "ja": "心臓の器官こそ、高い自我が感覚の世界に生きる自己を自分の道具にし、そこからそれを動かしていくための器官なのである。",
      "chunks": [
       [
        "Das Herzorgan ist gerade dasjenige,",
@@ -4887,7 +4887,7 @@
    "sentences": [
     {
      "de": "Nun ist die Empfindung, welche der entwickelte Mensch gegenüber den Dingen der geistigen Welt hat, eine andere als die, welche dem Sinnenmenschen gegenüber der physischen Welt eigen ist.",
-     "ja": "さて、発達した人が霊界の事物に対してもつ感じ方は、感覚の人が物質の世界に対してもつ感じ方とは違う。",
+     "ja": "さて、成長した人が霊の世界の物事に対してもつ感じ方は、感覚の世界だけに生きる人が物の世界に対してもつ感じ方とは違う。",
      "chunks": [
       [
        "Nun ist die Empfindung, welche der entwickelte Mensch gegenüber den Dingen der geistigen Welt hat,",
@@ -4957,7 +4957,7 @@
     },
     {
      "de": "Der letztere fühlt sich an einem gewissen Orte der Sinnenwelt, und die wahrgenommenen Gegenstände sind für ihn «außerhalb».",
-     "ja": "感覚の人は、感覚世界のある場所に自分がいると感じ、知覚された対象は、その人にとって「外」にある。",
+     "ja": "感覚の世界だけに生きる人は、自分が感覚の世界のどこかある場所にいると感じ、目にする物は、その人にとって「外」にある。",
      "chunks": [
       [
        "Der letztere fühlt sich an einem gewissen Orte der Sinnenwelt,",
@@ -5015,7 +5015,7 @@
     },
     {
      "de": "Der geistig entwickelte Mensch dagegen fühlt sich mit dem geistigen Gegenstande seiner Wahrnehmung wie vereinigt, wie «im Innern» desselben.",
-     "ja": "これに対して霊的に発達した人は、自分の知覚する霊的な対象と一つになっているように、その「内」にいるように感じる。",
+     "ja": "それに対して、霊の成長をとげた人は、自分が感じとっている霊のものと一つになっているように、その「中」にいるように感じる。",
      "chunks": [
       [
        "Der geistig entwickelte Mensch dagegen fühlt sich",
@@ -5104,7 +5104,7 @@
     },
     {
      "de": "Er wandelt in der Tat im Geistesraume von Ort zu Ort.",
-     "ja": "実際に霊の空間の中を、場所から場所へと歩く。",
+     "ja": "実際に、霊の空間を、あちらからこちらへと歩きまわるのである。",
      "chunks": [
       [
        "Er wandelt in der Tat im Geistesraume von Ort zu Ort.",
@@ -5171,7 +5171,7 @@
     },
     {
      "de": "Er ist zunächst nirgends zu Hause.",
-     "ja": "さしあたりは、どこにも住まいがない。",
+     "ja": "さしあたりは、どこにも自分の居場所がない。",
      "chunks": [
       [
        "Er ist zunächst nirgends zu Hause.",
@@ -5196,7 +5196,7 @@
     },
     {
      "de": "– Bliebe er bei dieser bloßen Wanderschaft, dann könnte er keinen Gegenstand im geistigen Raume wirklich bestimmen.",
-     "ja": "もしこのさすらいだけにとどまるなら、霊の空間のどの対象も本当には定められないだろう。",
+     "ja": "もしこうしてさまよっているだけなら、霊の空間にあるどんな物も、本当にどこにあるか見定めることはできないだろう。",
      "chunks": [
       [
        "– Bliebe er bei dieser bloßen Wanderschaft,",
@@ -5254,7 +5254,7 @@
     },
     {
      "de": "Wie man einen Gegenstand oder Ort im physischen Raume dadurch bestimmt, daß man von einem gewissen Punkte ausgeht, so muß das auch in der erreichten anderen Welt der Fall sein.",
-     "ja": "物質の空間である点から出発することで対象や場所を定めるように、到達した別の世界でもそうでなければならない。",
+     "ja": "物の空間では、ある決まった点を出発点にして物や場所の位置を決めるように、たどりついた別の世界でも、そうでなければならない。",
      "chunks": [
       [
        "Wie man einen Gegenstand oder Ort im physischen Raume dadurch bestimmt,",
@@ -5331,7 +5331,7 @@
     },
     {
      "de": "Man muß sich auch da irgendwo einen Ort suchen, den man zunächst ganz genau erforscht und geistig für sich in Besitz nimmt.",
-     "ja": "そこでもどこかに一つの場所を探し、まずそこを正確に探究し、霊的に自分のものにしなければならない。",
+     "ja": "そこでもどこかに一つの場所を見つけ、まずそこをすみずみまで調べあげ、霊の上で自分のものにしなければならない。",
      "chunks": [
       [
        "Man muß sich auch da irgendwo einen Ort suchen,",
@@ -5394,7 +5394,7 @@
     },
     {
      "de": "In diesem Orte muß man sich eine geistige Heimat gründen und dann alles andere zu dieser Heimat in ein Verhältnis setzen.",
-     "ja": "この場所に霊の故郷を築き、ほかのすべてをこの故郷と関係づけなければならない。",
+     "ja": "その場所に霊のふるさとを築き、ほかのすべてを、そのふるさととの関係で見ていかなければならない。",
      "chunks": [
       [
        "In diesem Orte muß man sich eine geistige Heimat gründen",
@@ -5438,7 +5438,7 @@
     },
     {
      "de": "Auch der in der physischen Welt lebende Mensch sieht ja alles so, wie es die Vorstellungen seiner physischen Heimat mit sich bringen.",
-     "ja": "物質の世界に生きる人も、すべてを、自分の物質の故郷の表象がもたらすように見ている。",
+     "ja": "物の世界に生きる人も、すべてを、自分の生まれ育った土地で身につけた思い描きを通して見ている。",
      "chunks": [
       [
        "Auch der in der physischen Welt lebende Mensch sieht ja alles so,",
@@ -5475,7 +5475,7 @@
     },
     {
      "de": "Ein Berliner beschreibt unwillkürlich London anders als ein Pariser.",
-     "ja": "ベルリンの人は、パリの人とは知らず知らずに違ったふうにロンドンを描く。",
+     "ja": "ベルリンの人とパリの人とでは、ロンドンのことを、知らず知らずのうちに違ったふうに語るものである。",
      "chunks": [
       [
        "Ein Berliner beschreibt unwillkürlich London anders als ein Pariser.",
@@ -5498,7 +5498,7 @@
     },
     {
      "de": "Nur ist es mit der geistigen Heimat doch anders als mit der physischen.",
-     "ja": "ただし、霊の故郷は、物質の故郷とはやはり違う。",
+     "ja": "ただし、霊のふるさとは、物の世界のふるさととはやはり違う。",
      "chunks": [
       [
        "Nur ist es mit der geistigen Heimat doch anders als mit der physischen.",
@@ -5530,7 +5530,7 @@
     },
     {
      "de": "In die letztere ist man ohne sein Zutun hineingeboren, in ihr hat man während der Jugendzeit eine Reihe von Vorstellungen instinktiv aufgenommen, von denen fortan alles unwillkürlich beleuchtet wird.",
-     "ja": "物質の故郷には自分の関与なしに生まれついており、若いころにそこで一連の表象を本能的に受け入れ、それ以後すべてがそれによって知らず知らず照らされる。",
+     "ja": "物の世界のふるさとには、自分では何もしないうちに生まれついていて、子どものころにそこで、知らず知らずたくさんの思い描きを身につけ、その後はすべてが、知らぬまにそれに照らされて見えるようになる。",
      "chunks": [
       [
        "In die letztere ist man ohne sein Zutun hineingeboren,",
@@ -5635,7 +5635,7 @@
     },
     {
      "de": "Die geistige Heimat hat man sich aber mit vollem Bewußtsein selbst gebildet.",
-     "ja": "これに対して霊の故郷は、十分な意識をもって自分で形づくったものである。",
+     "ja": "これに対して霊のふるさとは、はっきりした意識をもって、自分で築いたものである。",
      "chunks": [
       [
        "Die geistige Heimat hat man sich aber mit vollem Bewußtsein selbst gebildet.",
@@ -5667,7 +5667,7 @@
     },
     {
      "de": "Man urteilt von ihr ausgehend deshalb auch in voller lichter Freiheit.",
-     "ja": "ですから、そこから出発して判断するときも、完全に明るい自由のうちに判断する。",
+     "ja": "だから、そこを出発点にして判断するときも、すっかり澄みきった自由の中で判断するのである。",
      "chunks": [
       [
        "Man urteilt von ihr ausgehend deshalb auch in voller lichter Freiheit.",
@@ -5699,7 +5699,7 @@
     },
     {
      "de": "Dieses Bilden einer geistigen Heimat nennt man in der Sprache der Geheimwissenschaft «eine Hütte bauen».",
-     "ja": "この霊の故郷を形づくることを、神秘学の言葉では「小屋を建てる」と言う。",
+     "ja": "この霊のふるさとを築くことを、神秘学の言葉では「小屋を建てる」という。",
      "chunks": [
       [
        "Dieses Bilden einer geistigen Heimat",
@@ -5746,7 +5746,7 @@
    "sentences": [
     {
      "de": "Das geistige Schauen auf dieser Stufe erstreckt sich zunächst auf die geistigen Gegenbilder der physischen Welt, soweit diese Gegenbilder in der sogenannten astralen Welt liegen.",
-     "ja": "この段階での霊的な直観は、さしあたり物質の世界の霊的な対応像のうち、いわゆるアストラル界にあるものに及ぶ。",
+     "ja": "この段階での霊の見る力は、さしあたり、物の世界に対応する霊の像のうち、いわゆるアストラル界にあるものに及ぶ。",
      "chunks": [
       [
        "Das geistige Schauen auf dieser Stufe erstreckt sich zunächst",
@@ -5851,7 +5851,7 @@
     },
     {
      "de": "In dieser Welt befindet sich alles dasjenige, was seinem Wesen nach gleich den menschlichen Trieben, Gefühlen, Begierden und Leidenschaften ist.",
-     "ja": "この世界には、その本質からして人間の衝動、感情、欲望、情熱と同じであるものすべてがある。",
+     "ja": "この世界には、性質からいえば人の衝動や気持ちや欲望や情熱と同じものが、すべてある。",
      "chunks": [
       [
        "In dieser Welt befindet sich alles dasjenige,",
@@ -5930,7 +5930,7 @@
     },
     {
      "de": "Denn zu allen den Menschen umgebenden Sinnesdingen gehören auch Kräfte, die mit diesen menschlichen verwandt sind.",
-     "ja": "というのも、人間をとりまくすべての感覚の事物には、こうした人間の力と類縁の力もそなわっているからである。",
+     "ja": "というのも、人のまわりにある感覚でとらえられる物には、どれも、そうした人の力と同じたぐいの力がそなわっているからである。",
      "chunks": [
       [
        "Denn zu allen den Menschen umgebenden Sinnesdingen gehören auch Kräfte,",
@@ -5988,7 +5988,7 @@
     },
     {
      "de": "Ein Kristall zum Beispiel wird in seine Form gegossen durch Kräfte, die sich der höheren Anschauung gegenüber ausnehmen wie ein Trieb, der im Menschen wirkt.",
-     "ja": "たとえば結晶は、高次の直観に対しては人間の中で働く衝動のように見える力によって、その形に鋳こまれる。",
+     "ja": "たとえば結晶は、高い目で見ると、人の中で働く衝動のように見える力によって、型に流しこまれるようにして形づくられる。",
      "chunks": [
       [
        "Ein Kristall zum Beispiel wird in seine Form gegossen durch Kräfte,",
@@ -6080,7 +6080,7 @@
     },
     {
      "de": "Durch ähnliche Kräfte wird der Saft durch die Gefäße der Pflanze geleitet, werden die Blüten zur Entfaltung, die Samenkapseln zum Aufspringen gebracht.",
-     "ja": "似た力によって、樹液が植物の管を通って導かれ、花が開かれ、種の莢がはじけさせられる。",
+     "ja": "似た力によって、植物の管の中を樹液がめぐり、花が開き、種のさやがはじける。",
      "chunks": [
       [
        "Durch ähnliche Kräfte wird der Saft durch die Gefäße der Pflanze geleitet,",
@@ -6158,7 +6158,7 @@
     },
     {
      "de": "Alle diese Kräfte gewinnen Form und Farbe für die entwickelten geistigen Wahrnehmungsorgane, wie die Gegenstände der physischen Welt Form und Farbe für das physische Auge haben.",
-     "ja": "物質の世界の対象が物質の目に対して形と色をもつように、これらの力はすべて、発達した霊的な知覚器官に対して形と色を得る。",
+     "ja": "物の世界の物が肉体の目に形と色を見せるように、こうした力はみな、育った霊の知覚器官に対して、形と色をもって現れる。",
      "chunks": [
       [
        "Alle diese Kräfte gewinnen Form und Farbe für die entwickelten geistigen Wahrnehmungsorgane,",
@@ -6238,7 +6238,7 @@
     },
     {
      "de": "Der Geheimschüler sieht auf der geschilderten Stufe seiner Entwickelung nicht nur den Kristall, die Pflanze, sondern auch die gekennzeichneten geistigen Kräfte.",
-     "ja": "描いた発達段階の神秘学徒は、結晶や植物だけでなく、特徴づけた霊的な力も見る。",
+     "ja": "この段階まで成長した神秘学徒は、結晶や植物だけでなく、いま述べた霊の力も見るのである。",
      "chunks": [
       [
        "Der Geheimschüler sieht auf der geschilderten Stufe seiner Entwickelung",
@@ -6323,7 +6323,7 @@
     },
     {
      "de": "Und er sieht die tierischen und menschlichen Triebe nicht nur durch die physischen Lebensäußerungen ihrer Träger, sondern auch unmittelbar als Gegenstände, wie er in der physischen Welt Tische und Stühle sieht.",
-     "ja": "そして動物や人間の衝動を、その担い手の物質的な生命の表れを通してだけでなく、物質の世界で机や椅子を見るように、じかに対象として見る。",
+     "ja": "そして動物や人の衝動を、それをもつものの体に表れる命の動きを通してだけでなく、物の世界で机や椅子を見るように、じかに物として見る。",
      "chunks": [
       [
        "Und er sieht die tierischen und menschlichen Triebe",
@@ -6415,7 +6415,7 @@
     },
     {
      "de": "Die ganze Instinkt-, Trieb-, Wunsch-, Leidenschaftswelt eines Tieres oder Menschen wird zu der astralen Wolke, in welche das Wesen eingehüllt wird, zur Aura.",
-     "ja": "動物や人間の本能、衝動、願い、情熱の世界全体が、その存在を包むアストラルの雲、オーラになる。",
+     "ja": "動物や人の本能、衝動、願い、情熱の世界全体が、その存在を包みこむアストラルの雲、つまりオーラになっているのである。",
      "chunks": [
       [
        "Die ganze Instinkt-, Trieb-, Wunsch-, Leidenschaftswelt eines Tieres oder Menschen",
@@ -6479,7 +6479,7 @@
    "sentences": [
     {
      "de": "Weiter nimmt der Hellseher auf dieser Stufe seiner Entwickelung auch Dinge wahr, die sich der sinnlichen Auffassung fast oder vollständig entziehen.",
-     "ja": "さらに霊視者はこの発達段階で、感覚的なとらえ方からほとんど、あるいは完全に逃れている事物も知覚する。",
+     "ja": "さらにこの段階の霊視者は、感覚ではほとんど、あるいはまったくとらえられないものも感じとる。",
      "chunks": [
       [
        "Weiter nimmt der Hellseher auf dieser Stufe seiner Entwickelung auch Dinge wahr,",
@@ -6558,7 +6558,7 @@
     },
     {
      "de": "Er kann zum Beispiel den astralen Unterschied merken zwischen einem Raume, der zum großen Teile mit niedrig gesinnten Menschen erfüllt ist, und einem solchen, in dem hochgesinnte Personen anwesend sind.",
-     "ja": "たとえば、低い心持ちの人々でほとんどいっぱいの部屋と、気高い心持ちの人々がいる部屋とでは、アストラルな違いがあることに気づくことができる。",
+     "ja": "たとえば、さもしい心の人がほとんどを占めている部屋と、気高い心の人たちがいる部屋とでは、アストラルの上で違いがあることが分かる。",
      "chunks": [
       [
        "Er kann zum Beispiel den astralen Unterschied merken",
@@ -6649,7 +6649,7 @@
     },
     {
      "de": "In einem Krankenhause ist nicht nur die physische, sondern auch die geistige Atmosphäre eine andere als in einem Tanzsaale.",
-     "ja": "病院では、物質的な雰囲気だけでなく霊的な雰囲気も、ダンスホールとは違う。",
+     "ja": "病院は、物の上での空気だけでなく、霊の上での空気も、ダンスホールとは違っている。",
      "chunks": [
       [
        "In einem Krankenhause ist nicht nur die physische,",
@@ -6706,7 +6706,7 @@
     },
     {
      "de": "Eine Handelsstadt hat eine andere astrale Luft als ein Universitätsort.",
-     "ja": "商業都市は、大学町とは違うアストラルな空気をもっている。",
+     "ja": "商業の町には、大学町とは違ったアストラルの空気がただよっている。",
      "chunks": [
       [
        "Eine Handelsstadt hat eine andere astrale Luft als ein Universitätsort.",
@@ -6750,7 +6750,7 @@
     },
     {
      "de": "Zunächst wird das Wahrnehmungsvermögen des hellsehend gewordenen Menschen für solche Dinge nur schwach entwickelt sein.",
-     "ja": "さしあたり、霊視するようになった人のこうした事物への知覚能力は、弱くしか発達していないだろう。",
+     "ja": "さしあたり、霊視するようになった人がこうしたものを感じとる力は、まだ弱いだろう。",
      "chunks": [
       [
        "Zunächst wird das Wahrnehmungsvermögen des hellsehend gewordenen Menschen",
@@ -6808,7 +6808,7 @@
     },
     {
      "de": "Es wird sich zu den zuerst genannten Gegenständen so verhalten wie das Traumbewußtsein des Sinnenmenschen zu seinem Wachbewußtsein.",
-     "ja": "それは、最初に挙げた対象に対して、感覚の人の夢の意識が目覚めた意識に対するような関係にあるだろう。",
+     "ja": "それは、最初に挙げた物に比べると、感覚の世界だけに生きる人の夢の意識と、目覚めた意識のような違いがあるだろう。",
      "chunks": [
       [
        "Es wird sich zu den zuerst genannten Gegenständen so verhalten",
@@ -6867,7 +6867,7 @@
     },
     {
      "de": "Aber allmählich wird er auch auf dieser Stufe voll erwachen.",
-     "ja": "けれどもしだいに、この段階でも完全に目覚めていく。",
+     "ja": "けれども少しずつ、この段階でもすっかり目覚めていく。",
      "chunks": [
       [
        "Aber allmählich wird er auch auf dieser Stufe voll erwachen.",
@@ -6912,7 +6912,7 @@
    "sentences": [
     {
      "de": "Die höchste Errungenschaft des Hellsehers, der den charakterisierten Grad des Schauens erreicht hat, ist diejenige, auf welcher sich ihm die astralen Gegenwirkungen der tierischen und menschlichen Triebe und Leidenschaften zeigen.",
-     "ja": "ここに述べた程度の直観に達した霊視者がこの段階で到達する最高のものは、動物や人間の衝動や情熱がアストラル界に引き起こす反作用が見えるようになることである。",
+     "ja": "ここに述べたところまで見る力が育った霊視者が、この段階で手にする最も高いものは、動物や人の衝動や情熱がアストラル界にはね返してくるものが見えるようになることである。",
      "chunks": [
       [
        "Die höchste Errungenschaft des Hellsehers,",
@@ -7028,7 +7028,7 @@
     },
     {
      "de": "Eine liebevolle Handlung hat eine andere astrale Begleiterscheinung als eine solche, die vom Hasse ausgeht.",
-     "ja": "愛にあふれた行いは、憎しみから出る行いとは違うアストラルな随伴現象をもっている。",
+     "ja": "愛にあふれた行いには、憎しみから出た行いとは違うアストラルの現れがついてくる。",
      "chunks": [
       [
        "Eine liebevolle Handlung hat eine andere astrale Begleiterscheinung",
@@ -7093,7 +7093,7 @@
     },
     {
      "de": "Die sinnlose Begierde stellt außer sich selbst noch ein häßliches astrales Gegenbild dar, die auf Hohes gerichtete Empfindung dagegen ein schönes.",
-     "ja": "意味のない欲望は、自分自身の姿のほかに、さらに醜いアストラルな対応像を示す。これに対して、高いものへ向かう感情は美しい対応像を示す。",
+     "ja": "むやみな欲望は、それ自体の姿のほかに、もう一つ醜いアストラルの映し姿を見せる。これに対して、高いものへ向かう気持ちは美しい映し姿を見せる。",
      "chunks": [
       [
        "Die sinnlose Begierde stellt außer sich selbst noch ein häßliches astrales Gegenbild dar,",
@@ -7171,7 +7171,7 @@
     },
     {
      "de": "Diese Gegenbilder sind während des physischen Menschenlebens nur schwach zu sehen.",
-     "ja": "これらの対応像は、人間が物質の世界で生きているあいだは弱くしか見えない。",
+     "ja": "こうした映し姿は、人が肉体をもって生きているあいだは、かすかにしか見えない。",
      "chunks": [
       [
        "Diese Gegenbilder sind während des physischen Menschenlebens nur schwach zu sehen.",
@@ -7217,7 +7217,7 @@
     },
     {
      "de": "Denn ihre Stärke wird durch das Leben in der physischen Welt beeinträchtigt.",
-     "ja": "その強さが、物質の世界での生活によって損なわれるからである。",
+     "ja": "物の世界での暮らしのせいで、その強さがそがれているからである。",
      "chunks": [
       [
        "Denn ihre Stärke wird durch das Leben in der physischen Welt beeinträchtigt.",
@@ -7256,7 +7256,7 @@
     },
     {
      "de": "Ein Wunsch nach einem Gegenstande erzeugt zum Beispiel ein solches Spiegelbild außer dem, als welches dieser Wunsch selbst in der astralen Welt erscheint.",
-     "ja": "たとえば、ある対象を求める願いは、その願い自体がアストラル界に現れる姿のほかに、こうした鏡像をも生み出す。",
+     "ja": "たとえば、ある物を欲しがる願いは、その願いそのものがアストラル界に現れる姿のほかに、こうした映し姿をも生みだしている。",
      "chunks": [
       [
        "Ein Wunsch nach einem Gegenstande erzeugt zum Beispiel ein solches Spiegelbild",
@@ -7328,7 +7328,7 @@
     },
     {
      "de": "Wird aber der Wunsch durch das Erlangen des physischen Gegenstandes befriedigt oder ist wenigstens die Möglichkeit zu solcher Befriedigung vorhanden, so wird das Gegenbild nur ein sehr schwacher Schein sein.",
-     "ja": "けれども願いが物質的な対象を手に入れることで満たされるか、少なくともそうした満足の可能性があるなら、対応像はごく弱い輝きにすぎないだろう。",
+     "ja": "けれども、その物を手に入れて願いが満たされるか、少なくとも満たされる見込みがあるなら、映し姿はごくかすかな光にすぎない。",
      "chunks": [
       [
        "Wird aber der Wunsch durch das Erlangen des physischen Gegenstandes befriedigt",
@@ -7426,7 +7426,7 @@
     },
     {
      "de": "Zu seiner vollen Geltung gelangt es erst nach dem Tode des Menschen, wenn die Seele noch immer, ihrer Natur nach, solchen Wunsch hegen muß, ihn aber nicht mehr befriedigen kann, weil der Gegenstand und auch das physische Organ dazu fehlen.",
-     "ja": "対応像がその力を十分に発揮するのは、人間が死んでからである。そのとき魂は、その本性からしてなおそうした願いを抱かずにいられないのに、対象もそれを満たす体の器官もないので、もはやそれを満たすことができない。",
+     "ja": "映し姿がその力をすっかり表すのは、人が死んでからである。そのとき魂は、その性質上なおそうした願いを抱かずにいられないのに、欲しい物も、それを満たす体の器官もないので、もう願いを満たすことができない。",
      "chunks": [
       [
        "Zu seiner vollen Geltung gelangt es erst nach dem Tode des Menschen,",
@@ -7536,7 +7536,7 @@
     },
     {
      "de": "Der sinnlich veranlagte Mensch wird auch nach seinem Tode zum Beispiel die Gier nach Gaumengenuß haben.",
-     "ja": "感覚的な素質の人は、たとえば死後も、舌の楽しみへの渇望をもつだろう。",
+     "ja": "たとえば、感覚の楽しみに傾きやすい人は、死んでからも、おいしいものを食べたいという渇きをもち続けるだろう。",
      "chunks": [
       [
        "Der sinnlich veranlagte Mensch wird auch nach seinem Tode",
@@ -7600,7 +7600,7 @@
     },
     {
      "de": "Ihm fehlt jetzt aber die Möglichkeit der Befriedigung, da er doch keinen Gaumen mehr hat.",
-     "ja": "けれどももう舌がないので、満足の可能性がない。",
+     "ja": "けれどもいまや、それを満たすすべがない。もう舌がないのだから。",
      "chunks": [
       [
        "Ihm fehlt jetzt aber die Möglichkeit der Befriedigung,",
@@ -7644,7 +7644,7 @@
     },
     {
      "de": "Das hat zur Folge, daß der Wunsch ein besonders heftiges Gegenbild erzeugt, von dem die Seele dann gequält wird.",
-     "ja": "その結果、願いがとりわけ激しい対応像をつくり出し、魂はそれに苦しめられる。",
+     "ja": "その結果、願いがとりわけ激しい映し姿を生みだし、魂はそれに苦しめられるのである。",
      "chunks": [
       [
        "Das hat zur Folge,",
@@ -7714,7 +7714,7 @@
     },
     {
      "de": "Man nennt diese Erfahrungen durch die Gegenbilder der niederen Seelennatur nach dem Tode die Erlebnisse im Seelenreich, besonders in dem Orte der Begierden.",
-     "ja": "死後のこうした低い魂の本性の対応像による経験を、魂の国での体験、とくに欲望の場所での体験と呼ぶ。",
+     "ja": "死んだあと、魂の低い性質のこうした映し姿によって味わう体験を、魂の国での体験、とりわけ欲望の場所での体験と呼ぶ。",
      "chunks": [
       [
        "Man nennt diese Erfahrungen durch die Gegenbilder der niederen Seelennatur nach dem Tode",
@@ -7785,7 +7785,7 @@
     },
     {
      "de": "Sie schwinden erst, wenn die Seele sich geläutert hat von allen nach der physischen Welt hinzielenden Begierden.",
-     "ja": "それは、魂が物質の世界へ向かうあらゆる欲望から浄められて初めて消える。",
+     "ja": "それは、魂が物の世界へ向かう欲望のすべてから清められたとき、はじめて消える。",
      "chunks": [
       [
        "Sie schwinden erst,",
@@ -7850,7 +7850,7 @@
     },
     {
      "de": "Dann steigt diese Seele erst in das höhere Gebiet (Geisteswelt) auf.",
-     "ja": "そのとき初めて、この魂はより高い領域（霊界）へと昇る。",
+     "ja": "そのときはじめて、魂はより高い領域（霊の世界）へとのぼっていく。",
      "chunks": [
       [
        "Dann steigt diese Seele erst in das höhere Gebiet (Geisteswelt) auf.",
@@ -7896,7 +7896,7 @@
     },
     {
      "de": "– Wenn auch diese Gegenbilder beim noch physisch lebenden Menschen schwach sind: sie sind doch vorhanden und begleiten ihn als seine Begierden-Anlage, wie den Kometen sein Schweif begleitet.",
-     "ja": "これらの対応像は、まだ物質的に生きている人間では弱いとしても、やはり存在していて、彗星に尾がついてまわるように、その人の欲望の素質としてついてまわる。",
+     "ja": "こうした映し姿は、まだ肉体をもって生きている人では弱いとはいえ、やはりそこにあって、彗星に尾がついてまわるように、その人の欲望の素質としてついてまわっている。",
      "chunks": [
       [
        "– Wenn auch diese Gegenbilder beim noch physisch lebenden Menschen schwach sind:",
@@ -7981,7 +7981,7 @@
     },
     {
      "de": "Und der Hellseher kann sie sehen, wenn er die entsprechende Entwickelungsstufe erreicht hat.",
-     "ja": "そして霊視者は、それに応じた発達段階に達すれば、それを見ることができる。",
+     "ja": "そして霊視者は、それにふさわしい段階まで成長すれば、それを見ることができる。",
      "chunks": [
       [
        "Und der Hellseher kann sie sehen,",
@@ -8029,7 +8029,7 @@
    "sentences": [
     {
      "de": "In solchen Erfahrungen und in allen denen, welche damit verwandt sind, lebt der Geheimschüler in dem Stadium, das beschrieben worden ist.",
-     "ja": "こうした経験や、それと類縁のあらゆる経験の中で、神秘学徒は描いた段階を生きている。",
+     "ja": "ここに述べた段階の神秘学徒は、こうした体験や、それに似たあらゆる体験の中で生きている。",
      "chunks": [
       [
        "In solchen Erfahrungen und in allen denen, welche damit verwandt sind,",
@@ -8088,7 +8088,7 @@
     },
     {
      "de": "Bis zu noch höheren geistigen Erlebnissen kann er es auf dieser Entwickelungsstufe noch nicht bringen.",
-     "ja": "この発達段階では、まだもっと高い霊的な体験にまでは至れない。",
+     "ja": "この段階では、それより高い霊の体験にまでは、まだたどりつけない。",
      "chunks": [
       [
        "Bis zu noch höheren geistigen Erlebnissen",
@@ -8131,7 +8131,7 @@
     },
     {
      "de": "Er muß von da an noch höher aufwärts steigen.",
-     "ja": "そこからさらに上へ昇っていかなければならない。",
+     "ja": "ここからさらに、上へとのぼっていかなければならない。",
      "chunks": [
       [
        "Er muß von da an noch höher aufwärts steigen.",

@@ -70,11 +70,17 @@ function splitNotes(t) {
 const DE_PARTS = [['ja', '文の意訳'], ['chunks', '前から読む'], ['grammar', '係り受け'], ['words', '単語']];
 const saveDeWords = () => { localStorage.deWords = JSON.stringify(DE.words); updateWordBadge(); };
 
-async function loadDeIndex() {
-  if (DE.index) return DE.index;
-  try { DE.index = await (await fetch('de/index.json')).json(); } catch { DE.index = { texts: [] }; }
+async function loadDeIndex(fresh) {
+  if (DE.index && !fresh) return DE.index;
+  try { const r = await fetch('de/index.json'); if (!r.ok) throw 0; DE.index = await r.json(); } catch { DE.index = DE.index || { texts: [] }; }
   return DE.index;
 }
+// アプリを開いたままでも新しい目次が出るよう、前に戻ってきたら目次を読み直す。変わっていれば目次の画面だけ描き直す
+document.addEventListener('visibilitychange', async () => {
+  if (document.visibilityState !== 'visible') return;
+  const old = JSON.stringify(DE.index); await loadDeIndex(true);
+  if (location.hash.startsWith('#/dework/') && JSON.stringify(DE.index) !== old) route();
+});
 const gaKey = g => String(g || '').toUpperCase().replace(/^GA0*/, 'GA');
 function deTextsFor(gas) { const ks = (gas || []).map(gaKey); return (DE.index ? DE.index.texts : []).filter(t => ks.includes(gaKey(t.ga))); }
 function deWorksFor(gas) {
@@ -100,7 +106,9 @@ const workOf = id => ((DE.index && DE.index.works) || []).find(w => w.parts.some
 const deSub = p => { const t = String(p.de || '').replace(/^Kapitel \d+:?\s*/, ''); return t ? esc(t) + ' ・ ' : ''; };
 // 著作・講演録ごとのページ：作品の情報と目次
 async function renderDeWork(id) {
-  await loadDeIndex();
+  const at = location.hash;
+  await loadDeIndex(true);
+  if (location.hash !== at) return;   // 読み込みを待つ間に別の画面へ移った
   const w = (DE.index.works || []).find(x => x.id === id);
   if (!w) { view.innerHTML = '<p class="pad">この原文は見つかりませんでした。</p>'; return; }
   setTitle(`${w.ga} 原文`);

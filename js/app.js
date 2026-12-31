@@ -15,10 +15,18 @@ async function boot() {
   await loadDict();
   await loadDeIndex();
   await loadCands();
-  window.addEventListener('hashchange', route);
+  // 新しい版が届いていたら、次に画面を移るときにアプリを読み直す（読んでいる途中や音声の再生中には読み直さない）
+  let stale = false;
+  window.addEventListener('hashchange', () => { if (stale && AUDIO.paused) { location.reload(); return; } route(); });
   $('#back').onclick = () => history.back();
   route();
-  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+  if ('serviceWorker' in navigator) {
+    const had = !!navigator.serviceWorker.controller;
+    navigator.serviceWorker.addEventListener('controllerchange', () => { if (had) stale = true; });
+    navigator.serviceWorker.register('sw.js').then(reg => {
+      document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') reg.update().catch(() => {}); });
+    }).catch(() => {});
+  }
 }
 // GA番号は3桁にそろえる（GA10 → GA010、GA104a はそのまま）
 const ga3 = g => String(g || '').replace(/^GA0*(\d+)/i, (_, n) => 'GA' + n.padStart(3, '0'));

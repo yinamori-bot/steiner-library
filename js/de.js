@@ -244,6 +244,7 @@ async function renderDe(id, startP) {
     <div class="pad-x"><h2>${esc(d.title_de)} <span class="muted">— ${esc(d.part_de)}</span></h2>
     <p class="muted small">${esc(d.title_ja)} ${esc(d.part_ja)}／${esc(d.date)} ${esc(d.place)}／注釈：${esc(d.annotator)}<br>原文：${esc(d.source)}</p>
     ${deNav(d.id, true)}
+    <p id="paracount">全${d.paragraphs.length}段落</p>
     ${d.ja_book && state.byId[d.ja_book] ? `<p class="small"><a class="link" href="#/book/${d.ja_book}">日本語訳の本（${esc(state.byId[d.ja_book].title)}）を開く</a></p>` : ''}
     ${bar}
     <p class="small muted" id="lvcount">${levelCount(d)}</p>

@@ -1,0 +1,2388 @@
+{
+ "id": "GA010_v2",
+ "ga": "GA010",
+ "title_de": "Wie erlangt man Erkenntnisse der höheren Welten?",
+ "title_ja": "いかにして高次の世界の認識を得るか",
+ "date": "Berlin, 7. September 1914",
+ "place": "",
+ "source": "Rudolf Steiner Online Archiv のテキスト（rsarchive.org/Books/GA010/German/）。明らかな読み取りの乱れは直しました。",
+ "ja_book": "f-233e99e5",
+ "part_de": "Vorrede zur fünften Auflage",
+ "part_ja": "第5版へのまえがき（1914年）",
+ "annotator": "Claude",
+ "paragraphs": [
+  {
+   "sentences": [
+    {
+     "de": "Für diese Neuauflage von «Wie erlangt man Erkenntnisse der höheren Welten?» ist die vor mehr als zehn Jahren niedergeschriebene Darstellung in allen Einzelheiten wieder durchgearbeitet worden.",
+     "ja": "『いかにして高次の世界の認識を得るか』の今回の新版のために、十年以上前に書いた文章を、細かいところまですっかり見直した。",
+     "chunks": [
+      [
+       "Für diese Neuauflage von",
+       "この新版のために、"
+      ],
+      [
+       "«Wie erlangt man Erkenntnisse der höheren Welten?»",
+       "『人はいかにして高次の世界の認識を得るか』の（新版のために）、"
+      ],
+      [
+       "ist die vor mehr als zehn Jahren niedergeschriebene Darstellung",
+       "十年以上前に書き記された叙述は"
+      ],
+      [
+       "in allen Einzelheiten wieder durchgearbeitet worden.",
+       "すべての細部においてふたたび手を入れられた。"
+      ]
+     ],
+     "grammar": [
+      "ist … durchgearbeitet worden は受動の現在完了。worden は受動の werden の過去分詞。",
+      "die … niedergeschriebene Darstellung は冠飾句。「十年以上前に書かれた」が Darstellung にかかる。"
+     ],
+     "struct": [
+      "主文 | 定 ist | 主 die vor mehr als zehn Jahren niedergeschriebene Darstellung | 末 durchgearbeitet worden | : 受動の現在完了。Für diese Neuauflage。in allen Einzelheiten。"
+     ],
+     "words": [
+      {
+       "w": "Neuauflage",
+       "lemma": "die Neuauflage",
+       "pos": "名 女 -n",
+       "ja": "新版",
+       "aid": "w_226b2f7b53"
+      },
+      {
+       "w": "erlangt",
+       "lemma": "erlangen",
+       "pos": "動 他",
+       "ja": "獲得する、得る",
+       "aid": "w_ce0c1fb407"
+      },
+      {
+       "w": "Erkenntnisse",
+       "lemma": "die Erkenntnis",
+       "pos": "名 女 -se",
+       "ja": "認識、知見",
+       "aid": "w_7e7719ee94"
+      },
+      {
+       "w": "niedergeschriebene",
+       "lemma": "niederschreiben",
+       "pos": "動 分離",
+       "ja": "書き記す（過去分詞）",
+       "aid": "w_0fd48aef23"
+      },
+      {
+       "w": "Darstellung",
+       "lemma": "die Darstellung",
+       "pos": "名 女 -en",
+       "ja": "叙述、描写",
+       "aid": "w_969babe7e2"
+      },
+      {
+       "w": "Einzelheiten",
+       "lemma": "die Einzelheit",
+       "pos": "名 女 -en",
+       "ja": "細部、個々の点",
+       "aid": "w_147ae30c6e"
+      },
+      {
+       "w": "durchgearbeitet",
+       "lemma": "durcharbeiten",
+       "pos": "動 分離",
+       "ja": "全体に手を入れる、見直す（過去分詞）",
+       "aid": "w_8c6586d34b"
+      }
+     ]
+    },
+    {
+     "de": "Das Bedürfnis nach solcher Durcharbeitung entsteht naturgemäß bei Mitteilungen über Seelenerlebnisse und Seelenwege von der Art, wie sie in diesem Buche gegeben sind.",
+     "ja": "魂の体験や魂の歩む道について、本書のようなことを伝える場合、こうした見直しが必要になるのは自然なことである。",
+     "chunks": [
+      [
+       "Das Bedürfnis nach solcher Durcharbeitung",
+       "そのような見直しへの必要は"
+      ],
+      [
+       "entsteht naturgemäß bei Mitteilungen",
+       "当然ながら報告の場合に生じる、"
+      ],
+      [
+       "über Seelenerlebnisse und Seelenwege von der Art,",
+       "種類の、魂の体験と魂の道についての（報告の場合に）、"
+      ],
+      [
+       "wie sie in diesem Buche gegeben sind.",
+       "それらがこの本の中で与えられているような（種類の）。"
+      ]
+     ],
+     "grammar": [
+      "Bedürfnis nach et.³「〜への必要、欲求」。von der Art, wie …「…のような種類の」。"
+     ],
+     "struct": [
+      "主文 | 主 Das Bedürfnis nach solcher Durcharbeitung | 定 entsteht | : naturgemäß。bei Mitteilungen über Seelenerlebnisse und Seelenwege。",
+      "関係文（wie） → Art | 接 wie | 主 sie | 末 gegeben | 定 sind | : 状態受動。in diesem Buche。"
+     ],
+     "words": [
+      {
+       "w": "Bedürfnis",
+       "lemma": "das Bedürfnis",
+       "pos": "名 中 -se",
+       "ja": "必要、欲求",
+       "aid": "w_e907f1fa3a"
+      },
+      {
+       "w": "solcher",
+       "lemma": "solch",
+       "pos": "代",
+       "ja": "そのような",
+       "aid": "w_494a5ccc71"
+      },
+      {
+       "w": "Durcharbeitung",
+       "lemma": "die Durcharbeitung",
+       "pos": "名 女 -en",
+       "ja": "全体に手を入れること、見直し",
+       "aid": "w_6b6ff02d8c"
+      },
+      {
+       "w": "entsteht",
+       "lemma": "entstehen",
+       "pos": "動 自",
+       "ja": "生じる",
+       "aid": "w_981044a49b"
+      },
+      {
+       "w": "naturgemäß",
+       "lemma": "naturgemäß",
+       "pos": "副",
+       "ja": "当然、本来の性質上",
+       "aid": "w_d70168f348"
+      },
+      {
+       "w": "Mitteilungen",
+       "lemma": "die Mitteilung",
+       "pos": "名 女 -en",
+       "ja": "伝達、報告",
+       "aid": "w_c4b4137a78"
+      },
+      {
+       "w": "Seelenerlebnisse",
+       "lemma": "das Seelenerlebnis",
+       "pos": "名 中 -se",
+       "ja": "魂の体験",
+       "aid": "w_c8e5a21163"
+      },
+      {
+       "w": "Seelenwege",
+       "lemma": "der Seelenweg",
+       "pos": "名 男 -e",
+       "ja": "魂の道",
+       "aid": "w_b3794d121d"
+      },
+      {
+       "w": "Art",
+       "lemma": "die Art",
+       "pos": "名 女 -en",
+       "ja": "仕方、種類",
+       "aid": "w_b9f3d05fc2"
+      }
+     ]
+    },
+    {
+     "de": "Es kann ja keinen Teil innerhalb des Mitgeteilten geben, mit dem die Seele des Mitteilers nicht innig verbunden bliebe und der nicht etwas enthielte, das an dieser Seele fortdauernd arbeitet.",
+     "ja": "伝えていることの中に、伝える者の魂と深く結びついていない部分や、その魂にいまもはたらきかけつづけていない部分など、一つもありえないからである。",
+     "chunks": [
+      [
+       "Es kann ja keinen Teil innerhalb des Mitgeteilten geben,",
+       "何しろ伝えられたことの内には、どんな部分もありえないのだ、"
+      ],
+      [
+       "mit dem die Seele des Mitteilers nicht innig verbunden bliebe",
+       "それと伝える者の魂が心から結びついたままでいないような（部分は）"
+      ],
+      [
+       "und der nicht etwas enthielte,",
+       "そして何かを含んでいないような（部分は）、"
+      ],
+      [
+       "das an dieser Seele fortdauernd arbeitet.",
+       "この魂に絶えずはたらきかける（何かを）。"
+      ]
+     ],
+     "grammar": [
+      "bliebe, enthielte は接続法2式。「〜ないような部分はありえない」と、否定された内容の関係文で使われる。"
+     ],
+     "struct": [
+      "主文 | 主 Es | 定 kann | 4 keinen Teil | 末 geben | : es gibt et.⁴。ja。innerhalb des Mitgeteilten。",
+      "関係文 → Teil | 接 mit dem | 主 die Seele des Mitteilers | 述 verbunden | 定 bliebe | : 接続法II式（ありえないこと）。nicht innig。",
+      "関係文（並列） → Teil | 接 der | 主 der | 4 etwas | 定 enthielte | : 接続法II式。nicht。",
+      "関係文 → etwas | 接 das | 主 das | 定 arbeitet | : an dieser Seele。fortdauernd。"
+     ],
+     "words": [
+      {
+       "w": "Teil",
+       "lemma": "der Teil",
+       "pos": "名 男 -e",
+       "ja": "部分",
+       "aid": "w_1e4db83f3b"
+      },
+      {
+       "w": "innerhalb",
+       "lemma": "innerhalb",
+       "pos": "前",
+       "ja": "〜の内部で（2格）",
+       "aid": "w_7fa2dadc72"
+      },
+      {
+       "w": "Mitgeteilten",
+       "lemma": "mitteilen",
+       "pos": "動 分離",
+       "ja": "伝える（過去分詞の名詞化。伝えられたこと）",
+       "aid": "w_bda5917856"
+      },
+      {
+       "w": "Seele",
+       "lemma": "die Seele",
+       "pos": "名 女 -n",
+       "ja": "魂",
+       "aid": "w_ab70dfa0b9"
+      },
+      {
+       "w": "Mitteilers",
+       "lemma": "der Mitteiler",
+       "pos": "名 男 -",
+       "ja": "伝える人",
+       "aid": "w_40c40da55f"
+      },
+      {
+       "w": "innig",
+       "lemma": "innig",
+       "pos": "副",
+       "ja": "心から、深く",
+       "aid": "w_5f4354337d"
+      },
+      {
+       "w": "verbunden",
+       "lemma": "verbinden",
+       "pos": "動 他 非分離",
+       "ja": "結びつける（過去分詞）",
+       "aid": "w_c5eed463aa"
+      },
+      {
+       "w": "enthielte",
+       "lemma": "enthalten",
+       "pos": "動 他 非分離",
+       "ja": "含む（接続法II式）",
+       "aid": "w_4c140d9215"
+      },
+      {
+       "w": "fortdauernd",
+       "lemma": "fortdauernd",
+       "pos": "副",
+       "ja": "絶えず、ずっと",
+       "aid": "w_a0193ad634"
+      },
+      {
+       "w": "arbeitet",
+       "lemma": "arbeiten",
+       "pos": "動 自",
+       "ja": "働く、作業する",
+       "note": "an et.³ arbeiten 〜にはたらきかける、〜に取り組む",
+       "aid": "w_378c69262a"
+      }
+     ]
+    },
+    {
+     "de": "Es ist wohl auch kaum anders möglich, als daß mit diesem seelischen Arbeiten sich ein Streben nach erhöhter Klarheit und Deutlichkeit der vor Jahren gegebenen Darstellung verbindet.",
+     "ja": "そしてこの魂のはたらきには、何年も前に書いたものをもっと明るく、もっとはっきりさせたいという思いが、どうしても結びついてくる。",
+     "chunks": [
+      [
+       "Es ist wohl auch kaum anders möglich,",
+       "おそらくまた、ほとんどほかのようではありえない、"
+      ],
+      [
+       "als daß mit diesem seelischen Arbeiten",
+       "この魂のはたらきと〜こと以外には、"
+      ],
+      [
+       "sich ein Streben nach erhöhter Klarheit und Deutlichkeit",
+       "高められた明瞭さと明確さへの努力が"
+      ],
+      [
+       "der vor Jahren gegebenen Darstellung verbindet.",
+       "何年も前に与えられた叙述の（明瞭さと明確さへの努力が）結びつくこと（以外には）。"
+      ]
+     ],
+     "grammar": [
+      "kaum anders möglich, als daß …「〜しないではほとんどありえない」。",
+      "sich mit et.³ verbinden「〜と結びつく」。der vor Jahren gegebenen Darstellung は冠飾句つきの2格。"
+     ],
+     "struct": [
+      "主文 | 主 Es | 定 ist | 述 möglich | : wohl auch。kaum anders。",
+      "副文（als daß） → anders | 接 als daß | 4 sich | 主 ein Streben nach erhöhter Klarheit und Deutlichkeit der vor Jahren gegebenen Darstellung | 定 verbindet | : mit diesem seelischen Arbeiten。"
+     ],
+     "words": [
+      {
+       "w": "wohl",
+       "lemma": "wohl",
+       "pos": "副",
+       "ja": "おそらく、たしかに；よく",
+       "aid": "w_c338ae30f5"
+      },
+      {
+       "w": "kaum",
+       "lemma": "kaum",
+       "pos": "副",
+       "ja": "ほとんど〜ない",
+       "aid": "w_6a5c180a82"
+      },
+      {
+       "w": "seelischen",
+       "lemma": "seelisch",
+       "pos": "形",
+       "ja": "魂の、心の",
+       "aid": "w_d40af7b11d"
+      },
+      {
+       "w": "Streben",
+       "lemma": "das Streben",
+       "pos": "名 中",
+       "ja": "努力、志向",
+       "aid": "w_58bd96c240"
+      },
+      {
+       "w": "erhöhter",
+       "lemma": "erhöhen",
+       "pos": "動 他 非分離",
+       "ja": "高める（過去分詞）",
+       "aid": "w_e15d98a698"
+      },
+      {
+       "w": "Klarheit",
+       "lemma": "die Klarheit",
+       "pos": "名 女",
+       "ja": "明晰さ、明るさ",
+       "aid": "w_69bd9afa89"
+      },
+      {
+       "w": "Deutlichkeit",
+       "lemma": "die Deutlichkeit",
+       "pos": "名 女",
+       "ja": "明瞭さ",
+       "aid": "w_7f985e2ba8"
+      },
+      {
+       "w": "Darstellung",
+       "lemma": "die Darstellung",
+       "pos": "名 女 -en",
+       "ja": "叙述、描写",
+       "aid": "w_969babe7e2"
+      },
+      {
+       "w": "verbindet",
+       "lemma": "verbinden",
+       "pos": "動 他",
+       "ja": "結びつける",
+       "aid": "w_c5eed463aa"
+      }
+     ]
+    },
+    {
+     "de": "Diesem Streben ist entsprungen, was ich für das Buch bei dieser Neuauflage zu tun bemüht war.",
+     "ja": "この新版で私がしようと努めたことは、その思いから生まれている。",
+     "chunks": [
+      [
+       "Diesem Streben ist entsprungen,",
+       "この努力から生じた、"
+      ],
+      [
+       "was ich für das Buch bei dieser Neuauflage zu tun bemüht war.",
+       "私がこの新版にあたって本のために行おうと努めたことは。"
+      ]
+     ],
+     "grammar": [
+      "et.³ entspringen「〜から生じる」。bemüht sein, … zu ～「〜しようと努めている」。"
+     ],
+     "struct": [
+      "主文 | 3 Diesem Streben | 定 ist | 末 entsprungen | : 主語は was 文。",
+      "関係文（主語になる） → ist entsprungen | 接 was | 4 was | 主 ich | 末 zu tun | 述 bemüht | 定 war | : für das Buch。bei dieser Neuauflage。"
+     ],
+     "words": [
+      {
+       "w": "Streben",
+       "lemma": "das Streben",
+       "pos": "名 中",
+       "ja": "努力、志向",
+       "aid": "w_58bd96c240"
+      },
+      {
+       "w": "entsprungen",
+       "lemma": "entspringen",
+       "pos": "動詞",
+       "ja": "(+3格)生じる、湧き出る",
+       "aid": "w_30e7f1ca14"
+      },
+      {
+       "w": "Neuauflage",
+       "lemma": "die Neuauflage",
+       "pos": "名 女 -n",
+       "ja": "新版",
+       "aid": "w_226b2f7b53"
+      },
+      {
+       "w": "bemüht",
+       "lemma": "bemüht",
+       "pos": "形",
+       "ja": "努力している",
+       "note": "bemüht sein 努める",
+       "aid": "w_7315d3aa19"
+      }
+     ]
+    },
+    {
+     "de": "Zwar sind alle wesentlichen Glieder der Auseinandersetzungen, alle Hauptsachen so geblieben, wie sie waren; und doch sind wichtige Änderungen vollzogen worden.",
+     "ja": "もちろん、論述の本質的な柱、大切なことがらは、すべて元のままである。それでも、重要な変更を加えた。",
+     "chunks": [
+      [
+       "Zwar sind alle wesentlichen Glieder der Auseinandersetzungen,",
+       "たしかに論述のすべての本質的な部分は、"
+      ],
+      [
+       "alle Hauptsachen so geblieben, wie sie waren;",
+       "すべての主要な事柄は、それらがあったとおりのままである。"
+      ],
+      [
+       "und doch sind wichtige Änderungen vollzogen worden.",
+       "それでもなお、重要な変更が行われた。"
+      ]
+     ],
+     "grammar": [
+      "zwar …, (und) doch ～「たしかに…だが、それでも〜」。so bleiben, wie …「…のままである」。"
+     ],
+     "struct": [
+      "主文 | 定 sind | 主 alle wesentlichen Glieder der Auseinandersetzungen, alle Hauptsachen | 末 geblieben | : Zwar … und doch「たしかに〜だが、それでも」。",
+      "副文（wie） → so | 接 wie | 主 sie | 定 waren",
+      "主文（セミコロンの後） | 定 sind#2 | 主 wichtige Änderungen | 末 vollzogen worden | : 受動の現在完了。und doch。"
+     ],
+     "words": [
+      {
+       "w": "Zwar",
+       "lemma": "zwar",
+       "pos": "副",
+       "ja": "確かに",
+       "aid": "w_892e049b0f"
+      },
+      {
+       "w": "wesentlichen",
+       "lemma": "wesentlich",
+       "pos": "形",
+       "ja": "本質的な",
+       "aid": "w_593d866327"
+      },
+      {
+       "w": "Glieder",
+       "lemma": "das Glied",
+       "pos": "名 中 -er",
+       "ja": "部分、手足、成員",
+       "aid": "w_2cb5b15444"
+      },
+      {
+       "w": "Auseinandersetzungen",
+       "lemma": "die Auseinandersetzung",
+       "pos": "名 女 -en",
+       "ja": "論述、説明、対決",
+       "aid": "w_a99e7e16ce"
+      },
+      {
+       "w": "Hauptsachen",
+       "lemma": "die Hauptsache",
+       "pos": "名 女 -n",
+       "ja": "肝心のこと",
+       "aid": "w_916afc04a7"
+      },
+      {
+       "w": "Änderungen",
+       "lemma": "die Änderung",
+       "pos": "名 女 -en",
+       "ja": "変更",
+       "aid": "w_264c9a8871"
+      },
+      {
+       "w": "vollzogen",
+       "lemma": "vollziehen",
+       "pos": "動 非分離",
+       "ja": "成し遂げる（過去分詞）",
+       "aid": "w_60118105df"
+      }
+     ]
+    },
+    {
+     "de": "Ich konnte für eine genauere Charakterisierung im einzelnen an vielen Stellen manches tun.",
+     "ja": "多くの箇所で、個々の点をより正確に描き出すために、いろいろ手を加えることができた。",
+     "chunks": [
+      [
+       "Ich konnte für eine genauere Charakterisierung im einzelnen",
+       "私は個々の点におけるより正確な特徴づけのために"
+      ],
+      [
+       "an vielen Stellen manches tun.",
+       "多くの箇所で多くのことをすることができた。"
+      ]
+     ],
+     "grammar": [],
+     "struct": [
+      "主文 | 主 Ich | 定 konnte | 4 manches | 末 tun | : für eine genauere Charakterisierung im einzelnen。an vielen Stellen。"
+     ],
+     "words": [
+      {
+       "w": "genauere",
+       "lemma": "genau",
+       "pos": "形",
+       "ja": "正確な（比較級）",
+       "aid": "w_3565952569"
+      },
+      {
+       "w": "Charakterisierung",
+       "lemma": "die Charakterisierung",
+       "pos": "名 女 -en",
+       "ja": "特徴づけ、特徴の描写",
+       "aid": "w_6364d8d395"
+      },
+      {
+       "w": "einzelnen",
+       "lemma": "einzeln",
+       "pos": "形",
+       "ja": "個々の",
+       "note": "im einzelnen 一つひとつ、細かい点で",
+       "aid": "w_449f71c527"
+      },
+      {
+       "w": "Stellen",
+       "lemma": "die Stelle",
+       "pos": "名 女 -n",
+       "ja": "箇所、場所",
+       "aid": "w_ec3324184f"
+      }
+     ]
+    },
+    {
+     "de": "Und dies schien mir wichtig.",
+     "ja": "そしてそれは、私には大切なことに思えた。",
+     "chunks": [
+      [
+       "Und dies schien mir wichtig.",
+       "そしてこのことは私に重要に思えた。"
+      ]
+     ],
+     "grammar": [],
+     "struct": [
+      "主文 | 主 dies | 定 schien | 3 mir | 述 wichtig | : Und。"
+     ],
+     "words": []
+    },
+    {
+     "de": "Will jemand das in dem Buche Mitgeteilte in dem eigenen Geistesleben anwenden, so ist es von Bedeutung, daß er die Seelenwege, von denen die Rede ist, in möglichst genauer Charakterisierung ins Auge zu fassen vermag.",
+     "ja": "本書が伝えることを自分自身の霊的な生活に生かそうとする人にとっては、ここで語られる魂の道を、できるだけ正確に描かれた姿で見つめられることが重要なのである。",
+     "chunks": [
+      [
+       "Will jemand das in dem Buche Mitgeteilte",
+       "もし誰かが、この本の中で伝えられたことを"
+      ],
+      [
+       "in dem eigenen Geistesleben anwenden,",
+       "自身の霊的生活の中で用いようとするなら、"
+      ],
+      [
+       "so ist es von Bedeutung,",
+       "そのとき重要である、"
+      ],
+      [
+       "daß er die Seelenwege, von denen die Rede ist,",
+       "彼が、話題になっている魂の道を"
+      ],
+      [
+       "in möglichst genauer Charakterisierung ins Auge zu fassen vermag.",
+       "できるだけ正確な特徴づけにおいて目でとらえることができることが。"
+      ]
+     ],
+     "grammar": [
+      "von Bedeutung sein「重要である」。die Rede ist von et.³「〜が話題になっている」。et.⁴ ins Auge fassen「〜を見つめる」。zu ＋ 不定詞 vermögen「〜できる」。",
+      "das in dem Buche Mitgeteilte は「その本の中で伝えられたこと」。過去分詞の名詞化に前置詞句がついた形。"
+     ],
+     "struct": [
+      "副文（条件、wenn の省略） → so ist | 定 Will | 主 jemand | 4 das in dem Buche Mitgeteilte | 末 anwenden | : in dem eigenen Geistesleben。",
+      "主文 | 定 ist | 主 es | 述 von Bedeutung | : es の中身が daß 文。",
+      "副文（daß） → es | 接 daß | 主 er | 4 die Seelenwege | 末 ins Auge zu fassen | 定 vermag | : in möglichst genauer Charakterisierung。",
+      "関係文 → Seelenwege | 接 von denen | 主 die Rede | 定 ist#2"
+     ],
+     "words": [
+      {
+       "w": "Mitgeteilte",
+       "lemma": "mitteilen",
+       "pos": "動 分離",
+       "ja": "伝える（過去分詞の名詞化。伝えられたこと）",
+       "aid": "w_bda5917856"
+      },
+      {
+       "w": "eigenen",
+       "lemma": "eigen",
+       "pos": "形",
+       "ja": "自分自身の",
+       "aid": "w_dabf3521a6"
+      },
+      {
+       "w": "Geistesleben",
+       "lemma": "das Geistesleben",
+       "pos": "名 中",
+       "ja": "霊的な生活、精神生活",
+       "aid": "w_f4e4641aaa"
+      },
+      {
+       "w": "anwenden",
+       "lemma": "anwenden",
+       "pos": "動 分離",
+       "ja": "使う、用いる",
+       "aid": "w_d53475bb04"
+      },
+      {
+       "w": "Bedeutung",
+       "lemma": "die Bedeutung",
+       "pos": "名 女 -en",
+       "ja": "意味、重要性",
+       "note": "von Bedeutung sein 重要である",
+       "aid": "w_d176359c6b"
+      },
+      {
+       "w": "Seelenwege",
+       "lemma": "der Seelenweg",
+       "pos": "名 男 -e",
+       "ja": "魂の道",
+       "aid": "w_b3794d121d"
+      },
+      {
+       "w": "Rede",
+       "lemma": "die Rede",
+       "pos": "名 女",
+       "ja": "話、演説",
+       "aid": "w_eda2da1314"
+      },
+      {
+       "w": "möglichst",
+       "lemma": "möglichst",
+       "pos": "副",
+       "ja": "できるだけ",
+       "aid": "w_a04fe074cc"
+      },
+      {
+       "w": "genauer",
+       "lemma": "genau",
+       "pos": "形",
+       "ja": "正確な",
+       "aid": "w_3565952569"
+      },
+      {
+       "w": "Charakterisierung",
+       "lemma": "die Charakterisierung",
+       "pos": "名 女 -en",
+       "ja": "特徴づけ、特徴の描写",
+       "aid": "w_6364d8d395"
+      },
+      {
+       "w": "Auge",
+       "lemma": "das Auge",
+       "pos": "名 中 -n",
+       "ja": "目",
+       "note": "et.⁴ ins Auge fassen 〜を見つめる、〜に目を向ける",
+       "aid": "w_f4e7b06cf6"
+      },
+      {
+       "w": "fassen",
+       "lemma": "fassen",
+       "pos": "動 他",
+       "ja": "つかむ、とらえる",
+       "aid": "w_3915657cf4"
+      },
+      {
+       "w": "vermag",
+       "lemma": "vermögen",
+       "pos": "動",
+       "ja": "できる",
+       "aid": "w_987b6bf20e"
+      }
+     ]
+    },
+    {
+     "de": "In einem viel höheren Maße als an die Schilderung der Tatsachen der physischen Welt können sich an diejenige innerer geistiger Vorgänge Mißverständnisse knüpfen.",
+     "ja": "内なる霊的な過程を述べた言葉には、物質界の事実を述べた言葉よりも、はるかに誤解がまといつきやすい。",
+     "chunks": [
+      [
+       "In einem viel höheren Maße",
+       "はるかに高い程度において、"
+      ],
+      [
+       "als an die Schilderung der Tatsachen der physischen Welt",
+       "物質界の事実の叙述によりも"
+      ],
+      [
+       "können sich an diejenige innerer geistiger Vorgänge",
+       "内的な霊的過程のそれ（叙述）に"
+      ],
+      [
+       "Mißverständnisse knüpfen.",
+       "誤解が結びつくことがありうる。"
+      ]
+     ],
+     "grammar": [
+      "diejenige は die Schilderung を受ける代名詞で、innerer geistiger Vorgänge（2格）がかかる。「内的な霊的過程の叙述」。",
+      "sich an et.⁴ knüpfen「〜に結びつく」。"
+     ],
+     "struct": [
+      "主文 | 定 können | 4 sich | 主 Mißverständnisse | 末 knüpfen | : In einem viel höheren Maße。als … が比較の相手。an diejenige innerer geistiger Vorgänge。"
+     ],
+     "words": [
+      {
+       "w": "Maße",
+       "lemma": "das Maß",
+       "pos": "名 中 -e",
+       "ja": "程度",
+       "aid": "w_9bd45c9f6e"
+      },
+      {
+       "w": "Schilderung",
+       "lemma": "die Schilderung",
+       "pos": "名 女 -en",
+       "ja": "叙述",
+       "aid": "w_087122171a"
+      },
+      {
+       "w": "Tatsachen",
+       "lemma": "die Tatsache",
+       "pos": "名 女 -n",
+       "ja": "事実",
+       "aid": "w_152d3b4d37"
+      },
+      {
+       "w": "physischen",
+       "lemma": "physisch",
+       "pos": "形",
+       "ja": "物質的な、肉体の",
+       "aid": "w_280c51aa4a"
+      },
+      {
+       "w": "diejenige",
+       "lemma": "derjenige",
+       "pos": "代 指示",
+       "ja": "（関係文を伴って）〜であるところのもの",
+       "aid": "w_b629125717"
+      },
+      {
+       "w": "innerer",
+       "lemma": "inner",
+       "pos": "形",
+       "ja": "内なる、内的な",
+       "aid": "w_ea97586b4a"
+      },
+      {
+       "w": "geistiger",
+       "lemma": "geistig",
+       "pos": "形",
+       "ja": "霊的な、精神的な",
+       "aid": "w_03c281ed89"
+      },
+      {
+       "w": "Vorgänge",
+       "lemma": "der Vorgang",
+       "pos": "名 男 Vorgänge",
+       "ja": "出来事、過程",
+       "aid": "w_4b80a40ddc"
+      },
+      {
+       "w": "Mißverständnisse",
+       "lemma": "das Missverständnis",
+       "pos": "名 中 -se",
+       "ja": "誤解",
+       "aid": "w_7db4ae7a3e"
+      },
+      {
+       "w": "knüpfen",
+       "lemma": "knüpfen",
+       "pos": "動 他",
+       "ja": "結ぶ、結びつける",
+       "note": "et.⁴ an et.⁴ knüpfen 〜を〜に結びつける",
+       "aid": "w_1163a850cf"
+      }
+     ]
+    },
+    {
+     "de": "Das Bewegliche des Seelenlebens, die Notwendigkeit, diesem Leben gegenüber nie aus dem Bewußtsein zu verlieren, wie verschieden es ist von allem Leben in der physischen Welt, und vieles andere, machen solche Mißverständnisse möglich.",
+     "ja": "魂の生活はたえず動いているし、それに向きあうときは、物質界のどんな生活ともどれほど違うかを、かたときも忘れてはならない。こうしたことや、ほかの多くの事情が、そのような誤解を招くのである。",
+     "chunks": [
+      [
+       "Das Bewegliche des Seelenlebens,",
+       "魂の生活の動きやすさ、"
+      ],
+      [
+       "die Notwendigkeit, diesem Leben gegenüber",
+       "必要性、この生活に対して"
+      ],
+      [
+       "nie aus dem Bewußtsein zu verlieren,",
+       "決して意識から失わないという（必要性）、"
+      ],
+      [
+       "wie verschieden es ist von allem Leben in der physischen Welt,",
+       "それが物質界のあらゆる生活とどれほど違っているかを、"
+      ],
+      [
+       "und vieles andere,",
+       "そして多くのほかのことが、"
+      ],
+      [
+       "machen solche Mißverständnisse möglich.",
+       "そのような誤解を可能にする。"
+      ]
+     ],
+     "grammar": [
+      "et.³ gegenüber「〜に対して」は後ろに置かれる前置詞。et.⁴ aus dem Bewußtsein verlieren「〜を意識から失う、忘れる」。"
+     ],
+     "struct": [
+      "主文 | 主 Das Bewegliche des Seelenlebens | 主 die Notwendigkeit | 主 vieles andere | 定 machen | 4 solche Mißverständnisse | 述 möglich | : 主語は三つ並んでいる。",
+      "zu不定詞句 → Notwendigkeit | 末 zu verlieren | : diesem Leben gegenüber。nie aus dem Bewußtsein。目的語は wie 文。",
+      "間接疑問文 → verlieren | 接 wie | 述 verschieden | 主 es | 定 ist | : von allem Leben in der physischen Welt。"
+     ],
+     "words": [
+      {
+       "w": "Bewegliche",
+       "lemma": "beweglich",
+       "pos": "形",
+       "ja": "動きやすい（名詞化。動きやすさ）",
+       "aid": "w_f8736d0fdc"
+      },
+      {
+       "w": "Seelenlebens",
+       "lemma": "das Seelenleben",
+       "pos": "名 中",
+       "ja": "魂の生活",
+       "aid": "w_920eccb723"
+      },
+      {
+       "w": "Notwendigkeit",
+       "lemma": "die Notwendigkeit",
+       "pos": "名 女",
+       "ja": "必要性",
+       "aid": "w_2befe57299"
+      },
+      {
+       "w": "Bewußtsein",
+       "lemma": "das Bewusstsein",
+       "pos": "名 中",
+       "ja": "意識",
+       "aid": "w_896f1f1f63"
+      },
+      {
+       "w": "physischen",
+       "lemma": "physisch",
+       "pos": "形",
+       "ja": "物質的な、肉体の",
+       "aid": "w_280c51aa4a"
+      },
+      {
+       "w": "solche",
+       "lemma": "solch",
+       "pos": "代",
+       "ja": "そのような",
+       "aid": "w_494a5ccc71"
+      },
+      {
+       "w": "Mißverständnisse",
+       "lemma": "das Missverständnis",
+       "pos": "名 中 -se",
+       "ja": "誤解",
+       "aid": "w_7db4ae7a3e"
+      }
+     ]
+    },
+    {
+     "de": "Ich habe bei dieser Neuauflage die Aufmerksamkeit darauf gerichtet, die Stellen des Buches aufzufinden, wo solche Mißverständnisse entstehen können; und ich habe mich bemüht, bei der Abfassung ihrem Entstehen entgegenzuarbeiten.",
+     "ja": "この新版では、そうした誤解が生まれかねない箇所を見つけ出すことに注意を向けた。そして、誤解が生まれるのを防ぐような書き方を心がけた。",
+     "chunks": [
+      [
+       "Ich habe bei dieser Neuauflage die Aufmerksamkeit darauf gerichtet,",
+       "私はこの新版にあたって注意を次のことに向けた、"
+      ],
+      [
+       "die Stellen des Buches aufzufinden,",
+       "本の箇所を見つけ出すことに、"
+      ],
+      [
+       "wo solche Mißverständnisse entstehen können;",
+       "そのような誤解が生じうる（箇所を）。"
+      ],
+      [
+       "und ich habe mich bemüht,",
+       "そして私は努めた、"
+      ],
+      [
+       "bei der Abfassung ihrem Entstehen entgegenzuarbeiten.",
+       "執筆にあたって、それら（誤解）の生じることに逆らってはたらくように。"
+      ]
+     ],
+     "grammar": [
+      "die Aufmerksamkeit auf et.⁴ richten「〜に注意を向ける」。et.³ entgegenarbeiten「〜を防ぐようにはたらく」。"
+     ],
+     "struct": [
+      "主文 | 主 Ich | 定 habe | 4 die Aufmerksamkeit | 末 gerichtet | : bei dieser Neuauflage。darauf の中身が zu 不定詞句。",
+      "zu不定詞句 → darauf | 4 die Stellen des Buches | 末 aufzufinden",
+      "関係文 → Stellen | 接 wo | 主 solche Mißverständnisse | 末 entstehen | 定 können",
+      "主文（セミコロンの後） | 主 ich#2 | 定 habe#2 | 4 mich | 末 bemüht",
+      "zu不定詞句 → bemüht | 3 ihrem Entstehen | 末 entgegenzuarbeiten | : bei der Abfassung。"
+     ],
+     "words": [
+      {
+       "w": "Neuauflage",
+       "lemma": "die Neuauflage",
+       "pos": "名 女 -n",
+       "ja": "新版",
+       "aid": "w_226b2f7b53"
+      },
+      {
+       "w": "Aufmerksamkeit",
+       "lemma": "die Aufmerksamkeit",
+       "pos": "名 女",
+       "ja": "注意",
+       "aid": "w_38dcc6a973"
+      },
+      {
+       "w": "gerichtet",
+       "lemma": "richten",
+       "pos": "動 他",
+       "ja": "向ける（過去分詞）",
+       "aid": "w_07ebe1b35e"
+      },
+      {
+       "w": "Stellen",
+       "lemma": "die Stelle",
+       "pos": "名 女 -n",
+       "ja": "箇所、場所",
+       "aid": "w_ec3324184f"
+      },
+      {
+       "w": "aufzufinden",
+       "lemma": "auffinden",
+       "pos": "動 分離",
+       "ja": "見つけ出す",
+       "aid": "w_4764f4726f"
+      },
+      {
+       "w": "solche",
+       "lemma": "solch",
+       "pos": "代",
+       "ja": "そのような",
+       "aid": "w_494a5ccc71"
+      },
+      {
+       "w": "Mißverständnisse",
+       "lemma": "das Missverständnis",
+       "pos": "名 中 -se",
+       "ja": "誤解",
+       "aid": "w_7db4ae7a3e"
+      },
+      {
+       "w": "entstehen",
+       "lemma": "entstehen",
+       "pos": "動 自",
+       "ja": "生じる",
+       "aid": "w_981044a49b"
+      },
+      {
+       "w": "bemüht",
+       "lemma": "bemühen",
+       "pos": "動 再帰",
+       "ja": "骨を折らせる",
+       "note": "sich bemühen, … zu 〜しようと努める",
+       "aid": "w_5fea757bf5"
+      },
+      {
+       "w": "Abfassung",
+       "lemma": "die Abfassung",
+       "pos": "名 女 -en",
+       "ja": "執筆、文章をつくること",
+       "aid": "w_6d38096aa6"
+      },
+      {
+       "w": "Entstehen",
+       "lemma": "das Entstehen",
+       "pos": "名 中",
+       "ja": "生じること",
+       "aid": "w_41a3d622f8"
+      },
+      {
+       "w": "entgegenzuarbeiten",
+       "lemma": "entgegenarbeiten",
+       "pos": "動 分離",
+       "ja": "（3格に）逆らってはたらく、防ぐ",
+       "aid": "w_affa67270f"
+      }
+     ]
+    }
+   ],
+   "n": 1,
+   "free": "『いかにして高次の世界の認識を得るか』の今回の新版のために、十年以上前に書いた文章を、細かいところまですっかり見直しました。本書にあるような、魂の体験や魂の歩む道についての報告の場合、こうした見直しが必要になるのは自然なことです。ここで伝えていることの中に、伝える者の魂と深く結びついていない部分や、その魂にいまもはたらきかけつづけていない部分など、一つもありえないからです。そして、魂の中でこのはたらきがつづいていれば、何年も前に書いたものを、もっと明るく、もっとはっきりさせたいという思いが、おのずと生まれてきます。この新版で私がしようとしたことは、その思いから出ています。もちろん、論述の本質的な柱、大切なことがらは、すべて元のままです。それでも、重要な変更をいくつか加えました。多くの箇所で、個々の点をより正確に描き出すことができたのです。そしてそれは、私には大切なことに思えました。本書が伝えることを自分自身の霊的な生活に生かそうとする人にとっては、ここで語られる魂の道を、できるだけ正確な姿で見つめられることが重要だからです。内なる霊的な過程を述べた言葉には、物質界の事実を述べた言葉よりも、はるかに誤解がまといつきやすいのです。魂の生活はたえず動いています。しかもそれに向きあうときは、物質界のどんな生活ともどれほど違っているかを、かたときも忘れてはなりません。こうしたことをはじめ、多くの事情が、そのような誤解を招きます。この新版では、そうした誤解が生まれかねない箇所を見つけ出すことに注意を向け、誤解の芽を摘むような書き方を心がけました。"
+  },
+  {
+   "sentences": [
+    {
+     "de": "Als ich die Aufsätze schrieb, aus welchen das Buch zusammengesetzt ist, mußte über manches auch aus dem Grunde anders gesprochen werden als gegenwärtig, weil ich auf den Inhalt dessen, was ich in den letzten zehn Jahren über Tatsachen der Erkenntnis geistiger Welten veröffentlicht habe, damals anders hinzudeuten hatte, als es jetzt, nach der Veröffentlichung, zu geschehen hat.",
+     "ja": "本書のもとになった文章を書いたころは、いまとは違った語り方をしなければならないことがいろいろあった。その理由の一つは、霊的な世界の認識にまつわる事実について、私がこの十年に公にしてきた内容を、当時は、公になったいまとは違うしかたで指し示すほかなかったことである。",
+     "chunks": [
+      [
+       "Als ich die Aufsätze schrieb,",
+       "私が論文を書いたとき、"
+      ],
+      [
+       "aus welchen das Buch zusammengesetzt ist,",
+       "それらからこの本が組み立てられている（論文を）、"
+      ],
+      [
+       "mußte über manches auch aus dem Grunde anders gesprochen werden",
+       "多くのことについて、次の理由からも、違ったふうに語られなければならなかった、"
+      ],
+      [
+       "als gegenwärtig,",
+       "現在とは（違ったふうに）、"
+      ],
+      [
+       "weil ich auf den Inhalt dessen,",
+       "なぜなら私は、そのことの内容を、"
+      ],
+      [
+       "was ich in den letzten zehn Jahren",
+       "私がこの十年間に"
+      ],
+      [
+       "über Tatsachen der Erkenntnis geistiger Welten veröffentlicht habe,",
+       "霊的な諸世界の認識の事実について公にしたことの（内容を）、"
+      ],
+      [
+       "damals anders hinzudeuten hatte,",
+       "当時は違ったふうに指し示さなければならなかったから、"
+      ],
+      [
+       "als es jetzt, nach der Veröffentlichung, zu geschehen hat.",
+       "それが今、公にされたあとで、行われなければならないのとは（違ったふうに）。"
+      ]
+     ],
+     "grammar": [
+      "über manches mußte anders gesprochen werden は主語のない受動。「〜について違ったふうに語らなければならなかった」。",
+      "aus dem Grunde …, weil ～「〜という理由から」。auf et.⁴ hindeuten「〜を指し示す」。anders …, als ～「〜とは違ったふうに」。"
+     ],
+     "struct": [
+      "副文（als） → mußte | 接 Als | 主 ich | 4 die Aufsätze | 定 schrieb",
+      "関係文 → Aufsätze | 接 aus welchen | 主 das Buch | 末 zusammengesetzt | 定 ist | : 状態受動。",
+      "主文 | 定 mußte | 末 gesprochen werden | : 主語のない受動。über manches。auch aus dem Grunde。anders … als gegenwärtig。",
+      "副文（weil） → Grunde | 接 weil | 主 ich#2 | 前 auf den Inhalt dessen | 末 hinzudeuten | 定 hatte | : damals anders。haben + zu 不定詞。",
+      "関係文 → dessen | 接 was | 4 was | 主 ich#3 | 末 veröffentlicht | 定 habe | : in den letzten zehn Jahren。über Tatsachen der Erkenntnis geistiger Welten。",
+      "副文（als） → anders | 接 als#3 | 主 es | 末 zu geschehen | 定 hat | : jetzt, nach der Veröffentlichung。"
+     ],
+     "words": [
+      {
+       "w": "Aufsätze",
+       "lemma": "der Aufsatz",
+       "pos": "名 男 Aufsätze",
+       "ja": "論文、（雑誌などの）文章",
+       "aid": "w_f05ab6fa61"
+      },
+      {
+       "w": "zusammengesetzt",
+       "lemma": "zusammensetzen",
+       "pos": "動 分離",
+       "ja": "組み立てる（過去分詞）",
+       "aid": "w_1688f051ef"
+      },
+      {
+       "w": "Grunde",
+       "lemma": "der Grund",
+       "pos": "名 男 Gründe",
+       "ja": "理由、根拠",
+       "note": "aus dem Grunde, weil … 〜という理由から",
+       "aid": "w_1ded8935a6"
+      },
+      {
+       "w": "gegenwärtig",
+       "lemma": "gegenwärtig",
+       "pos": "副",
+       "ja": "現在、今",
+       "aid": "w_12fc26931e"
+      },
+      {
+       "w": "Inhalt",
+       "lemma": "der Inhalt",
+       "pos": "名 男 -e",
+       "ja": "内容",
+       "aid": "w_9fb801ac97"
+      },
+      {
+       "w": "letzten",
+       "lemma": "letzt",
+       "pos": "形",
+       "ja": "最後の；最近の、この前の",
+       "aid": "w_5a665f5ba7"
+      },
+      {
+       "w": "Tatsachen",
+       "lemma": "die Tatsache",
+       "pos": "名 女 -n",
+       "ja": "事実",
+       "aid": "w_152d3b4d37"
+      },
+      {
+       "w": "Erkenntnis",
+       "lemma": "die Erkenntnis",
+       "pos": "名 女 -se",
+       "ja": "認識、知見",
+       "aid": "w_7e7719ee94"
+      },
+      {
+       "w": "geistiger",
+       "lemma": "geistig",
+       "pos": "形",
+       "ja": "霊的な、精神的な",
+       "aid": "w_03c281ed89"
+      },
+      {
+       "w": "veröffentlicht",
+       "lemma": "veröffentlichen",
+       "pos": "動 他 非分離",
+       "ja": "公にする、発表する（過去分詞）",
+       "aid": "w_2c90aeaa5f"
+      },
+      {
+       "w": "hinzudeuten",
+       "lemma": "hindeuten",
+       "pos": "動 分離",
+       "ja": "（auf et.⁴ を）指し示す",
+       "aid": "w_533ee4970b"
+      },
+      {
+       "w": "Veröffentlichung",
+       "lemma": "die Veröffentlichung",
+       "pos": "名 女 -en",
+       "ja": "公にすること、発表",
+       "aid": "w_87095e306f"
+      },
+      {
+       "w": "geschehen",
+       "lemma": "geschehen",
+       "pos": "動 自",
+       "ja": "起こる、行われる",
+       "aid": "w_599646c134"
+      }
+     ]
+    },
+    {
+     "de": "In meiner «Geheimwissenschaft», in der «Führung des Menschen und der Menschheit», in «Ein Weg zur Selbsterkenntnis» und besonders in «Die Schwelle der geistigen Welt», auch in anderen meiner Schriften sind geistige Vorgänge geschildert, auf deren Vorhandensein dieses Buch vor mehr als zehn Jahren zwar schon hindeuten mußte, dies aber doch mit anderen Worten, als es gegenwärtig richtig scheint.",
+     "ja": "『神秘学概論』、『人間と人類の霊的な導き』、『人間の自己認識への道』、とりわけ『霊的世界の境域』、またそのほかの私の著作には、さまざまな霊的過程が述べられている。そうした過程があることは、十年以上前の本書でもすでに指し示さなければならなかったが、その言葉づかいは、いま適切だと思えるものとは違っていた。",
+     "chunks": [
+      [
+       "In meiner «Geheimwissenschaft»,",
+       "私の『神秘学』の中で、"
+      ],
+      [
+       "in der «Führung des Menschen und der Menschheit»,",
+       "『人間と人類の導き』の中で、"
+      ],
+      [
+       "in «Ein Weg zur Selbsterkenntnis»",
+       "『自己認識への一つの道』の中で、"
+      ],
+      [
+       "und besonders in «Die Schwelle der geistigen Welt»,",
+       "そしてとくに『霊的世界の境域』の中で、"
+      ],
+      [
+       "auch in anderen meiner Schriften",
+       "また私の著作のほかのものの中でも、"
+      ],
+      [
+       "sind geistige Vorgänge geschildert,",
+       "霊的な過程が描かれている、"
+      ],
+      [
+       "auf deren Vorhandensein dieses Buch",
+       "その存在を、この本は"
+      ],
+      [
+       "vor mehr als zehn Jahren zwar schon hindeuten mußte,",
+       "十年以上前にたしかにすでに指し示さなければならなかった、"
+      ],
+      [
+       "dies aber doch mit anderen Worten,",
+       "しかしこのことを、やはり別の言葉で（したのだ）、"
+      ],
+      [
+       "als es gegenwärtig richtig scheint.",
+       "それが現在正しいと思われるのとは（別の言葉で）。"
+      ]
+     ],
+     "grammar": [
+      "書名は略して書かれている。正式には Die Geheimwissenschaft im Umriß（GA013）、Die geistige Führung des Menschen und der Menschheit（GA015）、Ein Weg zur Selbsterkenntnis des Menschen（GA016）、Die Schwelle der geistigen Welt（GA017）。",
+      "auf deren Vorhandensein：deren は geistige Vorgänge を受ける2格の関係代名詞。「その（過程の）存在を」。zwar …, aber doch ～「たしかに…だが、それでも〜」。"
+     ],
+     "struct": [
+      "主文 | 定 sind | 主 geistige Vorgänge | 末 geschildert | : 状態受動。in … が四つと auch in anderen meiner Schriften。",
+      "関係文 → Vorgänge | 接 auf deren Vorhandensein | 主 dieses Buch | 前 auf deren Vorhandensein | 末 hindeuten | 定 mußte | : vor mehr als zehn Jahren。zwar schon。",
+      "省略文 → hindeuten | 4 dies | : aber doch mit anderen Worten。動詞（tun など）が省かれている。",
+      "副文（als） → anderen | 接 als#2 | 主 es | 述 richtig | 定 scheint | : gegenwärtig。"
+     ],
+     "words": [
+      {
+       "w": "Geheimwissenschaft",
+       "lemma": "die Geheimwissenschaft",
+       "pos": "名 女",
+       "ja": "神秘学",
+       "aid": "w_6b51c2339e"
+      },
+      {
+       "w": "Menschheit",
+       "lemma": "die Menschheit",
+       "pos": "名 女",
+       "ja": "人類",
+       "aid": "w_2a920e4ede"
+      },
+      {
+       "w": "Selbsterkenntnis",
+       "lemma": "die Selbsterkenntnis",
+       "pos": "名 女",
+       "ja": "自己認識",
+       "aid": "w_3645552f76"
+      },
+      {
+       "w": "Schwelle",
+       "lemma": "die Schwelle",
+       "pos": "名 女",
+       "ja": "境閾、敷居",
+       "aid": "w_2711d20cb9"
+      },
+      {
+       "w": "geistigen",
+       "lemma": "geistig",
+       "pos": "形",
+       "ja": "霊的な、精神的な",
+       "aid": "w_03c281ed89"
+      },
+      {
+       "w": "Schriften",
+       "lemma": "die Schrift",
+       "pos": "名 女 -en",
+       "ja": "書物、著作",
+       "aid": "w_ebb93a0213"
+      },
+      {
+       "w": "geistige",
+       "lemma": "geistig",
+       "pos": "形",
+       "ja": "霊的な、精神的な",
+       "aid": "w_03c281ed89"
+      },
+      {
+       "w": "Vorgänge",
+       "lemma": "der Vorgang",
+       "pos": "名 男 Vorgänge",
+       "ja": "出来事、過程",
+       "aid": "w_4b80a40ddc"
+      },
+      {
+       "w": "geschildert",
+       "lemma": "schildern",
+       "pos": "動 他",
+       "ja": "描写する（過去分詞）",
+       "aid": "w_716c894768"
+      },
+      {
+       "w": "Vorhandensein",
+       "lemma": "das Vorhandensein",
+       "pos": "名 中",
+       "ja": "あること、存在",
+       "aid": "w_57f9f3feb9"
+      },
+      {
+       "w": "zwar",
+       "lemma": "zwar",
+       "pos": "副",
+       "ja": "確かに",
+       "aid": "w_892e049b0f"
+      },
+      {
+       "w": "hindeuten",
+       "lemma": "hindeuten",
+       "pos": "動 分離",
+       "ja": "（auf et.⁴ を）指し示す",
+       "aid": "w_533ee4970b"
+      },
+      {
+       "w": "gegenwärtig",
+       "lemma": "gegenwärtig",
+       "pos": "副",
+       "ja": "現在、今",
+       "aid": "w_12fc26931e"
+      }
+     ]
+    },
+    {
+     "de": "Ich mußte damals von vielem, das in dem Buche noch nicht geschildert wurde, sagen, es könne durch «mündliche Mitteilung» erfahren werden.",
+     "ja": "当時は、まだ本書に書かれていない多くのことについて、「口頭で伝えられる」と言わなければならなかった。",
+     "chunks": [
+      [
+       "Ich mußte damals von vielem,",
+       "私は当時、多くのことについて〜なければならなかった、"
+      ],
+      [
+       "das in dem Buche noch nicht geschildert wurde,",
+       "この本の中でまだ描かれなかった（多くのことについて）、"
+      ],
+      [
+       "sagen,",
+       "言わ（なければならなかった）、"
+      ],
+      [
+       "es könne durch «mündliche Mitteilung» erfahren werden.",
+       "それは「口頭の伝達」によって知られうると。"
+      ]
+     ],
+     "grammar": [
+      "könne は接続法1式で、当時そう言ったという内容を伝える間接話法。"
+     ],
+     "struct": [
+      "主文 | 主 Ich | 定 mußte | 末 sagen | : damals。von vielem。",
+      "関係文 → vielem | 接 das | 主 das | 末 geschildert | 定 wurde | : 受動。in dem Buche。noch nicht。",
+      "主文（中身） → sagen | 主 es | 定 könne | 末 erfahren werden | : 接続法I式（間接話法）。受動。durch «mündliche Mitteilung»。"
+     ],
+     "words": [
+      {
+       "w": "geschildert",
+       "lemma": "schildern",
+       "pos": "動 他",
+       "ja": "描写する（過去分詞）",
+       "aid": "w_716c894768"
+      },
+      {
+       "w": "mündliche",
+       "lemma": "mündlich",
+       "pos": "形",
+       "ja": "口頭の",
+       "aid": "w_b580d77826"
+      },
+      {
+       "w": "Mitteilung",
+       "lemma": "die Mitteilung",
+       "pos": "名 女 -en",
+       "ja": "伝達、知らせ",
+       "aid": "w_c4b4137a78"
+      },
+      {
+       "w": "erfahren",
+       "lemma": "erfahren",
+       "pos": "動 他",
+       "ja": "経験する、知る",
+       "aid": "w_02edcc0ee8"
+      }
+     ]
+    },
+    {
+     "de": "Gegenwärtig ist nun vieles von dem veröffentlicht, was mit solchen Hinweisen gemeint war.",
+     "ja": "そうした言い方で示していたことの多くは、いまでは公にされている。",
+     "chunks": [
+      [
+       "Gegenwärtig ist nun vieles von dem veröffentlicht,",
+       "現在では今や、そのことの多くが公にされている、"
+      ],
+      [
+       "was mit solchen Hinweisen gemeint war.",
+       "そのような示唆によって意味されていたことの（多くが）。"
+      ]
+     ],
+     "grammar": [
+      "von dem, was …「…したことのうちの」。mit et.³ gemeint sein「〜によって意味されている」。"
+     ],
+     "struct": [
+      "主文 | 定 ist | 主 vieles | 末 veröffentlicht | : 状態受動。Gegenwärtig。nun。von dem。",
+      "関係文 → dem | 接 was | 主 was | 末 gemeint | 定 war | : 状態受動。mit solchen Hinweisen。"
+     ],
+     "words": [
+      {
+       "w": "Gegenwärtig",
+       "lemma": "gegenwärtig",
+       "pos": "副",
+       "ja": "現在、今",
+       "aid": "w_12fc26931e"
+      },
+      {
+       "w": "veröffentlicht",
+       "lemma": "veröffentlichen",
+       "pos": "動 他 非分離",
+       "ja": "公にする、発表する（過去分詞）",
+       "aid": "w_2c90aeaa5f"
+      },
+      {
+       "w": "solchen",
+       "lemma": "solch",
+       "pos": "代",
+       "ja": "そのような",
+       "aid": "w_494a5ccc71"
+      },
+      {
+       "w": "Hinweisen",
+       "lemma": "der Hinweis",
+       "pos": "名 男 -e",
+       "ja": "示唆、手がかり",
+       "aid": "w_703780dc83"
+      }
+     ]
+    },
+    {
+     "de": "Es waren aber diese Hinweise, die irrtümliche Meinungen bei den Lesern vielleicht nicht völlig ausschlossen.",
+     "ja": "けれども、まさにその言い方が、読者に思い違いをさせる余地を、おそらく、すっかりはなくせていなかった。",
+     "chunks": [
+      [
+       "Es waren aber diese Hinweise,",
+       "しかし、これらの示唆であった、"
+      ],
+      [
+       "die irrtümliche Meinungen bei den Lesern",
+       "読者たちのもとでの誤った考えを"
+      ],
+      [
+       "vielleicht nicht völlig ausschlossen.",
+       "おそらく完全には締め出さなかったのは。"
+      ]
+     ],
+     "grammar": [
+      "Es waren diese Hinweise, die …「…したのは、この示唆だった」という強調の形。"
+     ],
+     "struct": [
+      "主文 | 定 waren | 述 diese Hinweise | : Es … die ～ の強調構文。aber。",
+      "関係文 → Hinweise | 接 die | 主 die | 4 irrtümliche Meinungen | 定 ausschlossen | : bei den Lesern。vielleicht nicht völlig。"
+     ],
+     "words": [
+      {
+       "w": "Hinweise",
+       "lemma": "der Hinweis",
+       "pos": "名 男 -e",
+       "ja": "示唆、手がかり",
+       "aid": "w_703780dc83"
+      },
+      {
+       "w": "irrtümliche",
+       "lemma": "irrtümlich",
+       "pos": "形",
+       "ja": "誤った、思い違いの",
+       "aid": "w_50d4fde255"
+      },
+      {
+       "w": "völlig",
+       "lemma": "völlig",
+       "pos": "副",
+       "ja": "まったく",
+       "aid": "w_b70313829b"
+      },
+      {
+       "w": "ausschlossen",
+       "lemma": "ausschließen",
+       "pos": "動 分離",
+       "ja": "締め出す、排除する（過去形）",
+       "aid": "w_cbc5e3ce62"
+      }
+     ]
+    },
+    {
+     "de": "Man könnte etwa in dem persönlichen Verhältnis zu diesem oder jenem Lehrer bei dem nach Geistesschulung Strebenden etwas viel Wesentlicheres sehen, als gesehen werden soll.",
+     "ja": "たとえば、霊の修行を志す人にとって、あれこれの師との個人的な関係が、実際よりもずっと本質的なものだと見られてしまうかもしれなかった。",
+     "chunks": [
+      [
+       "Man könnte etwa in dem persönlichen Verhältnis",
+       "人はたとえば、個人的な関係の中に、"
+      ],
+      [
+       "zu diesem oder jenem Lehrer",
+       "この師やあの師への（関係の中に）、"
+      ],
+      [
+       "bei dem nach Geistesschulung Strebenden",
+       "霊の修行を志す人の場合に、"
+      ],
+      [
+       "etwas viel Wesentlicheres sehen,",
+       "はるかに本質的なものを見るかもしれない、"
+      ],
+      [
+       "als gesehen werden soll.",
+       "見られるべきであるよりも（はるかに本質的なものを）。"
+      ]
+     ],
+     "grammar": [
+      "in et.³ et.⁴ sehen「〜を…だと見る」。dem nach Geistesschulung Strebenden「霊の修行を志す人」は現在分詞の名詞化に前置詞句がついた形。"
+     ],
+     "struct": [
+      "主文 | 主 Man | 定 könnte | 4 etwas viel Wesentlicheres | 末 sehen | : 接続法II式。etwa。in dem persönlichen Verhältnis zu diesem oder jenem Lehrer。bei dem nach Geistesschulung Strebenden。",
+      "副文（als） → Wesentlicheres | 接 als | 末 gesehen werden | 定 soll | : 受動。主語は省かれている。"
+     ],
+     "words": [
+      {
+       "w": "etwa",
+       "lemma": "etwa",
+       "pos": "副",
+       "ja": "たとえば；およそ",
+       "aid": "w_fa00074f7a"
+      },
+      {
+       "w": "persönlichen",
+       "lemma": "persönlich",
+       "pos": "形",
+       "ja": "個人的な",
+       "aid": "w_cc5d805c44"
+      },
+      {
+       "w": "Verhältnis",
+       "lemma": "das Verhältnis",
+       "pos": "名 中 -se",
+       "ja": "関係",
+       "aid": "w_ec94c473ce"
+      },
+      {
+       "w": "Lehrer",
+       "lemma": "der Lehrer",
+       "pos": "名 男 -",
+       "ja": "教師、師",
+       "aid": "w_c03ff92b59"
+      },
+      {
+       "w": "Geistesschulung",
+       "lemma": "die Geistesschulung",
+       "pos": "名 女",
+       "ja": "霊の修行",
+       "aid": "w_a553825ff5"
+      },
+      {
+       "w": "Strebenden",
+       "lemma": "streben",
+       "pos": "動 自",
+       "ja": "志す（現在分詞の名詞化。志す人）",
+       "note": "nach et.³ streben 〜を求めて努力する",
+       "aid": "w_198e410c80"
+      },
+      {
+       "w": "Wesentlicheres",
+       "lemma": "wesentlich",
+       "pos": "形",
+       "ja": "本質的な（比較級の名詞化。より本質的なもの）",
+       "aid": "w_593d866327"
+      }
+     ]
+    },
+    {
+     "de": "Ich hoffe, daß es mir gelungen ist, in dieser neuen Auflage durch die Art der Darstellung mancher Einzelheiten schärfer zu betonen, wie es bei dem, der Geistesschulung sucht im Sinne der gegenwärtigen geistigen Bedingungen, viel mehr auf ein völlig unmittelbares Verhältnis zur objektiven Geisteswelt als auf ein Verhältnis zur Persönlichkeit eines Lehrers ankommt.",
+     "ja": "この新版では、いくつかの細かな点の述べ方を通して、いまの時代の霊的な条件にかなったしかたで霊の修行を求める人にとって大切なのは、師という人物との関係よりも、客観的な霊の世界とのまったくじかの関係のほうなのだということを、いっそうはっきり強調できたのではないかと思う。",
+     "chunks": [
+      [
+       "Ich hoffe, daß es mir gelungen ist,",
+       "私は望む、私に成功したことを、"
+      ],
+      [
+       "in dieser neuen Auflage durch die Art der Darstellung mancher Einzelheiten",
+       "この新しい版で、いくつかの細部の叙述の仕方によって"
+      ],
+      [
+       "schärfer zu betonen,",
+       "より鋭く強調することに（成功したことを）、"
+      ],
+      [
+       "wie es bei dem, der Geistesschulung sucht",
+       "霊の修行を求める人の場合に、どのように"
+      ],
+      [
+       "im Sinne der gegenwärtigen geistigen Bedingungen,",
+       "現在の霊的な条件の意味において（求める人の場合に）、"
+      ],
+      [
+       "viel mehr auf ein völlig unmittelbares Verhältnis zur objektiven Geisteswelt",
+       "はるかに多く、客観的な霊の世界へのまったくじかの関係が"
+      ],
+      [
+       "als auf ein Verhältnis zur Persönlichkeit eines Lehrers ankommt.",
+       "師の人格への関係よりも、大切であるかを。"
+      ]
+     ],
+     "grammar": [
+      "es gelingt jm., … zu ～「〜することに成功する」。es kommt auf et.⁴ an「〜が大切だ、〜しだいだ」。",
+      "im Sinne et.²「〜の意味で、〜にかなうように」。"
+     ],
+     "struct": [
+      "主文 | 主 Ich | 定 hoffe",
+      "副文（daß） → hoffe | 接 daß | 主 es | 3 mir | 末 gelungen | 定 ist | : es の中身が zu betonen の句。",
+      "zu不定詞句 → es | 末 zu betonen | : in dieser neuen Auflage。durch die Art der Darstellung mancher Einzelheiten。schärfer。",
+      "間接疑問文 → betonen | 接 wie | 主 es#2 | 前 auf ein völlig unmittelbares Verhältnis zur objektiven Geisteswelt | 定 ankommt | : es kommt auf et.⁴ an「〜が大切だ」。viel mehr … als …。",
+      "関係文 → dem | 接 der#2 | 主 der#2 | 4 Geistesschulung | 定 sucht | : im Sinne der gegenwärtigen geistigen Bedingungen（後置）。"
+     ],
+     "words": [
+      {
+       "w": "gelungen",
+       "lemma": "gelingen",
+       "pos": "動 自 非分離",
+       "ja": "（事が）うまくいく（過去分詞）",
+       "note": "es gelingt jm., … zu 〜することに成功する",
+       "aid": "w_d8ae45945f"
+      },
+      {
+       "w": "Auflage",
+       "lemma": "die Auflage",
+       "pos": "名 女 -n",
+       "ja": "（本の）版",
+       "aid": "w_636c16e0f2"
+      },
+      {
+       "w": "Art",
+       "lemma": "die Art",
+       "pos": "名 女 -en",
+       "ja": "仕方、種類",
+       "aid": "w_b9f3d05fc2"
+      },
+      {
+       "w": "Darstellung",
+       "lemma": "die Darstellung",
+       "pos": "名 女 -en",
+       "ja": "叙述、描写",
+       "aid": "w_969babe7e2"
+      },
+      {
+       "w": "Einzelheiten",
+       "lemma": "die Einzelheit",
+       "pos": "名 女 -en",
+       "ja": "細部、個々の点",
+       "aid": "w_147ae30c6e"
+      },
+      {
+       "w": "schärfer",
+       "lemma": "scharf",
+       "pos": "形",
+       "ja": "鋭い、はっきりした（比較級）",
+       "aid": "w_cfe8b3eb54"
+      },
+      {
+       "w": "betonen",
+       "lemma": "betonen",
+       "pos": "動 他",
+       "ja": "強調する",
+       "aid": "w_dc5f80e53b"
+      },
+      {
+       "w": "Geistesschulung",
+       "lemma": "die Geistesschulung",
+       "pos": "名 女",
+       "ja": "霊の修行",
+       "aid": "w_a553825ff5"
+      },
+      {
+       "w": "Sinne",
+       "lemma": "der Sinn",
+       "pos": "名 男 -e",
+       "ja": "意味；感覚",
+       "note": "im Sinne et.² 〜にかなって、〜の意味で",
+       "aid": "w_dc91e53377"
+      },
+      {
+       "w": "gegenwärtigen",
+       "lemma": "gegenwärtig",
+       "pos": "形",
+       "ja": "現在の",
+       "aid": "w_12fc26931e"
+      },
+      {
+       "w": "geistigen",
+       "lemma": "geistig",
+       "pos": "形",
+       "ja": "霊的な、精神的な",
+       "aid": "w_03c281ed89"
+      },
+      {
+       "w": "Bedingungen",
+       "lemma": "die Bedingung",
+       "pos": "名 女 -en",
+       "ja": "条件",
+       "aid": "w_85135d02b5"
+      },
+      {
+       "w": "völlig",
+       "lemma": "völlig",
+       "pos": "副",
+       "ja": "まったく",
+       "aid": "w_b70313829b"
+      },
+      {
+       "w": "unmittelbares",
+       "lemma": "unmittelbar",
+       "pos": "形",
+       "ja": "直接の、じかの",
+       "aid": "w_26cf6b8403"
+      },
+      {
+       "w": "Verhältnis",
+       "lemma": "das Verhältnis",
+       "pos": "名 中 -se",
+       "ja": "関係",
+       "aid": "w_ec94c473ce"
+      },
+      {
+       "w": "objektiven",
+       "lemma": "objektiv",
+       "pos": "形",
+       "ja": "客観的な",
+       "aid": "w_98a90b033d"
+      },
+      {
+       "w": "Geisteswelt",
+       "lemma": "die Geisteswelt",
+       "pos": "名 女",
+       "ja": "霊界、霊的世界",
+       "aid": "w_3ac569686e"
+      },
+      {
+       "w": "Persönlichkeit",
+       "lemma": "die Persönlichkeit",
+       "pos": "名 女",
+       "ja": "人格",
+       "aid": "w_9d81bb3e46"
+      },
+      {
+       "w": "ankommt",
+       "lemma": "ankommen",
+       "pos": "動 分離",
+       "ja": "到着する",
+       "note": "es kommt auf et.⁴ an 〜が大切だ",
+       "aid": "w_99dea21290"
+      }
+     ]
+    },
+    {
+     "de": "Dieser wird auch in der Geistesschulung immer mehr die Stellung nur eines solchen Helfers annehmen, die der Lehrende, gemäß den neueren Anschauungen, in irgendeinem anderen Wissenszweige innehat.",
+     "ja": "霊の修行においても、師はこれからますます、ただの助け手という立場をとるようになる。新しい時代の考え方のもとで、ほかのどんな知識の分野でも、教える人が占めているのと同じ立場である。",
+     "chunks": [
+      [
+       "Dieser wird auch in der Geistesschulung immer mehr",
+       "この人（師）は霊の修行においてもますます"
+      ],
+      [
+       "die Stellung nur eines solchen Helfers annehmen,",
+       "ただそのような助け手の立場だけをとるだろう、"
+      ],
+      [
+       "die der Lehrende, gemäß den neueren Anschauungen,",
+       "その立場を教える人が、より新しい見方に従って、"
+      ],
+      [
+       "in irgendeinem anderen Wissenszweige innehat.",
+       "何かほかの知識の分野で占めている（立場を）。"
+      ]
+     ],
+     "grammar": [
+      "Dieser は直前の eines Lehrers を受ける。immer mehr「ますます」。gemäß et.³「〜に従って」。",
+      "関係代名詞 die は、すぐ前の Helfers ではなく die Stellung を受ける。eine Stellung innehaben「地位を占めている」。"
+     ],
+     "struct": [
+      "主文 | 主 Dieser | 定 wird | 4 die Stellung nur eines solchen Helfers | 末 annehmen | : auch in der Geistesschulung。immer mehr。",
+      "関係文 → Stellung | 接 die#2 | 4 die#2 | 主 der Lehrende | 定 innehat | : gemäß den neueren Anschauungen。in irgendeinem anderen Wissenszweige。"
+     ],
+     "words": [
+      {
+       "w": "Geistesschulung",
+       "lemma": "die Geistesschulung",
+       "pos": "名 女",
+       "ja": "霊の修行",
+       "aid": "w_a553825ff5"
+      },
+      {
+       "w": "immer",
+       "lemma": "immer",
+       "pos": "副",
+       "ja": "いつも",
+       "note": "immer mehr ますます",
+       "aid": "w_9c2978d69d"
+      },
+      {
+       "w": "Stellung",
+       "lemma": "die Stellung",
+       "pos": "名 女 -en",
+       "ja": "立場、地位",
+       "aid": "w_c5a4f44f1b"
+      },
+      {
+       "w": "solchen",
+       "lemma": "solch",
+       "pos": "代",
+       "ja": "そのような",
+       "aid": "w_494a5ccc71"
+      },
+      {
+       "w": "Helfers",
+       "lemma": "der Helfer",
+       "pos": "名 男 -",
+       "ja": "助ける人、助け手",
+       "aid": "w_91ee2e1dd9"
+      },
+      {
+       "w": "annehmen",
+       "lemma": "annehmen",
+       "pos": "動 分離",
+       "ja": "受け入れる；（形・性質を）とる",
+       "aid": "w_0af636c57a"
+      },
+      {
+       "w": "Lehrende",
+       "lemma": "lehren",
+       "pos": "動 他",
+       "ja": "教える（現在分詞の名詞化。教える人）",
+       "aid": "w_3947c1e01c"
+      },
+      {
+       "w": "gemäß",
+       "lemma": "gemäß",
+       "pos": "前 3格",
+       "ja": "〜に従って、〜に応じて（後置も可）",
+       "aid": "w_5625926c4c"
+      },
+      {
+       "w": "Anschauungen",
+       "lemma": "die Anschauung",
+       "pos": "名 女 -en",
+       "ja": "見方、考え方；観ること",
+       "aid": "w_2a8f699fd1"
+      },
+      {
+       "w": "irgendeinem",
+       "lemma": "irgendein",
+       "pos": "代",
+       "ja": "何らかの、何か一つの",
+       "aid": "w_3cd1d63a77"
+      },
+      {
+       "w": "Wissenszweige",
+       "lemma": "der Wissenszweig",
+       "pos": "名 男 -e",
+       "ja": "知識の分野",
+       "aid": "w_36f20a89c5"
+      },
+      {
+       "w": "innehat",
+       "lemma": "innehaben",
+       "pos": "動 分離",
+       "ja": "（地位などを）占めている",
+       "aid": "w_0ec34ae84f"
+      }
+     ]
+    },
+    {
+     "de": "Ich glaube genügend darauf hingewiesen zu haben, daß des Lehrers Autorität und der Glaube an ihn in der Geistesschulung keine andere Rolle spielen sollten, als dies der Fall ist auf irgendeinem anderen Gebiete des Wissens und Lebens.",
+     "ja": "霊の修行における師の権威や師への信頼は、知識や生活のほかの分野での場合と、少しも違う役割を演じるべきではない。このことは、十分に示しておいたつもりである。",
+     "chunks": [
+      [
+       "Ich glaube genügend darauf hingewiesen zu haben,",
+       "私は十分に次のことを指摘したと信じる、"
+      ],
+      [
+       "daß des Lehrers Autorität und der Glaube an ihn",
+       "師の権威と彼への信頼が"
+      ],
+      [
+       "in der Geistesschulung keine andere Rolle spielen sollten,",
+       "霊の修行において別の役割を演じるべきではないことを、"
+      ],
+      [
+       "als dies der Fall ist",
+       "このことが当てはまるのとは（別の役割を）、"
+      ],
+      [
+       "auf irgendeinem anderen Gebiete des Wissens und Lebens.",
+       "知識と生活の何かほかの分野で（当てはまるのとは）。"
+      ]
+     ],
+     "grammar": [
+      "des Lehrers Autorität は2格が前に出た形で、die Autorität des Lehrers と同じ。auf et.⁴ hinweisen「〜を指摘する」。",
+      "eine Rolle spielen「役割を演じる」。der Fall sein「実情である、当てはまる」。"
+     ],
+     "struct": [
+      "主文 | 主 Ich | 定 glaube",
+      "zu不定詞句 → glaube | 末 hingewiesen zu haben | : 完了の zu 不定詞。genügend。darauf の中身が daß 文。",
+      "副文（daß） → darauf | 接 daß | 主 des Lehrers Autorität und der Glaube an ihn | 4 keine andere Rolle | 末 spielen | 定 sollten | : in der Geistesschulung。",
+      "副文（als） → andere | 接 als | 主 dies | 述 der Fall | 定 ist | : auf irgendeinem anderen Gebiete des Wissens und Lebens（後置）。"
+     ],
+     "words": [
+      {
+       "w": "genügend",
+       "lemma": "genügend",
+       "pos": "副",
+       "ja": "十分に",
+       "aid": "w_ddd82454d4"
+      },
+      {
+       "w": "hingewiesen",
+       "lemma": "hinweisen",
+       "pos": "動 分離",
+       "ja": "指し示す",
+       "aid": "w_c6f7849f6c"
+      },
+      {
+       "w": "Autorität",
+       "lemma": "die Autorität",
+       "pos": "名 女 -en",
+       "ja": "権威",
+       "aid": "w_2744ff4a86"
+      },
+      {
+       "w": "Glaube",
+       "lemma": "der Glaube",
+       "pos": "名 男",
+       "ja": "信じること、信仰",
+       "note": "der Glaube an et.⁴ 〜を信じること",
+       "aid": "w_1411152f75"
+      },
+      {
+       "w": "Geistesschulung",
+       "lemma": "die Geistesschulung",
+       "pos": "名 女",
+       "ja": "霊の修行",
+       "aid": "w_a553825ff5"
+      },
+      {
+       "w": "Rolle",
+       "lemma": "die Rolle",
+       "pos": "名 女 -n",
+       "ja": "役割",
+       "note": "eine Rolle spielen 役割を演じる",
+       "aid": "w_768f83a395"
+      },
+      {
+       "w": "Fall",
+       "lemma": "der Fall",
+       "pos": "名 男 Fälle",
+       "ja": "場合；落下",
+       "note": "der Fall sein 当てはまる、実情である",
+       "aid": "w_e96dee8aa0"
+      },
+      {
+       "w": "irgendeinem",
+       "lemma": "irgendein",
+       "pos": "代",
+       "ja": "何らかの、何か一つの",
+       "aid": "w_3cd1d63a77"
+      },
+      {
+       "w": "Gebiete",
+       "lemma": "das Gebiet",
+       "pos": "名 中 -e",
+       "ja": "領域、分野",
+       "aid": "w_421fa90b3e"
+      },
+      {
+       "w": "Wissens",
+       "lemma": "das Wissen",
+       "pos": "名 中",
+       "ja": "知識",
+       "aid": "w_b3cf2fc788"
+      }
+     ]
+    },
+    {
+     "de": "Mir scheint viel darauf anzukommen, daß immer richtiger beurteilt werde gerade dieses Verhältnis des Geistesforschers zu Menschen, die Interesse entwickeln für die Ergebnisse seines Forschens.",
+     "ja": "霊的探究者と、その探究の成果に関心をもつようになった人たちとのこの関係が、ますます正しく見られるようになること。それがとても大切だと、私には思える。",
+     "chunks": [
+      [
+       "Mir scheint viel darauf anzukommen,",
+       "私には、多くが次のことにかかっているように思える、"
+      ],
+      [
+       "daß immer richtiger beurteilt werde",
+       "ますます正しく判断されることに、"
+      ],
+      [
+       "gerade dieses Verhältnis des Geistesforschers zu Menschen,",
+       "まさに霊の探究者の、人々へのこの関係が、"
+      ],
+      [
+       "die Interesse entwickeln für die Ergebnisse seines Forschens.",
+       "彼の探究の成果への関心を育てる（人々への）。"
+      ]
+     ],
+     "grammar": [
+      "es kommt viel auf et.⁴ an「〜がとても大切だ」。immer ＋比較級「ますます〜」。"
+     ],
+     "struct": [
+      "主文 | 3 Mir | 定 scheint | 主 viel | 末 anzukommen | : darauf の中身が daß 文。",
+      "副文（daß） → darauf | 接 daß | 主 gerade dieses Verhältnis des Geistesforschers | 末 beurteilt | 定 werde | : 受動。接続法I式（願い）。immer richtiger。主語が後ろに置かれている。",
+      "関係文 → Menschen | 接 die | 主 die | 4 Interesse | 定 entwickeln | : für die Ergebnisse seines Forschens（後置）。"
+     ],
+     "words": [
+      {
+       "w": "anzukommen",
+       "lemma": "ankommen",
+       "pos": "動 分離",
+       "ja": "到着する",
+       "note": "auf et.⁴ ankommen 〜が大切である、〜しだいである",
+       "aid": "w_99dea21290"
+      },
+      {
+       "w": "immer",
+       "lemma": "immer",
+       "pos": "副",
+       "ja": "いつも",
+       "note": "immer ＋比較級 ますます〜",
+       "aid": "w_9c2978d69d"
+      },
+      {
+       "w": "beurteilt",
+       "lemma": "beurteilen",
+       "pos": "動 他 非分離",
+       "ja": "判断する（過去分詞）",
+       "aid": "w_661da19683"
+      },
+      {
+       "w": "Verhältnis",
+       "lemma": "das Verhältnis",
+       "pos": "名 中 -se",
+       "ja": "関係",
+       "aid": "w_ec94c473ce"
+      },
+      {
+       "w": "Geistesforschers",
+       "lemma": "der Geistesforscher",
+       "pos": "名 男 -",
+       "ja": "霊の探究者",
+       "aid": "w_b853853f1a"
+      },
+      {
+       "w": "entwickeln",
+       "lemma": "entwickeln",
+       "pos": "動 他",
+       "ja": "発達させる、育てる",
+       "aid": "w_2b2324bca2"
+      },
+      {
+       "w": "Ergebnisse",
+       "lemma": "das Ergebnis",
+       "pos": "名 中 -se",
+       "ja": "結果",
+       "aid": "w_2cd2f20b55"
+      },
+      {
+       "w": "Forschens",
+       "lemma": "das Forschen",
+       "pos": "名 中",
+       "ja": "探究すること",
+       "aid": "w_4adce56908"
+      }
+     ]
+    },
+    {
+     "de": "So glaube ich das Buch verbessert zu haben, wo ich das Verbesserungsbedürftige nach zehn Jahren zu finden in der Lage war.",
+     "ja": "こうして、十年を経て改めるべき点を見つけられたところについては、本書をよりよいものにできたと思っている。",
+     "chunks": [
+      [
+       "So glaube ich das Buch verbessert zu haben,",
+       "そのように私はこの本を改善したと信じる、"
+      ],
+      [
+       "wo ich das Verbesserungsbedürftige nach zehn Jahren",
+       "私が改善の必要なものを十年ののちに"
+      ],
+      [
+       "zu finden in der Lage war.",
+       "見つけることができたところでは。"
+      ]
+     ],
+     "grammar": [
+      "in der Lage sein, … zu ～「〜することができる」。das Verbesserungsbedürftige「改善の必要なもの」（形容詞の名詞化）。"
+     ],
+     "struct": [
+      "主文 | 定 glaube | 主 ich | : So。",
+      "zu不定詞句 → glaube | 4 das Buch | 末 verbessert zu haben | : 完了の zu 不定詞。",
+      "副文（wo） → verbessert | 接 wo | 主 ich#2 | 4 das Verbesserungsbedürftige | 述 in der Lage | 定 war | : nach zehn Jahren。",
+      "zu不定詞句 → Lage | 末 zu finden"
+     ],
+     "words": [
+      {
+       "w": "verbessert",
+       "lemma": "verbessern",
+       "pos": "動 他 非分離",
+       "ja": "改善する（過去分詞）",
+       "aid": "w_d7c5c921b7"
+      },
+      {
+       "w": "Verbesserungsbedürftige",
+       "lemma": "verbesserungsbedürftig",
+       "pos": "形",
+       "ja": "改善の必要な（名詞化。改善の必要なもの）",
+       "aid": "w_a429756ef7"
+      },
+      {
+       "w": "Lage",
+       "lemma": "die Lage",
+       "pos": "名 女 -n",
+       "ja": "状態、位置",
+       "note": "in der Lage sein, … zu 〜することができる",
+       "aid": "w_8bb499a2d2"
+      }
+     ]
+    }
+   ],
+   "n": 2,
+   "free": "本書のもとになった文章を書いたころは、いまとは違った語り方をしなければならないことが、いろいろありました。その理由の一つは、霊的な世界の認識にまつわる事実について、私がこの十年に公にしてきた内容を、当時はまだ、それが公になったいまとは違うしかたで指し示すほかなかったことです。『神秘学概論』、『人間と人類の霊的な導き』、『人間の自己認識への道』、とりわけ『霊的世界の境域』、またそのほかの私の著作には、さまざまな霊的過程が述べられています。そうした過程があることは、十年以上前の本書でも、すでに指し示さなければなりませんでした。けれども、その言葉づかいは、いま適切だと思えるものとは違っていたのです。当時は、まだ本書に書かれていない多くのことについて、「口頭で伝えられる」としか言えませんでした。そうした言い方で示していたことの多くは、いまでは公にされています。けれども、まさにその言い方が、読者に思い違いをさせる余地を、すっかりはなくせていなかったのかもしれません。たとえば、霊の修行を志す人にとって、あれこれの師との個人的な関係が、実際よりもずっと本質的なものに見えてしまうおそれがありました。この新版では、いくつかの細かな点の述べ方を通して、次のことをいっそうはっきり強調できたのではないかと思います。いまの時代の霊的な条件にかなったしかたで霊の修行を求める人にとって大切なのは、師という人物との関係よりも、客観的な霊の世界とのまったくじかの関係のほうなのだ、ということです。霊の修行においても、師はこれからますます、一人の助け手という立場に立つようになるでしょう。それは、新しい時代の考え方のもとで、ほかのどんな知識の分野でも、教える人が占めている立場と同じものです。霊の修行における師の権威や、師への信頼は、知識や生活のほかの分野での場合と、少しも違う役割を演じるべきではありません。このことは、十分に示しておいたつもりです。霊的探究者と、その探究の成果に関心をもつ人たちとのこの関係が、ますます正しく見られるようになること。それが、とても大切だと私には思えるのです。こうして私は、十年を経て、改めるべき点を見つけられたところについては、本書をよりよいものにできたと思っています。"
+  },
+  {
+   "sentences": [
+    {
+     "de": "An diesen ersten Teil soll sich ein zweiter anschließen.",
+     "ja": "この第一部には、第二部がつづく予定である。",
+     "chunks": [
+      [
+       "An diesen ersten Teil soll sich ein zweiter anschließen.",
+       "この第一の部分に、第二の（部分）がつづくことになっている。"
+      ]
+     ],
+     "grammar": [
+      "sich an et.⁴ anschließen「〜につづく」。ein zweiter のあとに Teil が省かれている。"
+     ],
+     "struct": [
+      "主文 | 定 soll | 4 sich | 主 ein zweiter | 末 anschließen | : An diesen ersten Teil。"
+     ],
+     "words": [
+      {
+       "w": "Teil",
+       "lemma": "der Teil",
+       "pos": "名 男 -e",
+       "ja": "部分",
+       "aid": "w_1e4db83f3b"
+      },
+      {
+       "w": "anschließen",
+       "lemma": "anschließen",
+       "pos": "動 分離",
+       "ja": "つなぐ",
+       "note": "sich an et.⁴ anschließen 〜につづく",
+       "aid": "w_ab82ea06f8"
+      }
+     ]
+    },
+    {
+     "de": "Dieser soll weitere Ausführungen über die Seelenverfassung bringen, welche den Menschen zum Erleben der höheren Welten führt.",
+     "ja": "そこでは、人を高次の世界の体験へと導く魂のありようについて、さらに詳しく述べることになる。",
+     "chunks": [
+      [
+       "Dieser soll weitere Ausführungen über die Seelenverfassung bringen,",
+       "この（第二部）は魂の状態についてのさらなる論述をもたらすことになっている、"
+      ],
+      [
+       "welche den Menschen zum Erleben der höheren Welten führt.",
+       "人間を高次の世界の体験へと導く（魂の状態についての）。"
+      ]
+     ],
+     "grammar": [
+      "Dieser は直前の ein zweiter (Teil) を受ける。関係文の動詞が単数 führt なので、welche は die Seelenverfassung を受けると分かる。"
+     ],
+     "struct": [
+      "主文 | 主 Dieser | 定 soll | 4 weitere Ausführungen über die Seelenverfassung | 末 bringen",
+      "関係文 → Seelenverfassung | 接 welche | 主 welche | 4 den Menschen | 定 führt | : zum Erleben der höheren Welten。"
+     ],
+     "words": [
+      {
+       "w": "Ausführungen",
+       "lemma": "die Ausführung",
+       "pos": "名 女 -en",
+       "ja": "論述",
+       "aid": "w_eff1368a21"
+      },
+      {
+       "w": "Seelenverfassung",
+       "lemma": "die Seelenverfassung",
+       "pos": "名 女",
+       "ja": "魂の状態",
+       "aid": "w_e512e99f39"
+      },
+      {
+       "w": "Erleben",
+       "lemma": "das Erleben",
+       "pos": "名 中",
+       "ja": "体験すること",
+       "aid": "w_dd884fe4c8"
+      },
+      {
+       "w": "führt",
+       "lemma": "führen",
+       "pos": "動 他",
+       "ja": "導く",
+       "aid": "w_a30e1319e2"
+      }
+     ]
+    }
+   ],
+   "n": 3,
+   "free": "この第一部には、第二部がつづく予定です。そこでは、人を高次の世界の体験へと導く魂のありようについて、さらに詳しく述べるつもりです。"
+  },
+  {
+   "sentences": [
+    {
+     "de": "Die Neuauflage des Buches lag fertig gedruckt vor, als der große Krieg begann, den die Menschheit gegenwärtig erlebt.",
+     "ja": "本書の新版がすでに刷り上がっていたとき、人類がいま体験している大きな戦争が始まった。",
+     "chunks": [
+      [
+       "Die Neuauflage des Buches lag fertig gedruckt vor,",
+       "本の新版は印刷ができあがって手元にあった、"
+      ],
+      [
+       "als der große Krieg begann,",
+       "大きな戦争が始まったとき、"
+      ],
+      [
+       "den die Menschheit gegenwärtig erlebt.",
+       "人類が現在体験している（戦争が）。"
+      ]
+     ],
+     "grammar": [
+      "vorliegen「（目の前に）ある、できあがっている」。der große Krieg は第一次世界大戦（1914年7月末に始まった）。"
+     ],
+     "struct": [
+      "主文 | 主 Die Neuauflage des Buches | 定 lag | 述 fertig gedruckt | 末 vor | : 分離動詞 vorliegen。",
+      "副文（als） → lag | 接 als | 主 der große Krieg | 定 begann",
+      "関係文 → Krieg | 接 den | 4 den | 主 die Menschheit | 定 erlebt | : gegenwärtig。"
+     ],
+     "words": [
+      {
+       "w": "Neuauflage",
+       "lemma": "die Neuauflage",
+       "pos": "名 女 -n",
+       "ja": "新版",
+       "aid": "w_226b2f7b53"
+      },
+      {
+       "w": "lag",
+       "lemma": "vorliegen",
+       "pos": "動 分離",
+       "ja": "目の前にある、できている",
+       "aid": "w_9dc2b35324"
+      },
+      {
+       "w": "fertig",
+       "lemma": "fertig",
+       "pos": "形",
+       "ja": "出来上がった、終わった",
+       "aid": "w_52ce9e1197"
+      },
+      {
+       "w": "gedruckt",
+       "lemma": "drucken",
+       "pos": "動 他",
+       "ja": "印刷する（過去分詞）",
+       "aid": "w_755bbd7da4"
+      },
+      {
+       "w": "Krieg",
+       "lemma": "der Krieg",
+       "pos": "名 男",
+       "ja": "戦争",
+       "aid": "w_fe0cdc33cc"
+      },
+      {
+       "w": "Menschheit",
+       "lemma": "die Menschheit",
+       "pos": "名 女",
+       "ja": "人類",
+       "aid": "w_2a920e4ede"
+      },
+      {
+       "w": "gegenwärtig",
+       "lemma": "gegenwärtig",
+       "pos": "副",
+       "ja": "現在、今",
+       "aid": "w_12fc26931e"
+      },
+      {
+       "w": "erlebt",
+       "lemma": "erleben",
+       "pos": "動 他 非分離",
+       "ja": "体験する",
+       "aid": "w_3c212dfc04"
+      }
+     ]
+    },
+    {
+     "de": "Diese Vorbemerkungen habe ich zu schreiben, während meine Seele tief bewegt ist von dem schicksaltragenden Ereignisse.",
+     "ja": "この前置きを書かなければならないいま、私の魂は、運命をはらんだこの出来事に深く揺さぶられている。",
+     "chunks": [
+      [
+       "Diese Vorbemerkungen habe ich zu schreiben,",
+       "この前置きを私は書かなければならない、"
+      ],
+      [
+       "während meine Seele tief bewegt ist",
+       "私の魂が深く動かされている間に、"
+      ],
+      [
+       "von dem schicksaltragenden Ereignisse.",
+       "運命をはらんだ出来事によって。"
+      ]
+     ],
+     "grammar": [
+      "haben ＋ zu 不定詞「〜しなければならない」。schicksaltragend は Schicksal（運命）＋ tragend（担っている）。"
+     ],
+     "struct": [
+      "主文 | 4 Diese Vorbemerkungen | 定 habe | 主 ich | 末 zu schreiben | : haben + zu 不定詞「〜しなければならない」。",
+      "副文（während） → schreiben | 接 während | 主 meine Seele | 述 bewegt | 定 ist | : tief。von dem schicksaltragenden Ereignisse（後置）。"
+     ],
+     "words": [
+      {
+       "w": "Vorbemerkungen",
+       "lemma": "die Vorbemerkung",
+       "pos": "名 女 -en",
+       "ja": "前置き",
+       "aid": "w_2b10988286"
+      },
+      {
+       "w": "während",
+       "lemma": "während",
+       "pos": "前・接",
+       "ja": "〜の間（に）；〜する一方で",
+       "aid": "w_e39cfd183c"
+      },
+      {
+       "w": "Seele",
+       "lemma": "die Seele",
+       "pos": "名 女 -n",
+       "ja": "魂",
+       "aid": "w_ab70dfa0b9"
+      },
+      {
+       "w": "bewegt",
+       "lemma": "bewegen",
+       "pos": "動 他 非分離",
+       "ja": "動かす；心を動かす（過去分詞）",
+       "aid": "w_1f2b1f9603"
+      },
+      {
+       "w": "schicksaltragenden",
+       "lemma": "schicksaltragend",
+       "pos": "形",
+       "ja": "運命を担った、運命をはらんだ",
+       "aid": "w_d4c54e6e53"
+      },
+      {
+       "w": "Ereignisse",
+       "lemma": "das Ereignis",
+       "pos": "名 中 -se",
+       "ja": "出来事",
+       "aid": "w_fe113e565f"
+      }
+     ]
+    }
+   ],
+   "n": 4,
+   "free": "本書の新版がすでに刷り上がっていたとき、人類がいま体験している、あの大きな戦争が始まりました。この前置きを書いているいまも、私の魂は、運命をはらんだこの出来事に深く揺さぶられています。"
+  }
+ ],
+ "total_paragraphs": 4
+}

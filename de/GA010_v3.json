@@ -1,0 +1,383 @@
+{
+ "id": "GA010_v3",
+ "ga": "GA010",
+ "title_de": "Wie erlangt man Erkenntnisse der höheren Welten?",
+ "title_ja": "いかにして高次の世界の認識を得るか",
+ "date": "Mai 1918",
+ "place": "",
+ "source": "Rudolf Steiner Online Archiv のテキスト（rsarchive.org/Books/GA010/German/）。明らかな読み取りの乱れは直しました。",
+ "ja_book": "f-233e99e5",
+ "part_de": "Vorrede zum achten bis elften Tausend",
+ "part_ja": "第8〜11千部へのまえがき（1918年）",
+ "annotator": "Claude",
+ "paragraphs": [
+  {
+   "sentences": [
+    {
+     "de": "An dem Inhalte dieser Neuauflage des vorliegenden Buches schienen mir beim neuerlichen Durcharbeiten nur geringe Änderungen notwendig.",
+     "ja": "本書のこの新しい版の内容には、あらためて手を入れてみても、わずかな変更しか必要ないように思えた。",
+     "chunks": [
+      [
+       "An dem Inhalte dieser Neuauflage des vorliegenden Buches",
+       "この本のこの新版の内容に"
+      ],
+      [
+       "schienen mir beim neuerlichen Durcharbeiten",
+       "私には、あらためて手を入れるときに思えた、"
+      ],
+      [
+       "nur geringe Änderungen notwendig.",
+       "ほんのわずかな変更だけが必要だと。"
+      ]
+     ],
+     "grammar": [
+      "jm. … scheinen「〜には…と思える」。Änderungen an et.³「〜の変更」で、An dem Inhalte は Änderungen にかかる。"
+     ],
+     "struct": [
+      "主文 | 定 schienen | 3 mir | 主 nur geringe Änderungen | 述 notwendig | : An dem Inhalte dieser Neuauflage des vorliegenden Buches。beim neuerlichen Durcharbeiten。"
+     ],
+     "words": [
+      {
+       "w": "Neuauflage",
+       "lemma": "die Neuauflage",
+       "pos": "名 女 -n",
+       "ja": "新版",
+       "aid": "w_226b2f7b53"
+      },
+      {
+       "w": "vorliegenden",
+       "lemma": "vorliegend",
+       "pos": "形",
+       "ja": "ここにある、この",
+       "aid": "w_d0d68b2b99"
+      },
+      {
+       "w": "neuerlichen",
+       "lemma": "neuerlich",
+       "pos": "形",
+       "ja": "あらためての、新たな",
+       "aid": "w_e944e371d6"
+      },
+      {
+       "w": "Durcharbeiten",
+       "lemma": "das Durcharbeiten",
+       "pos": "名 中",
+       "ja": "全体に手を入れること、見直し",
+       "aid": "w_8d0b910ee8"
+      },
+      {
+       "w": "geringe",
+       "lemma": "gering",
+       "pos": "形",
+       "ja": "わずかな",
+       "aid": "w_d2f749883a"
+      },
+      {
+       "w": "Änderungen",
+       "lemma": "die Änderung",
+       "pos": "名 女 -en",
+       "ja": "変更",
+       "aid": "w_264c9a8871"
+      },
+      {
+       "w": "notwendig",
+       "lemma": "notwendig",
+       "pos": "形",
+       "ja": "必要な",
+       "aid": "w_1a87fd31e3"
+      }
+     ]
+    },
+    {
+     "de": "Dagegen habe ich dieser Ausgabe ein «Nachwort» hinzugefügt, durch das ich mich bemüht habe, manches deutlicher als früher zu sagen, was die seelischen Grundlagen betrifft, auf welche die Mitteilungen des Buches gestellt werden müssen, damit sie ohne Mißverständnis entgegengenommen werden.",
+     "ja": "その代わり、この版には「あとがき」を加えた。本書が伝えることは、誤解なく受けとってもらうためには、ある魂の土台の上に据えられなければならない。その土台について、これまでよりはっきり述べようと努めたのである。",
+     "chunks": [
+      [
+       "Dagegen habe ich dieser Ausgabe ein «Nachwort» hinzugefügt,",
+       "それに対して私はこの版に「あとがき」をつけ加えた、"
+      ],
+      [
+       "durch das ich mich bemüht habe,",
+       "それによって私は努めた、"
+      ],
+      [
+       "manches deutlicher als früher zu sagen,",
+       "多くのことを以前よりはっきりと言おうと、"
+      ],
+      [
+       "was die seelischen Grundlagen betrifft,",
+       "魂の基礎に関わる（多くのことを）、"
+      ],
+      [
+       "auf welche die Mitteilungen des Buches gestellt werden müssen,",
+       "その上に本の報告が据えられなければならない（基礎に）、"
+      ],
+      [
+       "damit sie ohne Mißverständnis entgegengenommen werden.",
+       "それら（報告）が誤解なしに受けとられるために。"
+      ]
+     ],
+     "grammar": [
+      "sich bemühen, … zu ～「〜しようと努める」。was … betrifft「〜に関わること」。damit「〜するために」。"
+     ],
+     "struct": [
+      "主文 | 定 habe | 主 ich | 3 dieser Ausgabe | 4 ein «Nachwort» | 末 hinzugefügt | : Dagegen「それに対して」。",
+      "関係文 → Nachwort | 接 durch das | 主 ich#2 | 4 mich | 末 bemüht | 定 habe#2",
+      "zu不定詞句 → bemüht | 4 manches | 末 zu sagen | : deutlicher als früher。",
+      "関係文 → manches | 接 was | 主 was | 4 die seelischen Grundlagen | 定 betrifft",
+      "関係文 → Grundlagen | 接 auf welche | 主 die Mitteilungen des Buches | 末 gestellt werden | 定 müssen | : 受動。",
+      "副文（damit） → gestellt | 接 damit | 主 sie | 末 entgegengenommen | 定 werden#2 | : 受動。ohne Mißverständnis。"
+     ],
+     "words": [
+      {
+       "w": "Dagegen",
+       "lemma": "dagegen",
+       "pos": "副",
+       "ja": "それに対して、その代わりに",
+       "aid": "w_bf64107d9e"
+      },
+      {
+       "w": "Ausgabe",
+       "lemma": "die Ausgabe",
+       "pos": "名 女 -n",
+       "ja": "（本の）版；支出",
+       "aid": "w_1ab8add3ab"
+      },
+      {
+       "w": "Nachwort",
+       "lemma": "das Nachwort",
+       "pos": "名 中 -e",
+       "ja": "あとがき",
+       "aid": "w_e67076387d"
+      },
+      {
+       "w": "hinzugefügt",
+       "lemma": "hinzufügen",
+       "pos": "動 分離",
+       "ja": "つけ加える（過去分詞）",
+       "aid": "w_7f633295a9"
+      },
+      {
+       "w": "bemüht",
+       "lemma": "bemüht",
+       "pos": "形",
+       "ja": "努力している",
+       "note": "bemüht sein 努める",
+       "aid": "w_7315d3aa19"
+      },
+      {
+       "w": "seelischen",
+       "lemma": "seelisch",
+       "pos": "形",
+       "ja": "魂の、心の",
+       "aid": "w_d40af7b11d"
+      },
+      {
+       "w": "Grundlagen",
+       "lemma": "die Grundlage",
+       "pos": "名 女 -n",
+       "ja": "土台",
+       "aid": "w_53bb6496f5"
+      },
+      {
+       "w": "betrifft",
+       "lemma": "betreffen",
+       "pos": "動 他",
+       "ja": "関わる",
+       "aid": "w_8794df9435"
+      },
+      {
+       "w": "Mitteilungen",
+       "lemma": "die Mitteilung",
+       "pos": "名 女 -en",
+       "ja": "伝達、報告",
+       "aid": "w_c4b4137a78"
+      },
+      {
+       "w": "damit",
+       "lemma": "damit",
+       "pos": "接 従属",
+       "ja": "〜するように",
+       "aid": "w_2c10fd1535"
+      },
+      {
+       "w": "Mißverständnis",
+       "lemma": "das Missverständnis",
+       "pos": "名 中 -se",
+       "ja": "誤解",
+       "aid": "w_7db4ae7a3e"
+      },
+      {
+       "w": "entgegengenommen",
+       "lemma": "entgegennehmen",
+       "pos": "動 分離",
+       "ja": "受けとる（過去分詞）",
+       "aid": "w_67772626f2"
+      }
+     ]
+    },
+    {
+     "de": "Ich glaube, daß der Inhalt dieses Nachwortes auch geeignet sein könnte, manchen Gegner der anthroposophischen Geisteswissenschaft darüber aufzuklären, daß er sein Urteil nur dadurch aufrechterhalten kann, weil er sich unter dieser Geisteswissenschaft etwas ganz anderes vorstellt, als sie ist; während er, was sie ist, gar nicht ins Auge faßt.",
+     "ja": "このあとがきの内容は、人智学的な霊学に反対する人の中の幾人かに、こう気づかせるのにも役立つのではないかと思う。その人が自分の判断を保っていられるのは、この霊学を実際とはまるで違うものと思い描いているからにすぎず、それが本当は何であるかには、まったく目を向けていないのだ、と。",
+     "chunks": [
+      [
+       "Ich glaube,",
+       "私は信じる、"
+      ],
+      [
+       "daß der Inhalt dieses Nachwortes auch geeignet sein könnte,",
+       "このあとがきの内容がまた適しているかもしれないと、"
+      ],
+      [
+       "manchen Gegner der anthroposophischen Geisteswissenschaft",
+       "人智学的な霊学の多くの反対者に"
+      ],
+      [
+       "darüber aufzuklären,",
+       "次のことについて分からせるのに、"
+      ],
+      [
+       "daß er sein Urteil nur dadurch aufrechterhalten kann,",
+       "彼が自分の判断をただ次のことによってのみ保ちうることを、"
+      ],
+      [
+       "weil er sich unter dieser Geisteswissenschaft",
+       "彼がこの霊学のもとに"
+      ],
+      [
+       "etwas ganz anderes vorstellt, als sie ist;",
+       "それがあるのとはまったく別のものを思い浮かべているから（だということを）。"
+      ],
+      [
+       "während er, was sie ist,",
+       "一方で彼は、それが何であるかを、"
+      ],
+      [
+       "gar nicht ins Auge faßt.",
+       "まったく目に入れていない（ということを）。"
+      ]
+     ],
+     "grammar": [
+      "jn. über et.⁴ aufklären「〜に…を分からせる」。sich³ unter et.³ et.⁴ vorstellen「〜を…だと思い描く」。",
+      "etwas ganz anderes, als sie ist「それが実際にあるのとはまったく別のもの」。et.⁴ ins Auge fassen「〜に目を向ける」。"
+     ],
+     "struct": [
+      "主文 | 主 Ich | 定 glaube",
+      "副文（daß） → glaube | 接 daß | 主 der Inhalt dieses Nachwortes | 述 geeignet | 末 sein | 定 könnte | : 接続法II式で控えめな推測。",
+      "zu不定詞句 → geeignet | 4 manchen Gegner der anthroposophischen Geisteswissenschaft | 末 aufzuklären | : darüber の中身が次の daß 文。",
+      "副文（daß） → darüber | 接 daß#2 | 主 er | 4 sein Urteil | 末 aufrechterhalten | 定 kann | : nur dadurch。",
+      "副文（weil） → dadurch | 接 weil | 主 er#2 | 3 sich | 4 etwas ganz anderes | 定 vorstellt | : unter dieser Geisteswissenschaft。",
+      "副文（als） → anderes | 接 als | 主 sie | 定 ist",
+      "副文（während） → aufrechterhalten | 接 während | 主 er#3 | 末 ins Auge | 定 faßt | : gar nicht。目的語は was sie ist。",
+      "間接疑問文 → faßt | 接 was | 述 was | 主 sie#2 | 定 ist#2"
+     ],
+     "words": [
+      {
+       "w": "Inhalt",
+       "lemma": "der Inhalt",
+       "pos": "名 男 -e",
+       "ja": "内容",
+       "aid": "w_9fb801ac97"
+      },
+      {
+       "w": "Nachwortes",
+       "lemma": "das Nachwort",
+       "pos": "名 中 -e",
+       "ja": "あとがき",
+       "aid": "w_e67076387d"
+      },
+      {
+       "w": "geeignet",
+       "lemma": "geeignet",
+       "pos": "形",
+       "ja": "適した",
+       "aid": "w_0868e956b0"
+      },
+      {
+       "w": "Gegner",
+       "lemma": "der Gegner",
+       "pos": "名 男 -",
+       "ja": "反対者、敵対者",
+       "aid": "w_797b138886"
+      },
+      {
+       "w": "anthroposophischen",
+       "lemma": "anthroposophisch",
+       "pos": "形",
+       "ja": "人智学的な",
+       "aid": "w_b626bcd832"
+      },
+      {
+       "w": "Geisteswissenschaft",
+       "lemma": "die Geisteswissenschaft",
+       "pos": "名 女",
+       "ja": "霊学（シュタイナーの用語）",
+       "aid": "w_8f32438fe1"
+      },
+      {
+       "w": "aufzuklären",
+       "lemma": "aufklären",
+       "pos": "動 分離",
+       "ja": "明らかにする；分からせる",
+       "aid": "w_c1d7ed0d9a"
+      },
+      {
+       "w": "Urteil",
+       "lemma": "das Urteil",
+       "pos": "名 中 -e",
+       "ja": "判断、判決",
+       "aid": "w_3f07e18142"
+      },
+      {
+       "w": "dadurch",
+       "lemma": "dadurch",
+       "pos": "副",
+       "ja": "それによって、そのために",
+       "aid": "w_a3eed49372"
+      },
+      {
+       "w": "aufrechterhalten",
+       "lemma": "aufrechterhalten",
+       "pos": "動 分離",
+       "ja": "保つ、維持する",
+       "aid": "w_76a0b12907"
+      },
+      {
+       "w": "vorstellt",
+       "lemma": "vorstellen",
+       "pos": "動 分離",
+       "ja": "前に置く；思い浮かべる",
+       "note": "sich³ et.⁴ vorstellen 〜を思い浮かべる",
+       "aid": "w_e58ed0847c"
+      },
+      {
+       "w": "während",
+       "lemma": "während",
+       "pos": "前・接",
+       "ja": "〜の間（に）；〜する一方で",
+       "aid": "w_e39cfd183c"
+      },
+      {
+       "w": "gar",
+       "lemma": "gar",
+       "pos": "副",
+       "ja": "まったく（否定を強める）、そもそも",
+       "aid": "w_4618c2b26e"
+      },
+      {
+       "w": "faßt",
+       "lemma": "fassen",
+       "pos": "動 他",
+       "ja": "つかむ、とらえる",
+       "note": "et.⁴ ins Auge fassen 〜に目を向ける",
+       "aid": "w_3915657cf4"
+      }
+     ]
+    }
+   ],
+   "n": 1,
+   "free": "本書の新しい版を出すにあたって、あらためて全体に手を入れてみましたが、内容を変える必要を感じたところは、ごくわずかでした。その代わり、この版には「あとがき」を加えました。本書で伝えることを誤解なく受けとってもらうには、魂の中のどのような土台の上にそれを据えなければならないのか、そのことをこれまでよりはっきり述べようと努めたものです。このあとがきの内容は、人智学的な霊学に反対する人たちの幾人かに、次のことを気づかせるのにも役立つのではないかと思います。その人が自分の判断を守っていられるのは、この霊学を、実際とはまるで違うものとして思い描いているからであり、それが本当はどういうものなのかには、まったく目を向けていないのだ、ということです。"
+  }
+ ],
+ "total_paragraphs": 1
+}

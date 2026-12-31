@@ -89,9 +89,10 @@ function deLinks(gas) {
   return `<h3>ドイツ語原文で読む</h3>${ws.map(w => {
     const n = w.parts.length, na = w.parts.filter(p => p.audio).length;
     const tot = w.parts.reduce((a, p) => a + (p.sentences || 0), 0), done = w.parts.reduce((a, p) => a + deDone(p.id), 0);
-    const unit = /Kapitel|Nachwort/.test(w.parts[0].de) ? '章' : '講';
+    const vor = w.parts.filter(p => /^Vorrede/.test(p.de)).length;   // まえがきは章の数に入れない
+    const unit = /Kapitel|Nachwort/.test(w.parts[w.parts.length - 1].de) ? '章' : '講';
     return `<a class="row" href="#/dework/${encodeURIComponent(w.id)}"><span class="t">${esc(w.title_ja)}${w.title_de ? `（${esc(w.title_de)}）` : ''}</span>
-      <div class="sub">原文と注釈 ${n}${unit}・${tot}文${na ? `・音声 ${na === n ? 'すべて' : na + unit + '分'}` : ''}${done ? `・既読 ${done}文` : ''}　目次へ ›</div></a>`;
+      <div class="sub">原文と注釈 ${vor ? `まえがき${vor}・` : ''}${n - vor}${unit}・${tot}文${na ? `・音声 ${na === n ? 'すべて' : na + unit + '分'}` : ''}${done ? `・既読 ${done}文` : ''}　目次へ ›</div></a>`;
   }).join('')}`;
 }
 const workOf = id => ((DE.index && DE.index.works) || []).find(w => w.parts.some(p => p.id === id));

@@ -9997,7 +9997,7 @@
      "struct": [
       "主文 | 主 Er | 定 muß | 4 sich | 前 daran | 末 gewöhnen | : sich an et.⁴ gewöhnen「〜に慣れる」。daran の中身が二つの zu 不定詞句。",
       "zu不定詞句 → daran | 4 den Genuß | 末 nachklingen zu lassen | : nicht etwa nur …, sondern 〜「…だけでなく、むしろ〜」。",
-      "zu不定詞句（sondern） → daran | 4 das Genossene | 末 zu verarbeiten | : mit Verzicht auf weiteren Genuß「それ以上味わうのをやめて」。durch innere Tätigkeit は手段。"
+      "zu不定詞句（sondern） → daran | 4 das Genossene | 末 zu verarbeiten | 続 sondern, mit Verzicht auf weiteren Genuß | : mit Verzicht auf weiteren Genuß「それ以上味わうのをやめて」。durch innere Tätigkeit は手段。"
      ],
      "words": [
       {
@@ -13580,7 +13580,7 @@
      "struct": [
       "関係文（主語になる） → ist | 接 Was | 4 Was | 主 man | 末 anzustreben | 定 hat | : haben＋zu「〜しなければならない」。この文全体が主語。",
       "主文 | 定 ist | 述 nun, die eigenen Erlebnisse und Taten so anzuschauen | : 述語は zu 不定詞句。",
-      "zu不定詞句 → ist | 4 die eigenen Erlebnisse und Taten | 末 anzuschauen | : so anzuschauen, so zu beurteilen の二つ。",
+      "zu不定詞句 → ist | 4 die eigenen Erlebnisse und Taten | 末 anzuschauen | 続 so anzuschauen, so zu beurteilen | : so anzuschauen, so zu beurteilen の二つ。",
       "副文（als ob） → so | 接 als ob | 主 man#2 | 4 sie | : nicht selbst (erlebt hätte), sondern 〜「自分ではなく〜が」。",
       "副文（als ob） → so | 接 als ob#2 | 4 sie#2 | 主 ein anderer | 末 erlebt oder getan | 定 hätte | : 接続法II式「〜したかのように」。"
      ],
@@ -14447,7 +14447,7 @@
       "von et.³ abhängen「〜しだいである」。weniger davon …, als vielmehr davon ～「…よりもむしろ～に」。"
      ],
      "struct": [
-      "主文 | 主 Der Wert solcher inneren, ruhigen Selbstschau | 定 hängt | 末 ab | : von et.³ abhängen。viel weniger davon …, als vielmehr davon 〜「…よりも、むしろ〜による」。",
+      "主文 | 主 Der Wert solcher inneren, ruhigen Selbstschau | 定 hängt | 末 ab | 続 als vielmehr davon | : von et.³ abhängen。viel weniger davon …, als vielmehr davon 〜「…よりも、むしろ〜による」。",
       "間接疑問文 → davon | 接 was | 4 was | 主 man | 定 erschaut",
       "副文（daß） → davon#2 | 接 daß | 主 man#2 | 4 die Kraft | 定 findet",
       "関係文 → Kraft | 接 die#2 | 主 die#2 | 4 solche innere Ruhe | 定 entwickelt"
@@ -17638,7 +17638,7 @@
       "es weit bringen「出世する、進歩する」。einer は「ある人」。"
      ],
      "struct": [
-      "主文 | 主 Es | 定 kommt | 前 darauf | 末 an | : es kommt auf et.⁴ an「〜が肝心だ」。nicht darauf …, sondern allein darauf 〜。",
+      "主文 | 主 Es | 定 kommt | 前 darauf | 末 an | 続 sondern allein darauf | : es kommt auf et.⁴ an「〜が肝心だ」。nicht darauf …, sondern allein darauf 〜。",
       "間接疑問文 → darauf | 接 wie weit | 4 es#2 | 主 einer | 定 bringt | : es weit bringen「遠くまで進む」。in einer bestimmten Zeit「一定の期間に」。",
       "副文（daß） → darauf#2 | 接 daß | 主 er | 定 sucht"
      ],

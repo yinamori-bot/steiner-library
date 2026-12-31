@@ -1402,7 +1402,7 @@
       "einerseits … andererseits「一方では…他方では」。"
      ],
      "struct": [
-      "主文 | 主 Solche Vorgänge | 定 sind | 述 das sprießende, wachsende und gedeihende Leben | : einerseits …, andererseits「一方では…、他方では」。und alle Erscheinungen も述語。",
+      "主文 | 主 Solche Vorgänge | 定 sind | 述 das sprießende, wachsende und gedeihende Leben | 続 andererseits | : einerseits …, andererseits「一方では…、他方では」。und alle Erscheinungen も述語。",
       "関係文 → Erscheinungen | 接 die | 主 die | 前 mit Verblühen, Verwelken, Absterben | 定 zusammenhängen"
      ],
      "words": [
@@ -6189,7 +6189,7 @@
       "unterscheide は接続法第1式の要求。zwischen A und B unterscheiden「AとBを区別する」。"
      ],
      "struct": [
-      "主文（要求） | 定 unterscheide | 主 Man | 前 zwischen dem Tone | : zwischen A und B unterscheiden。und dem (Tone) が B。",
+      "主文（要求） | 定 unterscheide | 主 Man | 前 zwischen dem Tone | 続 und dem | : zwischen A und B unterscheiden。und dem (Tone) が B。",
       "関係文 → Tone | 接 der | 主 der | 前 durch das sogenannte Leblose | 末 hervorgebracht | 定 wird | : 受動。",
       "関係文 → dem | 接 welcher | 主 welcher | 前 von Lebendigem | 定 stammt"
      ],
@@ -12531,7 +12531,7 @@
       "Dazu kommen「それに加わる」。sich verkörpern「受肉する」。gräßlich「おぞましい」。"
      ],
      "struct": [
-      "主文 | 前 Dazu | 定 kommen | 主 die Wesen der höheren Welten | : mit ihren … Farben は Wesen にかかる。",
+      "主文 | 前 Dazu | 定 kommen | 主 die Wesen der höheren Welten | 続 mit ihren oft wundervollen, oft auch gräßlichen Farben | : mit ihren … Farben は Wesen にかかる。",
       "関係文 → Wesen | 接 die#2 | 主 die#2 | 4 sich | 定 verkörpern | : niemals … physisch。"
      ],
      "words": [
@@ -16179,8 +16179,8 @@
      ],
      "struct": [
       "主文 | 主 Alles | 定 beruht | 前 darauf | : auf et.³ beruhen。中身が daß 文二つ。",
-      "副文（daß） → darauf | 接 daß | 主 der Mensch | 4 Leib, Seele und Geist | 定 herumträgt | : mit sich herumtragen「携えている」。",
-      "副文（daß） → darauf | 接 daß#2 | 主 er | 3 sich | 2 nur seines Leibes | 述 bewußt | 定 ist | : sich³ et.² bewußt sein。nicht seiner Seele und seines Geistes（2格）。"
+      "副文（daß） → darauf | 接 daß | 主 der Mensch | 4 Leib, Seele und Geist | 定 herumträgt | 続 mit sich | : mit sich herumtragen「携えている」。",
+      "副文（daß） → darauf | 接 daß#2 | 主 er | 3 sich#2 | 2 nur seines Leibes | 述 bewußt | 定 ist | : sich³ et.² bewußt sein。nicht seiner Seele und seines Geistes（2格）。"
      ],
      "words": [
       {
@@ -17497,7 +17497,7 @@
       "es handelt sich nicht darum, ..., sondern darum, daß ...「…ではなく…が問題だ」。entwickele は接続法I。sinnenfällig「感覚でとらえられる」。"
      ],
      "struct": [
-      "主文 | 主 Es | 定 handelt | 4 sich | 前 darum | : nicht darum …, sondern darum 〜。",
+      "主文 | 主 Es | 定 handelt | 4 sich | 前 darum | 続 sondern darum | : nicht darum …, sondern darum 〜。",
       "間接疑問文 → darum | 接 was | 4 was | 主 man | 定 hat | : vor sich haben。in sinnenfälliger Weise。",
       "副文（daß） → darum#2 | 接 daß | 主 man#2 | 4 seelisch-geistige Kräfte | 定 entwickele | : daran「それに即して」。"
      ],
@@ -21558,7 +21558,7 @@
       "darauf kommt es an, daß nicht ..., sondern darauf, daß ...「…ではなく…が大切だ」。Willkür「恣意、勝手」。"
      ],
      "struct": [
-      "主文 | 前 darauf | 定 kommt | 主 es | 末 an | : nicht …, sondern darauf, daß 〜。",
+      "主文 | 前 darauf | 定 kommt | 主 es | 末 an | 続 sondern darauf | : nicht …, sondern darauf, daß 〜。",
       "副文（daß） → darauf | 接 daß | 主 nicht ich | 3 mir | 4 Anschauungen | 定 schaffe | : in bloßer Willkür。",
       "副文（daß） → darauf#2 | 接 daß#2 | 主 die Wirklichkeit | 4 sie | 定 erschafft | : in mir。"
      ],
@@ -22041,8 +22041,8 @@
      ],
      "struct": [
       "主文 | 主 Man | 定 muß | 前 mit sich | 述 darüber einig | 末 sein | : mit sich einig sein「心に決めている」。",
-      "副文（daß） → darüber | 接 daß | 主 man#2 | 4 niemals eine Macht über seine Mitmenschen | 末 ausnutzen | 定 werde | : im Sinne des Bösen。",
-      "関係文 → Macht | 接 die | 4 die | 主 man#3 | 末 erlangen | 定 werde#2"
+      "副文（daß） → darüber | 接 daß | 主 man#2 | 4 niemals eine Macht über seine Mitmenschen | 末 ausnutzen | 定 werde#2 | : im Sinne des Bösen。",
+      "関係文 → Macht | 接 die | 4 die | 主 man#3 | 末 erlangen | 定 werde"
      ],
      "words": [
       {
@@ -27892,7 +27892,7 @@
      ],
      "struct": [
       "主文 | 主 Er | 定 muß | 前 zu dem Gedanken | 述 fähig | 末 sein | : zu et.³ fähig sein。",
-      "主文（引用） | 主 Ich | 定 will | 末 vergessen | : und aufs neue versuchen も will を共有。",
+      "主文（引用） | 主 Ich | 定 will | 末 vergessen | 続 und aufs neue versuchen | : und aufs neue versuchen も will を共有。",
       "副文（daß） → vergessen | 接 daß | 3 mir | 主 diese Sache | 末 mißglückt | 定 ist",
       "副文（wie wenn） → versuchen | 接 wie wenn | 主 nichts | 末 gewesen | 定 wäre"
      ],

@@ -1583,7 +1583,7 @@
       "sich offenbaren als「〜として現れる」。ein ... Wesenhaftes「実在的なもの」（名詞化）。"
      ],
      "struct": [
-      "主文 | 主 Solche Gedanken | 定 offenbaren | 4 sich | : durch sich selbst, durch das。als ein geistig, ein übersinnlich Wesenhaftes。",
+      "主文 | 主 Solche Gedanken | 定 offenbaren | 4 sich | 続 als ein geistig, ein übersinnlich Wesenhaftes | : durch sich selbst, durch das。als ein geistig, ein übersinnlich Wesenhaftes。",
       "関係文 → das | 接 was | 述 was | 主 sie | 定 sind"
      ],
      "words": [
@@ -2784,7 +2784,7 @@
       "主文 | 前 In diesem an der Leibesgrenze verlaufenden seelischen Erleben | 定 ist | 主 der Mensch | 述 in hohem Grade abhängig | : von seiner Leibesorganisation。",
       "主文（セミコロンの後） | 主 es | 定 spielt | 主 die denkerische Betätigung | 末 hinein | : aber。es は穴埋め。in dieses Erleben。",
       "副文（als） → macht | 接 als | 主 das | 述 der Fall | 定 ist#2 | : in dem Maße, als 〜。",
-      "主文 | 定 macht | 4 sich | 主 der Mensch | 述 vom Leibe unabhängig | : in Sinneswahrnehmung und Wollen。"
+      "主文 | 定 macht | 4 sich | 主 der Mensch | 述 vom Leibe unabhängig | 続 und in dem Maße | : in Sinneswahrnehmung und Wollen。"
      ],
      "words": [
       {
@@ -3342,7 +3342,7 @@
       "diejenige Unabhängigkeit, die ... zu fassen ist「とらえられうる独立」（sein + zu 不定詞）。"
      ],
      "struct": [
-      "主文 | 主 Sie | 定 erreicht | 4 diejenige Unabhängigkeit | : für eine viel breitere Seelenbetätigung（後置）。",
+      "主文 | 主 Sie | 定 erreicht | 4 diejenige Unabhängigkeit | 続 für eine viel breitere Seelenbetätigung | : für eine viel breitere Seelenbetätigung（後置）。",
       "関係文 → Unabhängigkeit | 接 die | 主 die | 末 zu fassen | 定 ist | : sein＋zu。im Erleben reiner Gedanken。"
      ],
      "words": [
@@ -4274,8 +4274,8 @@
      ],
      "struct": [
       "主文 | 主 Man | 定 muß | 3 sich | 4 ein Verständnis | 末 erwerben | : dafür の中身が daß 文。",
-      "副文（daß） → dafür | 接 daß | 主 mancher Ausdruck | 定 hinweist | : wie eine Verbildlichung。in zarter Weise。auf das nur。",
-      "関係文 → das | 接 auf das | 主 er | 4 sich#2 | 定 bezieht"
+      "副文（daß） → dafür | 接 daß | 主 mancher Ausdruck | 定 hinweist | 続 auf das nur hinweist | : wie eine Verbildlichung。in zarter Weise。auf das nur。",
+      "関係文 → das | 接 auf das#2 | 主 er | 4 sich#2 | 定 bezieht"
      ],
      "words": [
       {
@@ -5094,7 +5094,7 @@
       "Man nehme は接続法I の要求話法「…と受けとってほしい」。wie ein Gespräch「対話のように」。"
      ],
      "struct": [
-      "主文（要求） | 定 nehme | 主 Man | 4 ein solches Buch | : 接続法I式「〜と受け取ってほしい」。doch。wie ein Gespräch。",
+      "主文（要求） | 定 nehme | 主 Man | 4 ein solches Buch | 続 wie ein Gespräch | : 接続法I式「〜と受け取ってほしい」。doch。wie ein Gespräch。",
       "副文（wie） → Buch | 接 wie | 主 dieses | 定 ist",
       "関係文 → Gespräch | 接 das | 4 das | 主 der Verfasser | 定 führt | : mit dem Leser。"
      ],
@@ -6119,8 +6119,8 @@
       "副文（wie） → so | 接 wie | 主 es | 述 der Fall | 定 ist",
       "主文 | 主 das | 定 rührt | 末 her | : das が Daß 文を受け直す。davon の中身が daß 文。",
       "副文（daß） → davon | 接 daß#2 | 主 jeder auf das Übersinnliche gerichtete Erkenntnisvorgang | 4 den ganzen Menschen | 定 nimmt | : allerdings。in Anspruch nehmen「必要とする」。",
-      "副文（so daß） → nimmt | 接 so daß | 主 er | 4 dies | 末 sein | 定 muß | : mit seinem ganzen Wesen。",
-      "関係文 → Augenblicke | 接 in dem | 主 der Mensch | 述 hingegeben | 定 ist#2 | : an einen solchen Erkenntnisvorgang。"
+      "副文（so daß） → nimmt | 接 so daß | 主 er | 4 dies | 末 sein | 定 muß | 続 in dem Augenblicke | : mit seinem ganzen Wesen。",
+      "関係文 → Augenblicke | 接 in dem#2 | 主 der Mensch | 述 hingegeben | 定 ist#2 | : an einen solchen Erkenntnisvorgang。"
      ],
      "words": [
       {
@@ -6343,8 +6343,8 @@
      "struct": [
       "副文（weil） → deshalb sieht | 接 Weil | 主 dies | 定 ist | : so。",
       "主文 | 接 deshalb | 定 sieht | 主 es | 末 aus | : so aussehen, daß 〜。",
-      "副文（daß） → so | 接 daß | 主 man | 末 spräche | : 接続法II式。von einer Umwandlung des Menschen。",
-      "副文（wenn） → spräche | 接 wenn | 主 man#2 | 4 Mitteilung | 定 macht | : von der Bildung von übersinnlichen Erkenntnisvorgängen。",
+      "副文（daß） → so | 接 daß | 主 man#2 | 末 spräche | : 接続法II式。von einer Umwandlung des Menschen。",
+      "副文（wenn） → spräche | 接 wenn | 主 man | 4 Mitteilung | 定 macht | : von der Bildung von übersinnlichen Erkenntnisvorgängen。",
       "主文（セミコロンの後、接続法I式） | 主 man#3 | 定 meine",
       "間接話法（接続法I式） → meine | 主 der gewöhnliche Mensch | 定 sei | 述 nichts Rechtes",
       "間接話法（セミコロンの後） | 主 er | 定 müsse | 述 etwas ganz anderes | 末 werden"

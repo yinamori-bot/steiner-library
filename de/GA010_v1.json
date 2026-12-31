@@ -2784,7 +2784,7 @@
      "struct": [
       "主文 | 主 Ein intimes Hineinleben in die Darstellung | 定 ist | 述 notwendig",
       "主文（セミコロンの後） | 4 die Voraussetzung | 定 soll | 主 man | 末 machen",
-      "副文（daß） → Voraussetzung | 接 daß | 主 man#2 | 4 die eine Sache | 末 begreifen | 定 soll#2 | : nicht nur durch das …, sondern durch manches。",
+      "副文（daß） → Voraussetzung | 接 daß | 主 man#2 | 4 die eine Sache | 末 begreifen | 定 soll#2 | 続 sondern durch manches | : nicht nur durch das …, sondern durch manches。",
       "関係文 → das | 接 was | 主 was | 末 gesagt | 定 wird | : 受動。über sie selbst。",
       "関係文 → manches | 接 was#2 | 主 was#2 | 末 mitgeteilt | 定 wird#2 | : 受動。über ganz anderes。"
      ],
@@ -3511,7 +3511,7 @@
       "manches Brauchbare「役立ついろいろなもの」：形容詞の名詞化。sich aufklären「（謎が）解ける、明らかになる」。und so weiter「などなど」。"
      ],
      "struct": [
-      "主文 | 主 Auch solche Leser | 定 werden | 4 manches Brauchbare | 末 finden | : in der Schrift。für das innere Leben。コロンの後ろに例が並ぶ。",
+      "主文 | 主 Auch solche Leser | 定 werden | 4 manches Brauchbare | 末 finden | 続 Lebensregeln, Hinweise | : in der Schrift。für das innere Leben。コロンの後ろに例が並ぶ。",
       "関係文 → Leser | 接 welche | 主 welche | 4 den Weg | 末 nicht zu gehen | 定 beabsichtigen",
       "関係文 → Weg | 接 der | 主 der | 末 vorgezeichnet | 定 ist | : 状態受動。",
       "間接疑問文 → Hinweise | 接 wie | 主 dies oder jenes | 4 sich | 定 aufklärt",

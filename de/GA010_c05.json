@@ -1921,7 +1921,7 @@
       "es handelt sich darum, … zu ～, als um anderes「ほかのことより〜することが問題だ」。"
      ],
      "struct": [
-      "主文 | 定 wird | 主 es | 4 sich | 末 handeln | : es handelt sich darum, … zu「〜が問題だ」。Vielmehr …, als um anderes。in physischer Beziehung。",
+      "主文 | 定 wird | 主 es | 4 sich | 末 handeln | 続 als um anderes | : es handelt sich darum, … zu「〜が問題だ」。Vielmehr …, als um anderes。in physischer Beziehung。",
       "zu不定詞句 → darum | 4 schädliche Einflüsse | 末 abzuhalten"
      ],
      "words": [
@@ -4780,7 +4780,7 @@
      ],
      "struct": [
       "主文 | 定 komme | 主 ich | : Dann。auch。zu der Erkenntnis。",
-      "副文（daß） → Erkenntnis | 接 daß | 主 ich#2 | 4 etwas | 定 tue | : nicht nur für mich, sondern auch für die Welt。",
+      "副文（daß） → Erkenntnis | 接 daß | 主 ich#2 | 4 etwas | 定 tue | 続 sondern auch für die Welt | : nicht nur für mich, sondern auch für die Welt。",
       "副文（wenn） → tue | 接 wenn | 主 ich#3 | 4 mich#2 | 定 vervollkommene | : selbst。"
      ],
      "words": [
@@ -5459,7 +5459,7 @@
       "die rechte Mitte「正しい中庸」。zwischen dem, was …, und dem, was ～「〜することと〜することのあいだ」。"
      ],
      "struct": [
-      "主文 | 主 Der Geheimschüler | 定 muß | 4 die rechte Mitte | 末 finden | : zwischen dem …, und dem …。",
+      "主文 | 主 Der Geheimschüler | 定 muß | 4 die rechte Mitte | 末 finden | 続 und dem | : zwischen dem …, und dem …。",
       "関係文 → dem | 接 was | 4 was | 主 die äußeren Bedingungen | 定 vorschreiben",
       "関係文 → dem#2 | 接 was#2 | 4 was#2 | 主 er | 述 als das Richtige | 定 erkennt | : für sein Verhalten。"
      ],
@@ -5966,7 +5966,7 @@
       "jn. dazu bringen, … zu ～「〜に…させる」。Nichts …, als lediglich ～「〜以外の何ものも〜ない」。von et.³ abkommen「〜から離れる」。"
      ],
      "struct": [
-      "主文 | 主 Nichts | 定 darf | 4 den Geheimschüler | 末 bringen | : dazu の中身が zu 不定詞句。nichts …, als lediglich die Einsicht「〜という洞察のほかは何も」。",
+      "主文 | 主 Nichts | 定 darf | 4 den Geheimschüler | 末 bringen | 続 als lediglich die Einsicht | : dazu の中身が zu 不定詞句。nichts …, als lediglich die Einsicht「〜という洞察のほかは何も」。",
       "zu不定詞句 → dazu | 前 von einem gefaßten Entschluß | 末 abzukommen | : von et.³ abkommen「〜から離れる」。",
       "副文（daß） → Einsicht | 接 daß | 主 er | 述 im Irrtume befangen | 定 ist"
      ],

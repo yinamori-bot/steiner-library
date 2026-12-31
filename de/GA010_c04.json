@@ -635,7 +635,7 @@
      ],
      "struct": [
       "主文 | 主 Es | 定 sind | 述 solche",
-      "関係文 → solche | 接 die#2 | 4 die#2 | 主 jeder | 末 befolgen | 定 kann | : im Grunde。",
+      "関係文 → solche | 接 die | 4 die | 主 jeder | 末 befolgen | 定 kann | : im Grunde。",
       "zu不定詞句（ohne … zu） → befolgen | 接 ohne | 前 auf andere Regeln | 4 Rücksicht | 末 zu nehmen | : auf et.⁴ Rücksicht nehmen「〜を顧慮する」。",
       "関係文（並列） → solche | 接 durch die | 主 er | 定 gelangt | : in der Geheimwissenschaft。eine Strecke weit「ある程度まで」。"
      ],
@@ -1703,7 +1703,7 @@
      "struct": [
       "主文 | 定 steigt | 主 der Gedanke | 末 auf | : In dem Geheimschüler aber。sofort。bei einer solchen Gelegenheit。コロンの後が中身。",
       "主文（引用） | 主 Eine solche Beleidigung | 定 ändert | 4 nichts | : an meinem Werte。",
-      "主文（セミコロンの後） | 主 er | 定 tut | : dann。mit Ruhe und Gelassenheit, nicht aus dem Ärger heraus。目的語は was 文。",
+      "主文（セミコロンの後） | 主 er | 定 tut | 続 mit Ruhe und Gelassenheit, nicht aus dem Ärger heraus | : dann。mit Ruhe und Gelassenheit, nicht aus dem Ärger heraus。目的語は was 文。",
       "関係文（目的語になる） → tut | 接 was | 主 was | 末 zu unternehmen | 定 ist | : sein＋zu。gegen die Beleidigung。"
      ],
      "words": [
@@ -1819,7 +1819,7 @@
       "Es kommt nicht darauf an, …, sondern darauf, daß ～「〜が大切なのではなく、〜が大切だ」。so ruhig …, wie man wäre「〜である場合と同じように落ち着いて」。"
      ],
      "struct": [
-      "主文 | 主 Es | 定 kommt | 末 an | : es kommt darauf an「大切なのは〜」。nicht darauf …, sondern darauf, daß …。",
+      "主文 | 主 Es | 定 kommt | 末 an | 続 sondern darauf | : es kommt darauf an「大切なのは〜」。nicht darauf …, sondern darauf, daß …。",
       "zu不定詞句 → darauf | 4 jede Beleidigung | 末 hinzunehmen | : etwa。einfach。",
       "副文（daß） → darauf#2 | 接 daß | 主 man | 述 so ruhig und sicher | 定 ist | : in der Ahndung einer Beleidigung der eigenen Person gegenüber「自分自身に対する侮辱をとがめるとき」。",
       "副文（wie） → so | 接 wie | 主 man#2 | 定 wäre | : 接続法II式。",
@@ -6169,7 +6169,7 @@
      ],
      "struct": [
       "主文 | 主 Dies | 定 ist | 述 der Gedanke | : コロンの後が中身。",
-      "主文（引用） | 前 Nicht darauf | 定 kommt | 主 es | 末 an | : nicht darauf …, sondern darauf …。",
+      "主文（引用） | 前 Nicht darauf | 定 kommt | 主 es | 末 an | 続 sondern darauf | : nicht darauf …, sondern darauf …。",
       "副文（daß） → darauf | 接 daß | 主 ich | 4 etwas anderes | 定 meine | : als der andere。",
       "副文（daß） → darauf#2 | 接 daß#2 | 主 der andere#2 | 4 das Richtige | 末 finden | 定 wird | : aus Eigenem「自分自身から」。",
       "副文（wenn） → finden | 接 wenn | 主 ich#2 | 4 etwas#2 | 定 beitrage | : dazu。"

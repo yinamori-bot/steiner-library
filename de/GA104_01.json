@@ -2217,7 +2217,7 @@
      ],
      "struct": [
       "主文 | 主 Man | 定 darf | 末 sagen",
-      "副文（daß） → sagen | 接 daß | 末 hingewiesen | 定 wurde | : 非人称受動。prophetisch。in allen diesen alten Mysterien。auf das …, auf die Erscheinung des Christus Jesus。",
+      "副文（daß） → sagen | 接 daß | 末 hingewiesen | 定 wurde | 続 auf die Erscheinung des Christus Jesus | : 非人称受動。prophetisch。in allen diesen alten Mysterien。auf das …, auf die Erscheinung des Christus Jesus。",
       "関係文 → das | 接 was | 主 was | 末 kommen | 定 sollte | : da。in der Zukunft。"
      ],
      "words": [
@@ -4136,7 +4136,7 @@
       "glauben ＋ zu 不定詞「〜できると信じる」。ここでは不定詞句が glaubten の後ろに出ている。"
      ],
      "struct": [
-      "主文 | 述 Mißverstanden | 定 ist | 主 es | 末 worden | : 過去分詞を文頭に出して強調。von den Zeiten …, von den Zeiten。",
+      "主文 | 述 Mißverstanden | 定 ist | 主 es | 末 worden | 続 von den Zeiten#2 | : 過去分詞を文頭に出して強調。von den Zeiten …, von den Zeiten。",
       "関係文 → Zeiten | 接 die | 主 die | 末 gedacht | 定 haben | : man darf sagen（挿入）。spirituell-materialistisch。",
       "関係文 → Zeiten#2 | 接 die#2 | 主 die#2 | 4 große Religionsströmungen | 末 hineingezwängt | 定 haben#2 | : in einseitiges fanatisches Parteigetriebe。",
       "主文（並列） | 主 es#2 | 定 ist#2 | 末 mißverstanden worden | : in der neueren Zeit。von denjenigen。",
@@ -4279,7 +4279,7 @@
       "soweit「〜するかぎり」。"
      ],
      "struct": [
-      "主文 | 主 Die hohen geistigen Wahrheiten | 定 liegen | 末 angedeutet | : 主語を sie で受け直す。in der Apokalypse des Johannes, in der sogenannten kanonischen Apokalypse。",
+      "主文 | 主 Die hohen geistigen Wahrheiten | 定 liegen | 末 angedeutet | 続 in der Apokalypse des Johannes, in der sogenannten kanonischen Apokalypse | : 主語を sie で受け直す。in der Apokalypse des Johannes, in der sogenannten kanonischen Apokalypse。",
       "関係文 → Wahrheiten | 接 die#2 | 主 die#2 | 末 verkündet worden | 定 sind | : im Ausgangspunkte des Christentums。",
       "関係文（並列） → Wahrheiten | 接 zu deren Anschauung | 主 diejenigen | 末 gebracht | 定 wurden",
       "関係文 → diejenigen | 接 die#3 | 主 die#3 | 4 sie | 末 verstehen | 定 konnten",
@@ -5531,7 +5531,7 @@
       "anfangs ＋2格「〜の初めに」。dieser … Urkunde は2格で Erklärung にかかる。"
      ],
      "struct": [
-      "主文 | 定 kam | 主 der Mann | 末 herauf | : heraufkommen「現れる」。So。im zwölften Jahrhundert。Joachim von Floris（同格）。",
+      "主文 | 定 kam | 主 der Mann | 末 herauf | 続 Joachim von Floris | : heraufkommen「現れる」。So。im zwölften Jahrhundert。Joachim von Floris（同格）。",
       "関係文 → Mann | 接 der#2 | 主 der#2 | 定 starb | : anfangs des dreizehnten Jahrhunderts。",
       "関係文 → Joachim von Floris | 接 der#3 | 主 der#3 | 4 eine denkwürdige Erklärung | 定 gab | : dieser geheimnisvollen Urkunde des Christentums。"
      ],
@@ -6293,8 +6293,8 @@
      ],
      "struct": [
       "主文 | 主 Die andere Partei | 定 war | 述 immer der Antichrist",
-      "主文（並列） | 4 diejenige | 定 identifizierte | 主 man | : 目的語を文頭に。mit dem wahren Christentum。",
-      "関係文 → diejenige | 接 der#2 | 3 der#2 | 主 man#2 | 定 angehörte | : selbst。jm. angehören「〜に属する」。"
+      "主文（並列） | 4 diejenige | 定 identifizierte | 主 man#2 | : 目的語を文頭に。mit dem wahren Christentum。",
+      "関係文 → diejenige | 接 der#2 | 3 der#2 | 主 man | 定 angehörte | : selbst。jm. angehören「〜に属する」。"
      ],
      "words": [
       {
@@ -7626,7 +7626,7 @@
       "目的語 Gewisse Worte（関係文つき）が文頭に出ている。et.⁴ zum Ausdruck bringen「〜を表現する」。"
      ],
      "struct": [
-      "主文 | 4 Gewisse Worte | 定 brachte | 主 man | 末 zum Ausdrucke | : 目的語を文頭に。durch Zahlen。",
+      "主文 | 4 Gewisse Worte | 定 brachte | 主 man#2 | 末 zum Ausdrucke | : 目的語を文頭に。durch Zahlen。",
       "関係文 → Worte | 接 die | 4 die | 主 man | 末 mitteilen | 定 wollte | : nicht。in gewöhnlicher Schrift。"
      ],
      "words": [
@@ -8898,7 +8898,7 @@
      "struct": [
       "主文 | 主 Wir | 定 brauchen | 4 uns | 末 zu erinnern | : nur。brauchen＋zu「〜しさえすればよい」。",
       "副文（daß） → erinnern | 接 daß | 主 es | 定 heißt | : es heißt「〜と書かれている」。コロンの後が内容。",
-      "主文（引用） | 主 Der | 定 ist | 末 hinversetzt worden | : in eine Insel-Einsamkeit。an eine Stätte alter Mysterienkultur。",
+      "主文（引用） | 主 Der | 定 ist | 末 hinversetzt worden | 続 an eine Stätte alter Mysterienkultur | : in eine Insel-Einsamkeit。an eine Stätte alter Mysterienkultur。",
       "関係文 → Der | 接 von dem | 主 der Inhalt der Apokalypse | 定 herrührt",
       "関係文 → Insel-Einsamkeit | 接 die | 主 die | 末 durchdrungen | 定 war | : 状態受動。von jeher。mit einer Art heiliger Atmosphäre。"
      ],
@@ -14591,7 +14591,7 @@
      ],
      "grammar": [],
      "struct": [
-      "主文 | 主 Sie | 定 bestand | : in Übungen der Seele。wie eine Trainierung der Seele。",
+      "主文 | 主 Sie | 定 bestand | 続 wie eine Trainierung der Seele | : in Übungen der Seele。wie eine Trainierung der Seele。",
       "関係文 → Übungen | 接 die | 4 die | 主 der Mensch | 定 machte | : tagsüber。"
      ],
      "words": [
@@ -15108,7 +15108,7 @@
      ],
      "struct": [
       "主文 | 主 Diese Stufe | 定 ist | 末 charakterisiert | : 状態受動。zu gleicher Zeit。dadurch の中身が daß 文。",
-      "副文（daß） → dadurch | 接 daß | 主 die Vorgänge der äußeren geistigen Welt | 4 sich | 定 ausdrücken | : nicht so …, sondern in Bildern。",
+      "副文（daß） → dadurch | 接 daß | 主 die Vorgänge der äußeren geistigen Welt | 4 sich | 定 ausdrücken | 続 sondern in Bildern | : nicht so …, sondern in Bildern。",
       "副文（wie） → so | 接 wie | 主 die physisch-sinnlichen Dinge | 4 es | 定 tun | : es tun は ausdrücken の代わり。"
      ],
      "words": [
@@ -16816,7 +16816,7 @@
       "過去分詞 Gesagt を文頭に出した受動。sein ＋ zu 不定詞「〜されるべき」。"
      ],
      "struct": [
-      "主文 | 述 Gesagt | 定 wird | 主 dasjenige | : 受動。過去分詞を文頭に。in den sieben Briefen。",
+      "主文 | 述 Gesagt | 定 wird | 主 dasjenige | 続 in den sieben Briefen | : 受動。過去分詞を文頭に。in den sieben Briefen。",
       "関係文 → dasjenige | 接 was | 主 was | 末 zu sagen | 定 ist | : sein＋zu。zunächst。mit den Mitteln der physischen Welt。"
      ],
      "words": [
@@ -17496,7 +17496,7 @@
       "Devachan（デヴァハン）は神智学・シュタイナーの用語で、霊界（精神界）のこと。sich erheben「高まる」。sein ＋ zu 不定詞「〜されうる」。mit et.³ zusammenhängen「〜とつながっている」。"
      ],
      "struct": [
-      "主文 | 前 In den sieben Briefen der Apokalypse des Johannes | 定 haben | 主 wir | 4 das | : 以下、in den sieben Siegeln …, in den sieben Posaunen das …, in den sieben Zornesschalen das … と haben wir を共有して並ぶ。",
+      "主文 | 前 In den sieben Briefen der Apokalypse des Johannes | 定 haben | 主 wir | 4 das | 続 in den sieben Siegeln | 続 in den sieben Posaunen das | 続 und in den sieben Zornesschalen das | : 以下、in den sieben Siegeln …, in den sieben Posaunen das …, in den sieben Zornesschalen das … と haben wir を共有して並ぶ。",
       "関係文 → das | 接 was | 主 was | 3 den sieben Kategorien der physischen Welt | 定 gehört",
       "関係文 → Siegeln | 接 was#2 | 主 was#2 | 3 der astralisch-imaginativen Welt | 定 gehört#2 | : in den sieben Siegeln (das), was 〜。",
       "関係文 → Posaunen | 接 was#3 | 主 was#3 | 3 der devachanischen höheren Welt | 定 gehört#3",

@@ -1075,7 +1075,7 @@
       "das Maß von Lust und Schmerz, das ... zugemessen war「割り当てられていた量」。nach +3格「〜に従って」。"
      ],
      "struct": [
-      "主文 | 主 Sie | 定 bestimmten | 4 das Maß von Lust und Schmerz | : nach deinem Verhalten in früheren Verkörperungen（後置）。",
+      "主文 | 主 Sie | 定 bestimmten | 4 das Maß von Lust und Schmerz | 続 nach deinem Verhalten in früheren Verkörperungen | : nach deinem Verhalten in früheren Verkörperungen（後置）。",
       "関係文 → Maß | 接 das#2 | 主 das#2 | 3 dir | 末 zugemessen | 定 war | : 状態受動。in einer deiner Verkörperungen。"
      ],
      "words": [
@@ -2684,7 +2684,7 @@
       "ist gezimmert aus「〜で組み立てられている」（zimmern「木で組む」）。jeglich「あらゆる」。Scheu vor「〜へのためらい、おじけ」。"
      ],
      "struct": [
-      "主文 | 主 Meine Schwelle | 定 ist | 末 gezimmert | : 状態受動。aber。aus einem jeglichen Furchtgefühl … und aus einer jeglichen Scheu vor der Kraft。",
+      "主文 | 主 Meine Schwelle | 定 ist | 末 gezimmert | 続 und aus einer jeglichen Scheu vor der Kraft | : 状態受動。aber。aus einem jeglichen Furchtgefühl … und aus einer jeglichen Scheu vor der Kraft。",
       "関係文 → Furchtgefühl | 接 das | 主 das | 定 ist#2 | : noch in dir。",
       "zu不定詞句 → Kraft | 4 die volle Verantwortung | 末 zu übernehmen | : für all dein Tun und Denken。selbst。"
      ],

@@ -3358,7 +3358,7 @@
      "struct": [
       "主文 | 述 sicherer | 定 gelangt | 主 man | 前 zum Ziele | : Doch。",
       "副文（wenn） → gelangt | 接 wenn | 主 man#2 | 4 die Anweisungen der erfahrenen Geheimforscher | 定 befolgt",
-      "関係文 → Geheimforscher | 接 die | 主 die | 4 Gewandtheit | 定 haben | : im Entziffern der okkulten Schrift。"
+      "関係文 → Geheimforscher | 接 die#2 | 主 die#2 | 4 Gewandtheit | 定 haben | : im Entziffern der okkulten Schrift。"
      ],
      "words": [
       {
@@ -6592,7 +6592,7 @@
      ],
      "struct": [
       "副文（条件、wenn の省略） → dann würde | 定 Würde | 主 er | 4 irgend etwas von seinen Wünschen, Meinungen und so weiter | 末 einmischen | : während seiner Handlung。",
-      "副文（条件、wenn の省略） → dann würde | 定 folgte | 主 er#2 | 3 nicht den Gesetzen | : 接続法II式。nur einen Augenblick。sondern seiner Willkür。",
+      "副文（条件、wenn の省略） → dann würde | 定 folgte | 主 er#2 | 3 nicht den Gesetzen | 続 sondern seiner Willkür | : 接続法II式。nur einen Augenblick。sondern seiner Willkür。",
       "関係文 → Gesetzen | 接 die | 4 die | 主 er#3 | 述 als richtig | 末 erkannt | 定 hat",
       "主文 | 定 würde#2 | 主 etwas ganz anderes | 末 geschehen",
       "副文（als） → anderes | 接 als#2 | 末 geschehen#2 | 定 soll"
@@ -7869,7 +7869,7 @@
      ],
      "struct": [
       "主文 | 定 muß | 主 jedes Vorurteil, jede liebgewordene Meinung | 末 schwinden | : Da。in bezug auf die Dinge。",
-      "関係文 → Dinge | 接 auf die | 主 es | 定 ankommt",
+      "関係文 → Dinge | 接 auf die#2 | 主 es | 定 ankommt",
       "主文（セミコロンの後） | 主 einzig und allein die Wahrheit | 定 muß#2 | 述 Richtschnur | 末 sein"
      ],
      "words": [
@@ -8871,7 +8871,7 @@
       "Nichts und niemand …, als nur er selbst「ただ彼自身以外、何ものもだれも〜ない」。"
      ],
      "struct": [
-      "主文 | 主 Nichts und niemand | 定 kann | 3 ihm | 4 die Kraft | 末 geben | : jetzt。als nur er selbst「彼自身のほかには」。",
+      "主文 | 主 Nichts und niemand | 定 kann | 3 ihm | 4 die Kraft | 末 geben | 続 als nur er selbst | : jetzt。als nur er selbst「彼自身のほかには」。",
       "関係文 → Kraft | 接 die#2 | 4 die#2 | 主 er | 定 braucht"
      ],
      "words": [
@@ -10082,7 +10082,7 @@
      ],
      "struct": [
       "主文 | 主 Man | 定 nennt | 4 sie | 述 die «Luftprobe» | : in den Geheimschulen。",
-      "副文（weil） → nennt | 接 weil | 主 der Kandidat | 4 sich | 前 auf den festen Boden der äußeren Veranlassungen | 末 stützen | 定 kann | : weder … noch …, sondern「〜でも〜でもなく〜に」。bei ihr。",
+      "副文（weil） → nennt | 接 weil | 主 der Kandidat | 4 sich | 前 auf den festen Boden der äußeren Veranlassungen | 末 stützen | 定 kann | 続 sondern ausschließlich auf sich selbst | : weder … noch …, sondern「〜でも〜でもなく〜に」。bei ihr。",
       "関係文 → dasjenige | 接 was | 主 was | 4 sich#2 | 定 ergibt | : aus den Farben, Formen und so weiter。",
       "関係文 → Farben, Formen | 接 die#2 | 4 die#2 | 主 er | 末 kennengelernt | 定 hat | : durch Vorbereitung und Erleuchtung。"
      ],
@@ -10757,7 +10757,7 @@
       "sich³ et.⁴ aneignen「身につける」が eignet sich … an と分かれる。worüber は vieles を受ける。"
      ],
      "struct": [
-      "主文 | 定 eignet | 主 Man | 4 diese herrliche Eigenschaft | 3 sich | : sich³ et.⁴ aneignen「身につける」。nämlich。in bezug auf vieles。",
+      "主文 | 定 eignet | 主 Man | 4 diese herrliche Eigenschaft | 3 sich | 続 namentlich auf die Art | : sich³ et.⁴ aneignen「身につける」。nämlich。in bezug auf vieles。",
       "関係文 → vieles | 接 worüber | 主 man#2 | 末 geredet | 定 hat | : vorher。",
       "関係文 → Art | 接 wie | 主 man#3 | 末 geredet#2 | 定 hat#2"
      ],

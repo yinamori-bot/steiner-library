@@ -10474,7 +10474,7 @@
       "nach denen は Gesetze を受ける。sich vollziehen「起こる」。in Gestalten auftreten「形となって現れる」。"
      ],
      "struct": [
-      "主文 | 主 Die Gedankenart, die Gesetze | 定 treten | 末 auf | : für die sechzehnblätterige Lotusblume。in Gestalten。",
+      "主文 | 主 Die Gedankenart | 主 die Gesetze | 定 treten | 末 auf | : für die sechzehnblätterige Lotusblume。in Gestalten。",
       "関係文 → Gedankenart | 接 die#2 | 4 die#2 | 主 eine Seele | 定 hat",
       "関係文 → Gesetze | 接 nach denen | 主 eine Naturerscheinung | 4 sich | 定 vollzieht"
      ],
@@ -20228,7 +20228,7 @@
      ],
      "struct": [
       "関係文（主語になる） → der | 接 Wer | 主 Wer | 4 die sechsblätterige Lotusblume | 末 entwickelt | 定 hat",
-      "主文 | 主 der | 定 gelangt | : zum Verkehr mit Wesen。jedoch nur dann, wenn …。",
+      "主文 | 主 der | 定 gelangt | 続 jedoch nur dann | : zum Verkehr mit Wesen。jedoch nur dann, wenn …。",
       "関係文 → Wesen | 接 die#2 | 主 die#2 | 3 den höheren Welten | 定 angehören",
       "副文（wenn） → dann | 接 wenn | 主 deren Dasein | 4 sich | 定 zeigt | : in der Seelenwelt。"
      ],
@@ -24584,7 +24584,7 @@
      ],
      "struct": [
       "主文 | 主 Sie | 定 bestehen | : in den erwähnten und ähnlichen Meditations- und Konzentrationsübungen。",
-      "関係文 → Übungen | 接 welche | 主 welche | 4 die geschilderten Wirkungen | 定 haben | : gehörig angewendet「正しく用いられれば」。"
+      "関係文 → Konzentrationsübungen | 接 welche | 主 welche | 4 die geschilderten Wirkungen | 定 haben | : gehörig angewendet「正しく用いられれば」。"
      ],
      "words": [
       {
@@ -27892,7 +27892,7 @@
      ],
      "struct": [
       "主文 | 主 Der Mensch | 定 muß | 4 sich | 末 schulen | : so …, daß。",
-      "副文（daß） → so | 接 daß | 主 er | 定 unterscheidet | : bei jeglichem Dinge。ganz wie selbstverständlich。zwischen dem …, und dem …。",
+      "副文（daß） → so | 接 daß | 主 er | 定 unterscheidet | 続 und dem | : bei jeglichem Dinge。ganz wie selbstverständlich。zwischen dem …, und dem …。",
       "関係文 → Dinge | 接 das | 主 das | 3 ihm | 定 gegenübertritt",
       "関係文 → dem | 接 was | 主 was | 述 unwesentlich | 定 ist",
       "関係文 → dem#2 | 接 was#2 | 主 was#2 | 4 Bedeutung | 定 hat"
@@ -30805,7 +30805,7 @@
      ],
      "struct": [
       "主文 | 主 Eine Art der Figuren | 定 ändert | 4 sich | : sofort。",
-      "副文（wenn） → ändert | 接 wenn | 主 der Betrachter | 4 den Gedanken | 定 hat | : bei ihrem Auftreten。コロンの後が中身。",
+      "副文（wenn） → ändert | 接 wenn | 主 der Betrachter | 4 den Gedanken | 定 hat | 続 und dann im Laufe der Anschauung diesen Gedanken ändert in diesen | : bei ihrem Auftreten。コロンの後が中身。",
       "副文（wenn、並列） → ändert | 4 diesen Gedanken | 定 ändert#2 | : dann im Laufe der Anschauung。in diesen。"
      ],
      "words": [
@@ -31722,7 +31722,7 @@
      ],
      "struct": [
       "主文 | 主 Das | 定 kommt | 末 zum Ausdruck | : in diesen Gestalten。",
-      "関係文 → Das | 接 was | 4 was | 主 er | 定 tut | : tut, will, wünscht。"
+      "関係文 → Das | 接 was | 4 was | 主 er | 定 tut | 続 will, wünscht und so weiter | : tut, will, wünscht。"
      ],
      "words": [
       {
@@ -31766,7 +31766,7 @@
       "関係文 → Trieb | 接 der | 主 der | 定 wohnt | : in ihm。",
       "関係文 → Begierde | 接 die | 4 die | 主 er | 定 hat",
       "関係文 → Absicht | 接 die#2 | 4 die#2 | 主 er#2 | 定 hegt",
-      "主文 | 主 alles das | 定 zeigt | 4 sich | : コロンの前の列挙を受ける。in solchen Gestalten。"
+      "主文 | 主 alles das | 定 zeigt | 4 sich | 続 eine Begierde | 続 eine Absicht | 続 und so weiter | : コロンの前の列挙を受ける。in solchen Gestalten。"
      ],
      "words": [
       {
@@ -31895,8 +31895,8 @@
      "struct": [
       "主文 | 主 Der Mensch | 定 kann | 4 einen Einfluß | 末 ausüben | : somit。durch seine bewußten Gedanken und Gefühle。auf alle Gestalten。",
       "関係文 → Gestalten | 接 welche | 主 welche | 定 ausgehen | : nicht von ihm selbst。",
-      "主文（セミコロンの後） | 前 auf diejenigen Figuren | 定 hat | 主 er | 4 keinen Einfluß | : aber。mehr。",
-      "関係文 → Figuren | 接 die | 4 die | 主 er#2 | 定 bewirkt | : durch sein eigenes Wesen。in der höheren Welt。",
+      "主文（セミコロンの後） | 前 auf diejenigen Figuren | 定 hat | 主 er#2 | 4 keinen Einfluß | : aber。mehr。",
+      "関係文 → Figuren | 接 die | 4 die | 主 er | 定 bewirkt | : durch sein eigenes Wesen。in der höheren Welt。",
       "副文（sobald） → hat | 接 sobald | 主 sie | 末 geschaffen worden | 定 sind | : durch ihn。"
      ],
      "words": [
@@ -36367,7 +36367,7 @@
       "Einsicht in et.⁴「〜への洞察」。gebaut ist auf et.⁴「〜にもとづいている」。auch wenn …「〜であっても」。"
      ],
      "struct": [
-      "主文 | 定 gibt | 主 Es | 4 eine Einsicht | : in diese Lehren（後置）。",
+      "主文 | 定 gibt | 主 Es | 4 eine Einsicht | 続 in diese Lehren | : in diese Lehren（後置）。",
       "関係文 → Einsicht | 接 die | 主 die | 末 gebaut | 定 ist | : auf Wahrheitsgefühl und klare, gesunde, allseitig urteilende Vernunft。",
       "副文（auch wenn） → gibt | 接 auch wenn | 主 man | 4 die geistigen Dinge | 定 schaut | : noch nicht。"
      ],
@@ -37471,7 +37471,7 @@
       "Einsicht in A, in B, in C「A、B、Cへの洞察」と in が繰り返される。wonach「それに従って」は Gesetz を受ける。wird geregelt は受動。"
      ],
      "struct": [
-      "主文 | 主 Das | 定 sind | 述 die Gaben | : コロンの後が列挙（Einsicht in …）。",
+      "主文 | 主 Das | 定 sind | 述 die Gaben | 続 Einsicht in das höhere Selbst, in die Lehre von der Einkörperung oder Inkarnation dieses höheren Selbst in ein niederes, in das Gesetz | 続 und endlich in das Dasein großer Eingeweihter | : コロンの後が列挙（Einsicht in …）。",
       "関係文 → Gaben | 接 die#2 | 4 die#2 | 主 der Geheimschüler | 3 dieser Stufe seiner Entwickelung | 定 verdankt",
       "関係文 → Gesetz | 接 wonach | 主 das Leben in der physischen Welt | 末 geregelt | 定 wird | : nach geistigen Zusammenhängen。"
      ],

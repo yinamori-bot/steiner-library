@@ -1322,7 +1322,7 @@
      ],
      "struct": [
       "副文（wie） → so schaut | 接 Wie | 主 ein Mensch | 4 die Dinge der Umgebung | 末 bereichert | 定 erkennt | : nach seinem Sehendwerden。um all die Wahrnehmungen des Auges。",
-      "関係文 → Mensch | 接 der | 主 der | : blind geboren und operiert（分詞句のみで、関係文の動詞は後の erkennt）。",
+      "関係文 → Mensch | 接 der | 主 der | 続 blind geboren und operiert, nach seinem Sehendwerden die Dinge der Umgebung um all die Wahrnehmungen des Auges bereichert erkennt | : blind geboren und operiert（分詞句のみで、関係文の動詞は後の erkennt）。",
       "主文 | 定 schaut | 主 der auf obige Art hellsehend gewordene Mensch | 4 die ganze ihn umgebende Welt | : so。mit neuen Eigenschaften, Dingen, Wesen und so weiter。"
      ],
      "words": [
@@ -6231,7 +6231,7 @@
      "struct": [
       "副文（条件、wenn の省略） → so vermag | 定 Ist | 主 er | 4 das | 述 imstande",
       "主文 | 定 vermag | 主 er#2 | : so auch。",
-      "zu不定詞句 → vermag | 4 die geistige Welt | 末 wahrzunehmen | : zwischen und innerhalb der Tageserlebnisse。nach ihrem Charakter。",
+      "zu不定詞句 → vermag | 4 die geistige Welt | 末 wahrzunehmen | 続 zwischen und innerhalb der Tageserlebnisse | : zwischen und innerhalb der Tageserlebnisse。nach ihrem Charakter。",
       "主文（言い換え） | 主 er#3 | 定 kann | 4 die Geheimnisse seiner Umgebung | 末 erfassen | : das heißt。seelisch。als Töne und Worte。"
      ],
      "words": [
@@ -6629,7 +6629,7 @@
      ],
      "struct": [
       "主文 | 主 Das richtigste | 定 ist | : 中身は zu 不定詞句。",
-      "zu不定詞句 → ist | 末 zur Klarheit zu kommen | : über die einzelnen wirklichen Erlebnisse。immer mehr und mehr。",
+      "zu不定詞句 → ist | 末 zur Klarheit zu kommen | 続 über die einzelnen wirklichen Erlebnisse | : über die einzelnen wirklichen Erlebnisse。immer mehr und mehr。",
       "関係文 → Erlebnisse | 接 die#2 | 4 die#2 | 主 man | 定 hat",
       "zu不定詞句（並列） → ist | 末 abzuwarten",
       "副文（bis） → abzuwarten | 接 bis | 4 sich | 主 neue | 定 ergeben | : in völlig ungezwungener Art。",
@@ -7198,7 +7198,7 @@
       "ebenso ..., wie ...「…と同じように」。wie dies beim Wachen der Fall ist「目覚めているときにそうであるように」。"
      ],
      "struct": [
-      "主文 | 主 Man | 定 lebt | : dann。ebenso in einer Wirklichkeit, wie 〜。",
+      "主文 | 主 Man | 定 lebt | 続 ebenso in einer Wirklichkeit | : dann。ebenso in einer Wirklichkeit, wie 〜。",
       "副文（wenn） → lebt | 接 wenn | 主 der Körper | 定 ruht",
       "副文（wie） → ebenso | 接 wie | 主 dies | 述 der Fall | 定 ist | : beim Wachen。"
      ],
@@ -7340,7 +7340,7 @@
       "Man lernt ja und muß ... lernen: lernen が二つの助動詞を共有し、間にダッシュの挿入句がある。um ... stehenzubleiben und nicht ... zu werden「…し、…にならないために」。"
      ],
      "struct": [
-      "主文 | 主 Man | 定 lernt | : ja。und muß … lernen。",
+      "主文 | 主 Man | 定 lernt | 続 lernen | : ja。und muß … lernen。",
       "zu不定詞句（um … zu） → lernen | 接 um | 末 stehenzubleiben | : fest auf dem Boden der Sinneswelt。und nicht Phantast zu werden。",
       "zu不定詞句 → lernen | 4 die höheren Schlaferlebnisse | 末 anzuknüpfen | : an die sinnliche Umgebung。"
      ],
@@ -7636,7 +7636,7 @@
      ],
      "struct": [
       "関係文（主語になる） → sind | 接 Was | 4 Was | 主 der Geheimschüler | 定 kennenlernt | : zunächst。",
-      "主文 | 定 sind | 述 die zwei Zustände | : コロンの後が説明。",
+      "主文 | 定 sind | 述 die zwei Zustände | 続 und in einer solchen | : コロンの後が説明。",
       "関係文 → Verfassung | 接 in welcher | 3 ihm | 主 nur regellose Träume | : vorher。(möglich waren) を後と共有。",
       "関係文 → solchen | 接 in der | 主 nur bewußtloser, traumloser Schlaf | 述 möglich | 定 war"
      ],

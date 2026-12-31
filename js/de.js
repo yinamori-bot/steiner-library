@@ -183,10 +183,11 @@ const ST_ORDER = ['定', '末', '接', '主', '動作主', '4', '3', '2', '前',
 function parseStruct(line) {
   const f = line.split(' | ').map(x => x.trim());
   const [kind, to] = f[0].split(' → ');
-  const c = { kind, to: to || '', roles: [], note: '' };
+  const c = { kind, to: to || '', roles: [], more: [], note: '' };
   for (const x of f.slice(1)) {
     if (x.startsWith(':')) { c.note = x.slice(1).trim(); continue; }
     const k = x.split(' ')[0];
+    if (k === '続') { c.more.push(x.slice(1).trim()); continue; } // 印のない語句がどの節のものかの指定（表示はしない）
     if (ST_ROLE[k]) c.roles.push([k, x.slice(k.length).trim()]); else c.note = (c.note ? c.note + ' ' : '') + x;
   }
   return c;
@@ -204,16 +205,124 @@ function stFind(de, v) {
   for (const w of txt.split(' ')) { const q = stRe(w); q.lastIndex = pos; const x = q.exec(de); if (x) { out.push([x.index, x.index + w.length]); pos = x.index + w.length; } }
   return out;
 }
+// 文を節（struct の1行ずつ）に切り分ける。語順はそのまま。戻り値: { segs:[{a,b,c}], heads:[{c,a,b}], parent:[], roleMark:[] }
+const ST_SUB = /^(関係文|副文|間接疑問文|zu不定詞句)/;
+function stSplit(de, cl) {
+  const n = de.length, own = new Array(n).fill(-1), len = new Array(n).fill(1e9);
+  cl.forEach((c, ci) => c.roles.forEach(([k, v]) => stFind(de, v).forEach(([a, b]) => {
+    for (let i = a; i < b; i++) if (b - a < len[i]) { own[i] = ci; len[i] = b - a; }
+  })));
+  // 語句の中に別の節がまるごと入っているとき（例: 4格 wovon dieser spricht）は、内側の節のものにする
+  cl.forEach((c, ci) => c.roles.forEach(([k, v]) => stFind(de, v).forEach(([a, b]) => cl.forEach((d, di) => {
+    if (di === ci || !ST_SUB.test(d.kind)) return;
+    const cp = d.roles.find(([k]) => k === '接'); if (!cp) return;
+    const f = stFind(de, cp[1])[0]; if (!f || f[0] < a || f[1] > b || (f[0] === a && f[1] === b)) return;
+    let e = f[1]; for (let i = f[0]; i < b; i++) if (own[i] === di) e = i + 1;
+    for (let i = f[0]; i < e; i++) if (own[i] === ci) own[i] = di;
+  }))));
+  cl.forEach((c, ci) => (c.more || []).forEach(v => stFind(de, v).forEach(([a, b]) => own.fill(ci, a, b))));
+  const first = cl.map((_, i) => own.indexOf(i)), last = cl.map((_, i) => own.lastIndexOf(i));
+  // 句読点で区切る
+  const cuts = new Set([0, n]);
+  for (const m of de.matchAll(/[,;:.!?][“"»]?\s+|\s+(?=[(„–—-]\s?)/gu)) cuts.add(m.index + m[0].length);
+  const cs = [...cuts].sort((a, b) => a - b), segs = [];
+  const put = (a, b, c, sure) => { if (b > a) segs.push({ a, b, c, sure }); };
+  for (let x = 0; x + 1 < cs.length; x++) {
+    const a = cs[x], b = cs[x + 1], runs = [];
+    for (let i = a; i < b; i++) if (own[i] >= 0) { const r = runs[runs.length - 1]; if (r && r.c === own[i]) r.e = i + 1; else runs.push({ c: own[i], s: i, e: i + 1 }); }
+    if (!runs.length) { put(a, b, -1); continue; }
+    let from = a;
+    // 「A, B und C und sucht …」: 並列の動詞句の前に残った語句は前の節のもの
+    if (segs.length && /^並列|^主文（並列/.test(cl[runs[0].c].kind) && first[runs[0].c] === runs[0].s) {
+      const pre = de.slice(a, runs[0].s), cj = [...pre.matchAll(/(?<![\p{L}])(und|oder)(?![\p{L}])/gu)];
+      if (cj.length > 1 || (cj.length && cj[0].index > 0 && !/^(und|oder|sondern|aber|denn) /.test(pre))) { from = a + cj[cj.length - 1].index; put(a, from, -1); }
+    }
+    for (let r = 0; r + 1 < runs.length; r++) {
+      const p = runs[r], q = runs[r + 1], gap = de.slice(p.e, q.s);
+      const byCp = cl[q.c].roles.some(([k, v]) => k === '接' && stFind(de, v).some(([s]) => s === q.s));
+      let at;
+      const cj = [...gap.matchAll(/(?<![\p{L}])(und|oder|aber|sondern|denn|sowie)(?![\p{L}])/gu)].pop();
+      if (byCp) at = cj && !gap.slice(cj.index + cj[0].length).trim() ? p.e + cj.index : q.s;
+      else at = cj ? p.e + cj.index : p.e + (gap.match(/^\s*/)[0].length);
+      put(from, at, p.c, true); from = at;
+    }
+    put(from, b, runs[runs.length - 1].c, true);
+  }
+  // 印のない区切りは、前後にまたがっている節（内側優先）、次の主文の頭、直前の節の続き、の順に決める
+  const bare = cl.map((_, c) => c).filter(c => first[c] < 0);
+  segs.forEach((s, i) => {
+    if (s.c >= 0) return;
+    const prev = i ? segs[i - 1].c : -1, t = de.slice(s.a, s.b);
+    const open = cl.map((_, c) => c).filter(c => first[c] >= 0 && first[c] < s.a && last[c] >= s.b).sort((p, q) => first[q] - first[p]);
+    if (open.includes(prev)) { s.c = prev; return; }
+    if (open.length) { s.c = open[0]; return; }
+    const nx = segs.slice(i + 1).find(q => q.c >= 0), head = !i || /[;:]\s*$/.test(de.slice(0, s.a));
+    const b = bare.find(c => c > prev && (!nx || c < nx.c)); if (b !== undefined && (head || /^so\b/.test(t))) { s.c = b; return; }
+    if (head && nx) {
+      const d = cl[nx.c], sub = ST_SUB.test(d.kind) && d.to && nx.sure && (stFind(t, d.to.replace(/#\d+/, '')).length || (!/[;:]\s*$/.test(t) && d.roles.some(([k, v]) => k === '接' && stFind(de, v).some(([x]) => x === nx.a))));
+      if (!sub) { s.c = nx.c; return; }
+      const m = segs.slice(i + 1).find(q => q.c >= 0 && q.c !== nx.c && !/^挿入/.test(cl[q.c].kind) && !ST_SUB.test(cl[q.c].kind));
+      s.c = m ? m.c : -1; if (m || prev < 0) return;
+    }
+    if (prev >= 0) { s.c = prev; s.guess = 1; }
+  });
+  const out = [];
+  for (const s of segs) { const p = out[out.length - 1]; if (p && (p.c === s.c || !de.slice(s.a, s.b).trim())) { p.b = s.b; p.guess = p.guess || s.guess; } else out.push({ ...s }); }
+  // かかり先の語
+  const at = i => { const s = out.find(s => i >= s.a && i < s.b); return s ? s.c : -1; };
+  const heads = [], parent = cl.map(() => -1);
+  cl.forEach((c, ci) => {
+    if (!c.to) return;
+    const st = (out.find(s => s.c === ci) || {}).a ?? 0;
+    const pick = t => {
+      if (/#\d+$/.test(t)) return stFind(de, t).filter(([a]) => at(a) !== ci);
+      const re = stRe(t), all = []; let r;
+      while ((r = re.exec(de))) if (at(r.index) !== ci) all.push([r.index, r.index + t.length]);
+      const bef = all.filter(([a]) => a < st); return bef.length ? [bef[bef.length - 1]] : all.slice(0, 1);
+    };
+    let f = pick(c.to);
+    if (!f.length) f = c.to.split(/\s+/).filter(w => /\p{L}/u.test(w)).flatMap(pick).sort((a, b) => a[0] - b[0]);
+    if (!f.length) return;
+    // 離れた語句は、節の近くの語に番号を付ける
+    const h = f[f.length - 1]; parent[ci] = at(h[0]); heads.push({ c: ci, a: h[0], b: h[1], p: parent[ci] });
+  });
+  return { segs: out, heads, parent };
+}
+const stNo = c => `<b class="stno n${c % 6}">${c + 1}</b>`;
+// 文を節ごとの段に分け、番号・字下げ・かかり先の印で係り受けを見せる
+function structTree(de, cl, mark, sp) {
+  const depth = c => { let d = 0; for (let g = 0; c >= 0 && g < 12; g++) { const p = sp.parent[c]; if (!/^並列/.test(cl[c].kind) && (p >= 0 || ST_SUB.test(cl[c].kind))) d++; c = p; } return Math.min(d, 4); };
+  const line = (a, b) => {
+    let html = '', i = a;
+    const hs = sp.heads.filter(h => h.a >= a && h.a < b), hd = j => hs.filter(h => j >= h.a && j < h.b).pop();
+    while (i < b) {
+      let j = i; const h = hd(i);
+      while (j < b && mark[j] === mark[i] && hd(j) === h && !(j > i && hs.some(x => x.b === j))) j++;
+      let t = esc(de.slice(i, j)); if (mark[i]) t = `<span class="st-${mark[i]}">${t}</span>`;
+      html += h ? `<span class="sthd n${h.c % 6}">${t}</span>` : t;
+      html += hs.filter(x => x.b === j).map(x => stNo(x.c)).join(''); i = j;
+    }
+    return html;
+  };
+  const seen = new Set();
+  return `<div class="sttree">${sp.segs.map(({ a, b, c }) => {
+    if (c < 0) return `<div class="stln"><p class="stde">${line(a, b)}</p></div>`;
+    const again = seen.has(c); seen.add(c);
+    const h = sp.heads.find(x => x.c === c), to = h ? de.slice(h.a, h.b) : stShow(cl[c].to);
+    const cap = again ? 'の続き' : `${esc(cl[c].kind)}${to ? ` <span class="stto">→ ${h && h.p >= 0 ? stNo(h.p) : ''}${esc(to)}</span>` : ''}`;
+    return `<div class="stln n${c % 6}" style="--d:${depth(c)}"><div class="stcap">${stNo(c)}${cap}</div><p class="stde">${line(a, b)}</p></div>`;
+  }).join('')}</div>`;
+}
 function structHtml(s) {
   if (!s.struct || !s.struct.length) return '';
   const cl = s.struct.map(parseStruct), de = s.de, mark = new Array(de.length).fill('');
   for (const k of ST_ORDER) for (const c of cl) for (const [rk, v] of c.roles) if (rk === k)
     for (const [a, b] of stFind(de, v)) for (let i = a; i < b; i++) if (!mark[i]) mark[i] = ST_ROLE[k][0];
-  let html = '', i = 0;
-  while (i < de.length) { let j = i; while (j < de.length && mark[j] === mark[i]) j++; const t = esc(de.slice(i, j)); html += mark[i] ? `<span class="st-${mark[i]}">${t}</span>` : t; i = j; }
-  const rows = cl.map(c => `<li><span class="stk${c.kind.startsWith('主文') ? ' main' : ''}">${esc(c.kind)}</span>${c.to ? `<span class="stto">→「${esc(stShow(c.to))}」にかかる</span>` : ''}
+  // 節が一つだけの文は、分けずにそのまま出す
+  const sp = cl.length > 1 ? stSplit(de, cl) : { segs: [{ a: 0, b: de.length, c: -1 }], heads: [], parent: [-1] };
+  const rows = cl.map((c, ci) => `<li>${cl.length > 1 ? stNo(ci) : ''}<span class="stk${c.kind.startsWith('主文') ? ' main' : ''}">${esc(c.kind)}</span>${c.to ? `<span class="stto">→「${esc(stShow(c.to))}」にかかる</span>` : ''}
     <div class="stroles">${c.roles.map(([k, v]) => `<span class="str st-${ST_ROLE[k][0]}"><small>${ST_ROLE[k][1]}</small> ${esc(stShow(v))}</span>`).join('')}</div>${c.note ? `<ul class="stnote">${splitNotes(c.note).map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}</li>`).join('');
-  return `<div class="struct"><div class="sthead">文の組み立て</div><p class="stde">${html}</p><ol class="stcl">${rows}</ol>
+  return `<div class="struct"><div class="sthead">文の組み立て</div>${structTree(de, cl, mark, sp)}${cl.length > 1 ? '<p class="sthint">同じ番号・同じ色どうしがつながっています。語の後ろの番号は、その番号の節がその語にかかる印です。</p>' : ''}<ol class="stcl">${rows}</ol>
     <div class="stleg"><span class="st-fin">定動詞</span><span class="st-end">文末の動詞</span><span class="st-sb">主語</span><span class="st-obj">目的語</span><span class="st-pd">述語</span><span class="st-cp">接続詞・関係詞</span></div></div>`;
 }
 

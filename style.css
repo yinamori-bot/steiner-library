@@ -194,7 +194,22 @@ td.cspk { width: 30px; padding-right: 0; }
   .st-pd { color: #f0c49a; border-bottom-color: #f0c49a; }
   .st-cp { color: #c9b5f0; }
 }
-.stcl { margin: 0; padding-left: 1.4em; font-size: 14px; }
+.stcl { margin: 0; padding-left: 0; list-style: none; font-size: 14px; }
+/* 節ごとの段・番号（番号の色は6色のくり返し） */
+.struct { --n0: #57534e; --n1: #b45309; --n2: #0f766e; --n3: #be185d; --n4: #4d7c0f; --n5: #6d28d9; }
+.n0 { --n: var(--n0); } .n1 { --n: var(--n1); } .n2 { --n: var(--n2); } .n3 { --n: var(--n3); } .n4 { --n: var(--n4); } .n5 { --n: var(--n5); }
+.stno { display: inline-block; min-width: 17px; height: 17px; line-height: 17px; padding: 0 3px; margin: 0 3px 0 1px; border-radius: 9px; background: var(--n); color: #fff; font-size: 11px; font-weight: 700; text-align: center; vertical-align: 1px; }
+.stln { margin: 0 0 6px calc(var(--d, 0) * 16px); }
+.stln[class*=" n"] { border-left: 3px solid var(--n); padding-left: 7px; }
+.stln .stde { margin: 0; line-height: 1.75; }
+.stcap { font-size: 11px; line-height: 1.6; color: var(--muted, #888); }
+.stcap .stto { font-size: 11px; }
+.sthd { background: color-mix(in srgb, var(--n) 20%, transparent); border-radius: 3px; padding: 1px 2px; }
+.sthint { font-size: 11px; color: var(--muted, #888); margin: 0 0 8px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+@media (prefers-color-scheme: dark) {
+  .struct { --n0: #a8a29e; --n1: #f0b060; --n2: #5cc8bc; --n3: #f08cb8; --n4: #a9cf62; --n5: #b9a2f5; }
+  .stno { color: #1b1916; }
+}
 .stcl li { margin: 4px 0; }
 .stk { display: inline-block; font-size: 12px; padding: 0 6px; border-radius: 4px; border: 1px solid currentColor; margin-right: 4px; }
 .stk.main { font-weight: 700; }

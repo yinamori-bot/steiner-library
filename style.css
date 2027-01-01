@@ -147,7 +147,10 @@ details.free > summary { color: var(--accent2); font-weight: 600; font-size: 14p
 details.free > summary::before { content: '▸ '; } details.free[open] > summary::before { content: '▾ '; }
 details.free p { font-size: 15px; margin: 0; }
 .wpop { position: fixed; left: 8px; right: 8px; bottom: calc(env(safe-area-inset-bottom) + 64px); z-index: 7; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 6px 44px 6px 12px; box-shadow: 0 4px 16px rgba(0,0,0,.2); }
-.wpop .wrow { border: 0; }
+.wpop .wrow { border: 0; align-items: flex-start; }
+.wpop .pscroll { max-height: 55vh; overflow-y: auto; -webkit-overflow-scrolling: touch; }
+.wpop:has(.pback) { min-height: 92px; }
+.wpop .pback { position: absolute; top: 46px; right: 4px; line-height: 1; color: var(--accent2); font-size: 26px; }
 .wpop .pclose { position: absolute; top: 4px; right: 4px; color: var(--muted); }
 .wbtn { font-size: 15px; font-weight: 700; position: relative; }
 .wbtn span { font-size: 10px; background: var(--accent2); border-radius: 8px; padding: 0 4px; margin-left: 2px; }
@@ -308,3 +311,10 @@ a.dl.miss { text-decoration-style: dotted; text-decoration-color: var(--muted); 
 /* 本のページの疑問・質問の一覧（1行だけ見せる） */
 .qlist { margin: 0 -16px; }
 .qrow .qline { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+details.memo { margin-top: 4px; font-size: 13px; line-height: 1.6; }
+details.memo > summary { display: inline-block; padding: 6px 16px 6px 0; font-size: 12px; color: var(--accent2); }
+details.memo > summary::before { content: '▸ '; } details.memo[open] > summary::before { content: '▾ '; }
+.memo .mroot { margin-top: 3px; padding-left: 8px; border-left: 2px solid var(--line); }
+.memo .midi { margin-top: 5px; } .memo .midi b { font-weight: 600; }
+.mlk { border-bottom: 2px solid #d64545; cursor: pointer; } .mlk.known { border-bottom: 1px dotted #9a9a9a; }
+@media (prefers-color-scheme: dark) { .mlk:not(.known) { border-bottom-color: #ff6b6b; } }

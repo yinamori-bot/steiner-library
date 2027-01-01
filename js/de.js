@@ -29,7 +29,7 @@ function deVoice() { const vs = speechSynthesis.getVoices().filter(v => /^de/i.t
 if ('speechSynthesis' in window) speechSynthesis.onvoiceschanged = () => {};
 let deUtter = null, deAudio = null;   // Safari は発話オブジェクトが消えると途中で止まるので持っておく
 function speakDe(text, btn) {
-  if (btn && btn.dataset.aid && DE.cur && DE.cur.audio) return playDeAudio(btn);
+  if (btn && (btn.dataset.src || (btn.dataset.aid && DE.cur && DE.cur.audio))) return playDeAudio(btn);
   if (!('speechSynthesis' in window)) { alert('この端末では読み上げが使えません'); return; }
   try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch {}
   const ss = speechSynthesis;
@@ -154,9 +154,32 @@ function markWords(de, words) {
   return out + esc(de.slice(pos));
 }
 
+// 覚え方（de/memo.json）。原形ごとに {l:見出し, p:品詞, j:意味, n:熟語, s:音声, m:覚え方の行, i:{熟語:覚え方}}
+async function loadMemo() {
+  if (DE.memo) return;
+  try { const r = await fetch('de/memo.json'); if (!r.ok) throw 0; DE.memo = await r.json(); } catch {}
+}
+// 見出しの原形から冠詞・括弧などを外す（mnemonic/lemmas.py の bare と同じ規則）
+function bareLemma(l) {
+  l = l.replace(/\s*[（(].*?[)）]/g, '').trim();
+  const m = l.match(/^(.+?),\s*(?:der|die|das)(?![\p{L}\d_]).*$/u); if (m) l = m[1];
+  return l.replace(/^(?:der|die|das|sich|ein|eine)\s+(?=\S)/, '').trim();
+}
+// [[原形]] を、その語の説明を開くリンクにする（色は Anki 登録済み=灰、未登録=赤）
+const memoText = t => esc(t).replace(/\[\[(.+?)\]\]/g, (_, k) => { const e = DE.memo[k]; return e ? `<span class="mlk${inAnki(e.l) ? ' known' : ''}" role="button" data-k="${k}">${k}</span>` : k; });
+function memoHtml(w) {
+  const e = DE.memo && DE.memo[bareLemma(w.lemma)]; if (!e) return '';
+  const id = (w.note ? w.note.split(' ／ ') : []).filter(x => e.i && e.i[x]);
+  if (!e.m && !id.length) return '';
+  const de = x => { const m = x.match(/^[^\u3040-\u30ff\u4e00-\u9fff〜（]+/); return m ? m[0].trim() : x; };   // 熟語のドイツ語の部分だけ
+  return `<details class="memo"><summary>覚え方</summary>${(e.m || []).map(x => `<div${x.startsWith('[[') && x.includes(']]＝') ? ' class="mroot"' : ''}>${memoText(x)}</div>`).join('')}${[...new Set(id.map(x => `<div class="midi"><b>${esc(de(x))}</b><div>${memoText(e.i[x])}</div></div>`))].join('')}</details>`;
+}
+// リンクから開く語の説明。原文の単語と同じ形にする
+function memoWord(k) { const e = DE.memo[k]; return { w: e.l, lemma: e.l, pos: e.p, ja: e.j, note: (e.n || []).join(' ／ '), src: e.s || '' }; }
+
 function wordRow(w) {
   const on = DE.words.includes(w.lemma);
-  return `<div class="wrow"><button class="spk sm" data-aid="${w.aid || ''}" data-say="${esc(w.lemma.replace(/\s*\(.*\)$/, ''))}" aria-label="単語を読み上げ">▶</button><div class="wl"><b class="${inAnki(w.lemma) ? 'known' : 'unknown'}">${esc(w.lemma)}</b>${inAnki(w.lemma) ? ' <span class="muted small">Anki登録済み</span>' : ''} <span class="muted small">${esc(w.pos)}</span>${w.w !== w.lemma ? ` <span class="muted small">（${esc(w.w)}）</span>` : ''}<div>${esc(w.ja)}</div>${w.note ? `<div class="widi"><span class="widl">熟語・用法</span>${w.note.split(' ／ ').map(x => `<div>${esc(x)}</div>`).join('')}</div>` : ''}</div>
+  return `<div class="wrow"><button class="spk sm" data-aid="${w.aid || ''}"${w.src ? ` data-src="de/${esc(w.src)}.m4a"` : ''} data-say="${esc(w.lemma.replace(/\s*\(.*\)$/, ''))}" aria-label="単語を読み上げ">▶</button><div class="wl"><b class="${inAnki(w.lemma) ? 'known' : 'unknown'}">${esc(w.lemma)}</b>${inAnki(w.lemma) ? ' <span class="muted small">Anki登録済み</span>' : ''} <span class="muted small">${esc(w.pos)}</span>${w.w !== w.lemma ? ` <span class="muted small">（${esc(w.w)}）</span>` : ''}<div>${esc(w.ja)}</div>${w.note ? `<div class="widi"><span class="widl">熟語・用法</span>${w.note.split(' ／ ').map(x => `<div>${esc(x)}</div>`).join('')}</div>` : ''}${memoHtml(w)}</div>
     <button class="addw ${on ? 'on' : ''}" data-lemma="${esc(w.lemma)}" aria-label="単語帳へ">${on ? '✓' : '＋'}</button></div>`;
 }
 
@@ -166,13 +189,13 @@ function playDeAudio(btn) {
   if (deAudio) { deAudio.pause(); deAudio = null; }
   document.querySelectorAll('.spk.playing').forEach(b => b.classList.remove('playing'));
   if (was) return;
-  const a = new Audio(`de/${DE.cur.audio}${btn.dataset.aid}.m4a`);
+  const a = new Audio(btn.dataset.src || `de/${DE.cur.audio}${btn.dataset.aid}.m4a`);
   a.preservesPitch = true; a.webkitPreservesPitch = true;
   a.playbackRate = DE.rate; deAudio = a;
   btn.classList.add('playing');
   const done = () => btn.classList.remove('playing');
   a.onended = done;
-  a.onerror = () => { done(); deAudio = null; const t = btn.dataset.say; delete btn.dataset.aid; speakDe(t, btn); btn.dataset.aid = ''; };
+  a.onerror = () => { done(); deAudio = null; const t = btn.dataset.say; delete btn.dataset.aid; delete btn.dataset.src; speakDe(t, btn); btn.dataset.aid = ''; };
   a.play().then(() => { a.playbackRate = DE.rate; }).catch(done);
 }
 
@@ -349,9 +372,11 @@ function deNav(id, top) {
   return links.length ? `<p class="denav small">${links.join('<br>')}</p>` : '';
 }
 async function renderDe(id, startP) {
+  const memo = loadMemo();
   await loadDeIndex();
   let d;
   try { d = await (await fetch(`de/${encodeURIComponent(id)}.json`)).json(); } catch { view.innerHTML = '<p class="pad">この原文データを読み込めませんでした。</p>'; return; }
+  await memo;
   DE.cur = d;
   setTitle(`${d.ga} ${d.part_ja}`);
   { const w = workOf(d.id); if (w) setUp(`#/dework/${encodeURIComponent(w.id)}`); }
@@ -412,7 +437,16 @@ async function renderDe(id, startP) {
   state.cleanup = () => { DE.onLevel = null; if ('speechSynthesis' in window) speechSynthesis.cancel(); if (deAudio) { deAudio.pause(); deAudio = null; } };
   const showVoice = () => { const el = $('#devoice'); if (!el) return; if (d.audio) { el.textContent = '音声：Qwen3-TTS で作ったドイツ語の音声です。'; return; } if (!('speechSynthesis' in window)) { el.textContent = 'この端末では読み上げが使えません。'; return; } const v = deVoice(); el.textContent = v ? `読み上げの声：${v.name}（${v.lang}）。音が出ないときは、消音スイッチと音量を確かめてください。` : 'ドイツ語の声が見つかりません（設定→アクセシビリティ→読み上げコンテンツ→声→ドイツ語）。'; };
   showVoice(); if ('speechSynthesis' in window) speechSynthesis.onvoiceschanged = showVoice;
+  // 単語の説明を下の枠に出す。覚え方のリンクから開いたときは「‹」で前の語に戻れる
+  let trail = [];
+  const showPop = w => {
+    pop.innerHTML = `<div class="pscroll">${wordRow(w)}</div>${trail.length > 1 ? '<button class="icon pback" aria-label="前の単語に戻る">‹</button>' : ''}<button class="icon pclose" aria-label="閉じる">×</button>`;
+    pop.hidden = false;
+  };
+  const openLink = k => { trail.push(memoWord(k)); pop.dataset.key = ''; showPop(trail[trail.length - 1]); };
   art.onclick = e => {
+    const ml = e.target.closest('.mlk');
+    if (ml) { trail = []; return openLink(ml.dataset.k); }
     const spk = e.target.closest('.spk');
     if (spk) return speakDe(spk.dataset.say, spk);
     const lvb = e.target.closest('.lvb');
@@ -438,8 +472,7 @@ async function renderDe(id, startP) {
       if (!pop.hidden && pop.dataset.key === key) { pop.hidden = true; pop.dataset.key = ''; return; }
       pop.dataset.key = key;
       const w = d.paragraphs[pi].sentences[si].words[+dw.dataset.w];
-      pop.innerHTML = wordRow(w) + '<button class="icon pclose" aria-label="閉じる">×</button>';
-      pop.hidden = false;
+      trail = [w]; showPop(w);
       return;
     }
     if (e.target.closest('.dex') && sent) {
@@ -448,6 +481,8 @@ async function renderDe(id, startP) {
     }
   };
   pop.onclick = e => {
+    const ml = e.target.closest('.mlk'); if (ml) return openLink(ml.dataset.k);
+    if (e.target.closest('.pback')) { trail.pop(); showPop(trail[trail.length - 1]); return; }
     const spk = e.target.closest('.spk'); if (spk) return speakDe(spk.dataset.say, spk);
     const add = e.target.closest('.addw');
     if (add) { toggleWord(add.dataset.lemma); return; }
